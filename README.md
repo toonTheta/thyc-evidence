@@ -7,3 +7,10 @@ Unmodified real-app screenshots captured by Ivy for THYC PR Dev Results. All cap
 - `docs/thyc143` — THYC-143 / registration-web PR #83 (head `13ea3eaaa69f7abc08134c80498d0db2a2e96da0`) and registration-api PR #62 (head `1392d325b87c63a75cc3eca5ed9b02b5e08fdc6e`)
 - `docs/thyc149` — THYC-149 / thaiyc-website PR #15 (head `5d3515d3ba2ed8a5a3b0566319395bee9817ba6d`)
 - `docs/thyc147` — THYC-147 / registration-web PR #86 (head `9034deed7777f5edc158b387b652656a21080265`) and registration-api PR #63 (head `3956e1c844aebf3ecd1e6a8ce0e407580c85c54e`)
+- `docs/thyc155` — THYC-155 / registration-web PR #91 (head `e4a2c1f6`) — phase 2 DS catalog production-build captures 1440/390
+- `docs/thyc174` — THYC-174 / registration-web PR #92 (head `738905ad`) + registration-api PR #66 (head `d2860123`) — food allergies applicant + staff screens
+- `docs/thyc156` — THYC-156 / registration-web PR #93 (head `4e007724`) — public login + OTP
+- `docs/thyc162` — THYC-162 / registration-web PR #94 (head `67bd0745`) — applicant messages inbox + thread
+- `docs/thyc163` — THYC-163 / registration-web PR #95 (head `dc3c78a4`) — applicant guide `/help`
+- `docs/thyc161` — THYC-161 / registration-web PR #96 (head `322d3bb3`) — application status `/status`
+- `docs/thyc166` — THYC-166 / registration-web PR #97 (head `7a11b7d1`) — YL group endorsement page
