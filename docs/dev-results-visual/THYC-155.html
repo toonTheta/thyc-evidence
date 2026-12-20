@@ -1,0 +1,22 @@
+<h2>Dev Result (visual) — THYC-155 · registration-web #91</h2>
+<p>Phase 2 Editorial Paper design system: new YC components (forms, layout/content, lists, overlays), shared minimum-loading hooks, ESLint Arc/raw-control guard and the phase 2 <code>/dev/design-system</code> catalog.</p>
+<p><strong>Status:</strong> <strong>Merged</strong> via PR #91 (merge commit <code>e4a2c1f60294</code>, branch <code>feat/thyc-155-design-system-phase2</code>). No production deploy.</p>
+<ul>
+<li><strong>Tested SHA:</strong> <code>e4a2c1f60294 (PR head 8e48d288736b)</code> · branch <code>feat/thyc-155-design-system-phase2</code></li>
+<li><strong>What changed:</strong> Phase 2 YC components + AppShell mobile sheet + <code>useMinimumVisible</code>/<code>withMinimumDuration</code>/<code>useYCResource</code> + ESLint allowlist guard (raw allowlist 25→24).</li>
+<li><strong>Verified on that SHA:</strong> <code>ds:check</code>, <code>lint</code> (0 errors, 1 pre-existing warning), <code>typecheck</code>, <code>build</code> pass · tests 79 files / 563 tests · catalog 1440 &amp; 390: <code>overflowX=false</code>, <code>pageErrors=[]</code> · minimum loader visible 303.3 ms (fast 40 ms), 507.2 ms (slow 500 ms), 302.8 ms (list 80 ms), 303.5 ms (reduced-motion).</li>
+<li><strong>Evidence:</strong> <code>evidence/editorial-ds-phase2/</code> (<code>report.json</code>, <code>browser-timing.json</code>, 2 PNG).</li>
+<li><strong>Screenshots:</strong> 2 unmodified production-build captures at 1440×900 / 390×844, synthetic data only, hosted in the public synthetic-evidence repo <code>toonTheta/thyc-evidence</code> (<code>docs/editorial-ds-phase2/</code>) so they render inline below.</li>
+</ul>
+<h3>Real app screenshots (2 PNG)</h3>
+<p>Captions give page/route, state and viewport. Full captions, <code>report.json</code>, checks and commands are in the evidence folder on the build machine.</p>
+<p><strong>catalog-phase2-1440.png</strong> — <code>/dev/design-system</code> phase 2 catalog · desktop full page · <code>overflowX=false</code>, pageErrors 0 · 1440 wide</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/editorial-ds-phase2/catalog-phase2-1440.png" alt="catalog-phase2-1440.png"></p>
+<p><strong>catalog-phase2-390.png</strong> — <code>/dev/design-system</code> phase 2 catalog · mobile full page · <code>overflowX=false</code>, pageErrors 0 · 390 wide</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/editorial-ds-phase2/catalog-phase2-390.png" alt="catalog-phase2-390.png"></p>
+<h3>Limitations / not checked</h3>
+<ul>
+<li>VoiceOver/TalkBack on a real device and real-API timing are not covered by these captures (synthetic fixtures).</li>
+<li>Catalog images are full-page captures (1440×6839 and 390×8575), not fixed-viewport shots.</li>
+<li>No production data, secrets or real applicant data in any capture; evidence is from isolated synthetic fixtures.</li>
+</ul>

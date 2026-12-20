@@ -1,0 +1,55 @@
+<h2>Dev Result (visual) — THYC-166 · registration-web #97</h2>
+<p>YL group endorsement page (<code>/yl/groups/[id]/endorsement</code>) rebuilt with Editorial Paper tokens and DS-only components across <code>EndorsementsApp</code> / <code>Workspace</code> / <code>ChurchForm</code> / <code>SignedUploadForm</code>: blank PDF download kept, signed upload with eligible member checkboxes and locked list, validated dropzone, preview, progress and accepted notice, scan cards for Passed/Pending/Scanning/Error/Rejected states, permission/load-error/loading/stale states. Allowlist: <code>SignedUploadForm/index.tsx</code> removed from the raw-control allowlist (RAW 24→23, ARC 20 unchanged). Existing 2 s polling, endpoints/payloads and YL-only flow unchanged; no per-person generate.</p>
+<p><strong>Status:</strong> <strong>PR open</strong>, CI green on tested <code>7a11b7d1</code>. Awaiting independent review and owner approval for merge/deploy.</p>
+<ul>
+<li><strong>Tested SHA:</strong> <code>7a11b7d1b6b90d6d059ead8aaba6274c34e2208d</code> · branch <code>feat/thyc-166-endorsement-editorial</code></li>
+<li><strong>What changed:</strong> Endorsement workspace, church form and signed upload form migrated to DS components + token-only CSS modules; legacy global styles replaced; flow/API/permissions preserved.</li>
+<li><strong>Verified on that SHA:</strong> <code>ds:check</code>, <code>lint</code> (0 errors), <code>typecheck</code>, <code>build</code> pass · tests 80 files / 568 tests · fast 40 ms → skeleton 308 ms; slow 500 ms → 507 ms · PDF link 200 <code>application/pdf</code> · Space toggles recipient checkbox · upload payload contains exact recipientIds/versions/requirement id/requestId/filename and no <code>documentId</code>; finalize called · 2 s poll pending → ready (~1.6 s) · retry after synthetic 500 recovers · 403 shows denied with zero checkboxes · 18 rows <code>overflowX=false</code>, one H1, <code>smallTargets=[]</code>, paper <code>rgb(250,244,233)</code>, primary token <code>#EC752E</code> · reduced motion: skeleton rows visible, transitions 0s.</li>
+<li><strong>Evidence:</strong> <code>evidence/thyc166/</code> (README captions, <code>report.json</code>, <code>checks.json</code>, <code>loading-timing.json</code>, <code>V8-commands.txt</code>).</li>
+<li><strong>Screenshots:</strong> 18 unmodified production-build captures at 1440×900 / 390×844, synthetic data only, hosted in the public synthetic-evidence repo <code>toonTheta/thyc-evidence</code> (<code>docs/thyc166/</code>) so they render inline below.</li>
+</ul>
+<h3>Real app screenshots (18 PNG)</h3>
+<p>Captions give page/route, state and viewport. Full captions, <code>report.json</code>, checks and commands are in the evidence folder on the build machine.</p>
+<p><strong>load-error-390.png</strong> — Load error 500 — uncertain outcome alert with retry button (synthetic 500) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/load-error-390.png" alt="load-error-390.png"></p>
+<p><strong>loading-1440.png</strong> — Loading state desktop — 4-row DS skeleton · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/loading-1440.png" alt="loading-1440.png"></p>
+<p><strong>loading-390.png</strong> — Loading state mobile — 4-row DS skeleton (API held 2.5 s) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/loading-390.png" alt="loading-390.png"></p>
+<p><strong>normal-1440.png</strong> — <code>/yl/groups/g-1/endorsement</code> normal empty state desktop — hero/back, blank-form card with PDF download, signed-upload card start · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/normal-1440.png" alt="normal-1440.png"></p>
+<p><strong>normal-390.png</strong> — <code>/yl/groups/g-1/endorsement</code> normal empty state mobile — hero, retry button, blank PDF form card · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/normal-390.png" alt="normal-390.png"></p>
+<p><strong>normal-upload-390.png</strong> — <code>/yl/groups/g-1/endorsement</code> mobile scrolled — signed upload form with recipient checklist and locked list · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/normal-upload-390.png" alt="normal-upload-390.png"></p>
+<p><strong>permission-denied-390.png</strong> — Permission 403 — denied alert, no member names/checkboxes, retry button (synthetic 403) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/permission-denied-390.png" alt="permission-denied-390.png"></p>
+<p><strong>scans-problem-390.png</strong> — Scan section mobile — Rejected, Error retryable (<code>ระบบยังลองตรวจไฟล์ใหม่อยู่</code>), Error terminal · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/scans-problem-390.png" alt="scans-problem-390.png"></p>
+<p><strong>scans-ready-pending-1440.png</strong> — Scan section desktop — Passed (usable/superseded + read button) and Pending (<code>กำลังเตรียมไฟล์</code>) cards · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/scans-ready-pending-1440.png" alt="scans-ready-pending-1440.png"></p>
+<p><strong>scans-ready-pending-390.png</strong> — Scan section mobile — Passed + Pending cards · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/scans-ready-pending-390.png" alt="scans-ready-pending-390.png"></p>
+<p><strong>select-file-390.png</strong> — Mobile signed upload — <code>signed-endorsement.pdf</code> selected, remove control, enabled “ตรวจสอบไฟล์และรายชื่อ” · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/select-file-390.png" alt="select-file-390.png"></p>
+<p><strong>select-members-file-390.png</strong> — Mobile signed upload — two eligible members checked (Araya covered, Fah replacement requirement), locked members collapsed · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/select-members-file-390.png" alt="select-members-file-390.png"></p>
+<p><strong>upload-accepted-390.png</strong> — Accepted notice “รับไฟล์แล้ว กำลังเตรียมจดหมาย” and reset form · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/upload-accepted-390.png" alt="upload-accepted-390.png"></p>
+<p><strong>upload-pending-390.png</strong> — New upload before the 2 s poll — <code>กำลังเตรียมไฟล์</code> with <code>usable: ไม่มี</code> · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/upload-pending-390.png" alt="upload-pending-390.png"></p>
+<p><strong>upload-preview-1440.png</strong> — Desktop preview — same step at 1440 · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/upload-preview-1440.png" alt="upload-preview-1440.png"></p>
+<p><strong>upload-preview-390.png</strong> — Mobile preview — file name, Araya + Fah recipient names, confirm/cancel buttons · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/upload-preview-390.png" alt="upload-preview-390.png"></p>
+<p><strong>upload-ready-390.png</strong> — Same upload after polling — <code>ไฟล์พร้อมใช้งาน</code>, usable Araya/Fah, signed-read button · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/upload-ready-390.png" alt="upload-ready-390.png"></p>
+<p><strong>uploading-390.png</strong> — Uploading pending — disabled confirm/cancel + progress <code>ส่งข้อมูลไฟล์ 0% ยังไม่ถือว่าจดหมายพร้อม</code> (delayed PUT) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc166/uploading-390.png" alt="uploading-390.png"></p>
+<h3>Limitations / not checked</h3>
+<ul>
+<li>API responses are synthetic Playwright fixtures; not a live backend or real PDF upload.</li>
+<li>Not tested: VoiceOver/TalkBack on a real device.</li>
+<li>Only intentional synthetic 403/500 states record console/failed responses.</li>
+<li>No production data, secrets or real applicant data in any capture; evidence is from isolated synthetic fixtures.</li>
+</ul>

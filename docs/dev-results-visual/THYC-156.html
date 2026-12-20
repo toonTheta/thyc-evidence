@@ -1,0 +1,43 @@
+<h2>Dev Result (visual) — THYC-156 · registration-web #93</h2>
+<p>Public login + OTP rebuilt on Editorial Paper: warm paper canvas, CI top bar, hero and 4-step path, journey card with email form, real Turnstile widget and an accessible single <code>YCOtpInput</code>. Revision 1 fixes Mara BLK-1 (<code>aria-describedby="otp-expiry otp-error"</code>, <code>aria-invalid="true"</code> kept under error; removed dangling <code>styles.input</code>; regression tests added) and regenerates all 12 captures at the new SHA.</p>
+<p><strong>Status:</strong> <strong>PR open</strong>, CI green on tested <code>4e007724</code>; Mara re-review <strong>APPROVE</strong> (BLK-1 closed). Awaiting owner approval for merge/deploy.</p>
+<ul>
+<li><strong>Tested SHA:</strong> <code>4e0077240afc3b12d401251a3cc75cb3d2a879ee</code> · branch <code>feat/thyc-156-login-editorial</code></li>
+<li><strong>What changed:</strong> LoginPage + OTP migrated to DS (<code>YCOtpInput</code>, DS controls, Editorial tokens); <code>LoginPage</code> removed from the Arc allowlist with no new entries; behavior/API/permissions/Thai copy preserved.</li>
+<li><strong>Verified on that SHA:</strong> <code>ds:check</code>, <code>lint</code> (0 errors), <code>typecheck</code>, <code>build</code> pass · tests 81 files / 576 tests · OTP error: accessible description = expiry + error text, invalid=true · email empty/invalid inline errors · fast API 40 ms → loading visible 380.7 ms; slow 500 ms → 587.8 ms · <code>overflowX=false</code>, one H1, <code>smallTargets=[]</code>, paper <code>#FAF4E9</code>, primary token <code>#EC752E</code> · reduced motion disables card/caret/slot animation · header DOM node persists across checking→email→OTP.</li>
+<li><strong>Evidence:</strong> <code>evidence/thyc156/</code> (README captions, <code>report.json</code>, <code>loading-timing.json</code>, <code>turnstile-error.json</code>, <code>V8-commands.txt</code>).</li>
+<li><strong>Screenshots:</strong> 12 unmodified production-build captures at 1440×900 / 390×844, synthetic data only, hosted in the public synthetic-evidence repo <code>toonTheta/thyc-evidence</code> (<code>docs/thyc156/</code>) so they render inline below.</li>
+</ul>
+<h3>Real app screenshots (12 PNG)</h3>
+<p>Captions give page/route, state and viewport. Full captions, <code>report.json</code>, checks and commands are in the evidence folder on the build machine.</p>
+<p><strong>email-invalid-390.png</strong> — <code>/</code> email invalid format — inline error รูปแบบอีเมลไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง, <code>aria-invalid</code>, no API call · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/email-invalid-390.png" alt="email-invalid-390.png"></p>
+<p><strong>email-rate-limited-390.png</strong> — <code>/</code> rate limited API error — Thai error alert, email value preserved, Turnstile reset · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/email-rate-limited-390.png" alt="email-rate-limited-390.png"></p>
+<p><strong>email-sending-390.png</strong> — <code>/</code> sending OTP — button <code>Sending…</code> disabled, input disabled, aria-busy · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/email-sending-390.png" alt="email-sending-390.png"></p>
+<p><strong>email-turnstile-error-390.png</strong> — <code>/</code> Turnstile blocked/no token — submit disabled (<code>turnstile-error.json</code>: <code>submitDisabled:true</code>, no overflow); built separately with always-block test key <code>2x00000000000000000000AB</code> in env only · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/email-turnstile-error-390.png" alt="email-turnstile-error-390.png"></p>
+<p><strong>otp-1440.png</strong> — <code>/</code> OTP — 5 digits typed, active slot focus ring, expiry countdown, resend cooldown · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/otp-1440.png" alt="otp-1440.png"></p>
+<p><strong>otp-390.png</strong> — <code>/</code> OTP — mobile card, 5 digits + active caret slot, cooldown · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/otp-390.png" alt="otp-390.png"></p>
+<p><strong>otp-expired-390.png</strong> — <code>/</code> OTP expired — expired copy, OTP input and verify disabled, resend available · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/otp-expired-390.png" alt="otp-expired-390.png"></p>
+<p><strong>otp-invalid-code-390.png</strong> — <code>/</code> OTP invalid code — clean capture (no toast), error under OTP input, OTP cleared, resend cooldown; input <code>aria-describedby="otp-expiry otp-error"</code> and <code>aria-invalid="true"</code> · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/otp-invalid-code-390.png" alt="otp-invalid-code-390.png"></p>
+<p><strong>otp-resend-cooldown-390.png</strong> — <code>/</code> OTP resend — disabled countdown <code>ส่งรหัสอีกครั้งใน … วินาที</code> · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/otp-resend-cooldown-390.png" alt="otp-resend-cooldown-390.png"></p>
+<p><strong>session-checking-390.png</strong> — <code>/</code> checking session — loading card skeleton (held ≥300 ms for fast API) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/session-checking-390.png" alt="session-checking-390.png"></p>
+<p><strong>start-1440.png</strong> — <code>/</code> public login — email ready, Turnstile passed token (interaction-only real widget), editorial hero + 4-step path + form card · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/start-1440.png" alt="start-1440.png"></p>
+<p><strong>start-390.png</strong> — <code>/</code> public login — email ready, mobile single column, step path hidden · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc156/start-390.png" alt="start-390.png"></p>
+<h3>Limitations / not checked</h3>
+<ul>
+<li>Turnstile uses the public test key in build env; the production key/real challenge is not exercised.</li>
+<li>API responses are synthetic Playwright fixtures, not a real backend.</li>
+<li>Not tested: VoiceOver/TalkBack on a real device (AX tree/accessible description checked on the production build).</li>
+<li>No production data, secrets or real applicant data in any capture; evidence is from isolated synthetic fixtures.</li>
+</ul>

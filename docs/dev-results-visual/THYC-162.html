@@ -1,0 +1,59 @@
+<h2>Dev Result (visual) — THYC-162 · registration-web #94</h2>
+<p>Applicant <code>/messages</code> inbox and <code>/messages/[id]</code> thread on Editorial Paper: DS tabs/badges/pills, new-question <code>YCDialog</code> (focus trap, Escape, focus restore, mobile bottom sheet), shared DS <code>Composer</code>/<code>MessageBubble</code>, and a messages layout + session context so <code>AppShell</code> navigation stays mounted between inbox and thread. Allowlists shrink by 4 legacy entries (ARC 20→18, RAW 24→21); <code>#FD6C01</code> removed from <code>support.css</code>.</p>
+<p><strong>Status:</strong> <strong>PR open</strong>, CI green on tested <code>67bd0745</code>; independent review Sage <strong>APPROVE</strong>. Awaiting owner approval for merge/deploy.</p>
+<ul>
+<li><strong>Tested SHA:</strong> <code>67bd07455d896937301a6412db72179ab8d8ac70</code> · branch <code>feat/thyc-162-messages-editorial</code></li>
+<li><strong>What changed:</strong> Inbox, thread, new-question modal, shared composer/bubbles/category/status/role pills migrated to DS components/CSS modules; API calls, permissions, polling and Thai copy unchanged.</li>
+<li><strong>Verified on that SHA:</strong> <code>ds:check</code>, <code>lint</code> (0 errors), <code>typecheck</code>, <code>build</code> pass · tests 84 files / 584 tests · fast 40 ms → skeleton 370 ms (inbox) / 416 ms (thread); slow 500 ms → 576 / 626 ms · modal focus trap 24×Tab + Shift+Tab, Escape closes and restores focus, pending guard · 15 s poll delivered a synthetic staff reply with live announcement · same nav/aside DOM nodes from inbox → thread → inbox · close/reopen thread works · all 20 rows <code>overflowX=false</code>, one H1, <code>smallTargets=[]</code>.</li>
+<li><strong>Evidence:</strong> <code>evidence/thyc162/</code> (README captions, <code>report.json</code>, <code>checks.json</code>, <code>loading-timing.json</code>, <code>V8-commands.txt</code>).</li>
+<li><strong>Screenshots:</strong> 20 unmodified production-build captures at 1440×900 / 390×844, synthetic data only, hosted in the public synthetic-evidence repo <code>toonTheta/thyc-evidence</code> (<code>docs/thyc162/</code>) so they render inline below.</li>
+</ul>
+<h3>Real app screenshots (20 PNG)</h3>
+<p>Captions give page/route, state and viewport. Full captions, <code>report.json</code>, checks and commands are in the evidence folder on the build machine.</p>
+<p><strong>inbox-1440.png</strong> — <code>/messages</code> normal inbox — 3 synthetic tickets, unread badge, category/status pills, closed ticket, status tabs, privacy card · 1440×900 full-page</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-1440.png" alt="inbox-1440.png"></p>
+<p><strong>inbox-390.png</strong> — <code>/messages</code> normal inbox mobile — header, new-question button, tabs, first cards · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-390.png" alt="inbox-390.png"></p>
+<p><strong>inbox-empty-390.png</strong> — <code>/messages</code> empty state — “ยังไม่มีคำถาม” + first-question action · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-empty-390.png" alt="inbox-empty-390.png"></p>
+<p><strong>inbox-error-390.png</strong> — <code>/messages</code> separate error state — Thai error, retry button (synthetic 500 on list) · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-error-390.png" alt="inbox-error-390.png"></p>
+<p><strong>inbox-list-390.png</strong> — <code>/messages</code> normal inbox mobile scrolled to cards and privacy card · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-list-390.png" alt="inbox-list-390.png"></p>
+<p><strong>inbox-loading-1440.png</strong> — <code>/messages</code> loading — DS skeleton rows (4) · 1440×900 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-loading-1440.png" alt="inbox-loading-1440.png"></p>
+<p><strong>inbox-loading-390.png</strong> — <code>/messages</code> loading — DS skeleton rows (4), API held 2.5 s · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/inbox-loading-390.png" alt="inbox-loading-390.png"></p>
+<p><strong>new-question-modal-1440.png</strong> — <code>/messages</code> new-question modal open — focus ring on subject, scrollable form · 1440×900 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/new-question-modal-1440.png" alt="new-question-modal-1440.png"></p>
+<p><strong>new-question-modal-filled-1440.png</strong> — <code>/messages</code> modal filled — category card selected, notice and actions visible after scrolling inside modal · 1440×900 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/new-question-modal-filled-1440.png" alt="new-question-modal-filled-1440.png"></p>
+<p><strong>new-question-sheet-390.png</strong> — <code>/messages</code> new-question modal as mobile bottom sheet — title, close, focused subject · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/new-question-sheet-390.png" alt="new-question-sheet-390.png"></p>
+<p><strong>new-question-sheet-validation-390.png</strong> — <code>/messages</code> bottom sheet validation — empty submit shows subject field error “ขาดอีก 5 ตัว” with <code>aria-invalid</code> · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/new-question-sheet-validation-390.png" alt="new-question-sheet-validation-390.png"></p>
+<p><strong>thread-1440.png</strong> — <code>/messages/t-1</code> normal thread — applicant/staff bubbles, role pill, composer, status/timeline and close cards · 1440×900 full-page</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-1440.png" alt="thread-1440.png"></p>
+<p><strong>thread-390.png</strong> — <code>/messages/t-1</code> normal thread mobile — header, bubbles · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-390.png" alt="thread-390.png"></p>
+<p><strong>thread-closed-1440.png</strong> — <code>/messages/t-1</code> closed thread desktop — closed notice and side card · 1440×900 full-page</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-closed-1440.png" alt="thread-closed-1440.png"></p>
+<p><strong>thread-closed-390.png</strong> — <code>/messages/t-1</code> after closing — closed notice + “เปิดคำถามนี้ใหม่”, composer hidden · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-closed-390.png" alt="thread-closed-390.png"></p>
+<p><strong>thread-composer-390.png</strong> — <code>/messages/t-1</code> normal thread mobile scrolled to composer and send button · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-composer-390.png" alt="thread-composer-390.png"></p>
+<p><strong>thread-error-390.png</strong> — <code>/messages/t-1</code> thread separate error state — Thai error, retry, back link (synthetic 500) · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-error-390.png" alt="thread-error-390.png"></p>
+<p><strong>thread-loading-390.png</strong> — <code>/messages/t-1</code> thread loading — back link + 4 skeleton rows (API held 2.5 s) · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-loading-390.png" alt="thread-loading-390.png"></p>
+<p><strong>thread-send-error-390.png</strong> — <code>/messages/t-1</code> send failed (synthetic 500) — inline alert, draft kept, retry button “ลองใหม่อีกครั้ง” · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-send-error-390.png" alt="thread-send-error-390.png"></p>
+<p><strong>thread-sending-390.png</strong> — <code>/messages/t-1</code> sending reply — busy/disabled “กำลังส่ง…” button, textarea disabled · 390×844 viewport</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc162/thread-sending-390.png" alt="thread-sending-390.png"></p>
+<h3>Limitations / not checked</h3>
+<ul>
+<li>Mobile 390 status tabs scroll horizontally inside the tab bar to reach “ปิดแล้ว” (DS <code>.tabs</code> overflow-x:auto); not document overflow.</li>
+<li>Staff inbox/thread screenshots after the shared-component change are not in this set (tracked in THYC-173).</li>
+<li>Not tested: VoiceOver/TalkBack on a real device; API responses are synthetic fixtures.</li>
+<li>No production data, secrets or real applicant data in any capture; evidence is from isolated synthetic fixtures.</li>
+</ul>

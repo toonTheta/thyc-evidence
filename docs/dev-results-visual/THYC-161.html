@@ -1,0 +1,59 @@
+<h2>Dev Result (visual) — THYC-161 · registration-web #96</h2>
+<p><code>/status</code> application status page rebuilt with Editorial Paper tokens and DS components only (<code>YCCard</code>, <code>YCBadge</code>, <code>YCIcon</code>, <code>YCNote</code>, <code>YCAlert</code>, <code>YCButton</code>, <code>YCButtonLink</code>, <code>YCState</code>), covering Draft, Submitted, Changes requested (multi-line reasons), Approved, Rejected, Expired plus loading, load error, 403 denied, no-application and stale-refresh states. Legacy <code>styles.css</code> replaced by a token-only CSS module and <code>ApplicationStatusPage/component/index.tsx</code> removed from the Arc allowlist (ARC 20→19); API/hook/permissions/copy unchanged.</p>
+<p><strong>Status:</strong> <strong>PR open</strong>, CI green on tested <code>322d3bb3</code>. Awaiting independent review and owner approval for merge/deploy.</p>
+<ul>
+<li><strong>Tested SHA:</strong> <code>322d3bb39525754d731b46b1f4446e25239f49a4</code> · branch <code>feat/thyc-161-status-editorial</code></li>
+<li><strong>What changed:</strong> <code>ApplicationStatusPage</code> component migrated to DS-only Editorial Paper; refresh button re-fetches <code>/v1/registration/status</code>; loading is a 4-row DS skeleton with a ≥300 ms floor; hook/API/permissions preserved.</li>
+<li><strong>Verified on that SHA:</strong> <code>ds:check</code>, <code>lint</code> (0 errors), <code>typecheck</code>, <code>build</code> pass · tests 80 files / 571 tests · fast API 40 ms → skeleton visible 326 ms; slow 500 ms → 519 ms · keyboard Enter refresh changes Submitted → Approved with 2 calls and nav DOM node unchanged · stale refresh keeps last data + alert + retry · 20 rows <code>overflowX=false</code>, one H1, <code>smallTargets=[]</code>, paper <code>#FAF4E9</code>, primary token <code>#EC752E</code> · reduced motion keeps skeleton rows visible with animation none · 768/1024/1280 no overflow.</li>
+<li><strong>Evidence:</strong> <code>evidence/thyc161/</code> (README captions, <code>report.json</code>, <code>checks.json</code>, <code>loading-timing.json</code>, <code>V8-commands.txt</code>).</li>
+<li><strong>Screenshots:</strong> 20 unmodified production-build captures at 1440×900 / 390×844, synthetic data only, hosted in the public synthetic-evidence repo <code>toonTheta/thyc-evidence</code> (<code>docs/thyc161/</code>) so they render inline below.</li>
+</ul>
+<h3>Real app screenshots (20 PNG)</h3>
+<p>Captions give page/route, state and viewport. Full captions, <code>report.json</code>, checks and commands are in the evidence folder on the build machine.</p>
+<p><strong>access-denied-390.png</strong> — <code>/status</code> 403 access denied — title/description + retry (synthetic 403) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/access-denied-390.png" alt="access-denied-390.png"></p>
+<p><strong>approved-390.png</strong> — <code>/status</code> Approved · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/approved-390.png" alt="approved-390.png"></p>
+<p><strong>changes-requested-1440.png</strong> — <code>/status</code> Changes requested desktop — multi-line overview status reason · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/changes-requested-1440.png" alt="changes-requested-1440.png"></p>
+<p><strong>changes-requested-390.png</strong> — <code>/status</code> Changes requested mobile — multi-line overview reason · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/changes-requested-390.png" alt="changes-requested-390.png"></p>
+<p><strong>changes-requested-reviews-1440.png</strong> — <code>/status</code> Changes requested desktop scrolled — multi-line admissions/finance reasons and not-ready requirements · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/changes-requested-reviews-1440.png" alt="changes-requested-reviews-1440.png"></p>
+<p><strong>draft-390.png</strong> — <code>/status</code> Draft — “ยังไม่ส่งใบสมัคร”, reviews pending · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/draft-390.png" alt="draft-390.png"></p>
+<p><strong>error-390.png</strong> — <code>/status</code> load error — Thai title/description + retry (synthetic 500) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/error-390.png" alt="error-390.png"></p>
+<p><strong>expired-390.png</strong> — <code>/status</code> Expired — localized deadline-elapsed reason · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/expired-390.png" alt="expired-390.png"></p>
+<p><strong>expired-lower-390.png</strong> — <code>/status</code> Expired mobile scrolled — no-held-workshop copy · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/expired-lower-390.png" alt="expired-lower-390.png"></p>
+<p><strong>loading-1440.png</strong> — <code>/status</code> loading — 4-row DS skeleton desktop · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/loading-1440.png" alt="loading-1440.png"></p>
+<p><strong>loading-390.png</strong> — <code>/status</code> loading — 4-row DS skeleton (API held 2.5 s) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/loading-390.png" alt="loading-390.png"></p>
+<p><strong>no-application-390.png</strong> — <code>/status</code> no-application empty state — back to application + FAQ links (synthetic 404 not_found) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/no-application-390.png" alt="no-application-390.png"></p>
+<p><strong>rejected-390.png</strong> — <code>/status</code> Rejected — multi-line reason and review statuses · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/rejected-390.png" alt="rejected-390.png"></p>
+<p><strong>stale-refresh-390.png</strong> — <code>/status</code> refresh failed — danger alert + retry while last Submitted data stays visible (synthetic second GET 500) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/stale-refresh-390.png" alt="stale-refresh-390.png"></p>
+<p><strong>submitted-1440.png</strong> — <code>/status</code> Submitted normal desktop top — hero, journey overview card, deadline/email/shortcuts side column, reviews · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/submitted-1440.png" alt="submitted-1440.png"></p>
+<p><strong>submitted-390.png</strong> — <code>/status</code> Submitted normal mobile top — hero + overview + reviews · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/submitted-390.png" alt="submitted-390.png"></p>
+<p><strong>submitted-bottom-390.png</strong> — <code>/status</code> Submitted mobile scrolled — deadline card, email notice, shortcut/refresh card · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/submitted-bottom-390.png" alt="submitted-bottom-390.png"></p>
+<p><strong>submitted-lower-1440.png</strong> — <code>/status</code> Submitted desktop scrolled — requirements and workshop seat states · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/submitted-lower-1440.png" alt="submitted-lower-1440.png"></p>
+<p><strong>submitted-lower-390.png</strong> — <code>/status</code> Submitted mobile scrolled — workshop seat states · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/submitted-lower-390.png" alt="submitted-lower-390.png"></p>
+<p><strong>submitted-reviews-390.png</strong> — <code>/status</code> Submitted mobile scrolled — reviews + requirements · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc161/submitted-reviews-390.png" alt="submitted-reviews-390.png"></p>
+<h3>Limitations / not checked</h3>
+<ul>
+<li>API responses are synthetic Playwright fixtures with injected delays; not a live backend.</li>
+<li>Not tested: VoiceOver/TalkBack on a real device.</li>
+<li><code>/status</code> has no polling; refresh is user-triggered (verified via keyboard).</li>
+<li>No production data, secrets or real applicant data in any capture; evidence is from isolated synthetic fixtures.</li>
+</ul>

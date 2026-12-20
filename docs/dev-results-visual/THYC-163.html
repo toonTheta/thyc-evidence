@@ -1,0 +1,45 @@
+<h2>Dev Result (visual) — THYC-163 · registration-web #95</h2>
+<p><code>/help</code> applicant guide + FAQ migrated to Editorial Paper DS components (<code>YCCard</code>, <code>YCStack</code>, <code>YCFaq</code>, <code>YCLink</code>, <code>YCNote</code>, <code>YCIcon</code>): hero, in-page <code>#steps</code>/<code>#faq</code> anchors, 4 step cards, 8 FAQ answers preserved verbatim, side note and register CTA. No allowlist entry exists for this file, so <code>eslint.config.mjs</code> is untouched.</p>
+<p><strong>Status:</strong> <strong>PR open</strong>, CI green on tested <code>dc3c78a4</code>; independent review Sage <strong>APPROVE</strong>. Awaiting owner approval for merge/deploy.</p>
+<ul>
+<li><strong>Tested SHA:</strong> <code>dc3c78a43272f771dc00f288b018395be9882d68</code> · branch <code>feat/thyc-163-help-editorial</code></li>
+<li><strong>What changed:</strong> <code>ApplicantGuide</code> index/styles/locales/spec migrated to DS + token-only CSS module; static page, no API or business logic; 8 FAQ copy blocks identical to base.</li>
+<li><strong>Verified on that SHA:</strong> <code>ds:check</code>, <code>lint</code> (0 errors), <code>typecheck</code>, <code>build</code> pass · tests 79 files / 566 tests · 6 widths (390–1440): <code>overflowX=false</code>, one H1, <code>smallTargets=[]</code> incl. summary ≥44 px · Enter opens / Space closes FAQ and multiple answers stay open · <code>#steps</code>/<code>#faq</code> anchors land at top 76 px under the mobile topbar · paper <code>#FAF4E9</code>, primary <code>#EC752E</code>, IBM Plex Sans Thai · reduced motion: transitions <code>0s</code>, animation none.</li>
+<li><strong>Evidence:</strong> <code>evidence/thyc163/</code> (README captions, <code>report.json</code>, <code>checks.json</code>, <code>V8-commands.txt</code>).</li>
+<li><strong>Screenshots:</strong> 13 unmodified production-build captures at 1440×900 / 390×844, synthetic data only, hosted in the public synthetic-evidence repo <code>toonTheta/thyc-evidence</code> (<code>docs/thyc163/</code>) so they render inline below.</li>
+</ul>
+<h3>Real app screenshots (13 PNG)</h3>
+<p>Captions give page/route, state and viewport. Full captions, <code>report.json</code>, checks and commands are in the evidence folder on the build machine.</p>
+<p><strong>help-anchor-faq-1440.png</strong> — <code>/help</code> after clicking <code>#faq</code> anchor — FAQ section in view · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-anchor-faq-1440.png" alt="help-anchor-faq-1440.png"></p>
+<p><strong>help-anchor-steps-1440.png</strong> — <code>/help</code> after clicking <code>#steps</code> anchor — steps section in view · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-anchor-steps-1440.png" alt="help-anchor-steps-1440.png"></p>
+<p><strong>help-faq-collapsed-1440.png</strong> — <code>/help</code> FAQ section — all 8 answers collapsed · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-collapsed-1440.png" alt="help-faq-collapsed-1440.png"></p>
+<p><strong>help-faq-collapsed-390.png</strong> — <code>/help</code> mobile FAQ section — all answers collapsed · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-collapsed-390.png" alt="help-faq-collapsed-390.png"></p>
+<p><strong>help-faq-long-1440.png</strong> — <code>/help</code> long FAQ “แก้ไขใบสมัครได้ไหม?” expanded with paragraphs and bullet list · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-long-1440.png" alt="help-faq-long-1440.png"></p>
+<p><strong>help-faq-long-390.png</strong> — <code>/help</code> mobile long FAQ expanded (answer top, lists and long paragraphs) · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-long-390.png" alt="help-faq-long-390.png"></p>
+<p><strong>help-faq-long-more-390.png</strong> — <code>/help</code> mobile long FAQ scrolled to remaining paragraphs + footer · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-long-more-390.png" alt="help-faq-long-more-390.png"></p>
+<p><strong>help-faq-open-1440.png</strong> — <code>/help</code> two FAQs expanded together (native details) · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-open-1440.png" alt="help-faq-open-1440.png"></p>
+<p><strong>help-faq-open-390.png</strong> — <code>/help</code> mobile two FAQs expanded together · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-faq-open-390.png" alt="help-faq-open-390.png"></p>
+<p><strong>help-footer-390.png</strong> — <code>/help</code> mobile footer — brand summary + external register CTA · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-footer-390.png" alt="help-footer-390.png"></p>
+<p><strong>help-steps-390.png</strong> — <code>/help</code> mobile steps cards in single column · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-steps-390.png" alt="help-steps-390.png"></p>
+<p><strong>help-top-1440.png</strong> — <code>/help</code> normal top — hero, jump anchors, route card, steps heading and cards · 1440×900</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-top-1440.png" alt="help-top-1440.png"></p>
+<p><strong>help-top-390.png</strong> — <code>/help</code> normal top mobile — hero, two stacked jump links, steps section start · 390×844</p>
+<p><img src="https://raw.githubusercontent.com/toonTheta/thyc-evidence/main/docs/thyc163/help-top-390.png" alt="help-top-390.png"></p>
+<h3>Limitations / not checked</h3>
+<ul>
+<li><code>/help</code> is static with no API/loading state, so the 300 ms loading contract does not apply here.</li>
+<li>Side note <code>YCNote</code> is hidden below 1180 px per layout; main content/jump links/FAQ remain.</li>
+<li>Jump link leaves keyboard focus on the link (native hash-link behavior); not tested with VoiceOver/TalkBack on a real device.</li>
+<li>No production data, secrets or real applicant data in any capture; evidence is from isolated synthetic fixtures.</li>
+</ul>
