@@ -16,7 +16,7 @@ function handler(state) {
     const req = route.request(); const url = new URL(req.url()); const path = url.pathname; const method = req.method();
     const json = (status, body) => route.fulfill({ status, headers: { ...CORS, "content-type": "application/json" }, body: JSON.stringify(body) });
     if (method === "OPTIONS") return route.fulfill({ status: 204, headers: CORS });
-    if (path === "/v1/staff/auth/refresh" && method === "POST") return json(200, { staff: { id: "s1", username: "staff", roles: ["admissions", "finance"], mustChangePassword: false }, accessToken: "synthetic-staff", accessExpiresAt: new Date(Date.now() + 600000).toISOString(), sessionExpiresAt: new Date(Date.now() + 3600000).toISOString() });
+    if (path === "/v1/staff/auth/refresh" && method === "POST") return state.auth === "staff" ? json(200, { staff: { id: "s1", username: "staff", roles: ["admissions", "finance"], mustChangePassword: false }, accessToken: "synthetic-staff", accessExpiresAt: new Date(Date.now() + 600000).toISOString(), sessionExpiresAt: new Date(Date.now() + 3600000).toISOString() }) : json(401, { code: "unauthenticated", message: "unauthenticated" });
     if (path === "/v1/staff/auth/session") return json(200, { staff: { id: "s1", username: "staff", roles: ["admissions", "finance"], mustChangePassword: false } });
     if (path === "/v1/staff/applicants") return json(200, { items: [], total: 0, page: 1, pageSize: 20, counts: { total: 0, admissionsPending: 0, financePending: 0 }, permissions: { admissions: true, finance: true } });
     if (path.startsWith("/v1/staff/")) return json(200, { items: [], total: 0, page: 1, pageSize: 20, counts: { total: 0, admissionsPending: 0, financePending: 0 }, permissions: { admissions: true, finance: true }, staff: [] });
@@ -42,7 +42,7 @@ function handler(state) {
   };
 }
 const browser = await chromium.launch();
-const report = { testedSha: SHA, app: APP, routes: {}, buttons: {}, fontResponses: [], screenshots: [] };
+const report = { testedSha: SHA, app: APP, routes: {}, buttons: {}, mockButtons: {}, fontResponses: [], screenshots: [] };
 const routes = [
   { id: "gallery", path: "/ci-preview", auth: "anon", wait: "h2" },
   { id: "auth-start", path: "/", auth: "anon", wait: "#email" },
@@ -70,6 +70,9 @@ for (const r of routes) {
       const vis = (el) => { if (!el) return false; const s = getComputedStyle(el); const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && s.display !== "none" && s.visibility !== "hidden"; };
       const bodyBg = cs(document.body)?.backgroundColor;
       const main = document.querySelector("main"); const mainBg = cs(main)?.backgroundColor;
+      const sidebarEl = document.querySelector("[class*='__sidebar']"); const brandEl = document.querySelector("[class*='__brand']");
+      const sidebarBg = vis(sidebarEl) && cs(sidebarEl).display !== "contents" ? cs(sidebarEl).backgroundColor : null;
+      const brandBg = vis(brandEl) && cs(brandEl).position === "fixed" ? cs(brandEl).backgroundColor : null;
       const h1s = [...document.querySelectorAll("h1")].filter(vis).map((h) => ({ text: h.textContent.trim().slice(0, 80), font: cs(h).fontFamily, size: cs(h).fontSize, weight: cs(h).fontWeight, color: cs(h).color }));
       const buttons = [...document.querySelectorAll("button, a[role='button']")].filter(vis).slice(0, 40).map((b) => ({ text: b.textContent.trim().replace(/\s+/g, " ").slice(0, 40), bg: cs(b).backgroundColor, color: cs(b).color, border: cs(b).borderTopColor, radius: cs(b).borderTopLeftRadius, h: +b.getBoundingClientRect().height.toFixed(1) }));
       const redButtons = buttons.filter((b) => b.bg === "rgb(255, 36, 21)" || b.bg === "rgb(253, 108, 1)");
@@ -78,7 +81,7 @@ for (const r of routes) {
       const legacyOrange = all.filter((el) => { const s = getComputedStyle(el); return s.backgroundColor === "rgb(253, 108, 1)" || s.color === "rgb(253, 108, 1)"; }).length;
       const oldCanvas = all.filter((el) => getComputedStyle(el).backgroundColor === "rgb(250, 244, 233)").length;
       const creamSurface = all.filter((el) => getComputedStyle(el).backgroundColor === "rgb(255, 241, 215)" && !/badge|alert|note|warning|status/i.test(String(el.className))).length;
-      return { finalUrl: location.pathname, title: document.title, bodyBg, mainBg, h1s, buttons, cards, redButtons, legacyOrange, oldCanvas, creamSurface, overflow: document.documentElement.scrollWidth - innerWidth, text: document.body.innerText.replace(/\s+/g, " ").slice(0, 180), fontCheck: document.fonts ? document.fonts.check('700 44px "JaoLatte"') : null, fontStatus: document.fonts ? document.fonts.status : null };
+      return { finalUrl: location.pathname, title: document.title, bodyBg, mainBg, sidebarBg, brandBg, h1s, buttons, cards, redButtons, legacyOrange, oldCanvas, creamSurface, overflow: document.documentElement.scrollWidth - innerWidth, text: document.body.innerText.replace(/\s+/g, " ").slice(0, 180), fontCheck: document.fonts ? document.fonts.check('700 44px "JaoLatte"') : null, fontStatus: document.fonts ? document.fonts.status : null };
     });
     m.pageErrors = pageErrors;
     report.routes[`${r.id}-${label}`] = m;
@@ -86,6 +89,18 @@ for (const r of routes) {
       const file = `v22-${r.id}-${label}.png`;
       await page.screenshot({ path: `${OUT}/${file}`, fullPage: false });
       report.screenshots.push({ file, route: r.path, state: r.id, viewport: `${width}x${height}`, testedSha: SHA });
+    }
+    if (r.id === "gallery") {
+      const readMock = async () => page.evaluate(() => {
+        const pick = (txt) => [...document.querySelectorAll("main button")].find((b) => b.textContent.includes(txt));
+        const info = (b) => { if (!b) return null; const s = getComputedStyle(b); return { text: b.textContent.trim().slice(0, 30), bg: s.backgroundColor, color: s.color, border: s.borderTopColor, radius: s.borderTopLeftRadius, h: +b.getBoundingClientRect().height.toFixed(1), weight: s.fontWeight }; };
+        return { loginPrimary: info(pick("ลองดูหน้าสมัคร")), applicationPrimary: info(pick("ดูขั้นตอนถัดไป")), applicationSecondary: info(pick("บันทึกร่างตัวอย่าง")) };
+      });
+      const loginMock = await readMock();
+      await page.locator("button", { hasText: "หน้าสมัครค่าย" }).first().click(); await page.waitForTimeout(180);
+      const appMock = await readMock();
+      await page.locator("button", { hasText: "หน้าเข้าสู่ระบบ" }).first().click(); await page.waitForTimeout(180);
+      report.mockButtons[`${label}`] = { ...loginMock, applicationPrimary: appMock.applicationPrimary, applicationSecondary: appMock.applicationSecondary };
     }
     if (MODE !== "probe" && r.id === "gallery") {
       await page.evaluate(() => document.querySelector("#ds-controls")?.scrollIntoView({ block: "start" }));
@@ -105,14 +120,14 @@ for (const r of routes) {
       const secondaryBtn = page.getByRole("button", { name: /บันทึกร่าง/ }).first();
       await secondaryBtn.hover(); await page.waitForTimeout(280);
       const secondaryHover = await secondaryBtn.evaluate((b) => { const s = getComputedStyle(b); return { bg: s.backgroundColor, color: s.color }; });
-      await secondaryBtn.focus(); await page.waitForTimeout(120);
+      await secondaryBtn.focus(); await page.keyboard.press("Tab"); await page.keyboard.press("Shift+Tab"); await page.waitForTimeout(150);
       const focused = await secondaryBtn.evaluate((b) => { const s = getComputedStyle(b); return { outline: s.outline, outlineColor: s.outlineColor, outlineWidth: s.outlineWidth }; });
       const hfile = `v22-gallery-buttons-hover-focus-${label}.png`;
       await page.screenshot({ path: `${OUT}/${hfile}`, fullPage: false });
       report.screenshots.push({ file: hfile, route: "/ci-preview#ds-controls", state: "gallery accent tones with primary hover + secondary keyboard focus", viewport: `${width}x${height}`, testedSha: SHA });
       report.buttons[label] = { normal, primaryHover: hovered, secondaryHover, secondaryFocus: focused };
     }
-    console.log(r.id, label, m.finalUrl, "body", m.bodyBg, "h1", m.h1s.map(h => `${h.text}|${h.font.split(",")[0]}|${h.size}`).join(" ; "), "btns", m.buttons.length, "overflow", m.overflow, "errors", pageErrors.length, "legacyOrange", m.legacyOrange, "oldCanvas", m.oldCanvas, "cream", m.creamSurface, "font", m.fontCheck);
+    console.log(r.id, label, m.finalUrl, "body", m.bodyBg, "main", m.mainBg, "sidebar", m.sidebarBg, "brand", m.brandBg, "h1", m.h1s.map(h => `${h.text}|${h.font.split(",")[0]}|${h.size}`).join(" ; "), "btns", m.buttons.length, "overflow", m.overflow, "errors", pageErrors.length, "legacyOrange", m.legacyOrange, "oldCanvas", m.oldCanvas, "cream", m.creamSurface, "font", m.fontCheck);
     await ctx.close();
   }
 }

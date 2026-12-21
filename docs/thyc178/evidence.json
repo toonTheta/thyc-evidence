@@ -1,12 +1,14 @@
 {
- "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7",
+ "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038",
  "app": "http://127.0.0.1:3113",
  "routes": {
   "gallery-desktop-1440": {
    "finalUrl": "/ci-preview",
    "title": "YC27 · Here I Am — UI draft",
    "bodyBg": "rgb(250, 249, 246)",
-   "mainBg": "rgb(255, 255, 255)",
+   "mainBg": "rgb(250, 249, 246)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
      "text": "",
@@ -51,11 +53,11 @@
     },
     {
      "text": "ลองดูหน้าสมัคร",
-     "bg": "rgb(34, 32, 33)",
-     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "9px",
-     "h": 50
+     "radius": "14px",
+     "h": 52
     },
     {
      "text": "ผู้สมัคร · 52 px",
@@ -78,7 +80,7 @@
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -86,7 +88,7 @@
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -94,7 +96,7 @@
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -102,7 +104,7 @@
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -110,7 +112,7 @@
      "bg": "rgb(252, 168, 5)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -118,7 +120,7 @@
      "bg": "rgb(152, 177, 252)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -126,7 +128,7 @@
      "bg": "rgb(56, 126, 231)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -134,7 +136,7 @@
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -142,7 +144,7 @@
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -150,7 +152,7 @@
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -233,7 +235,7 @@
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     }
    ],
@@ -250,7 +252,9 @@
    "finalUrl": "/ci-preview",
    "title": "YC27 · Here I Am — UI draft",
    "bodyBg": "rgb(250, 249, 246)",
-   "mainBg": "rgb(255, 255, 255)",
+   "mainBg": "rgb(250, 249, 246)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
      "text": "",
@@ -295,11 +299,11 @@
     },
     {
      "text": "ลองดูหน้าสมัคร",
-     "bg": "rgb(34, 32, 33)",
-     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "9px",
-     "h": 50
+     "radius": "14px",
+     "h": 52
     },
     {
      "text": "ผู้สมัคร · 52 px",
@@ -322,7 +326,7 @@
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -330,7 +334,7 @@
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -338,7 +342,7 @@
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -346,7 +350,7 @@
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -354,7 +358,7 @@
      "bg": "rgb(252, 168, 5)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -362,7 +366,7 @@
      "bg": "rgb(152, 177, 252)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -370,7 +374,7 @@
      "bg": "rgb(56, 126, 231)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -378,7 +382,7 @@
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -386,7 +390,7 @@
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -394,7 +398,7 @@
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     },
     {
@@ -477,7 +481,7 @@
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52
     }
    ],
@@ -495,6 +499,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
      "text": "เสียงเรียกครั้งนี้ มีเธออยู่ด้วย",
@@ -547,6 +553,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
      "text": "เสียงเรียกครั้งนี้ มีเธออยู่ด้วย",
@@ -599,6 +607,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": "rgb(250, 249, 246)",
+   "brandBg": null,
    "h1s": [
     {
      "text": "มารู้จักกันอีกนิดนะ",
@@ -699,6 +709,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": "rgb(250, 249, 246)",
    "h1s": [
     {
      "text": "มารู้จักกันอีกนิดนะ",
@@ -799,6 +811,8 @@
    "title": "สถานะใบสมัคร | YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": "rgb(250, 249, 246)",
+   "brandBg": null,
    "h1s": [
     {
      "text": "สถานะใบสมัคร",
@@ -867,6 +881,8 @@
    "title": "สถานะใบสมัคร | YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": "rgb(250, 249, 246)",
    "h1s": [
     {
      "text": "สถานะใบสมัคร",
@@ -935,6 +951,8 @@
    "title": "คู่มือและคำถามที่พบบ่อย | YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": "rgb(250, 249, 246)",
+   "brandBg": null,
    "h1s": [
     {
      "text": "ขั้นตอนการสมัคร YC Camp",
@@ -986,6 +1004,8 @@
    "title": "คู่มือและคำถามที่พบบ่อย | YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": "rgb(250, 249, 246)",
    "h1s": [
     {
      "text": "ขั้นตอนการสมัคร YC Camp",
@@ -1029,6 +1049,8 @@
    "title": "ข้อความถึงทีมงาน | YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": "rgb(250, 249, 246)",
+   "brandBg": null,
    "h1s": [
     {
      "text": "ข้อความถึงทีมงาน",
@@ -1117,6 +1139,8 @@
    "title": "ข้อความถึงทีมงาน | YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": "rgb(250, 249, 246)",
    "h1s": [
     {
      "text": "ข้อความถึงทีมงาน",
@@ -1205,6 +1229,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": "rgb(250, 249, 246)",
+   "brandBg": null,
    "h1s": [
     {
      "text": "เข้าสู่พื้นที่ YL",
@@ -1240,6 +1266,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": "rgb(250, 249, 246)",
    "h1s": [
     {
      "text": "เข้าสู่พื้นที่ YL",
@@ -1279,48 +1307,69 @@
    "pageErrors": []
   },
   "staff-login-desktop-1440": {
-   "finalUrl": "/staff",
+   "finalUrl": "/staff/login",
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
-     "text": "ภาพรวมงานรับสมัคร",
+     "text": "Staff sign in",
      "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
-     "size": "44px",
+     "size": "36px",
      "weight": "700",
      "color": "rgb(34, 32, 33)"
     }
    ],
    "buttons": [
     {
-     "text": "ออกจากระบบ",
+     "text": "แสดง",
      "bg": "rgba(0, 0, 0, 0)",
-     "color": "rgb(98, 93, 91)",
-     "border": "rgb(98, 93, 91)",
-     "radius": "8px",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "999px",
      "h": 44
+    },
+    {
+     "text": "Sign in",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
     }
    ],
-   "cards": [],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "staff-auth-module__CZ005q__cardHead"
+    }
+   ],
    "redButtons": [],
    "legacyOrange": 0,
    "oldCanvas": 0,
    "creamSurface": 0,
    "overflow": 0,
-   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร Workshop และห้องเรียน เช็คอิน รายงาน กลุ่มและ YL S staff ทีมรับสมัคร · ฝ่ายรับสมัครและการ",
+   "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign",
    "fontCheck": true,
    "fontStatus": "loaded",
    "pageErrors": []
   },
   "staff-login-mobile-390": {
-   "finalUrl": "/staff",
+   "finalUrl": "/staff/login",
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
-     "text": "ภาพรวมงานรับสมัคร",
+     "text": "Staff sign in",
      "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
      "size": "30px",
      "weight": "700",
@@ -1329,21 +1378,38 @@
    ],
    "buttons": [
     {
-     "text": "เพิ่มเติมเพิ่มเติม",
+     "text": "แสดง",
      "bg": "rgba(0, 0, 0, 0)",
-     "color": "rgb(98, 93, 91)",
-     "border": "rgb(98, 93, 91)",
-     "radius": "0px",
-     "h": 61
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "999px",
+     "h": 44
+    },
+    {
+     "text": "Sign in",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 54
     }
    ],
-   "cards": [],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "staff-auth-module__CZ005q__cardHead"
+    }
+   ],
    "redButtons": [],
    "legacyOrange": 0,
    "oldCanvas": 0,
    "creamSurface": 0,
    "overflow": 0,
-   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร เช็คอิน รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายรับสมัคร ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตร",
+   "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign",
    "fontCheck": true,
    "fontStatus": "loaded",
    "pageErrors": []
@@ -1353,6 +1419,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": "rgb(250, 249, 246)",
+   "brandBg": null,
    "h1s": [
     {
      "text": "ผู้สมัครทั้งหมด",
@@ -1484,6 +1552,8 @@
    "title": "สมัครค่าย YC Camp",
    "bodyBg": "rgb(250, 249, 246)",
    "mainBg": "rgba(0, 0, 0, 0)",
+   "sidebarBg": null,
+   "brandBg": null,
    "h1s": [
     {
      "text": "ผู้สมัครทั้งหมด",
@@ -1620,7 +1690,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1636,7 +1706,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
      "borderW": "1px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1652,7 +1722,7 @@
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
      "borderW": "0px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(168, 68, 0)",
      "outlineColor": "rgb(168, 68, 0)",
@@ -1668,7 +1738,7 @@
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(0, 0, 0)",
      "outlineColor": "rgb(0, 0, 0)",
@@ -1684,7 +1754,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1700,7 +1770,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1716,7 +1786,7 @@
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(0, 0, 0)",
      "outlineColor": "rgb(0, 0, 0)",
@@ -1732,7 +1802,7 @@
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(98, 93, 91)",
      "outlineColor": "rgb(98, 93, 91)",
@@ -1748,7 +1818,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1783,7 +1853,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1799,7 +1869,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
      "borderW": "1px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1815,7 +1885,7 @@
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
      "borderW": "0px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(168, 68, 0)",
      "outlineColor": "rgb(168, 68, 0)",
@@ -1831,7 +1901,7 @@
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(0, 0, 0)",
      "outlineColor": "rgb(0, 0, 0)",
@@ -1847,7 +1917,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1863,7 +1933,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1879,7 +1949,7 @@
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(0, 0, 0)",
      "outlineColor": "rgb(0, 0, 0)",
@@ -1895,7 +1965,7 @@
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(98, 93, 91)",
      "outlineColor": "rgb(98, 93, 91)",
@@ -1911,7 +1981,7 @@
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "borderW": "2px",
-     "radius": "12px",
+     "radius": "14px",
      "h": 52,
      "outline": "3px none rgb(34, 32, 33)",
      "outlineColor": "rgb(34, 32, 33)",
@@ -1936,6 +2006,66 @@
     "outline": "3px solid rgb(31, 88, 176)",
     "outlineColor": "rgb(31, 88, 176)",
     "outlineWidth": "3px"
+   }
+  }
+ },
+ "mockButtons": {
+  "desktop-1440": {
+   "loginPrimary": {
+    "text": "ลองดูหน้าสมัคร",
+    "bg": "rgb(236, 117, 46)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(34, 32, 33)",
+    "radius": "14px",
+    "h": 52,
+    "weight": "700"
+   },
+   "applicationPrimary": {
+    "text": "ดูขั้นตอนถัดไป",
+    "bg": "rgb(236, 117, 46)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(34, 32, 33)",
+    "radius": "14px",
+    "h": 52,
+    "weight": "700"
+   },
+   "applicationSecondary": {
+    "text": "บันทึกร่างตัวอย่าง",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "radius": "14px",
+    "h": 52,
+    "weight": "700"
+   }
+  },
+  "mobile-390": {
+   "loginPrimary": {
+    "text": "ลองดูหน้าสมัคร",
+    "bg": "rgb(236, 117, 46)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(34, 32, 33)",
+    "radius": "14px",
+    "h": 52,
+    "weight": "700"
+   },
+   "applicationPrimary": {
+    "text": "ดูขั้นตอนถัดไป",
+    "bg": "rgb(236, 117, 46)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(34, 32, 33)",
+    "radius": "14px",
+    "h": 52,
+    "weight": "700"
+   },
+   "applicationSecondary": {
+    "text": "บันทึกร่างตัวอย่าง",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "radius": "14px",
+    "h": 50,
+    "weight": "700"
    }
   }
  },
@@ -2037,154 +2167,154 @@
    "route": "/ci-preview",
    "state": "gallery",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-gallery-buttons-desktop-1440.png",
    "route": "/ci-preview#ds-controls",
    "state": "gallery primary/secondary/danger(destructive)/accent tones/disabled/loading",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-gallery-buttons-hover-focus-desktop-1440.png",
    "route": "/ci-preview#ds-controls",
    "state": "gallery accent tones with primary hover + secondary keyboard focus",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-gallery-mobile-390.png",
    "route": "/ci-preview",
    "state": "gallery",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-gallery-buttons-mobile-390.png",
    "route": "/ci-preview#ds-controls",
    "state": "gallery primary/secondary/danger(destructive)/accent tones/disabled/loading",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-gallery-buttons-hover-focus-mobile-390.png",
    "route": "/ci-preview#ds-controls",
    "state": "gallery accent tones with primary hover + secondary keyboard focus",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-auth-start-desktop-1440.png",
    "route": "/",
    "state": "auth-start",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-auth-start-mobile-390.png",
    "route": "/",
    "state": "auth-start",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-step1-desktop-1440.png",
    "route": "/",
    "state": "step1",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-step1-mobile-390.png",
    "route": "/",
    "state": "step1",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-status-desktop-1440.png",
    "route": "/status",
    "state": "status",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-status-mobile-390.png",
    "route": "/status",
    "state": "status",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-help-desktop-1440.png",
    "route": "/help",
    "state": "help",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-help-mobile-390.png",
    "route": "/help",
    "state": "help",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-messages-desktop-1440.png",
    "route": "/messages",
    "state": "messages",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-messages-mobile-390.png",
    "route": "/messages",
    "state": "messages",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-yl-desktop-1440.png",
    "route": "/yl",
    "state": "yl",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-yl-mobile-390.png",
    "route": "/yl",
    "state": "yl",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-staff-login-desktop-1440.png",
    "route": "/staff/login",
    "state": "staff-login",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-staff-login-mobile-390.png",
    "route": "/staff/login",
    "state": "staff-login",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-staff-applicants-desktop-1440.png",
    "route": "/staff/applicants",
    "state": "staff-applicants",
    "viewport": "1440x900",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   },
   {
    "file": "v22-staff-applicants-mobile-390.png",
    "route": "/staff/applicants",
    "state": "staff-applicants",
    "viewport": "390x844",
-   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
   }
  ]
 }
