@@ -1,0 +1,670 @@
+{
+ "mode": "after",
+ "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca",
+ "app": "http://127.0.0.1:3111",
+ "checks": [
+  {
+   "ok": true,
+   "message": "OTP screen reached, OTP input present desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "existing OTP expiry + disabled verify until 6 digits unchanged desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "OTP request sent with email + Turnstile token desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no horizontal overflow desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "helper copy exact and shown once desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "helper directly below destination email and above OTP form desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "helper inside card, not clipped desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "helper styling muted 13.5px/1.6 centered, wraps anywhere desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "helper sits tight under email chip (6px) desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no page errors normal state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "long email: helper stays visible, inside card, no overflow desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no page errors long email desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "invalid-code error keeps helper visible + error announcement desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no page errors invalid code desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "expired state keeps helper visible and expiry copy unchanged desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no page errors expired desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "OTP screen reached, OTP input present mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "existing OTP expiry + disabled verify until 6 digits unchanged mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "OTP request sent with email + Turnstile token mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no horizontal overflow mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "helper copy exact and shown once mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "helper directly below destination email and above OTP form mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "helper inside card, not clipped mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "helper styling muted 13px/1.6 centered, wraps anywhere mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "helper sits tight under email chip (6px) mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no page errors normal state mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "long email: helper stays visible, inside card, no overflow mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no page errors long email mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "invalid-code error keeps helper visible + error announcement mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no page errors invalid code mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "expired state keeps helper visible and expiry copy unchanged mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no page errors expired mobile-390"
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "after-otp-normal-desktop-1440.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen normal: Junk helper directly under destination email",
+   "viewport": "desktop-1440",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-long-email-desktop-1440.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen with long email address: helper wraps cleanly below chip",
+   "viewport": "desktop-1440",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-invalid-code-desktop-1440.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen invalid code error: server error alert + helper still visible",
+   "viewport": "desktop-1440",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-expired-desktop-1440.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen expired challenge: expired copy + helper still visible",
+   "viewport": "desktop-1440",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-normal-mobile-390.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen normal: Junk helper directly under destination email",
+   "viewport": "mobile-390",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-long-email-mobile-390.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen with long email address: helper wraps cleanly below chip",
+   "viewport": "mobile-390",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-invalid-code-mobile-390.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen invalid code error: server error alert + helper still visible",
+   "viewport": "mobile-390",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  },
+  {
+   "file": "after-otp-expired-mobile-390.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen expired challenge: expired copy + helper still visible",
+   "viewport": "mobile-390",
+   "testedSha": "3461a96dbce30b18877c029da6fc9e5ee4ea67ca"
+  }
+ ],
+ "observations": {
+  "normal-desktop-1440": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 350,
+    "bottom": 371.6,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 21.6
+   },
+   "chipRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 665.9,
+    "right": 911,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 32.4
+   },
+   "cardRect": {
+    "top": 151,
+    "bottom": 778.9,
+    "left": 408,
+    "right": 1032,
+    "w": 624,
+    "h": 627.9
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13.5px",
+   "fontWeight": "400",
+   "lineHeight": "21.6px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 1440,
+   "docScrollWidth": 1440,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 1
+  },
+  "longEmail-desktop-1440": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 383,
+    "bottom": 404.6,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 21.6
+   },
+   "chipRect": {
+    "top": 344.6,
+    "bottom": 377,
+    "left": 494.5,
+    "right": 945.5,
+    "w": 451.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 311.6,
+    "bottom": 377,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 65.4
+   },
+   "cardRect": {
+    "top": 151,
+    "bottom": 811.9,
+    "left": 408,
+    "right": 1032,
+    "w": 624,
+    "h": 660.9
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13.5px",
+   "fontWeight": "400",
+   "lineHeight": "21.6px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 1440,
+   "docScrollWidth": 1440,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 1
+  },
+  "invalidCode-desktop-1440": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 350,
+    "bottom": 371.6,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 21.6
+   },
+   "chipRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 665.9,
+    "right": 911,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 32.4
+   },
+   "cardRect": {
+    "top": 151,
+    "bottom": 807.7,
+    "left": 408,
+    "right": 1032,
+    "w": 624,
+    "h": 656.7
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13.5px",
+   "fontWeight": "400",
+   "lineHeight": "21.6px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 1440,
+   "docScrollWidth": 1440,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 1,
+   "errorText": "รหัสไม่ถูกต้องหรือหมดอายุแล้ว"
+  },
+  "expired-desktop-1440": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 350,
+    "bottom": 371.6,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 21.6
+   },
+   "chipRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 665.9,
+    "right": 911,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 32.4
+   },
+   "cardRect": {
+    "top": 151,
+    "bottom": 778.9,
+    "left": 408,
+    "right": 1032,
+    "w": 624,
+    "h": 627.9
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13.5px",
+   "fontWeight": "400",
+   "lineHeight": "21.6px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 1440,
+   "docScrollWidth": 1440,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสนี้หมดอายุแล้ว กรุณาขอรหัสใหม่เพื่อดำเนินการต่อ",
+   "verifyDisabled": true,
+   "helperCount": 1
+  },
+  "normal-mobile-390": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 311.1,
+    "bottom": 331.9,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 20.8
+   },
+   "chipRect": {
+    "top": 272.7,
+    "bottom": 305.1,
+    "left": 72.5,
+    "right": 317.5,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 241.5,
+    "bottom": 305.1,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 63.6
+   },
+   "cardRect": {
+    "top": 105,
+    "bottom": 738.8,
+    "left": 14,
+    "right": 376,
+    "w": 362,
+    "h": 633.8
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13px",
+   "fontWeight": "400",
+   "lineHeight": "20.8px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 390,
+   "docScrollWidth": 390,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 1
+  },
+  "longEmail-mobile-390": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 333.5,
+    "bottom": 354.3,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 20.8
+   },
+   "chipRect": {
+    "top": 272.7,
+    "bottom": 327.5,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 54.8
+   },
+   "leadRect": {
+    "top": 241.5,
+    "bottom": 327.5,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 86
+   },
+   "cardRect": {
+    "top": 105,
+    "bottom": 761.2,
+    "left": 14,
+    "right": 376,
+    "w": 362,
+    "h": 656.2
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13px",
+   "fontWeight": "400",
+   "lineHeight": "20.8px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 390,
+   "docScrollWidth": 390,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 1
+  },
+  "invalidCode-mobile-390": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 311.1,
+    "bottom": 331.9,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 20.8
+   },
+   "chipRect": {
+    "top": 272.7,
+    "bottom": 305.1,
+    "left": 72.5,
+    "right": 317.5,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 241.5,
+    "bottom": 305.1,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 63.6
+   },
+   "cardRect": {
+    "top": 105,
+    "bottom": 767.6,
+    "left": 14,
+    "right": 376,
+    "w": 362,
+    "h": 662.6
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13px",
+   "fontWeight": "400",
+   "lineHeight": "20.8px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 390,
+   "docScrollWidth": 390,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 1,
+   "errorText": "รหัสไม่ถูกต้องหรือหมดอายุแล้ว"
+  },
+  "expired-mobile-390": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": "ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk",
+   "helperInDom": true,
+   "helperRect": {
+    "top": 311.1,
+    "bottom": 331.9,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 20.8
+   },
+   "chipRect": {
+    "top": 272.7,
+    "bottom": 305.1,
+    "left": 72.5,
+    "right": 317.5,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 241.5,
+    "bottom": 305.1,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 63.6
+   },
+   "cardRect": {
+    "top": 105,
+    "bottom": 761.8,
+    "left": 14,
+    "right": 376,
+    "w": 362,
+    "h": 656.8
+   },
+   "helperGapBelowChip": 6,
+   "helperBelowChip": true,
+   "helperInsideCard": true,
+   "helperAboveForm": true,
+   "helperPrevIsLead": true,
+   "helperNotClipped": true,
+   "display": "block",
+   "color": "rgb(98, 93, 91)",
+   "fontSize": "13px",
+   "fontWeight": "400",
+   "lineHeight": "20.8px",
+   "textAlign": "center",
+   "overflowWrap": "anywhere",
+   "viewportWidth": 390,
+   "docScrollWidth": 390,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสนี้หมดอายุแล้ว กรุณาขอรหัสใหม่เพื่อดำเนินการต่อ",
+   "verifyDisabled": true,
+   "helperCount": 1
+  }
+ },
+ "ok": true
+}

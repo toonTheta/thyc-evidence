@@ -1,0 +1,164 @@
+{
+ "mode": "before",
+ "testedSha": "884a68e250ca4ada1f2bb51a231f847af91caae8",
+ "app": "http://127.0.0.1:3112",
+ "checks": [
+  {
+   "ok": true,
+   "message": "OTP screen reached, OTP input present desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "existing OTP expiry + disabled verify until 6 digits unchanged desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "OTP request sent with email + Turnstile token desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no horizontal overflow desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "before: helper absent on base build desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "no page errors normal state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "OTP screen reached, OTP input present mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "existing OTP expiry + disabled verify until 6 digits unchanged mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "OTP request sent with email + Turnstile token mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no horizontal overflow mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "before: helper absent on base build mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "no page errors normal state mobile-390"
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "before-otp-desktop-1440.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen on base main: no Junk helper under email",
+   "viewport": "desktop-1440",
+   "testedSha": "884a68e250ca4ada1f2bb51a231f847af91caae8"
+  },
+  {
+   "file": "before-otp-mobile-390.png",
+   "route": "/",
+   "page": "OTP entry (screen=otp)",
+   "state": "OTP screen on base main: no Junk helper under email",
+   "viewport": "mobile-390",
+   "testedSha": "884a68e250ca4ada1f2bb51a231f847af91caae8"
+  }
+ ],
+ "observations": {
+  "normal-desktop-1440": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": null,
+   "helperInDom": false,
+   "helperRect": null,
+   "chipRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 665.9,
+    "right": 911,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 311.6,
+    "bottom": 344,
+    "left": 480,
+    "right": 960,
+    "w": 480,
+    "h": 32.4
+   },
+   "cardRect": {
+    "top": 151,
+    "bottom": 751.3,
+    "left": 408,
+    "right": 1032,
+    "w": 624,
+    "h": 600.3
+   },
+   "helperGapBelowChip": null,
+   "helperBelowChip": null,
+   "helperInsideCard": null,
+   "helperAboveForm": null,
+   "helperPrevIsLead": null,
+   "helperNotClipped": null,
+   "viewportWidth": 1440,
+   "docScrollWidth": 1440,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 0
+  },
+  "normal-mobile-390": {
+   "urlPath": "/",
+   "h1": "กรอกรหัส OTP",
+   "helperText": null,
+   "helperInDom": false,
+   "helperRect": null,
+   "chipRect": {
+    "top": 272.7,
+    "bottom": 305.1,
+    "left": 72.5,
+    "right": 317.5,
+    "w": 245.1,
+    "h": 32.4
+   },
+   "leadRect": {
+    "top": 241.5,
+    "bottom": 305.1,
+    "left": 34,
+    "right": 356,
+    "w": 322,
+    "h": 63.6
+   },
+   "cardRect": {
+    "top": 105,
+    "bottom": 712,
+    "left": 14,
+    "right": 376,
+    "w": 362,
+    "h": 607
+   },
+   "helperGapBelowChip": null,
+   "helperBelowChip": null,
+   "helperInsideCard": null,
+   "helperAboveForm": null,
+   "helperPrevIsLead": null,
+   "helperNotClipped": null,
+   "viewportWidth": 390,
+   "docScrollWidth": 390,
+   "overflow": 0,
+   "otpInput": true,
+   "expiryText": "รหัสจะหมดอายุใน 5:00 นาที",
+   "verifyDisabled": true,
+   "helperCount": 0
+  }
+ },
+ "ok": true
+}
