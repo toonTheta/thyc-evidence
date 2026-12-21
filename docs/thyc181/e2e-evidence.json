@@ -1,6 +1,6 @@
 {
- "testedWeb": "ce94cd2c",
- "testedApi": "2ebd7fc",
+ "testedWeb": "973c6239",
+ "testedApi": "13875dae",
  "environment": "Next.js production build + API branch fix/thyc-181-staff-dissolve-api + isolated PostgreSQL 17.6 (registration_feature_test), synthetic fixtures only",
  "checks": [
   {
@@ -349,108 +349,115 @@
  "screenshots": [
   {
    "file": "01-groups-entry-members-1440.png",
-   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web ce94cd2c / API 2ebd7fc",
+   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web 973c6239 / API 13875dae",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "02-flow-preselected-person-1440.png",
    "caption": "V1 /staff/groups/[id]?move=person — flow opens with P and source A preselected · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "03-search-no-result-1440.png",
-   "caption": "V1/V6 destination search no result — ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900",
+   "caption": "V1/V6 destination search no result — search field + ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "04-search-two-groups-same-church-1440.png",
-   "caption": "V1 destination search — two groups in same church distinguished by leader/count/status · 1440×900",
+   "caption": "V1 destination search — both same-church groups visible with leader/count/status to distinguish them · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "05-dissolve-summary-1440.png",
    "caption": "V1 dissolve summary before confirm — applicant/source/destination, 1→0 / 3→4, new church, dissolve warning · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "05b-dissolve-confirm-danger-1440.png",
    "caption": "V1 dissolve summary confirm controls — danger red button ยืนยันย้ายและยุบกลุ่มเดิม with clear caption · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "06-mobile-groups-members-390.png",
    "caption": "V1 /staff/groups 390×844 — member rows with move links include YL leader, no overflow",
    "viewport": "390x844",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "07-mobile-dissolve-summary-390.png",
    "caption": "V1 390×844 dissolve summary — warning and danger confirm fit without horizontal overflow, targets ≥44px",
    "viewport": "390x844",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "07b-mobile-dissolve-confirm-390.png",
    "caption": "V1 390×844 dissolve summary confirm controls — danger confirm + cancel fit without overflow",
    "viewport": "390x844",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "08-dissolve-success-target-1440.png",
    "caption": "V2 after confirm — target group shows relocated P once with leader Q unchanged and success banner; A dissolved · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "09-mobile-dissolve-success-target-390.png",
    "caption": "V2/V6 390×844 after mobile confirm with 500-char reason — target B shows relocated P and dissolve banner, no overflow",
    "viewport": "390x844",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "10-applicant-grouped-link-1440.png",
-   "caption": "V3 /staff/applicants/[id] grouped church notice opens the same Staff move/church flow preselected · 1440×900",
+   "caption": "V3 /staff/applicants/[id] grouped action button เปิดขั้นตอนย้ายกลุ่มและแก้คริสตจักร (href to current group + person) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "10b-applicant-opened-flow-1440.png",
+   "caption": "V3 applicant grouped action opened the Staff flow with P and source A2 preselected (same flow as /staff/groups) · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "11-combined-approved-success-1440.png",
    "caption": "V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; target shows relocated P and letter notice · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "12-finance-denied-1440.png",
-   "caption": "V4 Finance-only /staff/groups — denied state, no group or move controls · 1440×900",
+   "caption": "V4 Finance-only /staff/groups settled after auth — permission denied, no group/move controls (legacy page renders without workspace shell for non-admissions role; pre-existing, out of PR scope) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   },
   {
    "file": "13-stale-conflict-reload-1440.png",
    "caption": "V7 stale preview after second-session member add — 409 conflict state with โหลดข้อมูลล่าสุด, A not dissolved · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "ce94cd2c",
-   "testedApi": "2ebd7fc"
+   "testedWeb": "973c6239",
+   "testedApi": "13875dae"
   }
  ],
  "mutations": [

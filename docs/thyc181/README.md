@@ -1,13 +1,13 @@
 # THYC-181 evidence — Staff last-member cross-church dissolve (synthetic only)
 
-Environment: Next.js production build (web `ce94cd2c`) + API `fix/thyc-181-staff-dissolve-api` (`2ebd7fc`) + isolated PostgreSQL 17.6 `registration_feature_test` on port 55433, synthetic seed only. No production data or production API/DB touched.
+Environment: Next.js production build (web `973c6239`) + API `fix/thyc-181-staff-dissolve-api` (`13875dae`) + isolated PostgreSQL 17.6 `registration_feature_test` on port 55433, synthetic seed only. No production data or production API/DB touched.
 
 Files: `e2e-evidence.json` (46 checks), `api-probe-evidence.json` (24 checks), `db-verify.log` (23 checks), `e2e.mjs`, `probe-api.mjs`, `verify-db.sh`, `seed-e2e.sql`, `shots/` + `logs/`.
 
 ## Screenshots (inline)
 
 ### 01-groups-entry-members-1440.png
-V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web ce94cd2c / API 2ebd7fc
+V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web 973c6239 / API 13875dae
 
 ![01-groups-entry-members-1440.png](shots/01-groups-entry-members-1440.png)
 
@@ -17,12 +17,12 @@ V1 /staff/groups/[id]?move=person — flow opens with P and source A preselected
 ![02-flow-preselected-person-1440.png](shots/02-flow-preselected-person-1440.png)
 
 ### 03-search-no-result-1440.png
-V1/V6 destination search no result — ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900
+V1/V6 destination search no result — search field + ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900
 
 ![03-search-no-result-1440.png](shots/03-search-no-result-1440.png)
 
 ### 04-search-two-groups-same-church-1440.png
-V1 destination search — two groups in same church distinguished by leader/count/status · 1440×900
+V1 destination search — both same-church groups visible with leader/count/status to distinguish them · 1440×900
 
 ![04-search-two-groups-same-church-1440.png](shots/04-search-two-groups-same-church-1440.png)
 
@@ -62,9 +62,14 @@ V2/V6 390×844 after mobile confirm with 500-char reason — target B shows relo
 ![09-mobile-dissolve-success-target-390.png](shots/09-mobile-dissolve-success-target-390.png)
 
 ### 10-applicant-grouped-link-1440.png
-V3 /staff/applicants/[id] grouped church notice opens the same Staff move/church flow preselected · 1440×900
+V3 /staff/applicants/[id] grouped action button เปิดขั้นตอนย้ายกลุ่มและแก้คริสตจักร (href to current group + person) · 1440×900
 
 ![10-applicant-grouped-link-1440.png](shots/10-applicant-grouped-link-1440.png)
+
+### 10b-applicant-opened-flow-1440.png
+V3 applicant grouped action opened the Staff flow with P and source A2 preselected (same flow as /staff/groups) · 1440×900
+
+![10b-applicant-opened-flow-1440.png](shots/10b-applicant-opened-flow-1440.png)
 
 ### 11-combined-approved-success-1440.png
 V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; target shows relocated P and letter notice · 1440×900
@@ -72,7 +77,7 @@ V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; t
 ![11-combined-approved-success-1440.png](shots/11-combined-approved-success-1440.png)
 
 ### 12-finance-denied-1440.png
-V4 Finance-only /staff/groups — denied state, no group or move controls · 1440×900
+V4 Finance-only /staff/groups settled after auth — permission denied, no group/move controls (legacy page renders without workspace shell for non-admissions role; pre-existing, out of PR scope) · 1440×900
 
 ![12-finance-denied-1440.png](shots/12-finance-denied-1440.png)
 

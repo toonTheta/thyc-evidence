@@ -1,6 +1,6 @@
 {
- "testedApi": "2ebd7fc",
- "testedWeb": "ce94cd2c",
+ "testedApi": "13875dae",
+ "testedWeb": "973c6239",
  "environment": "real API branch + isolated PostgreSQL, synthetic only",
  "checks": [
   {

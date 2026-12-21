@@ -1,32 +1,20 @@
- ?column? 
-----------
-        1
-(1 row)
-
-PRE-UPGRADE migrations 000001..000032 applied
-PRE-UPGRADE fixture rows:
-bbbbbbbb-0000-4000-8000-000000000001|aaaaaaaa-0000-4000-8000-000000000001|9931|draft|1|f
-aaaaaaaa-0000-4000-8000-000000000001|bbbbbbbb-0000-4000-8000-000000000001
-UPGRADE 000033 applied; existing group preserved (dissolved_at IS NULL = t, members = 1):
-bbbbbbbb-0000-4000-8000-000000000001|aaaaaaaa-0000-4000-8000-000000000001|9931|draft|1|f|t
-1
-CREATE UNIQUE INDEX registration_groups_active_leader ON public.registration_groups USING btree (leader_id) WHERE (dissolved_at IS NULL)
-ACTIVE EMPTY group commit rejected after upgrade:
-CONTEXT:  PL/pgSQL function validate_registration_group(uuid) line 12 at RAISE
-SQL statement "SELECT validate_registration_group(OLD.group_id)"
-PL/pgSQL function group_members_invariants() line 5 at PERFORM
-UPGRADE dissolve existing group in transaction succeeds only with member removal:
-bbbbbbbb-0000-4000-8000-000000000001|2|t|0
-DOWN refuses while dissolved rows exist:
-psql:migrations/000033_group_dissolution.down.sql:5: ERROR:  Dissolved groups exist; reconcile explicitly before rollback
-CONTEXT:  PL/pgSQL function inline_code_block line 3 at RAISE
-NOTICE:  database "registration_migration_down_test" does not exist, skipping
- ?column? 
-----------
-        1
-(1 row)
-
-DOWN clean schema restored (dissolved columns=0, unique constraint registration_groups_leader_id_key):
-0
-registration_groups_created_by_request_id_key
-registration_groups_leader_id_key
+NOTICE:  database "thyc181_mig_probe" does not exist, skipping
+pre-upgrade columns: 0
+upgrade applied; existing group preserved: aaaaaaaa-0000-4000-8000-000000000001|11111111-1111-4111-8111-111111111111|9801|1|t|2
+active owner check present: 1
+active leader index: 1
+PASS [active null leader rejected]: ERROR:  new row for relation "registration_groups" violates check constraint "registration_groups_active_owner"
+PASS [active empty commit rejected]: ERROR:  invalid group membership
+dissolved row: aaaaaaaa-0000-4000-8000-000000000001|2|t|synthetic dissolve|0
+PASS [member into dissolved rejected]: ERROR:  dissolved group must have no members
+PASS [reactivate rejected]: ERROR:  dissolved group is immutable
+PASS [dissolved church mutate rejected]: ERROR:  dissolved group is immutable
+PASS [dissolved leader reassignment rejected]: ERROR:  dissolved group is immutable
+THYC-111 redaction allowed on dissolved row: leader_null=t created_null=t snapshot_leader=11111111-1111-4111-8111-111111111111
+PASS [dissolved leader reassignment after null rejected]: ERROR:  dissolved group is immutable
+PASS [down refused with dissolved rows]: ERROR:  Dissolved groups exist; reconcile explicitly before rollback
+down columns: 0
+down unique restored: 1 active_owner_check=0
+PASS [down restored NOT NULL created_by]: ERROR:  null value in column "leader_id" of relation "registration_groups" violates not-null constraint
+re-up columns: 3
+MIGRATION_PROBE_PASS

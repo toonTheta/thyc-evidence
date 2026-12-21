@@ -1,13 +1,32 @@
+=== RUN   TestDeleteApplicantWithSupportData
+--- PASS: TestDeleteApplicantWithSupportData (0.22s)
+=== RUN   TestWebDeletionHappyPathReplayAndSeatRelease
+--- PASS: TestWebDeletionHappyPathReplayAndSeatRelease (0.31s)
+=== RUN   TestWebConfirmationRejectsUnapprovedExpiredVersionAndStale
+--- PASS: TestWebConfirmationRejectsUnapprovedExpiredVersionAndStale (0.27s)
+=== RUN   TestCleanupFailureIsPendingAndRetrySafe
+--- PASS: TestCleanupFailureIsPendingAndRetrySafe (0.22s)
+=== RUN   TestDeleteScrubsConfirmationPreviewsAndCleanupPending
+--- PASS: TestDeleteScrubsConfirmationPreviewsAndCleanupPending (0.24s)
+=== RUN   TestDissolvedGroupHistoricalOwnerDoesNotBlockDeletion
+--- PASS: TestDissolvedGroupHistoricalOwnerDoesNotBlockDeletion (0.26s)
+=== RUN   TestGroupAndSharedProvenanceBlockers
+--- PASS: TestGroupAndSharedProvenanceBlockers (0.46s)
+=== RUN   TestApplicantDeletionRemovesEndorsementTemplatesDatabase
+    store_integration_test.go:791: THYC-134 V7: private template rows + object included in preview and removed by applicant deletion cleanup
+--- PASS: TestApplicantDeletionRemovesEndorsementTemplatesDatabase (0.28s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	2.411s
 === RUN   TestGroupDatabase
     store_integration_test.go:548: Immediate direct-leader and move-current-leader replacement responses match subsequent GET canonical church ID/name
     store_integration_test.go:550: Real review/group and expiry/group start-barrier races completed without deadlock; controlled scan/status/deadline boundary fixtures
     store_integration_test.go:567: V1–V4 API boundaries, same-member/last-slot barriers, revoke ordering, Approved Staff correction, profile guard, audit rollback passed; approval status is controlled boundary fixture
---- PASS: TestGroupDatabase (0.16s)
+--- PASS: TestGroupDatabase (0.32s)
 === RUN   TestGroupDissolveDatabase
-    store_integration_test.go:1208: THYC-181 V2/V3/V5–V12 dissolve coverage passed with synthetic fixtures; migrations applied; no production data
---- PASS: TestGroupDissolveDatabase (0.11s)
+    store_integration_test.go:1209: THYC-181 V2/V3/V5–V12 dissolve coverage passed with synthetic fixtures; migrations applied; no production data
+--- PASS: TestGroupDissolveDatabase (0.19s)
 PASS
-ok  	github.com/Thai-YC/registration-api/internal/groups	0.421s
+ok  	github.com/Thai-YC/registration-api/internal/groups	0.887s
 === RUN   TestAdmissionsReviewBoundary
 === RUN   TestAdmissionsReviewBoundary/anonymous
 === RUN   TestAdmissionsReviewBoundary/finance
@@ -78,9 +97,9 @@ ok  	github.com/Thai-YC/registration-api/internal/groups	0.421s
 --- PASS: TestApplicantListAuditFailsClosed (0.00s)
 === RUN   TestStaffApproveEndpointQueuesApprovalEmailDatabase
     approval_email_integration_test.go:134: PASS POST /v1/staff/applicants/{id}/approve returns Approved and queues exactly one pending approval email to the owner; repeat approve rejected
---- PASS: TestStaffApproveEndpointQueuesApprovalEmailDatabase (0.04s)
+--- PASS: TestStaffApproveEndpointQueuesApprovalEmailDatabase (0.06s)
 === RUN   TestJWTLoginProfileRefreshLogout
---- PASS: TestJWTLoginProfileRefreshLogout (0.02s)
+--- PASS: TestJWTLoginProfileRefreshLogout (0.06s)
 === RUN   TestIdentityGates
 === RUN   TestIdentityGates//bearer/off
 === RUN   TestIdentityGates//bearer_ignores_spoof/off
@@ -475,13 +494,13 @@ ok  	github.com/Thai-YC/registration-api/internal/groups	0.421s
     staff_integration_test.go:86: PASS HTTP login/session; Secure HttpOnly Strict scoped cookie; no refresh token in JSON
     staff_integration_test.go:94: PASS applicant token and cookie rejected by Staff
     staff_integration_test.go:133: PASS HTTP rotation/replay/logout/disable and generic login errors
---- PASS: TestStaffHTTPIntegration (1.81s)
+--- PASS: TestStaffHTTPIntegration (2.01s)
 === RUN   TestStaffProfileEditRoutePermissionAndErrorMapping
 --- PASS: TestStaffProfileEditRoutePermissionAndErrorMapping (0.00s)
 === RUN   TestStaffReferenceRoute
 --- PASS: TestStaffReferenceRoute (0.00s)
 === RUN   TestStaffHTTPBoundary
---- PASS: TestStaffHTTPBoundary (0.01s)
+--- PASS: TestStaffHTTPBoundary (0.00s)
 === RUN   TestStaffPermissionMiddleware
 --- PASS: TestStaffPermissionMiddleware (0.00s)
 === RUN   TestStaffErrorRedaction
@@ -515,9 +534,9 @@ ok  	github.com/Thai-YC/registration-api/internal/groups	0.421s
 === RUN   TestSupportErrorBucketRateLimitKeepsGenericCopy
 --- PASS: TestSupportErrorBucketRateLimitKeepsGenericCopy (0.00s)
 === RUN   TestSupportHTTPFlowAuthValidationAndErrors
---- PASS: TestSupportHTTPFlowAuthValidationAndErrors (0.16s)
+--- PASS: TestSupportHTTPFlowAuthValidationAndErrors (0.19s)
 === RUN   TestWorkDeptHTTPOptionsOrderDatabase
     work_dept_order_integration_test.go:89: PASS GET /v1/reference/work-dept returns 1..9 existing and 1..8,10,9 with id=10 student; id=9 อื่นๆ stays last and unchanged
 --- PASS: TestWorkDeptHTTPOptionsOrderDatabase (0.01s)
 PASS
-ok  	github.com/Thai-YC/registration-api/internal/httpserver	2.271s
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	2.840s
