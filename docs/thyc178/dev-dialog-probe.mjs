@@ -11,6 +11,7 @@ for (const [label, width, height] of [["desktop-1440", 1440, 900], ["mobile-390"
   const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1 });
   const page = await ctx.newPage(); const pageErrors = []; page.on("pageerror", (e) => pageErrors.push(e.message));
   await page.goto(APP + "/dev/design-system", { waitUntil: "networkidle", timeout: 60000 });
+  await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
   await page.waitForTimeout(900);
   await page.evaluate(() => document.fonts?.ready).catch(() => {});
   await page.getByRole("button", { name: "Dialog ยืนยันการลบ" }).click();
