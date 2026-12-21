@@ -1,13 +1,15 @@
 # THYC-181 evidence — Staff last-member cross-church dissolve (synthetic only)
 
-Environment: Next.js production build (web `89156f55`) + API `fix/thyc-181-staff-dissolve-api` (`13875dae`) + isolated PostgreSQL 17.6 `registration_feature_test` on port 55433, synthetic seed only. No production data or production API/DB touched.
+Environment: Next.js production build (web `d77989df`) + API `fix/thyc-181-staff-dissolve-api` (`13875dae`) + isolated PostgreSQL 17.6 `registration_feature_test` on port 55433, synthetic seed only (`seed-e2e.sql` + `seed-extra.sql`). No production data or production API/DB touched.
 
-Files: `e2e-evidence.json` (62 checks), `api-probe-evidence.json` (24 checks), `db-verify.log` (23 checks), `e2e.mjs`, `probe-api.mjs`, `verify-db.sh`, `seed-e2e.sql`, `shots/` (21 PNG) + `logs/`.
+Files: `e2e-evidence.json` (75 checks), `api-probe-evidence.json` (24 checks), `db-verify.log` (23 checks), `e2e.mjs`, `probe-api.mjs`, `verify-db.sh`, `seed-e2e.sql`, `seed-extra.sql`, `shots/` (27 PNG) + `logs/`.
+
+Note: the E2E harness clears the synthetic `staff_login_limits` table between the browser run and `probe-api.mjs` because the API allows 10 staff logins per username per 15 minutes and both scripts sign in the same synthetic staff user.
 
 ## Screenshots (inline)
 
 ### 01-groups-entry-members-1440.png
-V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web 89156f55 / API 13875dae
+V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web d77989df / API 13875dae
 
 ![01-groups-entry-members-1440.png](shots/01-groups-entry-members-1440.png)
 
@@ -85,6 +87,36 @@ V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; t
 V4 Finance-only /staff/groups settled after auth — permission denied, no group/move controls (legacy page renders without workspace shell for non-admissions role; pre-existing, out of PR scope) · 1440×900
 
 ![12-finance-denied-1440.png](shots/12-finance-denied-1440.png)
+
+### 14-f1-same-church-blocked-shortcut-1440.png
+F1 same-church sole leader blocked — specific copy + shortcut เพิ่มสมาชิกเข้ากลุ่มนี้ก่อน enabled, preview disabled · 1440×900
+
+![14-f1-same-church-blocked-shortcut-1440.png](shots/14-f1-same-church-blocked-shortcut-1440.png)
+
+### 15-f1-shortcut-selects-ungrouped-1440.png
+F1 after shortcut — action switches to เพิ่มสมาชิกเข้ากลุ่มนี้ and auto-selects only the ungrouped candidate; no มีกลุ่มแล้ว option · 1440×900
+
+![15-f1-shortcut-selects-ungrouped-1440.png](shots/15-f1-shortcut-selects-ungrouped-1440.png)
+
+### 16-f1-add-preview-1440.png
+F1 preview — เพิ่มสมาชิกเข้ากลุ่มนี้ for the ungrouped candidate into A4 · 1440×900
+
+![16-f1-add-preview-1440.png](shots/16-f1-add-preview-1440.png)
+
+### 17-f1-add-success-1440.png
+F1 success — A4 detail shows 2 members (P4 leader + shortcut-added ungrouped candidate), success notice visible, add draft reset, no error · 1440×900
+
+![17-f1-add-success-1440.png](shots/17-f1-add-success-1440.png)
+
+### 18-f1-shortcut-selects-ungrouped-390.png
+F1 390×844 after shortcut — add action auto-selects only the ungrouped candidate; no มีกลุ่มแล้ว option, no overflow · 390×844
+
+![18-f1-shortcut-selects-ungrouped-390.png](shots/18-f1-shortcut-selects-ungrouped-390.png)
+
+### 19-f1-add-success-390.png
+F1 390×844 success — A7 shows 2 members (P7 leader + shortcut-added ungrouped candidate), success notice visible, add draft reset, no error, no overflow · 390×844
+
+![19-f1-add-success-390.png](shots/19-f1-add-success-390.png)
 
 ### 08-normal-move-ack-warning-1440.png
 V1 1440×900 normal move cross-church warning — 22px YCCheckbox acknowledgement restored, warning copy + action labels intact

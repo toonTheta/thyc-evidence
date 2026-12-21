@@ -1,5 +1,5 @@
 {
- "testedWeb": "89156f55",
+ "testedWeb": "d77989df",
  "testedApi": "13875dae",
  "environment": "Next.js production build + API branch fix/thyc-181-staff-dissolve-api + isolated PostgreSQL 17.6 (registration_feature_test), synthetic fixtures only",
  "checks": [
@@ -288,12 +288,144 @@
    "detail": []
   },
   {
+   "name": "F1 1440 same-church sole leader blocked shows enabled shortcut and disabled preview",
+   "ok": true
+  },
+  {
+   "name": "F1 1440 shortcut switches to add and selects only the ungrouped candidate; add dropdown lists no grouped people",
+   "ok": true,
+   "detail": [
+    "กรุณาเลือก",
+    "สมชาย ไม่มีกลุ่มทดสอบ (ใหม่ทดสอบ) · ยังไม่มีกลุ่ม",
+    "สมปอง ไม่มีกลุ่มทดสอบ (ปองทดสอบ) · ยังไม่มีกลุ่ม",
+    "สมหมาย เพิ่มภายหลังทดสอบ (เพิ่มภายหลัง) · ยังไม่มีกลุ่ม"
+   ]
+  },
+  {
+   "name": "F1 1440 preview opens for the ungrouped add candidate without blockers",
+   "ok": true
+  },
+  {
+   "name": "F1 1440 shortcut → preview → confirm sends ungrouped add without expectedSourceGroupVersion",
+   "ok": true,
+   "detail": {
+    "method": "POST",
+    "path": "/v1/staff/groups/move",
+    "body": {
+     "applicantId": "00000000-0000-4000-8000-000000001741",
+     "toGroupId": "00000000-0000-4000-8000-000000002685",
+     "expectedTargetGroupVersion": 1,
+     "reason": "เพิ่มสมาชิกที่ยังไม่มีกลุ่มก่อนย้าย (F1)"
+    }
+   }
+  },
+  {
+   "name": "F1 1440 add succeeded 200: A4 active v2 with P4 leader and the ungrouped candidate as second member",
+   "ok": true,
+   "detail": {
+    "version": 2,
+    "memberCount": 2,
+    "leader": "00000000-0000-4000-8000-000000001704"
+   }
+  },
+  {
+   "name": "F1 1440 no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "F1 1440 cleanup returns the synthetic candidate to ungrouped (A4 back to 1 member v3)",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "body": {
+     "source": {
+      "id": "00000000-0000-4000-8000-000000002685",
+      "leaderId": "00000000-0000-4000-8000-000000001704",
+      "churchId": 9821,
+      "churchName": "คริสตจักรทดสอบต้นทาง",
+      "memberCount": 1,
+      "status": "draft",
+      "version": 3,
+      "staffSizeException": false,
+      "mixedChurchException": false,
+      "leaderActive": true,
+      "eligible": false,
+      "members": [
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001704",
+        "firstName": "สมปอง",
+        "lastName": "ปฏิเสธทดสอบ",
+        "nickname": "ปองทดสอบ",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002685",
+        "requiresNewChurchLetter": false
+       }
+      ]
+     },
+     "target": null,
+     "requiresNewChurchLetter": false
+    }
+   }
+  },
+  {
+   "name": "F1 390 same-church sole leader blocked shows enabled shortcut",
+   "ok": true
+  },
+  {
+   "name": "F1 390 shortcut selects only the ungrouped candidate with no grouped option and no horizontal overflow",
+   "ok": true,
+   "detail": [
+    "กรุณาเลือก",
+    "สมชาย ไม่มีกลุ่มทดสอบ (ใหม่ทดสอบ) · ยังไม่มีกลุ่ม",
+    "สมปอง ไม่มีกลุ่มทดสอบ (ปองทดสอบ) · ยังไม่มีกลุ่ม",
+    "สมหมาย เพิ่มภายหลังทดสอบ (เพิ่มภายหลัง) · ยังไม่มีกลุ่ม"
+   ]
+  },
+  {
+   "name": "F1 390 confirm sends ungrouped add for A7 and succeeds without expectedSourceGroupVersion",
+   "ok": true,
+   "detail": {
+    "method": "POST",
+    "path": "/v1/staff/groups/move",
+    "body": {
+     "applicantId": "00000000-0000-4000-8000-000000001741",
+     "toGroupId": "00000000-0000-4000-8000-000000002688",
+     "expectedTargetGroupVersion": 1,
+     "reason": "เพิ่มสมาชิกที่ยังไม่มีกลุ่มก่อนย้าย (F1 mobile)"
+    }
+   }
+  },
+  {
+   "name": "F1 390 add succeeded 200: A7 active v2 with P7 leader and the ungrouped candidate as second member",
+   "ok": true,
+   "detail": {
+    "version": 2,
+    "memberCount": 2,
+    "leader": "00000000-0000-4000-8000-000000001707"
+   }
+  },
+  {
+   "name": "F1 390 success view has no horizontal overflow",
+   "ok": true
+  },
+  {
+   "name": "F1 390 no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
    "name": "V1 1440 normal-move ack checkbox renders 22px YCCheckbox horizontal flex left of text",
    "ok": true,
    "detail": {
     "ackBox": {
      "x": 998,
-     "y": 1498.953125,
+     "y": 964.953125,
      "width": 22,
      "height": 22
     },
@@ -301,9 +433,9 @@
      "display": "flex",
      "flexDirection": "row",
      "inputRight": 1020,
-     "inputTop": 1498.953125,
+     "inputTop": 964.953125,
      "textLeft": 1032,
-     "textTop": 1496.953125
+     "textTop": 962.953125
     }
    }
   },
@@ -313,13 +445,13 @@
    "detail": {
     "actionBox": {
      "x": 996,
-     "y": 282.46875,
+     "y": -251.53125,
      "width": 334,
      "height": 53
     },
     "reasonBox": {
      "x": 996,
-     "y": 1651.734375,
+     "y": 1117.734375,
      "width": 334,
      "height": 92
     }
@@ -647,149 +779,191 @@
  "screenshots": [
   {
    "file": "01-groups-entry-members-1440.png",
-   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web 89156f55 / API 13875dae",
+   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web d77989df / API 13875dae",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "02-flow-preselected-person-1440.png",
    "caption": "V1 /staff/groups/[id]?move=person — flow opens with P and source A preselected · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "03-search-no-result-1440.png",
    "caption": "V1/V6 destination search no result — search field + ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "04-search-two-groups-same-church-1440.png",
    "caption": "V1 destination search — both same-church groups visible; 22px radio left of text in compact horizontal choice cards with leader/count/status · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "05-dissolve-summary-1440.png",
    "caption": "V1 dissolve summary before confirm — applicant/source/destination, 1→0 / 3→4, new church, dissolve warning · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "05b-dissolve-confirm-danger-1440.png",
    "caption": "V1 dissolve summary confirm controls — danger red button ยืนยันย้ายและยุบกลุ่มเดิม with clear caption · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "06-mobile-groups-members-390.png",
    "caption": "V1 /staff/groups 390×844 — member rows with move links include YL leader, no overflow",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "04-search-two-groups-same-church-390.png",
    "caption": "V1 390×844 destination search — 22px radios left of text, compact horizontal choice cards, both same-church groups with leader/count/status, no horizontal overflow",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "07-mobile-dissolve-summary-390.png",
    "caption": "V1 390×844 dissolve summary — warning and danger confirm fit without horizontal overflow, targets ≥44px",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "07b-mobile-dissolve-confirm-390.png",
    "caption": "V1 390×844 dissolve summary confirm controls — danger confirm + cancel fit without overflow",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "08-dissolve-success-target-1440.png",
    "caption": "V2 after confirm — target group shows relocated P once with leader Q unchanged and success banner; A dissolved · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "09-mobile-dissolve-success-target-390.png",
    "caption": "V2/V6 390×844 after mobile confirm with 500-char reason — target B shows relocated P and dissolve banner, no overflow",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "10-applicant-grouped-link-1440.png",
    "caption": "V3 /staff/applicants/[id] grouped action button เปิดขั้นตอนย้ายกลุ่มและแก้คริสตจักร (href to current group + person) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "10b-applicant-opened-flow-1440.png",
    "caption": "V3 applicant grouped action opened the Staff flow with P and source A2 preselected (same flow as /staff/groups) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "11-combined-approved-success-1440.png",
    "caption": "V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; target shows relocated P and letter notice · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "12-finance-denied-1440.png",
    "caption": "V4 Finance-only /staff/groups settled after auth — permission denied, no group/move controls (legacy page renders without workspace shell for non-admissions role; pre-existing, out of PR scope) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "14-f1-same-church-blocked-shortcut-1440.png",
+   "caption": "F1 same-church sole leader blocked — specific copy + shortcut เพิ่มสมาชิกเข้ากลุ่มนี้ก่อน enabled, preview disabled · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "d77989df",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "15-f1-shortcut-selects-ungrouped-1440.png",
+   "caption": "F1 after shortcut — action switches to เพิ่มสมาชิกเข้ากลุ่มนี้ and auto-selects only the ungrouped candidate; no มีกลุ่มแล้ว option · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "d77989df",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "16-f1-add-preview-1440.png",
+   "caption": "F1 preview — เพิ่มสมาชิกเข้ากลุ่มนี้ for the ungrouped candidate into A4 · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "d77989df",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "17-f1-add-success-1440.png",
+   "caption": "F1 success — A4 detail shows 2 members (P4 leader + shortcut-added ungrouped candidate), success notice visible, add draft reset, no error · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "d77989df",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "18-f1-shortcut-selects-ungrouped-390.png",
+   "caption": "F1 390×844 after shortcut — add action auto-selects only the ungrouped candidate; no มีกลุ่มแล้ว option, no overflow · 390×844",
+   "viewport": "390x844",
+   "testedWeb": "d77989df",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "19-f1-add-success-390.png",
+   "caption": "F1 390×844 success — A7 shows 2 members (P7 leader + shortcut-added ungrouped candidate), success notice visible, add draft reset, no error, no overflow · 390×844",
+   "viewport": "390x844",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "08-normal-move-ack-warning-1440.png",
    "caption": "V1 1440×900 normal move cross-church warning — 22px YCCheckbox acknowledgement restored, warning copy + action labels intact",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "08-normal-move-ack-warning-390.png",
    "caption": "V1 390×844 normal move cross-church warning — 22px YCCheckbox acknowledgement restored, warning copy + action labels intact",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "13-stale-conflict-reload-1440.png",
    "caption": "V7 stale preview after second-session member add — 409 conflict state with โหลดข้อมูลล่าสุด, A not dissolved · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "13b-conflict-reload-keeps-reason-1440.png",
    "caption": "V7 1440×900 after conflict → reload latest — refreshed group has 3 members; filled reason, action and person preserved, stale destination discarded",
    "viewport": "1440x900",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   },
   {
    "file": "13c-conflict-reload-keeps-reason-390.png",
    "caption": "V7 390×844 after conflict → reload latest — typed reason preserved in filled field, refreshed member data, stale destination discarded, no overflow",
    "viewport": "390x844",
-   "testedWeb": "89156f55",
+   "testedWeb": "d77989df",
    "testedApi": "13875dae"
   }
  ],
@@ -834,6 +1008,26 @@
     "expectedTargetGroupVersion": 3,
     "confirmDissolveSource": true,
     "reason": "แก้สังกัดและยุบกลุ่มเดิม (V3)"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/staff/groups/move",
+   "body": {
+    "applicantId": "00000000-0000-4000-8000-000000001741",
+    "toGroupId": "00000000-0000-4000-8000-000000002685",
+    "expectedTargetGroupVersion": 1,
+    "reason": "เพิ่มสมาชิกที่ยังไม่มีกลุ่มก่อนย้าย (F1)"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/staff/groups/move",
+   "body": {
+    "applicantId": "00000000-0000-4000-8000-000000001741",
+    "toGroupId": "00000000-0000-4000-8000-000000002688",
+    "expectedTargetGroupVersion": 1,
+    "reason": "เพิ่มสมาชิกที่ยังไม่มีกลุ่มก่อนย้าย (F1 mobile)"
    }
   },
   {
