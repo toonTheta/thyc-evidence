@@ -1,0 +1,1122 @@
+{
+ "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b",
+ "checks": [
+  {
+   "ok": true,
+   "message": "labels 15px/600 ink desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "all 14 invalid fields use #C2463B border + #FFF8F7 bg desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "first invalid focused with #1F58B0 ring desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 validation errors: 15px/600 labels, #C2463B error borders, first invalid focus 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "step 1 validation errors at address card: combobox error borders #C2463B 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in validation state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "zero-result church search shows one visible not-found status desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "zero-result church search renders no empty listbox desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search zero results: one visible not-found status, no empty listbox 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in zero-result state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "results listbox anchored 6px under input desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "results listbox does not cover status or hint desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "results options >=44px desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "results listbox open and in flow beside input desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search with results: in-flow listbox 6px under input, no overlap with status/hint 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "selecting option updates value/hint and closes listbox desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search after selecting an option: value + selected hint, listbox closed 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in results state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "failure message shown exactly once desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "failed state has no duplicate listbox, retry >=44px desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search failed: single failure message + retry button, no duplicated listbox message 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in failed state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "loading shows one visible searching status, no listbox desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search loading: single searching status under input, empty listbox not rendered 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in loading state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "combobox focus ring #1F58B0 3px desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 focus ring on province combobox: 3px #1F58B0, no legacy #387EE7 outline 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "church input focus ring #1F58B0 3px desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 focus ring on church search input: 3px #1F58B0, no legacy #387EE7 outline 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "manual church input focused editorial surface #fff + #1F58B0 3px ring desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church manual mode: custom name input editorial tokens + #1F58B0 focus ring 1440 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in focus/manual state desktop-1440"
+  },
+  {
+   "ok": true,
+   "message": "labels 15px/600 ink mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "all 14 invalid fields use #C2463B border + #FFF8F7 bg mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "first invalid focused with #1F58B0 ring mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 validation errors: 15px/600 labels, #C2463B error borders, first invalid focus 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "step 1 validation errors at address card: combobox error borders #C2463B 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in validation state mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "zero-result church search shows one visible not-found status mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "zero-result church search renders no empty listbox mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search zero results: one visible not-found status, no empty listbox 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in zero-result state mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "mobile card gaps consistent 20px mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "results listbox anchored 6px under input mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "results listbox does not cover status or hint mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "results options >=44px mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "results listbox open and in flow beside input mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search with results: in-flow listbox 6px under input, no overlap with status/hint 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "selecting option updates value/hint and closes listbox mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search after selecting an option: value + selected hint, listbox closed 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in results state mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "failure message shown exactly once mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "failed state has no duplicate listbox, retry >=44px mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search failed: single failure message + retry button, no duplicated listbox message 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in failed state mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "loading shows one visible searching status, no listbox mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church search loading: single searching status under input, empty listbox not rendered 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in loading state mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "combobox focus ring #1F58B0 3px mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 focus ring on province combobox: 3px #1F58B0, no legacy #387EE7 outline 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "church input focus ring #1F58B0 3px mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 focus ring on church search input: 3px #1F58B0, no legacy #387EE7 outline 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "manual church input focused editorial surface #fff + #1F58B0 3px ring mobile-390"
+  },
+  {
+   "ok": true,
+   "message": "step 1 church manual mode: custom name input editorial tokens + #1F58B0 focus ring 390 no horizontal overflow"
+  },
+  {
+   "ok": true,
+   "message": "no page errors in focus/manual state mobile-390"
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "r3-01-step1-validation-errors-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 validation errors: 15px/600 labels, #C2463B error borders, first invalid focus",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-02-step1-errors-address-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 validation errors at address card: combobox error borders #C2463B",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-03-step1-church-no-results-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 church search zero results: one visible not-found status, no empty listbox",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-04-step1-church-results-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 church search with results: in-flow listbox 6px under input, no overlap with status/hint",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-05-step1-church-selected-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 church search after selecting an option: value + selected hint, listbox closed",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-06-step1-church-failed-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 church search failed: single failure message + retry button, no duplicated listbox message",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-07-step1-church-loading-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 church search loading: single searching status under input, empty listbox not rendered",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-08-step1-focus-combobox-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 focus ring on province combobox: 3px #1F58B0, no legacy #387EE7 outline",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-09-step1-focus-church-input-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 focus ring on church search input: 3px #1F58B0, no legacy #387EE7 outline",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-10-step1-church-manual-desktop-1440.png",
+   "route": "/",
+   "state": "step 1 church manual mode: custom name input editorial tokens + #1F58B0 focus ring",
+   "viewport": "1440x900",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-01-step1-validation-errors-mobile-390.png",
+   "route": "/",
+   "state": "step 1 validation errors: 15px/600 labels, #C2463B error borders, first invalid focus",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-02-step1-errors-address-mobile-390.png",
+   "route": "/",
+   "state": "step 1 validation errors at address card: combobox error borders #C2463B",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-03-step1-church-no-results-mobile-390.png",
+   "route": "/",
+   "state": "step 1 church search zero results: one visible not-found status, no empty listbox",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-04-step1-church-results-mobile-390.png",
+   "route": "/",
+   "state": "step 1 church search with results: in-flow listbox 6px under input, no overlap with status/hint",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-05-step1-church-selected-mobile-390.png",
+   "route": "/",
+   "state": "step 1 church search after selecting an option: value + selected hint, listbox closed",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-06-step1-church-failed-mobile-390.png",
+   "route": "/",
+   "state": "step 1 church search failed: single failure message + retry button, no duplicated listbox message",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-07-step1-church-loading-mobile-390.png",
+   "route": "/",
+   "state": "step 1 church search loading: single searching status under input, empty listbox not rendered",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-08-step1-focus-combobox-mobile-390.png",
+   "route": "/",
+   "state": "step 1 focus ring on province combobox: 3px #1F58B0, no legacy #387EE7 outline",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-09-step1-focus-church-input-mobile-390.png",
+   "route": "/",
+   "state": "step 1 focus ring on church search input: 3px #1F58B0, no legacy #387EE7 outline",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  },
+  {
+   "file": "r3-10-step1-church-manual-mobile-390.png",
+   "route": "/",
+   "state": "step 1 church manual mode: custom name input editorial tokens + #1F58B0 focus ring",
+   "viewport": "390x844",
+   "testedSha": "70792fb33f3fea774df5090ea02539f723724a2b"
+  }
+ ],
+ "observations": {
+  "errors-desktop-1440": {
+   "labels": [
+    {
+     "for": "firstName",
+     "text": "ชื่อจริง *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "lastName",
+     "text": "นามสกุล *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "nickname",
+     "text": "ชื่อเล่น *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "birthDate",
+     "text": "วันเกิด *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "maritalStatus",
+     "text": "สถานภาพสมรส *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "gender",
+     "text": "เพศ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "phone",
+     "text": "เบอร์โทรศัพท์ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "workDeptId",
+     "text": "อาชีพ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "foodAllergies",
+     "text": "ข้อมูลแพ้อาหาร",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "addressLine",
+     "text": "บ้านเลขที่ / ถนน / รายละเอียดที่อยู่",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "provinceId",
+     "text": "จังหวัด *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "amphureId",
+     "text": "เขต / อำเภอ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "districtId",
+     "text": "แขวง / ตำบล *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "postalCode",
+     "text": "รหัสไปรษณีย์ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "churchId",
+     "text": "ค้นหาคริสตจักร",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "inv": [
+    {
+     "id": "firstName",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "lastName",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "nickname",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "birthDate",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "maritalStatus",
+     "tag": "SELECT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "gender",
+     "tag": "SELECT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "phone",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "workDeptId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "addressLine",
+     "tag": "TEXTAREA",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "provinceId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "amphureId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "districtId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "postalCode",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "churchId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    }
+   ],
+   "gaps": [
+    20,
+    20,
+    20,
+    98.7
+   ],
+   "active": {
+    "id": "firstName",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "border": "rgb(194, 70, 59)",
+    "shadow": "color(srgb 0.121569 0.345098 0.690196 / 0.28) 0px 0px 0px 3px"
+   }
+  },
+  "churchZero-desktop-1440": {
+   "statuses": [
+    "ไม่พบคริสตจักร เลือกระบุเองได้ด้านบน"
+   ],
+   "listbox": false,
+   "expanded": "false",
+   "mentions": 1,
+   "text": "การระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร ไม่พบคริสตจักร เลือกระบุเองได้ด้านบน เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”"
+  },
+  "churchResults-desktop-1440": {
+   "input": {
+    "top": 497.1,
+    "bottom": 547.1,
+    "left": 333,
+    "right": 1359,
+    "w": 1026,
+    "h": 50
+   },
+   "listbox": {
+    "top": 553.1,
+    "bottom": 655.1,
+    "left": 333,
+    "right": 1359,
+    "w": 1026,
+    "h": 102
+   },
+   "status": {
+    "text": "พบ 2 รายการ",
+    "rect": {
+     "top": 661.1,
+     "bottom": 681.1,
+     "left": 333,
+     "right": 1359,
+     "w": 1026,
+     "h": 20
+    }
+   },
+   "hint": {
+    "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+    "rect": {
+     "top": 687.1,
+     "bottom": 707.1,
+     "left": 333,
+     "right": 1359,
+     "w": 1026,
+     "h": 20
+    }
+   },
+   "options": [
+    {
+     "text": "คริสตจักรตัวอย่าง",
+     "rect": {
+      "top": 560.1,
+      "bottom": 604.1,
+      "left": 340,
+      "right": 1352,
+      "w": 1012,
+      "h": 44
+     }
+    },
+    {
+     "text": "อื่นๆ",
+     "rect": {
+      "top": 604.1,
+      "bottom": 648.1,
+      "left": 340,
+      "right": 1352,
+      "w": 1012,
+      "h": 44
+     }
+    }
+   ],
+   "gap": 6,
+   "overlapStatus": false,
+   "overlapHint": false,
+   "sameParentAsInput": true,
+   "expanded": "true",
+   "overflow": 0
+  },
+  "churchSelect-desktop-1440": {
+   "value": "คริสตจักรตัวอย่าง",
+   "hint": "เลือกแล้ว: คริสตจักรตัวอย่าง",
+   "listbox": false
+  },
+  "churchFailed-desktop-1440": {
+   "text": "การระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร ค้นหาไม่สำเร็จ ลองใหม่ เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+   "occurrences": 1,
+   "statuses": [
+    "ค้นหาไม่สำเร็จลองใหม่"
+   ],
+   "listbox": false,
+   "expanded": "false",
+   "retry": {
+    "w": 95.1,
+    "h": 50
+   }
+  },
+  "churchLoading-desktop-1440": {
+   "statuses": [
+    "กำลังค้นหา…"
+   ],
+   "listbox": false,
+   "expanded": "false",
+   "text": "การระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร กำลังค้นหา… เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”"
+  },
+  "focusCombobox-desktop-1440": {
+   "outline": "3px solid rgb(31, 88, 176)",
+   "outlineColor": "rgb(31, 88, 176)",
+   "outlineWidth": "3px",
+   "borderColor": "rgb(31, 88, 176)",
+   "shadow": "color(srgb 0.121569 0.345098 0.690196 / 0.28) 0px 0px 0px 3px",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "focusChurch-desktop-1440": {
+   "outline": "3px solid rgb(31, 88, 176)",
+   "outlineColor": "rgb(31, 88, 176)",
+   "outlineWidth": "3px",
+   "borderColor": "rgb(31, 88, 176)",
+   "shadow": "color(srgb 0.121569 0.345098 0.690196 / 0.28) 0px 0px 0px 3px",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "manual-desktop-1440": {
+   "bg": "rgb(255, 255, 255)",
+   "borderColor": "rgb(31, 88, 176)",
+   "radius": "14px",
+   "fs": "16px",
+   "h": 50,
+   "outlineColor": "rgb(31, 88, 176)",
+   "outlineWidth": "3px"
+  },
+  "errors-mobile-390": {
+   "labels": [
+    {
+     "for": "firstName",
+     "text": "ชื่อจริง *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "lastName",
+     "text": "นามสกุล *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "nickname",
+     "text": "ชื่อเล่น *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "birthDate",
+     "text": "วันเกิด *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "maritalStatus",
+     "text": "สถานภาพสมรส *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "gender",
+     "text": "เพศ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "phone",
+     "text": "เบอร์โทรศัพท์ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "workDeptId",
+     "text": "อาชีพ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "foodAllergies",
+     "text": "ข้อมูลแพ้อาหาร",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "addressLine",
+     "text": "บ้านเลขที่ / ถนน / รายละเอียดที่อยู่",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "provinceId",
+     "text": "จังหวัด *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "amphureId",
+     "text": "เขต / อำเภอ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "districtId",
+     "text": "แขวง / ตำบล *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "postalCode",
+     "text": "รหัสไปรษณีย์ *",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    },
+    {
+     "for": "churchId",
+     "text": "ค้นหาคริสตจักร",
+     "fs": "15px",
+     "fw": "600",
+     "lh": "22.5px",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "inv": [
+    {
+     "id": "firstName",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "lastName",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "nickname",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "birthDate",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "maritalStatus",
+     "tag": "SELECT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "gender",
+     "tag": "SELECT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "phone",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "workDeptId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "addressLine",
+     "tag": "TEXTAREA",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "provinceId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "amphureId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "districtId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "postalCode",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    },
+    {
+     "id": "churchId",
+     "tag": "INPUT",
+     "borderColor": "rgb(194, 70, 59)",
+     "bg": "rgb(255, 248, 247)"
+    }
+   ],
+   "gaps": [
+    20,
+    20,
+    20,
+    98.7
+   ],
+   "active": {
+    "id": "firstName",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "border": "rgb(194, 70, 59)",
+    "shadow": "color(srgb 0.121569 0.345098 0.690196 / 0.28) 0px 0px 0px 3px"
+   }
+  },
+  "churchZero-mobile-390": {
+   "statuses": [
+    "ไม่พบคริสตจักร เลือกระบุเองได้ด้านบน"
+   ],
+   "listbox": false,
+   "expanded": "false",
+   "mentions": 1,
+   "text": "การระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร ไม่พบคริสตจักร เลือกระบุเองได้ด้านบน เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”"
+  },
+  "mobileCardGaps-mobile-390": [
+   20,
+   20,
+   20,
+   20
+  ],
+  "churchResults-mobile-390": {
+   "input": {
+    "top": 469.5,
+    "bottom": 519.5,
+    "left": 35,
+    "right": 355,
+    "w": 320,
+    "h": 50
+   },
+   "listbox": {
+    "top": 525.5,
+    "bottom": 627.5,
+    "left": 35,
+    "right": 355,
+    "w": 320,
+    "h": 102
+   },
+   "status": {
+    "text": "พบ 2 รายการ",
+    "rect": {
+     "top": 633.5,
+     "bottom": 653.5,
+     "left": 35,
+     "right": 355,
+     "w": 320,
+     "h": 20
+    }
+   },
+   "hint": {
+    "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+    "rect": {
+     "top": 659.5,
+     "bottom": 679.5,
+     "left": 35,
+     "right": 355,
+     "w": 320,
+     "h": 20
+    }
+   },
+   "options": [
+    {
+     "text": "คริสตจักรตัวอย่าง",
+     "rect": {
+      "top": 532.5,
+      "bottom": 576.5,
+      "left": 42,
+      "right": 348,
+      "w": 306,
+      "h": 44
+     }
+    },
+    {
+     "text": "อื่นๆ",
+     "rect": {
+      "top": 576.5,
+      "bottom": 620.5,
+      "left": 42,
+      "right": 348,
+      "w": 306,
+      "h": 44
+     }
+    }
+   ],
+   "gap": 6,
+   "overlapStatus": false,
+   "overlapHint": false,
+   "sameParentAsInput": true,
+   "expanded": "true",
+   "overflow": 0
+  },
+  "churchSelect-mobile-390": {
+   "value": "คริสตจักรตัวอย่าง",
+   "hint": "เลือกแล้ว: คริสตจักรตัวอย่าง",
+   "listbox": false
+  },
+  "churchFailed-mobile-390": {
+   "text": "การระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร ค้นหาไม่สำเร็จ ลองใหม่ เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+   "occurrences": 1,
+   "statuses": [
+    "ค้นหาไม่สำเร็จลองใหม่"
+   ],
+   "listbox": false,
+   "expanded": "false",
+   "retry": {
+    "w": 95.1,
+    "h": 54
+   }
+  },
+  "churchLoading-mobile-390": {
+   "statuses": [
+    "กำลังค้นหา…"
+   ],
+   "listbox": false,
+   "expanded": "false",
+   "text": "การระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร กำลังค้นหา… เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”"
+  },
+  "focusCombobox-mobile-390": {
+   "outline": "3px solid rgb(31, 88, 176)",
+   "outlineColor": "rgb(31, 88, 176)",
+   "outlineWidth": "3px",
+   "borderColor": "rgb(31, 88, 176)",
+   "shadow": "color(srgb 0.121569 0.345098 0.690196 / 0.28) 0px 0px 0px 3px",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "focusChurch-mobile-390": {
+   "outline": "3px solid rgb(31, 88, 176)",
+   "outlineColor": "rgb(31, 88, 176)",
+   "outlineWidth": "3px",
+   "borderColor": "rgb(31, 88, 176)",
+   "shadow": "color(srgb 0.121569 0.345098 0.690196 / 0.28) 0px 0px 0px 3px",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "manual-mobile-390": {
+   "bg": "rgb(255, 255, 255)",
+   "borderColor": "rgb(31, 88, 176)",
+   "radius": "14px",
+   "fs": "16px",
+   "h": 50,
+   "outlineColor": "rgb(31, 88, 176)",
+   "outlineWidth": "3px"
+  }
+ },
+ "ok": true
+}
