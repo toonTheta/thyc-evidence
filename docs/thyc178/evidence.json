@@ -1,0 +1,2190 @@
+{
+ "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7",
+ "app": "http://127.0.0.1:3113",
+ "routes": {
+  "gallery-desktop-1440": {
+   "finalUrl": "/ci-preview",
+   "title": "YC27 · Here I Am — UI draft",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgb(255, 255, 255)",
+   "h1s": [
+    {
+     "text": "",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "15px",
+     "weight": "400",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "หน้าเข้าสู่ระบบ",
+     "bg": "rgb(250, 249, 246)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "5px",
+     "h": 32
+    },
+    {
+     "text": "หน้าสมัครค่าย",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": "rgb(255, 255, 255)",
+     "radius": "5px",
+     "h": 32
+    },
+    {
+     "text": "Youth Challenge 2027",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 46
+    },
+    {
+     "text": "เตรียมตัวสมัคร",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "ลองดูหน้าสมัคร",
+     "bg": "rgb(34, 32, 33)",
+     "color": "rgb(255, 255, 255)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "9px",
+     "h": 50
+    },
+    {
+     "text": "ผู้สมัคร · 52 px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "ทีมงาน · 44 px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "ทดลองกด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "บันทึกร่าง",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "รีเฟรชรายการ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ลบรายการตัวอย่าง",
+     "bg": "rgb(255, 36, 21)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(152, 177, 252)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(56, 126, 231)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ปุ่ม disabled",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ปุ่มกำลังทำงาน",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เริ่มนับใหม่",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เลือกจังหวัดเลือกจังหวัด",
+     "bg": "rgb(244, 242, 238)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เลือกจังหวัดเลือกจังหวัด",
+     "bg": "rgb(255, 240, 237)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เลือกจังหวัดเลือกจังหวัด",
+     "bg": "rgb(231, 227, 221)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ทั้งหมด",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "รับสมัคร",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "การเงิน",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "ข้อมูลทั่วไป, บันทึกครบแล้วบันทึกข้อมูลแ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 68
+    },
+    {
+     "text": "2จดหมายรับรองขั้นตอนปัจจุบัน",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 68
+    },
+    {
+     "text": "3Workshop, ยังไม่เริ่มขั้นตอนถัดไป",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 68
+    }
+   ],
+   "cards": [],
+   "redButtons": [
+    {
+     "text": "ลบรายการตัวอย่าง",
+     "bg": "rgb(255, 36, 21)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    }
+   ],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 1,
+   "overflow": 0,
+   "text": "UI draft · ข้อมูลตัวอย่าง ไม่ส่งข้อมูลเข้าระบบ · Design system หน้าเข้าสู่ระบบ หน้าสมัครค่าย Youth Challenge 2027 เตรียมตัวสมัคร Youth Challenge 2027 27 ขอทรงใช้ข้า อิสยาห์ 6:8 เสี",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "gallery-mobile-390": {
+   "finalUrl": "/ci-preview",
+   "title": "YC27 · Here I Am — UI draft",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgb(255, 255, 255)",
+   "h1s": [
+    {
+     "text": "",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "15px",
+     "weight": "400",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "หน้าเข้าสู่ระบบ",
+     "bg": "rgb(250, 249, 246)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "5px",
+     "h": 32
+    },
+    {
+     "text": "หน้าสมัครค่าย",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": "rgb(255, 255, 255)",
+     "radius": "5px",
+     "h": 32
+    },
+    {
+     "text": "Youth Challenge 2027",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "เตรียมตัวสมัคร",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "ลองดูหน้าสมัคร",
+     "bg": "rgb(34, 32, 33)",
+     "color": "rgb(255, 255, 255)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "9px",
+     "h": 50
+    },
+    {
+     "text": "ผู้สมัคร · 52 px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "ทีมงาน · 44 px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "ทดลองกด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "บันทึกร่าง",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "รีเฟรชรายการ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ลบรายการตัวอย่าง",
+     "bg": "rgb(255, 36, 21)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(152, 177, 252)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(56, 126, 231)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ปุ่ม disabled",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ปุ่มกำลังทำงาน",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เริ่มนับใหม่",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เลือกจังหวัดเลือกจังหวัด",
+     "bg": "rgb(244, 242, 238)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เลือกจังหวัดเลือกจังหวัด",
+     "bg": "rgb(255, 240, 237)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "เลือกจังหวัดเลือกจังหวัด",
+     "bg": "rgb(231, 227, 221)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ทั้งหมด",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "รับสมัคร",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "การเงิน",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 52
+    },
+    {
+     "text": "ข้อมูลทั่วไป, บันทึกครบแล้วบันทึกข้อมูลแ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 84
+    },
+    {
+     "text": "2จดหมายรับรองขั้นตอนปัจจุบัน",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 84
+    },
+    {
+     "text": "3Workshop, ยังไม่เริ่มขั้นตอนถัดไป",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 84
+    }
+   ],
+   "cards": [],
+   "redButtons": [
+    {
+     "text": "ลบรายการตัวอย่าง",
+     "bg": "rgb(255, 36, 21)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    }
+   ],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 1,
+   "overflow": 0,
+   "text": "UI draft · ข้อมูลตัวอย่าง ไม่ส่งข้อมูลเข้าระบบ · Design system หน้าเข้าสู่ระบบ หน้าสมัครค่าย Youth Challenge 2027 เตรียมตัวสมัคร Youth Challenge 2027 27 ขอทรงใช้ข้า อิสยาห์ 6:8 เสี",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "auth-start-desktop-1440": {
+   "finalUrl": "/",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "เสียงเรียกครั้งนี้ มีเธออยู่ด้วย",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "56px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "รับ OTP ทางอีเมล",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__VKNzZa__cardEyebrow"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__VKNzZa__cardTitle"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__VKNzZa__cardDescription"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth ",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "auth-start-mobile-390": {
+   "finalUrl": "/",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "เสียงเรียกครั้งนี้ มีเธออยู่ด้วย",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "35px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "รับ OTP ทางอีเมล",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 54
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__VKNzZa__cardEyebrow"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__VKNzZa__cardTitle"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__VKNzZa__cardDescription"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "step1-desktop-1440": {
+   "finalUrl": "/",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "มารู้จักกันอีกนิดนะ",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "54px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 50.4
+    },
+    {
+     "text": "2เลือก Workshopยังไม่เริ่ม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 50.4
+    },
+    {
+     "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 50.4
+    },
+    {
+     "text": "บันทึกร่าง",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "บันทึกและถัดไป",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "step1-module__KLQc6G__cards"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร applicant@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จ",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "step1-mobile-390": {
+   "finalUrl": "/",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "มารู้จักกันอีกนิดนะ",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "31.2px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "12px",
+     "h": 44
+    },
+    {
+     "text": "2เลือก Workshopยังไม่เริ่ม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 47
+    },
+    {
+     "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 47
+    },
+    {
+     "text": "บันทึกร่าง",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "บันทึกและถัดไป",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "step1-module__KLQc6G__cards"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card step1-module__KLQc"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา ใบสมัคร สถานะ ข้อความ คู่มือ Youth Challenge 2027 มารู้จักกันอีกนิดนะ เตรียมข้อมูลของคุณให้พร้อม แล้วค่อย ๆ ทำไปทีละขั้นตอน 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "status-desktop-1440": {
+   "finalUrl": "/status",
+   "title": "สถานะใบสมัคร | YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "สถานะใบสมัคร",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "54px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "อัปเดตสถานะ",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 50
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__QhsU"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__QhsUlG__cardTitle"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__QhsU"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__QhsUlG__cardTitle"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__QhsUlG__cardDescription"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร applicant@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถา",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "status-mobile-390": {
+   "finalUrl": "/status",
+   "title": "สถานะใบสมัคร | YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "สถานะใบสมัคร",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "34px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "อัปเดตสถานะ",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__QhsU"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__QhsUlG__cardTitle"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__QhsU"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__QhsUlG__cardTitle"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "style-module__QhsUlG__cardDescription"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา ใบสมัคร สถานะ ข้อความ คู่มือ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสถานะล่าสุด ผลการตรวจเอกสารและหลักฐานการชำระเงิน และสถานะที่นั่ง Workshop ของคุณ สถานะโดยร",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "help-desktop-1440": {
+   "finalUrl": "/help",
+   "title": "คู่มือและคำถามที่พบบ่อย | YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ขั้นตอนการสมัคร YC Camp",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "54px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card components-module_"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "yc-module__jsA8QW__cardHead"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "yc-module__jsA8QW__cardHeadIcon"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "yc-module__jsA8QW__cardHeadText"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "yc-module__jsA8QW__cardHeadTitle"
+    },
+    {
+     "bg": "rgba(0, 0, 0, 0)",
+     "cls": "yc-module__jsA8QW__cardHeadDescription"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร คู่มือผู้สมัคร ขั้นตอนการสมัคร YC Camp ดูขั้นตอน เอกสาร และความหมายของสถานะ ก่อนเริ",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "help-mobile-390": {
+   "finalUrl": "/help",
+   "title": "คู่มือและคำถามที่พบบ่อย | YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ขั้นตอนการสมัคร YC Camp",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "32px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [],
+   "cards": [
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__OIO9"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__OIO9"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__OIO9"
+    },
+    {
+     "bg": "rgb(255, 255, 255)",
+     "cls": "components-module__5hFBZa__card style-module__OIO9"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา ใบสมัคร สถานะ ข้อความ คู่มือ คู่มือผู้สมัคร ขั้นตอนการสมัคร YC Camp ดูขั้นตอน เอกสาร และความหมายของสถานะ ก่อนเริ่มสมัครหรือกลับมาแก้ไขข้อมูล 1 ขั้นตอนการสมัคร 4 ขั",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "messages-desktop-1440": {
+   "finalUrl": "/messages",
+   "title": "ข้อความถึงทีมงาน | YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ข้อความถึงทีมงาน",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "32px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "＋ เปิดคำถามใหม่",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "ทั้งหมด 0",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "รอทีมงานตอบ 0",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgb(58, 51, 48)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "รอคุณตอบกลับ 0",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgb(58, 51, 48)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ปิดแล้ว 0",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgb(58, 51, 48)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "＋ เปิดคำถามแรก",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgb(255, 240, 221)",
+     "cls": "components-module__5hFBZa__card style-module__6zdH"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร applicant@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ พื้นที่ผู้สมัคร ข้อความถึงท",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "messages-mobile-390": {
+   "finalUrl": "/messages",
+   "title": "ข้อความถึงทีมงาน | YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ข้อความถึงทีมงาน",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "25px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "＋ เปิดคำถามใหม่",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "ทั้งหมด 0",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "รอทีมงานตอบ 0",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgb(58, 51, 48)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "รอคุณตอบกลับ 0",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgb(58, 51, 48)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ปิดแล้ว 0",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgb(58, 51, 48)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "＋ เปิดคำถามแรก",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 54
+    }
+   ],
+   "cards": [
+    {
+     "bg": "rgb(255, 240, 221)",
+     "cls": "components-module__5hFBZa__card style-module__6zdH"
+    }
+   ],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา ใบสมัคร สถานะ ข้อความ คู่มือ พื้นที่ผู้สมัคร ข้อความถึงทีมงาน ถามเรื่องการสมัคร การเงิน หรือ Workshop ได้โดยตรง ทีมงานทั้งฝ่ายรับสมัครและฝ่ายการเงินช่วยตอบได้ที่นี",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "yl-desktop-1440": {
+   "finalUrl": "/yl",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "เข้าสู่พื้นที่ YL",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "24px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    }
+   ],
+   "cards": [],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ภาพรวมการเป็นผู้นำ กลุ่มของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร applicant@example.test ผู้นำกลุ่ม ออกจากระบบ เข้าสู่พื้นที่ YL สิท",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "yl-mobile-390": {
+   "finalUrl": "/yl",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "เข้าสู่พื้นที่ YL",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "24px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "เพิ่มเติมเพิ่มเติม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 44
+    }
+   ],
+   "cards": [],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา ภาพรวม กลุ่ม สถานะ ข้อความ เพิ่มเติม เข้าสู่พื้นที่ YL สิทธิ์ YL พร้อมใช้งาน ยังไม่มีคริสตจักรอ้างอิง กรุณาบันทึกข้อมูลคริสตจักรในใบสมัคร จัดการกลุ่มผู้สมัคร บัญชี",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "staff-login-desktop-1440": {
+   "finalUrl": "/staff",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ภาพรวมงานรับสมัคร",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "44px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 44
+    }
+   ],
+   "cards": [],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร Workshop และห้องเรียน เช็คอิน รายงาน กลุ่มและ YL S staff ทีมรับสมัคร · ฝ่ายรับสมัครและการ",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "staff-login-mobile-390": {
+   "finalUrl": "/staff",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ภาพรวมงานรับสมัคร",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "30px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "เพิ่มเติมเพิ่มเติม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 61
+    }
+   ],
+   "cards": [],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร เช็คอิน รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายรับสมัคร ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตร",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "staff-applicants-desktop-1440": {
+   "finalUrl": "/staff/applicants",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ผู้สมัครทั้งหมด",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "44px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "ออกจากระบบ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "8px",
+     "h": 44
+    },
+    {
+     "text": "โหลดรายการใหม่",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "ค้นหา",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ผู้สมัครทั้งหมด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ฝ่ายรับสมัคร",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ฝ่ายการเงิน",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ทั้งหมด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "รอตรวจ",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ต้องแก้ไข",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "อนุมัติแล้ว",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "หมดเวลา",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    }
+   ],
+   "cards": [],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร Workshop และห้องเรียน เช็คอิน รายงาน กลุ่มและ YL S staff ทีมรับสมัคร · ฝ่ายรับสมัครและการ",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  },
+  "staff-applicants-mobile-390": {
+   "finalUrl": "/staff/applicants",
+   "title": "สมัครค่าย YC Camp",
+   "bodyBg": "rgb(250, 249, 246)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "h1s": [
+    {
+     "text": "ผู้สมัครทั้งหมด",
+     "font": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+     "size": "30px",
+     "weight": "700",
+     "color": "rgb(34, 32, 33)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "เพิ่มเติมเพิ่มเติม",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 61
+    },
+    {
+     "text": "โหลดรายการใหม่",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "ค้นหา",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ผู้สมัครทั้งหมด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ฝ่ายรับสมัคร",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ฝ่ายการเงิน",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ทั้งหมด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "รอตรวจ",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "ต้องแก้ไข",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "อนุมัติแล้ว",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "หมดเวลา",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    },
+    {
+     "text": "",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 44
+    }
+   ],
+   "cards": [],
+   "redButtons": [],
+   "legacyOrange": 0,
+   "oldCanvas": 0,
+   "creamSurface": 0,
+   "overflow": 0,
+   "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร เช็คอิน รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายรับสมัคร ผู้สมัครทั้งหมด ค้นหาและติดตามใบสมัครทุกคนในที่เดียว ตรวจเ",
+   "fontCheck": true,
+   "fontStatus": "loaded",
+   "pageErrors": []
+  }
+ },
+ "buttons": {
+  "desktop-1440": {
+   "normal": {
+    "primary": {
+     "text": "ทดลองกด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "secondary": {
+     "text": "บันทึกร่าง",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "borderW": "1px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "ghost": {
+     "text": "รีเฟรชรายการ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "borderW": "0px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(168, 68, 0)",
+     "outlineColor": "rgb(168, 68, 0)",
+     "outlineWidth": "3px",
+     "shadow": "none",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "danger": {
+     "text": "ลบรายการตัวอย่าง",
+     "bg": "rgb(255, 36, 21)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(0, 0, 0)",
+     "outlineColor": "rgb(0, 0, 0)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "accentYellow": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "accentLightBlue": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(152, 177, 252)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "accentBlue": {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(56, 126, 231)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(0, 0, 0)",
+     "outlineColor": "rgb(0, 0, 0)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "disabled": {
+     "text": "ปุ่ม disabled",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(98, 93, 91)",
+     "outlineColor": "rgb(98, 93, 91)",
+     "outlineWidth": "3px",
+     "shadow": "none",
+     "opacity": "1",
+     "cursor": "not-allowed",
+     "disabled": true
+    },
+    "loading": {
+     "text": "ปุ่มกำลังทำงาน",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "progress",
+     "disabled": false
+    }
+   },
+   "primaryHover": {
+    "bg": "rgb(217, 102, 31)",
+    "color": "rgb(34, 32, 33)",
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "transform": "matrix(1, 0, 0, 1, -1, -1)"
+   },
+   "secondaryHover": {
+    "bg": "rgb(255, 250, 242)",
+    "color": "rgb(34, 32, 33)"
+   },
+   "secondaryFocus": {
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   }
+  },
+  "mobile-390": {
+   "normal": {
+    "primary": {
+     "text": "ทดลองกด",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "secondary": {
+     "text": "บันทึกร่าง",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "borderW": "1px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "ghost": {
+     "text": "รีเฟรชรายการ",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "borderW": "0px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(168, 68, 0)",
+     "outlineColor": "rgb(168, 68, 0)",
+     "outlineWidth": "3px",
+     "shadow": "none",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "danger": {
+     "text": "ลบรายการตัวอย่าง",
+     "bg": "rgb(255, 36, 21)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(0, 0, 0)",
+     "outlineColor": "rgb(0, 0, 0)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "accentYellow": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "accentLightBlue": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(152, 177, 252)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "accentBlue": {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(56, 126, 231)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(0, 0, 0)",
+     "outlineColor": "rgb(0, 0, 0)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "pointer",
+     "disabled": false
+    },
+    "disabled": {
+     "text": "ปุ่ม disabled",
+     "bg": "rgb(248, 243, 234)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(230, 217, 198)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(98, 93, 91)",
+     "outlineColor": "rgb(98, 93, 91)",
+     "outlineWidth": "3px",
+     "shadow": "none",
+     "opacity": "1",
+     "cursor": "not-allowed",
+     "disabled": true
+    },
+    "loading": {
+     "text": "ปุ่มกำลังทำงาน",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "borderW": "2px",
+     "radius": "12px",
+     "h": 52,
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "opacity": "1",
+     "cursor": "progress",
+     "disabled": false
+    }
+   },
+   "primaryHover": {
+    "bg": "rgb(217, 102, 31)",
+    "color": "rgb(34, 32, 33)",
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "transform": "matrix(1, 0, 0, 1, -1, -1)"
+   },
+   "secondaryHover": {
+    "bg": "rgb(255, 250, 242)",
+    "color": "rgb(34, 32, 33)"
+   },
+   "secondaryFocus": {
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   }
+  }
+ },
+ "fontResponses": [
+  {
+   "route": "gallery",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "gallery",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "auth-start",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "auth-start",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "step1",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "step1",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "status",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "status",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "help",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "help",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "messages",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "messages",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "yl",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "yl",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "staff-login",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "staff-login",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "staff-applicants",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  },
+  {
+   "route": "staff-applicants",
+   "url": "http://127.0.0.1:3113/yc27/JaoLatte%20Bold.ttf",
+   "status": 200
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "v22-gallery-desktop-1440.png",
+   "route": "/ci-preview",
+   "state": "gallery",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-gallery-buttons-desktop-1440.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "gallery primary/secondary/danger(destructive)/accent tones/disabled/loading",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-gallery-buttons-hover-focus-desktop-1440.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "gallery accent tones with primary hover + secondary keyboard focus",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-gallery-mobile-390.png",
+   "route": "/ci-preview",
+   "state": "gallery",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-gallery-buttons-mobile-390.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "gallery primary/secondary/danger(destructive)/accent tones/disabled/loading",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-gallery-buttons-hover-focus-mobile-390.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "gallery accent tones with primary hover + secondary keyboard focus",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-auth-start-desktop-1440.png",
+   "route": "/",
+   "state": "auth-start",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-auth-start-mobile-390.png",
+   "route": "/",
+   "state": "auth-start",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-step1-desktop-1440.png",
+   "route": "/",
+   "state": "step1",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-step1-mobile-390.png",
+   "route": "/",
+   "state": "step1",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-status-desktop-1440.png",
+   "route": "/status",
+   "state": "status",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-status-mobile-390.png",
+   "route": "/status",
+   "state": "status",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-help-desktop-1440.png",
+   "route": "/help",
+   "state": "help",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-help-mobile-390.png",
+   "route": "/help",
+   "state": "help",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-messages-desktop-1440.png",
+   "route": "/messages",
+   "state": "messages",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-messages-mobile-390.png",
+   "route": "/messages",
+   "state": "messages",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-yl-desktop-1440.png",
+   "route": "/yl",
+   "state": "yl",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-yl-mobile-390.png",
+   "route": "/yl",
+   "state": "yl",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-staff-login-desktop-1440.png",
+   "route": "/staff/login",
+   "state": "staff-login",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-staff-login-mobile-390.png",
+   "route": "/staff/login",
+   "state": "staff-login",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-staff-applicants-desktop-1440.png",
+   "route": "/staff/applicants",
+   "state": "staff-applicants",
+   "viewport": "1440x900",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  },
+  {
+   "file": "v22-staff-applicants-mobile-390.png",
+   "route": "/staff/applicants",
+   "state": "staff-applicants",
+   "viewport": "390x844",
+   "testedSha": "e3c00c0a161e0c184509cbdb31284191a5156ed7"
+  }
+ ]
+}
