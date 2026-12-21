@@ -1,5 +1,5 @@
 {
- "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038",
+ "testedSha": "1a044b53365a7865354e980e386326d141a750fe",
  "app": "http://127.0.0.1:3113",
  "routes": {
   "gallery-desktop-1440": {
@@ -20,7 +20,19 @@
    ],
    "buttons": [
     {
+     "text": "Design system",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "h": 18
+    },
+    {
      "text": "หน้าเข้าสู่ระบบ",
+     "tag": "BUTTON",
+     "cls": "",
      "bg": "rgb(250, 249, 246)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -29,6 +41,8 @@
     },
     {
      "text": "หน้าสมัครค่าย",
+     "tag": "BUTTON",
+     "cls": "",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(255, 255, 255)",
      "border": "rgb(255, 255, 255)",
@@ -37,6 +51,8 @@
     },
     {
      "text": "Youth Challenge 2027",
+     "tag": "BUTTON",
+     "cls": "preview-module__klKfKW__brand",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -45,6 +61,8 @@
     },
     {
      "text": "เตรียมตัวสมัคร",
+     "tag": "BUTTON",
+     "cls": "preview-module__klKfKW__helpButton",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -53,6 +71,8 @@
     },
     {
      "text": "ลองดูหน้าสมัคร",
+     "tag": "BUTTON",
+     "cls": "preview-module__klKfKW__primary",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -60,7 +80,19 @@
      "h": 52
     },
     {
+     "text": "YC27 CI ↗",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 16
+    },
+    {
      "text": "ผู้สมัคร · 52 px",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -69,6 +101,8 @@
     },
     {
      "text": "ทีมงาน · 44 px",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -77,6 +111,8 @@
     },
     {
      "text": "ทดลองกด",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -85,6 +121,8 @@
     },
     {
      "text": "บันทึกร่าง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__secondary button-module__x1",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -93,6 +131,8 @@
     },
     {
      "text": "รีเฟรชรายการ",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__ghost button-module__x1AIga",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -101,6 +141,8 @@
     },
     {
      "text": "ลบรายการตัวอย่าง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__danger button-module__x1AIg",
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
@@ -109,6 +151,8 @@
     },
     {
      "text": "เสริม · เหลือง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(252, 168, 5)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -117,6 +161,8 @@
     },
     {
      "text": "เสริม · ฟ้าอ่อน",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(152, 177, 252)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -125,6 +171,8 @@
     },
     {
      "text": "เสริม · น้ำเงิน",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(56, 126, 231)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
@@ -133,6 +181,8 @@
     },
     {
      "text": "ปุ่ม disabled",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
@@ -141,6 +191,8 @@
     },
     {
      "text": "ปุ่มกำลังทำงาน",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -149,6 +201,8 @@
     },
     {
      "text": "เริ่มนับใหม่",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__ghost button-module__x1AIga",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -157,6 +211,8 @@
     },
     {
      "text": "เลือกจังหวัดเลือกจังหวัด",
+     "tag": "BUTTON",
+     "cls": "select-module__3KPagG__trigger system-module__DI62yW__control",
      "bg": "rgb(244, 242, 238)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -165,6 +221,8 @@
     },
     {
      "text": "เลือกจังหวัดเลือกจังหวัด",
+     "tag": "BUTTON",
+     "cls": "select-module__3KPagG__trigger system-module__DI62yW__control",
      "bg": "rgb(255, 240, 237)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -173,6 +231,8 @@
     },
     {
      "text": "เลือกจังหวัดเลือกจังหวัด",
+     "tag": "BUTTON",
+     "cls": "select-module__3KPagG__trigger system-module__DI62yW__control",
      "bg": "rgb(231, 227, 221)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -181,6 +241,8 @@
     },
     {
      "text": "ทั้งหมด",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -189,6 +251,8 @@
     },
     {
      "text": "รับสมัคร",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -197,6 +261,8 @@
     },
     {
      "text": "การเงิน",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -204,7 +270,29 @@
      "h": 52
     },
     {
-     "text": "ข้อมูลทั่วไป, บันทึกครบแล้วบันทึกข้อมูลแ",
+     "text": "Components",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "สถานะตัวอย่าง",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgb(244, 242, 238)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ข้อมูลทั่วไป, บันทึกครบแล้วบันทึกข้อมูลแล้ว",
+     "tag": "BUTTON",
+     "cls": "stepper-module__Mi4KSG__head",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -213,6 +301,8 @@
     },
     {
      "text": "2จดหมายรับรองขั้นตอนปัจจุบัน",
+     "tag": "BUTTON",
+     "cls": "stepper-module__Mi4KSG__head",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -221,6 +311,8 @@
     },
     {
      "text": "3Workshop, ยังไม่เริ่มขั้นตอนถัดไป",
+     "tag": "BUTTON",
+     "cls": "stepper-module__Mi4KSG__head",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -232,6 +324,8 @@
    "redButtons": [
     {
      "text": "ลบรายการตัวอย่าง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__danger button-module__x1AIg",
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
@@ -266,7 +360,19 @@
    ],
    "buttons": [
     {
+     "text": "Design system",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "border": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "h": 16
+    },
+    {
      "text": "หน้าเข้าสู่ระบบ",
+     "tag": "BUTTON",
+     "cls": "",
      "bg": "rgb(250, 249, 246)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -275,6 +381,8 @@
     },
     {
      "text": "หน้าสมัครค่าย",
+     "tag": "BUTTON",
+     "cls": "",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(255, 255, 255)",
      "border": "rgb(255, 255, 255)",
@@ -283,6 +391,8 @@
     },
     {
      "text": "Youth Challenge 2027",
+     "tag": "BUTTON",
+     "cls": "preview-module__klKfKW__brand",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -291,6 +401,8 @@
     },
     {
      "text": "เตรียมตัวสมัคร",
+     "tag": "BUTTON",
+     "cls": "preview-module__klKfKW__helpButton",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -299,6 +411,8 @@
     },
     {
      "text": "ลองดูหน้าสมัคร",
+     "tag": "BUTTON",
+     "cls": "preview-module__klKfKW__primary",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -306,7 +420,19 @@
      "h": 52
     },
     {
+     "text": "YC27 CI ↗",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 14.4
+    },
+    {
      "text": "ผู้สมัคร · 52 px",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -315,6 +441,8 @@
     },
     {
      "text": "ทีมงาน · 44 px",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -323,6 +451,8 @@
     },
     {
      "text": "ทดลองกด",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -331,6 +461,8 @@
     },
     {
      "text": "บันทึกร่าง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__secondary button-module__x1",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -339,6 +471,8 @@
     },
     {
      "text": "รีเฟรชรายการ",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__ghost button-module__x1AIga",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -347,6 +481,8 @@
     },
     {
      "text": "ลบรายการตัวอย่าง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__danger button-module__x1AIg",
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
@@ -355,6 +491,8 @@
     },
     {
      "text": "เสริม · เหลือง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(252, 168, 5)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -363,6 +501,8 @@
     },
     {
      "text": "เสริม · ฟ้าอ่อน",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(152, 177, 252)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -371,6 +511,8 @@
     },
     {
      "text": "เสริม · น้ำเงิน",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(56, 126, 231)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
@@ -379,6 +521,8 @@
     },
     {
      "text": "ปุ่ม disabled",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
@@ -387,6 +531,8 @@
     },
     {
      "text": "ปุ่มกำลังทำงาน",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__primary button-module__x1AI",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -395,6 +541,8 @@
     },
     {
      "text": "เริ่มนับใหม่",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__ghost button-module__x1AIga",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -403,6 +551,8 @@
     },
     {
      "text": "เลือกจังหวัดเลือกจังหวัด",
+     "tag": "BUTTON",
+     "cls": "select-module__3KPagG__trigger system-module__DI62yW__control",
      "bg": "rgb(244, 242, 238)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -411,6 +561,8 @@
     },
     {
      "text": "เลือกจังหวัดเลือกจังหวัด",
+     "tag": "BUTTON",
+     "cls": "select-module__3KPagG__trigger system-module__DI62yW__control",
      "bg": "rgb(255, 240, 237)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -419,6 +571,8 @@
     },
     {
      "text": "เลือกจังหวัดเลือกจังหวัด",
+     "tag": "BUTTON",
+     "cls": "select-module__3KPagG__trigger system-module__DI62yW__control",
      "bg": "rgb(231, 227, 221)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -427,6 +581,8 @@
     },
     {
      "text": "ทั้งหมด",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -435,6 +591,8 @@
     },
     {
      "text": "รับสมัคร",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -443,6 +601,8 @@
     },
     {
      "text": "การเงิน",
+     "tag": "BUTTON",
+     "cls": "segmented-control-module__Mm5Hxa__button",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -450,7 +610,29 @@
      "h": 52
     },
     {
-     "text": "ข้อมูลทั่วไป, บันทึกครบแล้วบันทึกข้อมูลแ",
+     "text": "Components",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "สถานะตัวอย่าง",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgb(244, 242, 238)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "12px",
+     "h": 52
+    },
+    {
+     "text": "ข้อมูลทั่วไป, บันทึกครบแล้วบันทึกข้อมูลแล้ว",
+     "tag": "BUTTON",
+     "cls": "stepper-module__Mi4KSG__head",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -459,6 +641,8 @@
     },
     {
      "text": "2จดหมายรับรองขั้นตอนปัจจุบัน",
+     "tag": "BUTTON",
+     "cls": "stepper-module__Mi4KSG__head",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -467,6 +651,8 @@
     },
     {
      "text": "3Workshop, ยังไม่เริ่มขั้นตอนถัดไป",
+     "tag": "BUTTON",
+     "cls": "stepper-module__Mi4KSG__head",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -478,6 +664,8 @@
    "redButtons": [
     {
      "text": "ลบรายการตัวอย่าง",
+     "tag": "BUTTON",
+     "cls": "button-module__x1AIga__button button-module__x1AIga__danger button-module__x1AIg",
      "bg": "rgb(255, 36, 21)",
      "color": "rgb(0, 0, 0)",
      "border": "rgb(34, 32, 33)",
@@ -512,7 +700,29 @@
    ],
    "buttons": [
     {
+     "text": "Youth Challenge 2027",
+     "tag": "A",
+     "cls": "style-module__VKNzZa__brand",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "คำถามที่พบบ่อย",
+     "tag": "A",
+     "cls": "style-module__VKNzZa__helpLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "999px",
+     "h": 44
+    },
+    {
      "text": "รับ OTP ทางอีเมล",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary comp",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -566,7 +776,29 @@
    ],
    "buttons": [
     {
+     "text": "Youth Challenge 2027",
+     "tag": "A",
+     "cls": "style-module__VKNzZa__brand",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "คำถามที่พบบ่อย",
+     "tag": "A",
+     "cls": "style-module__VKNzZa__helpLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "999px",
+     "h": 44
+    },
+    {
      "text": "รับ OTP ทางอีเมล",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary comp",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -620,7 +852,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -629,6 +913,8 @@
     },
     {
      "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost step1-",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -637,6 +923,8 @@
     },
     {
      "text": "2เลือก Workshopยังไม่เริ่ม",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost step1-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgba(0, 0, 0, 0)",
@@ -645,6 +933,8 @@
     },
     {
      "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost step1-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgba(0, 0, 0, 0)",
@@ -653,6 +943,8 @@
     },
     {
      "text": "บันทึกร่าง",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_secondary",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -661,6 +953,8 @@
     },
     {
      "text": "บันทึกและถัดไป",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -722,7 +1016,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -731,6 +1077,8 @@
     },
     {
      "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost step1-",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -739,6 +1087,8 @@
     },
     {
      "text": "2เลือก Workshopยังไม่เริ่ม",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost step1-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgba(0, 0, 0, 0)",
@@ -747,6 +1097,8 @@
     },
     {
      "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost step1-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgba(0, 0, 0, 0)",
@@ -755,6 +1107,8 @@
     },
     {
      "text": "บันทึกร่าง",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_secondary",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -763,11 +1117,43 @@
     },
     {
      "text": "บันทึกและถัดไป",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
      "radius": "14px",
      "h": 52
+    },
+    {
+     "text": "สถานะใบสมัคร",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "ข้อความถึงทีมงาน",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
+    },
+    {
+     "text": "คำถามที่พบบ่อย",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 44
     }
    ],
    "cards": [
@@ -824,7 +1210,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -832,7 +1270,29 @@
      "h": 44
     },
     {
+     "text": "กลับไปหน้าใบสมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary yc-module_",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "ดูคำถามที่พบบ่อย",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary yc-module_",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
      "text": "อัปเดตสถานะ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_secondary co",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -894,7 +1354,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -902,7 +1414,29 @@
      "h": 44
     },
     {
+     "text": "กลับไปหน้าใบสมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary yc-module_",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "ดูคำถามที่พบบ่อย",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary yc-module_",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
      "text": "อัปเดตสถานะ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_secondary co",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -962,7 +1496,108 @@
      "color": "rgb(34, 32, 33)"
     }
    ],
-   "buttons": [],
+   "buttons": [
+    {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 57
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "1ขั้นตอนการสมัคร4 ขั้น",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_subtle style-module__OIO9Sq__jum",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "2คำถามที่พบบ่อย8 ข้อ",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_subtle style-module__OIO9Sq__jum",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "ดูขั้นตอนการสมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_standalone style-module__OIO9Sq_",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "10px",
+     "h": 44
+    },
+    {
+     "text": "กลับไปสมัคร YC Camp →",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_standalone style-module__OIO9Sq_",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    }
+   ],
    "cards": [
     {
      "bg": "rgb(255, 255, 255)",
@@ -1015,7 +1650,98 @@
      "color": "rgb(34, 32, 33)"
     }
    ],
-   "buttons": [],
+   "buttons": [
+    {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "0px",
+     "h": 46.6
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "1ขั้นตอนการสมัคร4 ขั้น",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_subtle style-module__OIO9Sq__jum",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "2คำถามที่พบบ่อย8 ข้อ",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_subtle style-module__OIO9Sq__jum",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "กลับไปสมัคร YC Camp →",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_standalone style-module__OIO9Sq_",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 54
+    }
+   ],
    "cards": [
     {
      "bg": "rgb(255, 255, 255)",
@@ -1062,7 +1788,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -1071,6 +1849,8 @@
     },
     {
      "text": "＋ เปิดคำถามใหม่",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary styl",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1079,6 +1859,8 @@
     },
     {
      "text": "ทั้งหมด 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment yc-module__jsA8QW__segmentActive",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1087,6 +1869,8 @@
     },
     {
      "text": "รอทีมงานตอบ 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(58, 51, 48)",
      "border": "rgb(58, 51, 48)",
@@ -1095,6 +1879,8 @@
     },
     {
      "text": "รอคุณตอบกลับ 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(58, 51, 48)",
      "border": "rgb(58, 51, 48)",
@@ -1103,6 +1889,8 @@
     },
     {
      "text": "ปิดแล้ว 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(58, 51, 48)",
      "border": "rgb(58, 51, 48)",
@@ -1111,9 +1899,21 @@
     },
     {
      "text": "＋ เปิดคำถามแรก",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "ดูคำถามที่พบบ่อย →",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary style-modu",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
      "radius": "14px",
      "h": 52
     }
@@ -1152,7 +1952,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ใบสมัครของฉันใบสมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
@@ -1161,6 +2013,8 @@
     },
     {
      "text": "＋ เปิดคำถามใหม่",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary styl",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1169,6 +2023,8 @@
     },
     {
      "text": "ทั้งหมด 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment yc-module__jsA8QW__segmentActive",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1177,6 +2033,8 @@
     },
     {
      "text": "รอทีมงานตอบ 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(58, 51, 48)",
      "border": "rgb(58, 51, 48)",
@@ -1185,6 +2043,8 @@
     },
     {
      "text": "รอคุณตอบกลับ 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(58, 51, 48)",
      "border": "rgb(58, 51, 48)",
@@ -1193,6 +2053,8 @@
     },
     {
      "text": "ปิดแล้ว 0",
+     "tag": "BUTTON",
+     "cls": "yc-module__jsA8QW__segment",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(58, 51, 48)",
      "border": "rgb(58, 51, 48)",
@@ -1201,9 +2063,21 @@
     },
     {
      "text": "＋ เปิดคำถามแรก",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "ดูคำถามที่พบบ่อย →",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary style-modu",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
      "radius": "14px",
      "h": 54
     }
@@ -1242,12 +2116,94 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ภาพรวมการเป็นผู้นำภาพรวม",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "กลุ่มของฉันกลุ่ม",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
+     "text": "คู่มือการสมัครคู่มือ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
      "radius": "14px",
      "h": 44
+    },
+    {
+     "text": "จัดการกลุ่มผู้สมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 52
+    },
+    {
+     "text": "← กลับใบสมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_ghost",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 46.4
     }
    ],
    "cards": [],
@@ -1279,7 +2235,59 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "ภาพรวมการเป็นผู้นำภาพรวม",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(236, 117, 46)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "กลุ่มของฉันกลุ่ม",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "สถานะใบสมัครสถานะ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
+     "text": "ข้อความถึงทีมงานข้อความ",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "12px",
+     "h": 54
+    },
+    {
      "text": "เพิ่มเติมเพิ่มเติม",
+     "tag": "BUTTON",
+     "cls": "shell-module__44hIUq__navItem",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(34, 32, 33)",
      "border": "rgba(0, 0, 0, 0)",
@@ -1288,11 +2296,33 @@
     },
     {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgba(0, 0, 0, 0)",
      "radius": "14px",
      "h": 44
+    },
+    {
+     "text": "จัดการกลุ่มผู้สมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 54
+    },
+    {
+     "text": "← กลับใบสมัคร",
+     "tag": "A",
+     "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_ghost",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 54
     }
    ],
    "cards": [],
@@ -1325,6 +2355,8 @@
    "buttons": [
     {
      "text": "แสดง",
+     "tag": "BUTTON",
+     "cls": "password-module__3uc42G__toggle",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgb(168, 68, 0)",
@@ -1333,6 +2365,8 @@
     },
     {
      "text": "Sign in",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary comp",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1379,6 +2413,8 @@
    "buttons": [
     {
      "text": "แสดง",
+     "tag": "BUTTON",
+     "cls": "password-module__3uc42G__toggle",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(168, 68, 0)",
      "border": "rgb(168, 68, 0)",
@@ -1387,6 +2423,8 @@
     },
     {
      "text": "Sign in",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary comp",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1432,7 +2470,89 @@
    ],
    "buttons": [
     {
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "8px",
+     "h": 44
+    },
+    {
+     "text": "ภาพรวมภาพรวม",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 48
+    },
+    {
+     "text": "ผู้สมัครผู้สมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(230, 217, 198)",
+     "radius": "14px",
+     "h": 48
+    },
+    {
+     "text": "Workshop และห้องเรียนWorkshop",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 48
+    },
+    {
+     "text": "เช็คอินเช็คอิน",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 48
+    },
+    {
+     "text": "รายงานรายงาน",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 48
+    },
+    {
+     "text": "กลุ่มและ YLกลุ่มและ YL",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(58, 51, 48)",
+     "border": "rgba(0, 0, 0, 0)",
+     "radius": "14px",
+     "h": 48
+    },
+    {
      "text": "ออกจากระบบ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_ghost shell-",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -1440,7 +2560,19 @@
      "h": 44
     },
     {
+     "text": "ข้อความ",
+     "tag": "A",
+     "cls": "yc-badge yc-badge--brand staff-badge-link",
+     "bg": "rgb(255, 230, 190)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(242, 201, 153)",
+     "radius": "999px",
+     "h": 44
+    },
+    {
      "text": "โหลดรายการใหม่",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1449,6 +2581,8 @@
     },
     {
      "text": "ค้นหา",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1457,6 +2591,8 @@
     },
     {
      "text": "ผู้สมัครทั้งหมด",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1465,6 +2601,8 @@
     },
     {
      "text": "ฝ่ายรับสมัคร",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1473,6 +2611,8 @@
     },
     {
      "text": "ฝ่ายการเงิน",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1480,7 +2620,29 @@
      "h": 44
     },
     {
+     "text": "ใบสมัครอนุมัติแล้ว",
+     "tag": "A",
+     "cls": "staff-toolbar-link",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "0px",
+     "h": 20
+    },
+    {
+     "text": "ใบสมัครที่หมดเวลา",
+     "tag": "A",
+     "cls": "staff-toolbar-link",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "0px",
+     "h": 20
+    },
+    {
      "text": "ทั้งหมด",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1489,6 +2651,8 @@
     },
     {
      "text": "รอตรวจ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1497,6 +2661,8 @@
     },
     {
      "text": "ต้องแก้ไข",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1505,6 +2671,8 @@
     },
     {
      "text": "อนุมัติแล้ว",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1513,6 +2681,8 @@
     },
     {
      "text": "หมดเวลา",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1521,6 +2691,8 @@
     },
     {
      "text": "",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
@@ -1529,6 +2701,8 @@
     },
     {
      "text": "",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
@@ -1565,7 +2739,29 @@
    ],
    "buttons": [
     {
-     "text": "เพิ่มเติมเพิ่มเติม",
+     "text": "ข้ามไปยังเนื้อหา",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__skipLink",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "10px",
+     "h": 51.2
+    },
+    {
+     "text": "",
+     "tag": "A",
+     "cls": "",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "radius": "8px",
+     "h": 44
+    },
+    {
+     "text": "ภาพรวมภาพรวม",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
      "bg": "rgba(0, 0, 0, 0)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(98, 93, 91)",
@@ -1573,7 +2769,59 @@
      "h": 61
     },
     {
+     "text": "ผู้สมัครผู้สมัคร",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "0px",
+     "h": 61
+    },
+    {
+     "text": "เช็คอินเช็คอิน",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 61
+    },
+    {
+     "text": "รายงานรายงาน",
+     "tag": "A",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 61
+    },
+    {
+     "text": "เพิ่มเติมเพิ่มเติม",
+     "tag": "BUTTON",
+     "cls": "shell-module__44hIUq__navItem",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(98, 93, 91)",
+     "border": "rgb(98, 93, 91)",
+     "radius": "0px",
+     "h": 61
+    },
+    {
+     "text": "ข้อความ",
+     "tag": "A",
+     "cls": "yc-badge yc-badge--brand staff-badge-link",
+     "bg": "rgb(255, 230, 190)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(242, 201, 153)",
+     "radius": "999px",
+     "h": 44
+    },
+    {
      "text": "โหลดรายการใหม่",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1582,6 +2830,8 @@
     },
     {
      "text": "ค้นหา",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1590,6 +2840,8 @@
     },
     {
      "text": "ผู้สมัครทั้งหมด",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1598,6 +2850,8 @@
     },
     {
      "text": "ฝ่ายรับสมัคร",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1606,6 +2860,8 @@
     },
     {
      "text": "ฝ่ายการเงิน",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1613,7 +2869,29 @@
      "h": 44
     },
     {
+     "text": "ใบสมัครอนุมัติแล้ว",
+     "tag": "A",
+     "cls": "staff-toolbar-link",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "0px",
+     "h": 20
+    },
+    {
+     "text": "ใบสมัครที่หมดเวลา",
+     "tag": "A",
+     "cls": "staff-toolbar-link",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(168, 68, 0)",
+     "border": "rgb(168, 68, 0)",
+     "radius": "0px",
+     "h": 20
+    },
+    {
      "text": "ทั้งหมด",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(236, 117, 46)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(34, 32, 33)",
@@ -1622,6 +2900,8 @@
     },
     {
      "text": "รอตรวจ",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1630,6 +2910,8 @@
     },
     {
      "text": "ต้องแก้ไข",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1638,6 +2920,8 @@
     },
     {
      "text": "อนุมัติแล้ว",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1646,6 +2930,8 @@
     },
     {
      "text": "หมดเวลา",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(255, 255, 255)",
      "color": "rgb(34, 32, 33)",
      "border": "rgb(230, 217, 198)",
@@ -1654,6 +2940,8 @@
     },
     {
      "text": "",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
@@ -1662,6 +2950,8 @@
     },
     {
      "text": "",
+     "tag": "BUTTON",
+     "cls": "components-module__5hFBZa__button components-module__5hFBZa__button_primary yc-b",
      "bg": "rgb(248, 243, 234)",
      "color": "rgb(98, 93, 91)",
      "border": "rgb(230, 217, 198)",
@@ -1843,6 +3133,150 @@
     "outline": "3px solid rgb(31, 88, 176)",
     "outlineColor": "rgb(31, 88, 176)",
     "outlineWidth": "3px"
+   },
+   "dangerNormal": {
+    "text": "ลบรายการตัวอย่าง",
+    "bg": "rgb(255, 36, 21)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 52,
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px",
+    "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+    "opacity": "1",
+    "cursor": "pointer",
+    "disabled": false
+   },
+   "dangerHover": {
+    "text": "ลบรายการตัวอย่าง",
+    "bg": "rgb(232, 29, 15)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px",
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "h": 52,
+    "radius": "14px"
+   },
+   "dangerHoverFocus": {
+    "text": "ลบรายการตัวอย่าง",
+    "bg": "rgb(232, 29, 15)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px",
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "h": 52,
+    "radius": "14px"
+   },
+   "accentHover": {
+    "yellow": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(238, 156, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "lightBlue": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(138, 165, 248)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "blue": {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(47, 115, 219)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(0, 0, 0)",
+     "outlineColor": "rgb(0, 0, 0)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    }
+   },
+   "accentFocus": {
+    "yellow": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "lightBlue": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(152, 177, 252)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "blue": {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(56, 126, 231)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    }
+   },
+   "accentShot": {
+    "hovered": "light-blue",
+    "focused": "yellow",
+    "yellowFocused": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "lightBlueHovered": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(138, 165, 248)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    }
    }
   },
   "mobile-390": {
@@ -2006,6 +3440,150 @@
     "outline": "3px solid rgb(31, 88, 176)",
     "outlineColor": "rgb(31, 88, 176)",
     "outlineWidth": "3px"
+   },
+   "dangerNormal": {
+    "text": "ลบรายการตัวอย่าง",
+    "bg": "rgb(255, 36, 21)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 52,
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px",
+    "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+    "opacity": "1",
+    "cursor": "pointer",
+    "disabled": false
+   },
+   "dangerHover": {
+    "text": "ลบรายการตัวอย่าง",
+    "bg": "rgb(232, 29, 15)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px",
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "h": 52,
+    "radius": "14px"
+   },
+   "dangerHoverFocus": {
+    "text": "ลบรายการตัวอย่าง",
+    "bg": "rgb(232, 29, 15)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px",
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "h": 52,
+    "radius": "14px"
+   },
+   "accentHover": {
+    "yellow": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(238, 156, 0)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "lightBlue": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(138, 165, 248)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "blue": {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(47, 115, 219)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(0, 0, 0)",
+     "outlineColor": "rgb(0, 0, 0)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    }
+   },
+   "accentFocus": {
+    "yellow": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "lightBlue": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(152, 177, 252)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "blue": {
+     "text": "เสริม · น้ำเงิน",
+     "bg": "rgb(56, 126, 231)",
+     "color": "rgb(0, 0, 0)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    }
+   },
+   "accentShot": {
+    "hovered": "light-blue",
+    "focused": "yellow",
+    "yellowFocused": {
+     "text": "เสริม · เหลือง",
+     "bg": "rgb(252, 168, 5)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px solid rgb(31, 88, 176)",
+     "outlineColor": "rgb(31, 88, 176)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    },
+    "lightBlueHovered": {
+     "text": "เสริม · ฟ้าอ่อน",
+     "bg": "rgb(138, 165, 248)",
+     "color": "rgb(34, 32, 33)",
+     "border": "rgb(34, 32, 33)",
+     "outline": "3px none rgb(34, 32, 33)",
+     "outlineColor": "rgb(34, 32, 33)",
+     "outlineWidth": "3px",
+     "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+     "h": 52,
+     "radius": "14px"
+    }
    }
   }
  },
@@ -2167,154 +3745,182 @@
    "route": "/ci-preview",
    "state": "gallery",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-gallery-buttons-desktop-1440.png",
    "route": "/ci-preview#ds-controls",
    "state": "gallery primary/secondary/danger(destructive)/accent tones/disabled/loading",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-gallery-buttons-hover-focus-desktop-1440.png",
    "route": "/ci-preview#ds-controls",
-   "state": "gallery accent tones with primary hover + secondary keyboard focus",
+   "state": "gallery primary hover #D9661F + secondary keyboard focus ring #1F58B0",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v22-gallery-danger-hover-focus-desktop-1440.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "destructive gallery button ลบรายการตัวอย่าง: red #FF2415 hover #E81D0F ink #000000 + keyboard focus ring #1F58B0",
+   "viewport": "1440x900",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v22-gallery-accents-hover-focus-desktop-1440.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "accent supplemental buttons: yellow keyboard focus ring #1F58B0 + light-blue hover #8AA5F8; blue hover/focus measured",
+   "viewport": "1440x900",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-gallery-mobile-390.png",
    "route": "/ci-preview",
    "state": "gallery",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-gallery-buttons-mobile-390.png",
    "route": "/ci-preview#ds-controls",
    "state": "gallery primary/secondary/danger(destructive)/accent tones/disabled/loading",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-gallery-buttons-hover-focus-mobile-390.png",
    "route": "/ci-preview#ds-controls",
-   "state": "gallery accent tones with primary hover + secondary keyboard focus",
+   "state": "gallery primary hover #D9661F + secondary keyboard focus ring #1F58B0",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v22-gallery-danger-hover-focus-mobile-390.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "destructive gallery button ลบรายการตัวอย่าง: red #FF2415 hover #E81D0F ink #000000 + keyboard focus ring #1F58B0",
+   "viewport": "390x844",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v22-gallery-accents-hover-focus-mobile-390.png",
+   "route": "/ci-preview#ds-controls",
+   "state": "accent supplemental buttons: yellow keyboard focus ring #1F58B0 + light-blue hover #8AA5F8; blue hover/focus measured",
+   "viewport": "390x844",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-auth-start-desktop-1440.png",
    "route": "/",
    "state": "auth-start",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-auth-start-mobile-390.png",
    "route": "/",
    "state": "auth-start",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-step1-desktop-1440.png",
    "route": "/",
    "state": "step1",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-step1-mobile-390.png",
    "route": "/",
    "state": "step1",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-status-desktop-1440.png",
    "route": "/status",
    "state": "status",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-status-mobile-390.png",
    "route": "/status",
    "state": "status",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-help-desktop-1440.png",
    "route": "/help",
    "state": "help",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-help-mobile-390.png",
    "route": "/help",
    "state": "help",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-messages-desktop-1440.png",
    "route": "/messages",
    "state": "messages",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-messages-mobile-390.png",
    "route": "/messages",
    "state": "messages",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-yl-desktop-1440.png",
    "route": "/yl",
    "state": "yl",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-yl-mobile-390.png",
    "route": "/yl",
    "state": "yl",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-staff-login-desktop-1440.png",
    "route": "/staff/login",
    "state": "staff-login",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-staff-login-mobile-390.png",
    "route": "/staff/login",
    "state": "staff-login",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-staff-applicants-desktop-1440.png",
    "route": "/staff/applicants",
    "state": "staff-applicants",
    "viewport": "1440x900",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   },
   {
    "file": "v22-staff-applicants-mobile-390.png",
    "route": "/staff/applicants",
    "state": "staff-applicants",
    "viewport": "390x844",
-   "testedSha": "3c14b32ef79803c458757e23e6ecc0501abca038"
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
   }
  ]
 }

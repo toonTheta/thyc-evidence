@@ -74,8 +74,10 @@ for (const r of routes) {
       const sidebarBg = vis(sidebarEl) && cs(sidebarEl).display !== "contents" ? cs(sidebarEl).backgroundColor : null;
       const brandBg = vis(brandEl) && cs(brandEl).position === "fixed" ? cs(brandEl).backgroundColor : null;
       const h1s = [...document.querySelectorAll("h1")].filter(vis).map((h) => ({ text: h.textContent.trim().slice(0, 80), font: cs(h).fontFamily, size: cs(h).fontSize, weight: cs(h).fontWeight, color: cs(h).color }));
-      const buttons = [...document.querySelectorAll("button, a[role='button']")].filter(vis).slice(0, 40).map((b) => ({ text: b.textContent.trim().replace(/\s+/g, " ").slice(0, 40), bg: cs(b).backgroundColor, color: cs(b).color, border: cs(b).borderTopColor, radius: cs(b).borderTopLeftRadius, h: +b.getBoundingClientRect().height.toFixed(1) }));
-      const redButtons = buttons.filter((b) => b.bg === "rgb(255, 36, 21)" || b.bg === "rgb(253, 108, 1)");
+      const allBtns = [...document.querySelectorAll("button, a[role='button'], a")].filter(vis);
+      const btnInfo = (b) => ({ text: b.textContent.trim().replace(/\s+/g, " ").slice(0, 80), tag: b.tagName, cls: String(b.className).slice(0, 80), bg: cs(b).backgroundColor, color: cs(b).color, border: cs(b).borderTopColor, radius: cs(b).borderTopLeftRadius, h: +b.getBoundingClientRect().height.toFixed(1) });
+      const buttons = allBtns.slice(0, 50).map(btnInfo);
+      const redButtons = allBtns.filter((b) => ["rgb(255, 36, 21)", "rgb(232, 29, 15)", "rgb(253, 108, 1)"].includes(cs(b).backgroundColor)).map(btnInfo);
       const cards = [...document.querySelectorAll("[class*='__card'], [class*='__formCard'], [class*='__otpCard']")].filter(vis).slice(0, 6).map((c) => ({ bg: cs(c).backgroundColor, cls: String(c.className).slice(0, 50) }));
       const all = [...document.querySelectorAll("body *")].filter(vis);
       const legacyOrange = all.filter((el) => { const s = getComputedStyle(el); return s.backgroundColor === "rgb(253, 108, 1)" || s.color === "rgb(253, 108, 1)"; }).length;
@@ -124,8 +126,33 @@ for (const r of routes) {
       const focused = await secondaryBtn.evaluate((b) => { const s = getComputedStyle(b); return { outline: s.outline, outlineColor: s.outlineColor, outlineWidth: s.outlineWidth }; });
       const hfile = `v22-gallery-buttons-hover-focus-${label}.png`;
       await page.screenshot({ path: `${OUT}/${hfile}`, fullPage: false });
-      report.screenshots.push({ file: hfile, route: "/ci-preview#ds-controls", state: "gallery accent tones with primary hover + secondary keyboard focus", viewport: `${width}x${height}`, testedSha: SHA });
-      report.buttons[label] = { normal, primaryHover: hovered, secondaryHover, secondaryFocus: focused };
+      report.screenshots.push({ file: hfile, route: "/ci-preview#ds-controls", state: "gallery primary hover #D9661F + secondary keyboard focus ring #1F58B0", viewport: `${width}x${height}`, testedSha: SHA });
+      const styleOf = (b) => { const s = getComputedStyle(b); const r = b.getBoundingClientRect(); return { text: b.textContent.trim().slice(0, 30), bg: s.backgroundColor, color: s.color, border: s.borderTopColor, outline: s.outline, outlineColor: s.outlineColor, outlineWidth: s.outlineWidth, shadow: s.boxShadow, h: +r.height.toFixed(1), radius: s.borderTopLeftRadius }; };
+      const kbdFocus = async (b) => { await page.mouse.move(0, 0); await b.focus(); await page.keyboard.press("Tab"); await page.keyboard.press("Shift+Tab"); await page.waitForTimeout(150); };
+      const dangerBtn = page.getByRole("button", { name: /ลบรายการตัวอย่าง/ }).first();
+      await dangerBtn.hover(); await page.waitForTimeout(300);
+      const dangerHoverOnly = await dangerBtn.evaluate(styleOf);
+      await kbdFocus(dangerBtn); await dangerBtn.hover(); await page.waitForTimeout(220);
+      const dangerHoverFocus = await dangerBtn.evaluate(styleOf);
+      const dfile = `v22-gallery-danger-hover-focus-${label}.png`;
+      await page.screenshot({ path: `${OUT}/${dfile}`, fullPage: false });
+      report.screenshots.push({ file: dfile, route: "/ci-preview#ds-controls", state: "destructive gallery button ลบรายการตัวอย่าง: red #FF2415 hover #E81D0F ink #000000 + keyboard focus ring #1F58B0", viewport: `${width}x${height}`, testedSha: SHA });
+      const accentBtns = {
+        yellow: page.getByRole("button", { name: /เสริม · เหลือง/ }).first(),
+        lightBlue: page.getByRole("button", { name: /เสริม · ฟ้าอ่อน/ }).first(),
+        blue: page.getByRole("button", { name: /เสริม · น้ำเงิน/ }).first(),
+      };
+      const accentHover = {};
+      for (const [k, b] of Object.entries(accentBtns)) { await b.hover(); await page.waitForTimeout(300); accentHover[k] = await b.evaluate(styleOf); }
+      const accentFocus = {};
+      for (const [k, b] of Object.entries(accentBtns)) { await kbdFocus(b); accentFocus[k] = await b.evaluate(styleOf); }
+      await kbdFocus(accentBtns.yellow); await accentBtns.lightBlue.hover(); await page.waitForTimeout(250);
+      const accentShotYellowFocus = await accentBtns.yellow.evaluate(styleOf);
+      const accentShotLightBlueHover = await accentBtns.lightBlue.evaluate(styleOf);
+      const afile = `v22-gallery-accents-hover-focus-${label}.png`;
+      await page.screenshot({ path: `${OUT}/${afile}`, fullPage: false });
+      report.screenshots.push({ file: afile, route: "/ci-preview#ds-controls", state: "accent supplemental buttons: yellow keyboard focus ring #1F58B0 + light-blue hover #8AA5F8; blue hover/focus measured", viewport: `${width}x${height}`, testedSha: SHA });
+      report.buttons[label] = { normal, primaryHover: hovered, secondaryHover, secondaryFocus: focused, dangerNormal: normal.danger, dangerHover: dangerHoverOnly, dangerHoverFocus, accentHover, accentFocus, accentShot: { hovered: "light-blue", focused: "yellow", yellowFocused: accentShotYellowFocus, lightBlueHovered: accentShotLightBlueHover } };
     }
     console.log(r.id, label, m.finalUrl, "body", m.bodyBg, "main", m.mainBg, "sidebar", m.sidebarBg, "brand", m.brandBg, "h1", m.h1s.map(h => `${h.text}|${h.font.split(",")[0]}|${h.size}`).join(" ; "), "btns", m.buttons.length, "overflow", m.overflow, "errors", pageErrors.length, "legacyOrange", m.legacyOrange, "oldCanvas", m.oldCanvas, "cream", m.creamSurface, "font", m.fontCheck);
     await ctx.close();

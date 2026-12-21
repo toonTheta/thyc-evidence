@@ -1,0 +1,203 @@
+{
+ "testedSha": "1a044b53365a7865354e980e386326d141a750fe",
+ "app": "http://localhost:3114",
+ "route": "/dev/design-system (dev-only; production returns 404 by design)",
+ "dialog": {
+  "desktop-1440": {
+   "title": "ลบผู้สมัครคนนี้?การลบไม่สามารถย้อนกลับได้ ข้อมูลจะถูกเก็บตามนโยบายระยะเวลาที่กำหนดยกเลิกลบรายการ",
+   "initialActive": "ลบรายการ",
+   "confirmNormal": {
+    "text": "ลบรายการ",
+    "bg": "rgb(255, 36, 21)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 52,
+    "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px"
+   },
+   "confirmHover": {
+    "text": "ลบรายการ",
+    "bg": "rgb(232, 29, 15)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 52,
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px"
+   },
+   "confirmFocus": {
+    "text": "ลบรายการ",
+    "bg": "rgb(255, 36, 21)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 52,
+    "shadow": "rgb(34, 32, 33) 4.00022px 4.00022px 0px 0px",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   },
+   "cancelNormal": {
+    "text": "ยกเลิก",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "borderW": "1px",
+    "radius": "14px",
+    "h": 52,
+    "shadow": "none",
+    "outline": "3px none rgb(34, 32, 33)",
+    "outlineColor": "rgb(34, 32, 33)",
+    "outlineWidth": "3px"
+   },
+   "cancelHover": {
+    "text": "ยกเลิก",
+    "bg": "rgb(255, 250, 242)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "borderW": "1px",
+    "radius": "14px",
+    "h": 52,
+    "shadow": "rgb(247, 211, 166) 4px 4px 0px 0px",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   },
+   "cancelFocus": {
+    "text": "ยกเลิก",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "borderW": "1px",
+    "radius": "14px",
+    "h": 52,
+    "shadow": "none",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   },
+   "pageErrors": []
+  },
+  "mobile-390": {
+   "title": "ลบผู้สมัครคนนี้?การลบไม่สามารถย้อนกลับได้ ข้อมูลจะถูกเก็บตามนโยบายระยะเวลาที่กำหนดยกเลิกลบรายการ",
+   "initialActive": "ลบรายการ",
+   "confirmNormal": {
+    "text": "ลบรายการ",
+    "bg": "rgb(255, 36, 21)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 54,
+    "shadow": "rgb(34, 32, 33) 4px 4px 0px 0px",
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px"
+   },
+   "confirmHover": {
+    "text": "ลบรายการ",
+    "bg": "rgb(232, 29, 15)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 54,
+    "shadow": "rgb(34, 32, 33) 5px 5px 0px 0px",
+    "outline": "3px none rgb(0, 0, 0)",
+    "outlineColor": "rgb(0, 0, 0)",
+    "outlineWidth": "3px"
+   },
+   "confirmFocus": {
+    "text": "ลบรายการ",
+    "bg": "rgb(255, 36, 21)",
+    "color": "rgb(0, 0, 0)",
+    "border": "rgb(34, 32, 33)",
+    "borderW": "2px",
+    "radius": "14px",
+    "h": 54,
+    "shadow": "rgb(34, 32, 33) 4.00022px 4.00022px 0px 0px",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   },
+   "cancelNormal": {
+    "text": "ยกเลิก",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "borderW": "1px",
+    "radius": "14px",
+    "h": 54,
+    "shadow": "none",
+    "outline": "3px none rgb(34, 32, 33)",
+    "outlineColor": "rgb(34, 32, 33)",
+    "outlineWidth": "3px"
+   },
+   "cancelHover": {
+    "text": "ยกเลิก",
+    "bg": "rgb(255, 250, 242)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "borderW": "1px",
+    "radius": "14px",
+    "h": 54,
+    "shadow": "rgb(247, 211, 166) 4px 4px 0px 0px",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   },
+   "cancelFocus": {
+    "text": "ยกเลิก",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(34, 32, 33)",
+    "border": "rgb(230, 217, 198)",
+    "borderW": "1px",
+    "radius": "14px",
+    "h": 54,
+    "shadow": "none",
+    "outline": "3px solid rgb(31, 88, 176)",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineWidth": "3px"
+   },
+   "pageErrors": []
+  }
+ },
+ "screenshots": [
+  {
+   "file": "v28-dev-destructive-dialog-desktop-1440.png",
+   "route": "/dev/design-system",
+   "state": "dev-only EditorialDialog destructive confirm (ลบรายการ danger #FF2415 / ยกเลิก white secondary)",
+   "viewport": "1440x900",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v28-dev-destructive-dialog-focus-desktop-1440.png",
+   "route": "/dev/design-system",
+   "state": "dev-only destructive dialog: danger hover #E81D0F + cancel secondary keyboard focus ring #1F58B0",
+   "viewport": "1440x900",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v28-dev-destructive-dialog-mobile-390.png",
+   "route": "/dev/design-system",
+   "state": "dev-only EditorialDialog destructive confirm (ลบรายการ danger #FF2415 / ยกเลิก white secondary)",
+   "viewport": "390x844",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  },
+  {
+   "file": "v28-dev-destructive-dialog-focus-mobile-390.png",
+   "route": "/dev/design-system",
+   "state": "dev-only destructive dialog: danger hover #E81D0F + cancel secondary keyboard focus ring #1F58B0",
+   "viewport": "390x844",
+   "testedSha": "1a044b53365a7865354e980e386326d141a750fe"
+  }
+ ]
+}
