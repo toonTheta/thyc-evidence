@@ -1,5 +1,5 @@
 {
- "testedWeb": "973c6239",
+ "testedWeb": "89156f55",
  "testedApi": "13875dae",
  "environment": "Next.js production build + API branch fix/thyc-181-staff-dissolve-api + isolated PostgreSQL 17.6 (registration_feature_test), synthetic fixtures only",
  "checks": [
@@ -30,6 +30,33 @@
     "คริสตจักรทดสอบปลายทาง · สมศรี อีกกลุ่มทดสอบ (ศรีทดสอบ)1 คน · คริสตจักร: คริสตจักรทดสอบปลายทางฉบับร่าง",
     "เหตุผล *"
    ]
+  },
+  {
+   "name": "V1 destination choice cards render horizontal flex with 22px radio left of text (legacy input and label rules excluded)",
+   "ok": true,
+   "detail": {
+    "radioBox": {
+     "x": 1013,
+     "y": 468.90625,
+     "width": 22,
+     "height": 22
+    },
+    "firstCardBox": {
+     "x": 996,
+     "y": 452.90625,
+     "width": 334,
+     "height": 150.53125
+    },
+    "cardLayout": {
+     "display": "flex",
+     "flexDirection": "row",
+     "columnGap": 12,
+     "inputRight": 1035,
+     "inputTop": 468.90625,
+     "textLeft": 1047,
+     "textTop": 467.90625
+    }
+   }
   },
   {
    "name": "V1 cross-church last member auto-switches to church change + dissolve, no replacement field",
@@ -73,6 +100,32 @@
   {
    "name": "V1 390 groups list no horizontal overflow",
    "ok": true
+  },
+  {
+   "name": "V1 390 destination choice cards render horizontal flex with 22px radio left of text without overflow",
+   "ok": true,
+   "detail": {
+    "mobileRadioBox": {
+     "x": 71,
+     "y": 338.796875,
+     "width": 22,
+     "height": 22
+    },
+    "mobileCardBox": {
+     "x": 54,
+     "y": 322.796875,
+     "width": 282,
+     "height": 196.796875
+    },
+    "mobileCardLayout": {
+     "display": "flex",
+     "flexDirection": "row",
+     "inputRight": 93,
+     "inputTop": 338.796875,
+     "textLeft": 105,
+     "textTop": 337.796875
+    }
+   }
   },
   {
    "name": "V1 390 summary no horizontal overflow",
@@ -235,6 +288,100 @@
    "detail": []
   },
   {
+   "name": "V1 1440 normal-move ack checkbox renders 22px YCCheckbox horizontal flex left of text",
+   "ok": true,
+   "detail": {
+    "ackBox": {
+     "x": 998,
+     "y": 1498.953125,
+     "width": 22,
+     "height": 22
+    },
+    "ackLayout": {
+     "display": "flex",
+     "flexDirection": "row",
+     "inputRight": 1020,
+     "inputTop": 1498.953125,
+     "textLeft": 1032,
+     "textTop": 1496.953125
+    }
+   }
+  },
+  {
+   "name": "V1 1440 select and reason textarea keep intended full-width field sizing",
+   "ok": true,
+   "detail": {
+    "actionBox": {
+     "x": 996,
+     "y": 282.46875,
+     "width": 334,
+     "height": 53
+    },
+    "reasonBox": {
+     "x": 996,
+     "y": 1651.734375,
+     "width": 334,
+     "height": 92
+    }
+   }
+  },
+  {
+   "name": "V1 1440 normal-move ack warning no horizontal overflow",
+   "ok": true
+  },
+  {
+   "name": "V1 1440 normal-move ack warning no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V1 390 normal-move ack checkbox renders 22px YCCheckbox horizontal flex left of text",
+   "ok": true,
+   "detail": {
+    "ackBox": {
+     "x": 56,
+     "y": 1035.75,
+     "width": 22,
+     "height": 22
+    },
+    "ackLayout": {
+     "display": "flex",
+     "flexDirection": "row",
+     "inputRight": 78,
+     "inputTop": 1035.75,
+     "textLeft": 90,
+     "textTop": 1033.75
+    }
+   }
+  },
+  {
+   "name": "V1 390 select and reason textarea keep intended full-width field sizing",
+   "ok": true,
+   "detail": {
+    "actionBox": {
+     "x": 54,
+     "y": -318.9375,
+     "width": 282,
+     "height": 53
+    },
+    "reasonBox": {
+     "x": 54,
+     "y": 1214.125,
+     "width": 282,
+     "height": 92
+    }
+   }
+  },
+  {
+   "name": "V1 390 normal-move ack warning no horizontal overflow",
+   "ok": true
+  },
+  {
+   "name": "V1 390 normal-move ack warning no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
    "name": "V7 second session adds R11 to A11 before confirm",
    "ok": true,
    "detail": {
@@ -320,6 +467,16 @@
    "ok": true
   },
   {
+   "name": "V7 1440 conflict reload keeps typed reason, action and person while discarding stale target/search",
+   "ok": true,
+   "detail": {
+    "reloadedReason": "ตรวจสอบข้อมูลล่าสุด (V7)",
+    "reloadedAction": "church",
+    "reloadedPerson": "00000000-0000-4000-8000-000000001762",
+    "reloadedQuery": ""
+   }
+  },
+  {
    "name": "V10 non-leader move out keeps A active and needs no replacement",
    "ok": true,
    "detail": {
@@ -343,120 +500,296 @@
    "name": "V7 no page errors",
    "ok": true,
    "detail": []
+  },
+  {
+   "name": "V7 mobile second session adds R11 to A11 before confirm",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "body": {
+     "source": null,
+     "target": {
+      "id": "00000000-0000-4000-8000-000000002692",
+      "leaderId": "00000000-0000-4000-8000-000000001761",
+      "churchId": 9821,
+      "churchName": "คริสตจักรทดสอบต้นทาง",
+      "memberCount": 3,
+      "status": "draft",
+      "version": 4,
+      "staffSizeException": false,
+      "mixedChurchException": false,
+      "leaderActive": true,
+      "eligible": false,
+      "members": [
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001761",
+        "firstName": "สมชาย",
+        "lastName": "ข้อมูลล้าสมัยทดสอบ",
+        "nickname": "ล้าสมัย",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       },
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001763",
+        "firstName": "สมหมาย",
+        "lastName": "เพิ่มภายหลังทดสอบ",
+        "nickname": "เพิ่มภายหลัง",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       },
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001762",
+        "firstName": "สมาชิก",
+        "lastName": "เก้าทดสอบ",
+        "nickname": "เก้า",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       }
+      ]
+     },
+     "requiresNewChurchLetter": false
+    }
+   }
+  },
+  {
+   "name": "V7 mobile stale preview returns conflict and hides stale flow",
+   "ok": true
+  },
+  {
+   "name": "V7 390 conflict reload keeps typed reason, action and person while discarding stale target/search",
+   "ok": true,
+   "detail": {
+    "mReason": "เก็บเหตุผลไว้หลังโหลดข้อมูลล่าสุด (V7 mobile)",
+    "mAction": "move",
+    "mPerson": "00000000-0000-4000-8000-000000001762",
+    "mQuery": ""
+   }
+  },
+  {
+   "name": "V7 mobile cleanup restores A11 to 2 active members",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "body": {
+     "source": {
+      "id": "00000000-0000-4000-8000-000000002692",
+      "leaderId": "00000000-0000-4000-8000-000000001761",
+      "churchId": 9821,
+      "churchName": "คริสตจักรทดสอบต้นทาง",
+      "memberCount": 2,
+      "status": "draft",
+      "version": 5,
+      "staffSizeException": false,
+      "mixedChurchException": false,
+      "leaderActive": true,
+      "eligible": false,
+      "members": [
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001761",
+        "firstName": "สมชาย",
+        "lastName": "ข้อมูลล้าสมัยทดสอบ",
+        "nickname": "ล้าสมัย",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       },
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001762",
+        "firstName": "สมาชิก",
+        "lastName": "เก้าทดสอบ",
+        "nickname": "เก้า",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       }
+      ]
+     },
+     "target": null,
+     "requiresNewChurchLetter": false
+    }
+   }
+  },
+  {
+   "name": "V7 mobile no page errors",
+   "ok": true,
+   "detail": []
   }
  ],
  "failures": [],
  "screenshots": [
   {
    "file": "01-groups-entry-members-1440.png",
-   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web 973c6239 / API 13875dae",
+   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web 89156f55 / API 13875dae",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "02-flow-preselected-person-1440.png",
    "caption": "V1 /staff/groups/[id]?move=person — flow opens with P and source A preselected · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "03-search-no-result-1440.png",
    "caption": "V1/V6 destination search no result — search field + ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "04-search-two-groups-same-church-1440.png",
-   "caption": "V1 destination search — both same-church groups visible with leader/count/status to distinguish them · 1440×900",
+   "caption": "V1 destination search — both same-church groups visible; 22px radio left of text in compact horizontal choice cards with leader/count/status · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "05-dissolve-summary-1440.png",
    "caption": "V1 dissolve summary before confirm — applicant/source/destination, 1→0 / 3→4, new church, dissolve warning · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "05b-dissolve-confirm-danger-1440.png",
    "caption": "V1 dissolve summary confirm controls — danger red button ยืนยันย้ายและยุบกลุ่มเดิม with clear caption · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "06-mobile-groups-members-390.png",
    "caption": "V1 /staff/groups 390×844 — member rows with move links include YL leader, no overflow",
    "viewport": "390x844",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "04-search-two-groups-same-church-390.png",
+   "caption": "V1 390×844 destination search — 22px radios left of text, compact horizontal choice cards, both same-church groups with leader/count/status, no horizontal overflow",
+   "viewport": "390x844",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "07-mobile-dissolve-summary-390.png",
    "caption": "V1 390×844 dissolve summary — warning and danger confirm fit without horizontal overflow, targets ≥44px",
    "viewport": "390x844",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "07b-mobile-dissolve-confirm-390.png",
    "caption": "V1 390×844 dissolve summary confirm controls — danger confirm + cancel fit without overflow",
    "viewport": "390x844",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "08-dissolve-success-target-1440.png",
    "caption": "V2 after confirm — target group shows relocated P once with leader Q unchanged and success banner; A dissolved · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "09-mobile-dissolve-success-target-390.png",
    "caption": "V2/V6 390×844 after mobile confirm with 500-char reason — target B shows relocated P and dissolve banner, no overflow",
    "viewport": "390x844",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "10-applicant-grouped-link-1440.png",
    "caption": "V3 /staff/applicants/[id] grouped action button เปิดขั้นตอนย้ายกลุ่มและแก้คริสตจักร (href to current group + person) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "10b-applicant-opened-flow-1440.png",
    "caption": "V3 applicant grouped action opened the Staff flow with P and source A2 preselected (same flow as /staff/groups) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "11-combined-approved-success-1440.png",
    "caption": "V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; target shows relocated P and letter notice · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "12-finance-denied-1440.png",
    "caption": "V4 Finance-only /staff/groups settled after auth — permission denied, no group/move controls (legacy page renders without workspace shell for non-admissions role; pre-existing, out of PR scope) · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "08-normal-move-ack-warning-1440.png",
+   "caption": "V1 1440×900 normal move cross-church warning — 22px YCCheckbox acknowledgement restored, warning copy + action labels intact",
+   "viewport": "1440x900",
+   "testedWeb": "89156f55",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "08-normal-move-ack-warning-390.png",
+   "caption": "V1 390×844 normal move cross-church warning — 22px YCCheckbox acknowledgement restored, warning copy + action labels intact",
+   "viewport": "390x844",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   },
   {
    "file": "13-stale-conflict-reload-1440.png",
    "caption": "V7 stale preview after second-session member add — 409 conflict state with โหลดข้อมูลล่าสุด, A not dissolved · 1440×900",
    "viewport": "1440x900",
-   "testedWeb": "973c6239",
+   "testedWeb": "89156f55",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "13b-conflict-reload-keeps-reason-1440.png",
+   "caption": "V7 1440×900 after conflict → reload latest — refreshed group has 3 members; filled reason, action and person preserved, stale destination discarded",
+   "viewport": "1440x900",
+   "testedWeb": "89156f55",
+   "testedApi": "13875dae"
+  },
+  {
+   "file": "13c-conflict-reload-keeps-reason-390.png",
+   "caption": "V7 390×844 after conflict → reload latest — typed reason preserved in filled field, refreshed member data, stale destination discarded, no overflow",
+   "viewport": "390x844",
+   "testedWeb": "89156f55",
    "testedApi": "13875dae"
   }
  ],
@@ -514,6 +847,17 @@
     "expectedSourceGroupVersion": 1,
     "expectedTargetGroupVersion": 4,
     "reason": "ตรวจสอบข้อมูลล่าสุด (V7)"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/staff/groups/move",
+   "body": {
+    "applicantId": "00000000-0000-4000-8000-000000001762",
+    "toGroupId": "00000000-0000-4000-8000-000000002682",
+    "expectedSourceGroupVersion": 3,
+    "expectedTargetGroupVersion": 4,
+    "reason": "เก็บเหตุผลไว้หลังโหลดข้อมูลล่าสุด (V7 mobile)"
    }
   }
  ]
