@@ -1,0 +1,513 @@
+{
+ "testedWeb": "ce94cd2c",
+ "testedApi": "2ebd7fc",
+ "environment": "Next.js production build + API branch fix/thyc-181-staff-dissolve-api + isolated PostgreSQL 17.6 (registration_feature_test), synthetic fixtures only",
+ "checks": [
+  {
+   "name": "V1 /staff/groups lists member rows with move links including leader YL badge",
+   "ok": true
+  },
+  {
+   "name": "V1 1440 groups list no horizontal overflow",
+   "ok": true
+  },
+  {
+   "name": "V1 list move link opens detail with person + source preselected",
+   "ok": true
+  },
+  {
+   "name": "V1/V6 no-result copy and no mutation",
+   "ok": true
+  },
+  {
+   "name": "V1 search shows both Y groups with leader/count/status",
+   "ok": true,
+   "detail": [
+    "การดำเนินการ",
+    "เลือกผู้สมัครที่ต้องการแก้ไข *",
+    "ค้นหาโบสถ์หรือกลุ่มปลายทาง",
+    "คริสตจักรทดสอบปลายทาง · สมหญิง ปลายทางทดสอบ (นัมพรทดสอบ)3 คน · คริสตจักร: คริสตจักรทดสอบปลายทางฉบับร่าง",
+    "คริสตจักรทดสอบปลายทาง · สมศรี อีกกลุ่มทดสอบ (ศรีทดสอบ)1 คน · คริสตจักร: คริสตจักรทดสอบปลายทางฉบับร่าง",
+    "เหตุผล *"
+   ]
+  },
+  {
+   "name": "V1 cross-church last member auto-switches to church change + dissolve, no replacement field",
+   "ok": true
+  },
+  {
+   "name": "V1 summary shows X→Y, A 1→0, B 3→4, new church, dissolve warning, danger confirm",
+   "ok": true
+  },
+  {
+   "name": "V1 dissolve confirm uses danger variant (red only for dissolve)",
+   "ok": true
+  },
+  {
+   "name": "V1 1440 summary no overflow",
+   "ok": true
+  },
+  {
+   "name": "V1 cancel leaves state unchanged and sends no mutation",
+   "ok": true,
+   "detail": {
+    "a1": 200,
+    "b": 3,
+    "mutations": 0
+   }
+  },
+  {
+   "name": "V1 keyboard can search, select target and reach actions",
+   "ok": true,
+   "detail": "ตรวจสอบรายการเปลี่ยนแปลง"
+  },
+  {
+   "name": "V1 keyboard path cancel leaves state unchanged",
+   "ok": true
+  },
+  {
+   "name": "V1 desktop no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V1 390 groups list no horizontal overflow",
+   "ok": true
+  },
+  {
+   "name": "V1 390 summary no horizontal overflow",
+   "ok": true
+  },
+  {
+   "name": "V1 390 flow touch targets >=44px",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V1 mobile cancel leaves state unchanged",
+   "ok": true
+  },
+  {
+   "name": "V1 mobile no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V2 success lands on target group with relocated member and dissolved outcome",
+   "ok": true,
+   "detail": [
+    "ย้ายและยุบกลุ่มเดิมสำเร็จย้าย สมชาย ผู้นำทดสอบ (การ์ตูนทดสอบ) จาก คริสตจักรทดสอบต้นทาง · สมชาย ผู้นำทดสอบ (การ์ตูนทดสอบ) ไป คริสตจักรทดสอบปลายทาง · สมหญิง ปลายทางทดสอบ (นัมพรทดสอบ) แล้ว และยุบกลุ่มเดิมเรียบร้อย ต้องให้ YL อัปโหลดจดหมายรับรองของคริสตจักรใหม่ที่หน้า «จดหมายรับรองของกลุ่ม»",
+    ""
+   ]
+  },
+  {
+   "name": "V2 sends one PUT /church with confirmDissolveSource=true, expectedSourceGroupId, versions, no replacementLeaderId",
+   "ok": true,
+   "detail": [
+    {
+     "method": "PUT",
+     "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001701/church",
+     "body": {
+      "churchId": 9822,
+      "toGroupId": "00000000-0000-4000-8000-000000002682",
+      "expectedApplicationVersion": 1,
+      "expectedSourceGroupId": "00000000-0000-4000-8000-000000002681",
+      "expectedSourceGroupVersion": 1,
+      "expectedTargetGroupVersion": 1,
+      "confirmDissolveSource": true,
+      "reason": "ย้ายและยุบกลุ่มเดิม (V2)"
+     }
+    }
+   ]
+  },
+  {
+   "name": "V2 no separate POST move call",
+   "ok": true
+  },
+  {
+   "name": "V2 1440 target no overflow",
+   "ok": true
+  },
+  {
+   "name": "V2 dissolved source no longer readable (404) and list has no A",
+   "ok": true
+  },
+  {
+   "name": "V2 desktop no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V6 UI blank reason disables preview with visible blocker",
+   "ok": true
+  },
+  {
+   "name": "V2/V6 mobile 390 success banner and target content fit without overflow",
+   "ok": true
+  },
+  {
+   "name": "V6 500-rune reason accepted in real UI mutation",
+   "ok": true
+  },
+  {
+   "name": "V2 mobile no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V3 applicant page grouped church link targets current group + person",
+   "ok": true,
+   "detail": "/staff/groups/00000000-0000-4000-8000-000000002684?move=00000000-0000-4000-8000-000000001702"
+  },
+  {
+   "name": "V3 flow opens with person and source preselected (no re-select needed)",
+   "ok": true
+  },
+  {
+   "name": "V3 single atomic PUT from Admissions+Finance for confirmed Approved sole leader",
+   "ok": true,
+   "detail": [
+    {
+     "method": "PUT",
+     "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001702/church",
+     "body": {
+      "churchId": 9822,
+      "toGroupId": "00000000-0000-4000-8000-000000002682",
+      "expectedApplicationVersion": 3,
+      "expectedSourceGroupId": "00000000-0000-4000-8000-000000002684",
+      "expectedSourceGroupVersion": 1,
+      "expectedTargetGroupVersion": 3,
+      "confirmDissolveSource": true,
+      "reason": "แก้สังกัดและยุบกลุ่มเดิม (V3)"
+     }
+    }
+   ]
+  },
+  {
+   "name": "V3 application stays Approved and version increments exactly once (3→4)",
+   "ok": true,
+   "detail": {
+    "status": "Approved",
+    "version": 4
+   }
+  },
+  {
+   "name": "V3 target has P once, target leader unchanged Q, P church Y, new letter required",
+   "ok": true,
+   "detail": {
+    "leader": "00000000-0000-4000-8000-000000001710",
+    "members": 6
+   }
+  },
+  {
+   "name": "V3 1440 success no overflow",
+   "ok": true
+  },
+  {
+   "name": "V3 no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V4 finance-only sees permission denial, no member/move UI",
+   "ok": true
+  },
+  {
+   "name": "V4 finance-only staff PUT rejected 403 and state unchanged",
+   "ok": true,
+   "detail": {
+    "status": 403,
+    "code": "forbidden",
+    "body": {
+     "code": "forbidden",
+     "message": "You do not have permission for this action."
+    }
+   }
+  },
+  {
+   "name": "V4 no-session staff PUT rejected 401",
+   "ok": true,
+   "detail": 401
+  },
+  {
+   "name": "V4 no page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V7 second session adds R11 to A11 before confirm",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "body": {
+     "source": null,
+     "target": {
+      "id": "00000000-0000-4000-8000-000000002692",
+      "leaderId": "00000000-0000-4000-8000-000000001761",
+      "churchId": 9821,
+      "churchName": "คริสตจักรทดสอบต้นทาง",
+      "memberCount": 3,
+      "status": "draft",
+      "version": 2,
+      "staffSizeException": false,
+      "mixedChurchException": false,
+      "leaderActive": true,
+      "eligible": false,
+      "members": [
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001761",
+        "firstName": "สมชาย",
+        "lastName": "ข้อมูลล้าสมัยทดสอบ",
+        "nickname": "ล้าสมัย",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       },
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001763",
+        "firstName": "สมหมาย",
+        "lastName": "เพิ่มภายหลังทดสอบ",
+        "nickname": "เพิ่มภายหลัง",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       },
+       {
+        "profileComplete": true,
+        "applicationVersion": 1,
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "id": "00000000-0000-4000-8000-000000001762",
+        "firstName": "สมาชิก",
+        "lastName": "เก้าทดสอบ",
+        "nickname": "เก้า",
+        "applicationStatus": "Draft",
+        "workshops": [],
+        "currentGroupId": "00000000-0000-4000-8000-000000002692",
+        "requiresNewChurchLetter": false
+       }
+      ]
+     },
+     "requiresNewChurchLetter": false
+    }
+   }
+  },
+  {
+   "name": "V7 stale preview returns conflict, keeps A11 active with 3 members and does not alter B",
+   "ok": true,
+   "detail": {
+    "pre": 2,
+    "post": 3,
+    "b": 4
+   }
+  },
+  {
+   "name": "V7 conflict UI shows reload button and hides stale members",
+   "ok": true
+  },
+  {
+   "name": "V7 reload shows latest members including R11 and keeps A active",
+   "ok": true
+  },
+  {
+   "name": "V10 non-leader move out keeps A active and needs no replacement",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "source": 2
+   }
+  },
+  {
+   "name": "V10 confirmDissolveSource=true with remaining member is rejected as conflict (no auto switch)",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_conflict",
+    "body": {
+     "code": "group_conflict",
+     "message": "Reload current group/application versions before retrying."
+    }
+   }
+  },
+  {
+   "name": "V7 no page errors",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "failures": [],
+ "screenshots": [
+  {
+   "file": "01-groups-entry-members-1440.png",
+   "caption": "V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web ce94cd2c / API 2ebd7fc",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "02-flow-preselected-person-1440.png",
+   "caption": "V1 /staff/groups/[id]?move=person — flow opens with P and source A preselected · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "03-search-no-result-1440.png",
+   "caption": "V1/V6 destination search no result — ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "04-search-two-groups-same-church-1440.png",
+   "caption": "V1 destination search — two groups in same church distinguished by leader/count/status · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "05-dissolve-summary-1440.png",
+   "caption": "V1 dissolve summary before confirm — applicant/source/destination, 1→0 / 3→4, new church, dissolve warning · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "05b-dissolve-confirm-danger-1440.png",
+   "caption": "V1 dissolve summary confirm controls — danger red button ยืนยันย้ายและยุบกลุ่มเดิม with clear caption · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "06-mobile-groups-members-390.png",
+   "caption": "V1 /staff/groups 390×844 — member rows with move links include YL leader, no overflow",
+   "viewport": "390x844",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "07-mobile-dissolve-summary-390.png",
+   "caption": "V1 390×844 dissolve summary — warning and danger confirm fit without horizontal overflow, targets ≥44px",
+   "viewport": "390x844",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "07b-mobile-dissolve-confirm-390.png",
+   "caption": "V1 390×844 dissolve summary confirm controls — danger confirm + cancel fit without overflow",
+   "viewport": "390x844",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "08-dissolve-success-target-1440.png",
+   "caption": "V2 after confirm — target group shows relocated P once with leader Q unchanged and success banner; A dissolved · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "09-mobile-dissolve-success-target-390.png",
+   "caption": "V2/V6 390×844 after mobile confirm with 500-char reason — target B shows relocated P and dissolve banner, no overflow",
+   "viewport": "390x844",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "10-applicant-grouped-link-1440.png",
+   "caption": "V3 /staff/applicants/[id] grouped church notice opens the same Staff move/church flow preselected · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "11-combined-approved-success-1440.png",
+   "caption": "V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; target shows relocated P and letter notice · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "12-finance-denied-1440.png",
+   "caption": "V4 Finance-only /staff/groups — denied state, no group or move controls · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  },
+  {
+   "file": "13-stale-conflict-reload-1440.png",
+   "caption": "V7 stale preview after second-session member add — 409 conflict state with โหลดข้อมูลล่าสุด, A not dissolved · 1440×900",
+   "viewport": "1440x900",
+   "testedWeb": "ce94cd2c",
+   "testedApi": "2ebd7fc"
+  }
+ ],
+ "mutations": [
+  {
+   "method": "PUT",
+   "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001701/church",
+   "body": {
+    "churchId": 9822,
+    "toGroupId": "00000000-0000-4000-8000-000000002682",
+    "expectedApplicationVersion": 1,
+    "expectedSourceGroupId": "00000000-0000-4000-8000-000000002681",
+    "expectedSourceGroupVersion": 1,
+    "expectedTargetGroupVersion": 1,
+    "confirmDissolveSource": true,
+    "reason": "ย้ายและยุบกลุ่มเดิม (V2)"
+   }
+  },
+  {
+   "method": "PUT",
+   "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001759/church",
+   "body": {
+    "churchId": 9822,
+    "toGroupId": "00000000-0000-4000-8000-000000002682",
+    "expectedApplicationVersion": 1,
+    "expectedSourceGroupId": "00000000-0000-4000-8000-000000002690",
+    "expectedSourceGroupVersion": 1,
+    "expectedTargetGroupVersion": 2,
+    "confirmDissolveSource": true,
+    "reason": "กกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกก"
+   }
+  },
+  {
+   "method": "PUT",
+   "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001702/church",
+   "body": {
+    "churchId": 9822,
+    "toGroupId": "00000000-0000-4000-8000-000000002682",
+    "expectedApplicationVersion": 3,
+    "expectedSourceGroupId": "00000000-0000-4000-8000-000000002684",
+    "expectedSourceGroupVersion": 1,
+    "expectedTargetGroupVersion": 3,
+    "confirmDissolveSource": true,
+    "reason": "แก้สังกัดและยุบกลุ่มเดิม (V3)"
+   }
+  },
+  {
+   "method": "PUT",
+   "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001762/church",
+   "body": {
+    "churchId": 9822,
+    "toGroupId": "00000000-0000-4000-8000-000000002682",
+    "expectedApplicationVersion": 1,
+    "expectedSourceGroupId": "00000000-0000-4000-8000-000000002692",
+    "expectedSourceGroupVersion": 1,
+    "expectedTargetGroupVersion": 4,
+    "reason": "ตรวจสอบข้อมูลล่าสุด (V7)"
+   }
+  }
+ ]
+}

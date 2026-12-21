@@ -1,0 +1,29 @@
+== V2 draft dissolve A1 -> B
+PASS A1 dissolved row retained, version 2, leader P1, 0 members => t|2|00000000-0000-4000-8000-000000001701|0
+PASS P1 profile church Y, new letter required, app version 2 => 9822|t|2
+PASS P1 has exactly one membership in B => 00000000-0000-4000-8000-000000002682|1
+PASS B leader remains Q => 00000000-0000-4000-8000-000000001710
+PASS A1 dissolve audit once, move audit on A1 zero => 1|0
+PASS A1 version snapshot v2 retains last leader + empty memberIds => 00000000-0000-4000-8000-000000001701|[]|t
+== V3 confirmed Approved dissolve A2 -> B preserves application/files/seat/role
+PASS P2 status Approved, version 4, content_version 2, role YL => Approved|4|2|YL
+PASS P2 files 2 rows same synthetic source keys, seat Confirmed => 2|00000000-0000-4000-8000-000000003001,00000000-0000-4000-8000-000000003002|1
+PASS P2 old binding unusable reason, new requirement church Y, app history staff-church-change once => f|new church letter required|9822|1
+PASS A2 dissolved, version 2, P2 in B once, P2 not B leader => t|2|00000000-0000-4000-8000-000000001702|1|00000000-0000-4000-8000-000000001710
+PASS A2 dissolve audit once + app church change audit once => 1|1
+== V8 concurrent duplicate A6/P6
+PASS A6 dissolved version 2, audit dissolve once, app version 2, church change history once => t|2|1|2|1
+PASS P6 exactly one membership in B => 00000000-0000-4000-8000-000000002682|1
+PASS B move audit count matches 6 successful dissolve moves into B => 6
+== V10 replacement path A8/P8+R8, non-leader move A11
+PASS A8 active leader R8 one member, no dissolve audit, R8 promoted YL => 00000000-0000-4000-8000-000000001718|1|t|0|YL
+PASS A11 stays active leader P11 2 members after R11 moved out => 00000000-0000-4000-8000-000000001761|2|t|0
+== V11 standalone ungrouped edit preserved; grouped unchanged
+PASS R ungrouped profile moved to church X 9821 version 2 => 9821|2|t
+PASS P4 grouped profile church still X 9821 => 9821
+== V12 DB invariants
+PASS active group cannot become empty (invalid group membership)
+PASS dissolved group cannot receive a member (dissolved group must have no members)
+PASS dissolved group cannot be reactivated (dissolved group is immutable)
+PASS duplicate active leader blocked by partial unique index (registration_groups_active_leader)
+PASS dissolved A1 retains original leader FK row and v2 snapshot row => 00000000-0000-4000-8000-000000001701|1

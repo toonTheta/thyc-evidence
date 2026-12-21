@@ -1,0 +1,82 @@
+# THYC-181 evidence — Staff last-member cross-church dissolve (synthetic only)
+
+Environment: Next.js production build (web `ce94cd2c`) + API `fix/thyc-181-staff-dissolve-api` (`2ebd7fc`) + isolated PostgreSQL 17.6 `registration_feature_test` on port 55433, synthetic seed only. No production data or production API/DB touched.
+
+Files: `e2e-evidence.json` (46 checks), `api-probe-evidence.json` (24 checks), `db-verify.log` (23 checks), `e2e.mjs`, `probe-api.mjs`, `verify-db.sh`, `seed-e2e.sql`, `shots/` + `logs/`.
+
+## Screenshots (inline)
+
+### 01-groups-entry-members-1440.png
+V1 /staff/groups — member rows including YL leader with ย้ายกลุ่ม link · 1440×900 · web ce94cd2c / API 2ebd7fc
+
+![01-groups-entry-members-1440.png](shots/01-groups-entry-members-1440.png)
+
+### 02-flow-preselected-person-1440.png
+V1 /staff/groups/[id]?move=person — flow opens with P and source A preselected · 1440×900
+
+![02-flow-preselected-person-1440.png](shots/02-flow-preselected-person-1440.png)
+
+### 03-search-no-result-1440.png
+V1/V6 destination search no result — ยังไม่พบกลุ่มปลายทาง ลองค้นหาชื่ออื่น · 1440×900
+
+![03-search-no-result-1440.png](shots/03-search-no-result-1440.png)
+
+### 04-search-two-groups-same-church-1440.png
+V1 destination search — two groups in same church distinguished by leader/count/status · 1440×900
+
+![04-search-two-groups-same-church-1440.png](shots/04-search-two-groups-same-church-1440.png)
+
+### 05-dissolve-summary-1440.png
+V1 dissolve summary before confirm — applicant/source/destination, 1→0 / 3→4, new church, dissolve warning · 1440×900
+
+![05-dissolve-summary-1440.png](shots/05-dissolve-summary-1440.png)
+
+### 05b-dissolve-confirm-danger-1440.png
+V1 dissolve summary confirm controls — danger red button ยืนยันย้ายและยุบกลุ่มเดิม with clear caption · 1440×900
+
+![05b-dissolve-confirm-danger-1440.png](shots/05b-dissolve-confirm-danger-1440.png)
+
+### 06-mobile-groups-members-390.png
+V1 /staff/groups 390×844 — member rows with move links include YL leader, no overflow
+
+![06-mobile-groups-members-390.png](shots/06-mobile-groups-members-390.png)
+
+### 07-mobile-dissolve-summary-390.png
+V1 390×844 dissolve summary — warning and danger confirm fit without horizontal overflow, targets ≥44px
+
+![07-mobile-dissolve-summary-390.png](shots/07-mobile-dissolve-summary-390.png)
+
+### 07b-mobile-dissolve-confirm-390.png
+V1 390×844 dissolve summary confirm controls — danger confirm + cancel fit without overflow
+
+![07b-mobile-dissolve-confirm-390.png](shots/07b-mobile-dissolve-confirm-390.png)
+
+### 08-dissolve-success-target-1440.png
+V2 after confirm — target group shows relocated P once with leader Q unchanged and success banner; A dissolved · 1440×900
+
+![08-dissolve-success-target-1440.png](shots/08-dissolve-success-target-1440.png)
+
+### 09-mobile-dissolve-success-target-390.png
+V2/V6 390×844 after mobile confirm with 500-char reason — target B shows relocated P and dissolve banner, no overflow
+
+![09-mobile-dissolve-success-target-390.png](shots/09-mobile-dissolve-success-target-390.png)
+
+### 10-applicant-grouped-link-1440.png
+V3 /staff/applicants/[id] grouped church notice opens the same Staff move/church flow preselected · 1440×900
+
+![10-applicant-grouped-link-1440.png](shots/10-applicant-grouped-link-1440.png)
+
+### 11-combined-approved-success-1440.png
+V3 Admissions+Finance Approved confirmed sole leader moved + source dissolved; target shows relocated P and letter notice · 1440×900
+
+![11-combined-approved-success-1440.png](shots/11-combined-approved-success-1440.png)
+
+### 12-finance-denied-1440.png
+V4 Finance-only /staff/groups — denied state, no group or move controls · 1440×900
+
+![12-finance-denied-1440.png](shots/12-finance-denied-1440.png)
+
+### 13-stale-conflict-reload-1440.png
+V7 stale preview after second-session member add — 409 conflict state with โหลดข้อมูลล่าสุด, A not dissolved · 1440×900
+
+![13-stale-conflict-reload-1440.png](shots/13-stale-conflict-reload-1440.png)

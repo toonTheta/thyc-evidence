@@ -1,0 +1,32 @@
+ ?column? 
+----------
+        1
+(1 row)
+
+PRE-UPGRADE migrations 000001..000032 applied
+PRE-UPGRADE fixture rows:
+bbbbbbbb-0000-4000-8000-000000000001|aaaaaaaa-0000-4000-8000-000000000001|9931|draft|1|f
+aaaaaaaa-0000-4000-8000-000000000001|bbbbbbbb-0000-4000-8000-000000000001
+UPGRADE 000033 applied; existing group preserved (dissolved_at IS NULL = t, members = 1):
+bbbbbbbb-0000-4000-8000-000000000001|aaaaaaaa-0000-4000-8000-000000000001|9931|draft|1|f|t
+1
+CREATE UNIQUE INDEX registration_groups_active_leader ON public.registration_groups USING btree (leader_id) WHERE (dissolved_at IS NULL)
+ACTIVE EMPTY group commit rejected after upgrade:
+CONTEXT:  PL/pgSQL function validate_registration_group(uuid) line 12 at RAISE
+SQL statement "SELECT validate_registration_group(OLD.group_id)"
+PL/pgSQL function group_members_invariants() line 5 at PERFORM
+UPGRADE dissolve existing group in transaction succeeds only with member removal:
+bbbbbbbb-0000-4000-8000-000000000001|2|t|0
+DOWN refuses while dissolved rows exist:
+psql:migrations/000033_group_dissolution.down.sql:5: ERROR:  Dissolved groups exist; reconcile explicitly before rollback
+CONTEXT:  PL/pgSQL function inline_code_block line 3 at RAISE
+NOTICE:  database "registration_migration_down_test" does not exist, skipping
+ ?column? 
+----------
+        1
+(1 row)
+
+DOWN clean schema restored (dissolved columns=0, unique constraint registration_groups_leader_id_key):
+0
+registration_groups_created_by_request_id_key
+registration_groups_leader_id_key

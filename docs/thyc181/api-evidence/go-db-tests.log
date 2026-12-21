@@ -1,0 +1,523 @@
+=== RUN   TestGroupDatabase
+    store_integration_test.go:548: Immediate direct-leader and move-current-leader replacement responses match subsequent GET canonical church ID/name
+    store_integration_test.go:550: Real review/group and expiry/group start-barrier races completed without deadlock; controlled scan/status/deadline boundary fixtures
+    store_integration_test.go:567: V1–V4 API boundaries, same-member/last-slot barriers, revoke ordering, Approved Staff correction, profile guard, audit rollback passed; approval status is controlled boundary fixture
+--- PASS: TestGroupDatabase (0.16s)
+=== RUN   TestGroupDissolveDatabase
+    store_integration_test.go:1208: THYC-181 V2/V3/V5–V12 dissolve coverage passed with synthetic fixtures; migrations applied; no production data
+--- PASS: TestGroupDissolveDatabase (0.11s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/groups	0.421s
+=== RUN   TestAdmissionsReviewBoundary
+=== RUN   TestAdmissionsReviewBoundary/anonymous
+=== RUN   TestAdmissionsReviewBoundary/finance
+=== RUN   TestAdmissionsReviewBoundary/temporary
+=== RUN   TestAdmissionsReviewBoundary/admissions
+=== RUN   TestAdmissionsReviewBoundary/dual
+=== RUN   TestAdmissionsReviewBoundary/unknown_field
+=== RUN   TestAdmissionsReviewBoundary/missing_correction_reason
+=== RUN   TestAdmissionsReviewBoundary/pending_forbidden
+=== RUN   TestAdmissionsReviewBoundary/empty_endorsement
+--- PASS: TestAdmissionsReviewBoundary (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/anonymous (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/finance (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/temporary (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/admissions (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/dual (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/unknown_field (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/missing_correction_reason (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/pending_forbidden (0.00s)
+    --- PASS: TestAdmissionsReviewBoundary/empty_endorsement (0.00s)
+=== RUN   TestFinalDecisionBoundary
+=== RUN   TestFinalDecisionBoundary/approve/anonymous
+=== RUN   TestFinalDecisionBoundary/approve/finance
+=== RUN   TestFinalDecisionBoundary/approve/temporary
+=== RUN   TestFinalDecisionBoundary/approve/admissions
+=== RUN   TestFinalDecisionBoundary/approve/empty_reason
+=== RUN   TestFinalDecisionBoundary/approve/forged_ready
+=== RUN   TestFinalDecisionBoundary/reject/anonymous
+=== RUN   TestFinalDecisionBoundary/reject/finance
+=== RUN   TestFinalDecisionBoundary/reject/temporary
+=== RUN   TestFinalDecisionBoundary/reject/admissions
+=== RUN   TestFinalDecisionBoundary/reject/empty_reason
+=== RUN   TestFinalDecisionBoundary/reject/forged_ready
+--- PASS: TestFinalDecisionBoundary (0.00s)
+    --- PASS: TestFinalDecisionBoundary/approve/anonymous (0.00s)
+    --- PASS: TestFinalDecisionBoundary/approve/finance (0.00s)
+    --- PASS: TestFinalDecisionBoundary/approve/temporary (0.00s)
+    --- PASS: TestFinalDecisionBoundary/approve/admissions (0.00s)
+    --- PASS: TestFinalDecisionBoundary/approve/empty_reason (0.00s)
+    --- PASS: TestFinalDecisionBoundary/approve/forged_ready (0.00s)
+    --- PASS: TestFinalDecisionBoundary/reject/anonymous (0.00s)
+    --- PASS: TestFinalDecisionBoundary/reject/finance (0.00s)
+    --- PASS: TestFinalDecisionBoundary/reject/temporary (0.00s)
+    --- PASS: TestFinalDecisionBoundary/reject/admissions (0.00s)
+    --- PASS: TestFinalDecisionBoundary/reject/empty_reason (0.00s)
+    --- PASS: TestFinalDecisionBoundary/reject/forged_ready (0.00s)
+=== RUN   TestApplicantDeletionHTTPBoundary
+--- PASS: TestApplicantDeletionHTTPBoundary (0.00s)
+=== RUN   TestApplicantRoleHTTP
+--- PASS: TestApplicantRoleHTTP (0.00s)
+=== RUN   TestApplicantStatusOwner
+--- PASS: TestApplicantStatusOwner (0.00s)
+=== RUN   TestStaffDetailBoundary
+=== RUN   TestStaffDetailBoundary/anonymous
+=== RUN   TestStaffDetailBoundary/applicant
+=== RUN   TestStaffDetailBoundary/temporary
+=== RUN   TestStaffDetailBoundary/norole
+=== RUN   TestStaffDetailBoundary/admissions
+=== RUN   TestStaffDetailBoundary/finance
+--- PASS: TestStaffDetailBoundary (0.00s)
+    --- PASS: TestStaffDetailBoundary/anonymous (0.00s)
+    --- PASS: TestStaffDetailBoundary/applicant (0.00s)
+    --- PASS: TestStaffDetailBoundary/temporary (0.00s)
+    --- PASS: TestStaffDetailBoundary/norole (0.00s)
+    --- PASS: TestStaffDetailBoundary/admissions (0.00s)
+    --- PASS: TestStaffDetailBoundary/finance (0.00s)
+=== RUN   TestApplicantListAuditFailsClosed
+--- PASS: TestApplicantListAuditFailsClosed (0.00s)
+=== RUN   TestStaffApproveEndpointQueuesApprovalEmailDatabase
+    approval_email_integration_test.go:134: PASS POST /v1/staff/applicants/{id}/approve returns Approved and queues exactly one pending approval email to the owner; repeat approve rejected
+--- PASS: TestStaffApproveEndpointQueuesApprovalEmailDatabase (0.04s)
+=== RUN   TestJWTLoginProfileRefreshLogout
+--- PASS: TestJWTLoginProfileRefreshLogout (0.02s)
+=== RUN   TestIdentityGates
+=== RUN   TestIdentityGates//bearer/off
+=== RUN   TestIdentityGates//bearer_ignores_spoof/off
+=== RUN   TestIdentityGates//invalid_bearer_never_falls_back/off
+=== RUN   TestIdentityGates//empty_auth_never_falls_back/off
+=== RUN   TestIdentityGates//header_only/off
+=== RUN   TestIdentityGates//bad_UUID/off
+=== RUN   TestIdentityGates//unknown_user/off
+=== RUN   TestIdentityGates//missing/off
+=== RUN   TestIdentityGates//bearer/on
+=== RUN   TestIdentityGates//bearer_ignores_spoof/on
+=== RUN   TestIdentityGates//invalid_bearer_never_falls_back/on
+=== RUN   TestIdentityGates//empty_auth_never_falls_back/on
+=== RUN   TestIdentityGates//header_only/on
+=== RUN   TestIdentityGates//bad_UUID/on
+=== RUN   TestIdentityGates//unknown_user/on
+=== RUN   TestIdentityGates//missing/on
+=== RUN   TestIdentityGates/development/bearer/off
+=== RUN   TestIdentityGates/development/bearer_ignores_spoof/off
+=== RUN   TestIdentityGates/development/invalid_bearer_never_falls_back/off
+=== RUN   TestIdentityGates/development/empty_auth_never_falls_back/off
+=== RUN   TestIdentityGates/development/header_only/off
+=== RUN   TestIdentityGates/development/bad_UUID/off
+=== RUN   TestIdentityGates/development/unknown_user/off
+=== RUN   TestIdentityGates/development/missing/off
+=== RUN   TestIdentityGates/development/bearer/on
+=== RUN   TestIdentityGates/development/bearer_ignores_spoof/on
+=== RUN   TestIdentityGates/development/invalid_bearer_never_falls_back/on
+=== RUN   TestIdentityGates/development/empty_auth_never_falls_back/on
+=== RUN   TestIdentityGates/development/header_only/on
+=== RUN   TestIdentityGates/development/bad_UUID/on
+=== RUN   TestIdentityGates/development/unknown_user/on
+=== RUN   TestIdentityGates/development/missing/on
+=== RUN   TestIdentityGates/test/bearer/off
+=== RUN   TestIdentityGates/test/bearer_ignores_spoof/off
+=== RUN   TestIdentityGates/test/invalid_bearer_never_falls_back/off
+=== RUN   TestIdentityGates/test/empty_auth_never_falls_back/off
+=== RUN   TestIdentityGates/test/header_only/off
+=== RUN   TestIdentityGates/test/bad_UUID/off
+=== RUN   TestIdentityGates/test/unknown_user/off
+=== RUN   TestIdentityGates/test/missing/off
+=== RUN   TestIdentityGates/test/bearer/on
+=== RUN   TestIdentityGates/test/bearer_ignores_spoof/on
+=== RUN   TestIdentityGates/test/invalid_bearer_never_falls_back/on
+=== RUN   TestIdentityGates/test/empty_auth_never_falls_back/on
+=== RUN   TestIdentityGates/test/header_only/on
+=== RUN   TestIdentityGates/test/bad_UUID/on
+=== RUN   TestIdentityGates/test/unknown_user/on
+=== RUN   TestIdentityGates/test/missing/on
+=== RUN   TestIdentityGates/staging/bearer/off
+=== RUN   TestIdentityGates/staging/bearer_ignores_spoof/off
+=== RUN   TestIdentityGates/staging/invalid_bearer_never_falls_back/off
+=== RUN   TestIdentityGates/staging/empty_auth_never_falls_back/off
+=== RUN   TestIdentityGates/staging/header_only/off
+=== RUN   TestIdentityGates/staging/bad_UUID/off
+=== RUN   TestIdentityGates/staging/unknown_user/off
+=== RUN   TestIdentityGates/staging/missing/off
+=== RUN   TestIdentityGates/staging/bearer/on
+=== RUN   TestIdentityGates/staging/bearer_ignores_spoof/on
+=== RUN   TestIdentityGates/staging/invalid_bearer_never_falls_back/on
+=== RUN   TestIdentityGates/staging/empty_auth_never_falls_back/on
+=== RUN   TestIdentityGates/staging/header_only/on
+=== RUN   TestIdentityGates/staging/bad_UUID/on
+=== RUN   TestIdentityGates/staging/unknown_user/on
+=== RUN   TestIdentityGates/staging/missing/on
+=== RUN   TestIdentityGates/production/bearer/off
+=== RUN   TestIdentityGates/production/bearer_ignores_spoof/off
+=== RUN   TestIdentityGates/production/invalid_bearer_never_falls_back/off
+=== RUN   TestIdentityGates/production/empty_auth_never_falls_back/off
+=== RUN   TestIdentityGates/production/header_only/off
+=== RUN   TestIdentityGates/production/bad_UUID/off
+=== RUN   TestIdentityGates/production/unknown_user/off
+=== RUN   TestIdentityGates/production/missing/off
+=== RUN   TestIdentityGates/production/bearer/on
+=== RUN   TestIdentityGates/production/bearer_ignores_spoof/on
+=== RUN   TestIdentityGates/production/invalid_bearer_never_falls_back/on
+=== RUN   TestIdentityGates/production/empty_auth_never_falls_back/on
+=== RUN   TestIdentityGates/production/header_only/on
+=== RUN   TestIdentityGates/production/bad_UUID/on
+=== RUN   TestIdentityGates/production/unknown_user/on
+=== RUN   TestIdentityGates/production/missing/on
+=== RUN   TestIdentityGates/unknown/bearer/off
+=== RUN   TestIdentityGates/unknown/bearer_ignores_spoof/off
+=== RUN   TestIdentityGates/unknown/invalid_bearer_never_falls_back/off
+=== RUN   TestIdentityGates/unknown/empty_auth_never_falls_back/off
+=== RUN   TestIdentityGates/unknown/header_only/off
+=== RUN   TestIdentityGates/unknown/bad_UUID/off
+=== RUN   TestIdentityGates/unknown/unknown_user/off
+=== RUN   TestIdentityGates/unknown/missing/off
+=== RUN   TestIdentityGates/unknown/bearer/on
+=== RUN   TestIdentityGates/unknown/bearer_ignores_spoof/on
+=== RUN   TestIdentityGates/unknown/invalid_bearer_never_falls_back/on
+=== RUN   TestIdentityGates/unknown/empty_auth_never_falls_back/on
+=== RUN   TestIdentityGates/unknown/header_only/on
+=== RUN   TestIdentityGates/unknown/bad_UUID/on
+=== RUN   TestIdentityGates/unknown/unknown_user/on
+=== RUN   TestIdentityGates/unknown/missing/on
+--- PASS: TestIdentityGates (0.03s)
+    --- PASS: TestIdentityGates//bearer/off (0.00s)
+    --- PASS: TestIdentityGates//bearer_ignores_spoof/off (0.00s)
+    --- PASS: TestIdentityGates//invalid_bearer_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates//empty_auth_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates//header_only/off (0.00s)
+    --- PASS: TestIdentityGates//bad_UUID/off (0.00s)
+    --- PASS: TestIdentityGates//unknown_user/off (0.00s)
+    --- PASS: TestIdentityGates//missing/off (0.00s)
+    --- PASS: TestIdentityGates//bearer/on (0.00s)
+    --- PASS: TestIdentityGates//bearer_ignores_spoof/on (0.00s)
+    --- PASS: TestIdentityGates//invalid_bearer_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates//empty_auth_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates//header_only/on (0.00s)
+    --- PASS: TestIdentityGates//bad_UUID/on (0.00s)
+    --- PASS: TestIdentityGates//unknown_user/on (0.00s)
+    --- PASS: TestIdentityGates//missing/on (0.00s)
+    --- PASS: TestIdentityGates/development/bearer/off (0.00s)
+    --- PASS: TestIdentityGates/development/bearer_ignores_spoof/off (0.00s)
+    --- PASS: TestIdentityGates/development/invalid_bearer_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/development/empty_auth_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/development/header_only/off (0.00s)
+    --- PASS: TestIdentityGates/development/bad_UUID/off (0.00s)
+    --- PASS: TestIdentityGates/development/unknown_user/off (0.00s)
+    --- PASS: TestIdentityGates/development/missing/off (0.00s)
+    --- PASS: TestIdentityGates/development/bearer/on (0.00s)
+    --- PASS: TestIdentityGates/development/bearer_ignores_spoof/on (0.00s)
+    --- PASS: TestIdentityGates/development/invalid_bearer_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/development/empty_auth_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/development/header_only/on (0.00s)
+    --- PASS: TestIdentityGates/development/bad_UUID/on (0.00s)
+    --- PASS: TestIdentityGates/development/unknown_user/on (0.00s)
+    --- PASS: TestIdentityGates/development/missing/on (0.00s)
+    --- PASS: TestIdentityGates/test/bearer/off (0.00s)
+    --- PASS: TestIdentityGates/test/bearer_ignores_spoof/off (0.00s)
+    --- PASS: TestIdentityGates/test/invalid_bearer_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/test/empty_auth_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/test/header_only/off (0.00s)
+    --- PASS: TestIdentityGates/test/bad_UUID/off (0.00s)
+    --- PASS: TestIdentityGates/test/unknown_user/off (0.00s)
+    --- PASS: TestIdentityGates/test/missing/off (0.00s)
+    --- PASS: TestIdentityGates/test/bearer/on (0.00s)
+    --- PASS: TestIdentityGates/test/bearer_ignores_spoof/on (0.00s)
+    --- PASS: TestIdentityGates/test/invalid_bearer_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/test/empty_auth_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/test/header_only/on (0.00s)
+    --- PASS: TestIdentityGates/test/bad_UUID/on (0.00s)
+    --- PASS: TestIdentityGates/test/unknown_user/on (0.00s)
+    --- PASS: TestIdentityGates/test/missing/on (0.00s)
+    --- PASS: TestIdentityGates/staging/bearer/off (0.00s)
+    --- PASS: TestIdentityGates/staging/bearer_ignores_spoof/off (0.00s)
+    --- PASS: TestIdentityGates/staging/invalid_bearer_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/staging/empty_auth_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/staging/header_only/off (0.00s)
+    --- PASS: TestIdentityGates/staging/bad_UUID/off (0.00s)
+    --- PASS: TestIdentityGates/staging/unknown_user/off (0.00s)
+    --- PASS: TestIdentityGates/staging/missing/off (0.00s)
+    --- PASS: TestIdentityGates/staging/bearer/on (0.00s)
+    --- PASS: TestIdentityGates/staging/bearer_ignores_spoof/on (0.00s)
+    --- PASS: TestIdentityGates/staging/invalid_bearer_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/staging/empty_auth_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/staging/header_only/on (0.00s)
+    --- PASS: TestIdentityGates/staging/bad_UUID/on (0.00s)
+    --- PASS: TestIdentityGates/staging/unknown_user/on (0.00s)
+    --- PASS: TestIdentityGates/staging/missing/on (0.00s)
+    --- PASS: TestIdentityGates/production/bearer/off (0.00s)
+    --- PASS: TestIdentityGates/production/bearer_ignores_spoof/off (0.00s)
+    --- PASS: TestIdentityGates/production/invalid_bearer_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/production/empty_auth_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/production/header_only/off (0.00s)
+    --- PASS: TestIdentityGates/production/bad_UUID/off (0.00s)
+    --- PASS: TestIdentityGates/production/unknown_user/off (0.00s)
+    --- PASS: TestIdentityGates/production/missing/off (0.00s)
+    --- PASS: TestIdentityGates/production/bearer/on (0.00s)
+    --- PASS: TestIdentityGates/production/bearer_ignores_spoof/on (0.00s)
+    --- PASS: TestIdentityGates/production/invalid_bearer_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/production/empty_auth_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/production/header_only/on (0.00s)
+    --- PASS: TestIdentityGates/production/bad_UUID/on (0.00s)
+    --- PASS: TestIdentityGates/production/unknown_user/on (0.00s)
+    --- PASS: TestIdentityGates/production/missing/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/bearer/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/bearer_ignores_spoof/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/invalid_bearer_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/empty_auth_never_falls_back/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/header_only/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/bad_UUID/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/unknown_user/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/missing/off (0.00s)
+    --- PASS: TestIdentityGates/unknown/bearer/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/bearer_ignores_spoof/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/invalid_bearer_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/empty_auth_never_falls_back/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/header_only/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/bad_UUID/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/unknown_user/on (0.00s)
+    --- PASS: TestIdentityGates/unknown/missing/on (0.00s)
+=== RUN   TestRefreshHTTPGuards
+--- PASS: TestRefreshHTTPGuards (0.00s)
+=== RUN   TestCORSCredentials
+--- PASS: TestCORSCredentials (0.00s)
+=== RUN   TestDashboardBoundaryAndQuery
+=== RUN   TestDashboardBoundaryAndQuery/anonymous
+=== RUN   TestDashboardBoundaryAndQuery/no_role
+=== RUN   TestDashboardBoundaryAndQuery/temporary
+=== RUN   TestDashboardBoundaryAndQuery/admissions
+=== RUN   TestDashboardBoundaryAndQuery/finance
+=== RUN   TestDashboardBoundaryAndQuery/invalid_status
+=== RUN   TestDashboardBoundaryAndQuery/negative_page
+=== RUN   TestDashboardBoundaryAndQuery/large_size
+=== RUN   TestDashboardBoundaryAndQuery/duplicate
+=== RUN   TestDashboardBoundaryAndQuery/unknown
+=== RUN   TestDashboardBoundaryAndQuery/malformed_encoding
+--- PASS: TestDashboardBoundaryAndQuery (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/anonymous (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/no_role (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/temporary (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/admissions (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/finance (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/invalid_status (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/negative_page (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/large_size (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/duplicate (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/unknown (0.00s)
+    --- PASS: TestDashboardBoundaryAndQuery/malformed_encoding (0.00s)
+=== RUN   TestDelegatedHTTPBoundary
+--- PASS: TestDelegatedHTTPBoundary (0.00s)
+=== RUN   TestLegacySharedUploadRevocationReturnsForbidden
+--- PASS: TestLegacySharedUploadRevocationReturnsForbidden (0.00s)
+=== RUN   TestRemovedEndorsementGenerationAndTemplateRoutesReturnNotFound
+--- PASS: TestRemovedEndorsementGenerationAndTemplateRoutesReturnNotFound (0.00s)
+=== RUN   TestSelfEndorsementUploadIsForbiddenWithYLOnlyMessage
+--- PASS: TestSelfEndorsementUploadIsForbiddenWithYLOnlyMessage (0.00s)
+=== RUN   TestGroupHTTPBoundary
+--- PASS: TestGroupHTTPBoundary (0.00s)
+=== RUN   TestStaffChurchDissolveContract
+--- PASS: TestStaffChurchDissolveContract (0.00s)
+=== RUN   TestOperationsBoundary
+=== RUN   TestOperationsBoundary/anon
+=== RUN   TestOperationsBoundary/finance_cannot_check_in
+=== RUN   TestOperationsBoundary/admissions_list
+=== RUN   TestOperationsBoundary/temporary
+=== RUN   TestOperationsBoundary/duplicate_query
+=== RUN   TestOperationsBoundary/bad_page
+=== RUN   TestOperationsBoundary/not_confirmed_identity
+=== RUN   TestOperationsBoundary/forged_actor
+=== RUN   TestOperationsBoundary/mark
+=== RUN   TestOperationsBoundary/finance_export
+=== RUN   TestOperationsBoundary/finance_export_denied
+=== RUN   TestOperationsBoundary/name_tag_export
+=== RUN   TestOperationsBoundary/name_tag_denied
+=== RUN   TestOperationsBoundary/report_cannot_truncate
+=== RUN   TestOperationsBoundary/no_room_report
+--- PASS: TestOperationsBoundary (0.00s)
+    --- PASS: TestOperationsBoundary/anon (0.00s)
+    --- PASS: TestOperationsBoundary/finance_cannot_check_in (0.00s)
+    --- PASS: TestOperationsBoundary/admissions_list (0.00s)
+    --- PASS: TestOperationsBoundary/temporary (0.00s)
+    --- PASS: TestOperationsBoundary/duplicate_query (0.00s)
+    --- PASS: TestOperationsBoundary/bad_page (0.00s)
+    --- PASS: TestOperationsBoundary/not_confirmed_identity (0.00s)
+    --- PASS: TestOperationsBoundary/forged_actor (0.00s)
+    --- PASS: TestOperationsBoundary/mark (0.00s)
+    --- PASS: TestOperationsBoundary/finance_export (0.00s)
+    --- PASS: TestOperationsBoundary/finance_export_denied (0.00s)
+    --- PASS: TestOperationsBoundary/name_tag_export (0.00s)
+    --- PASS: TestOperationsBoundary/name_tag_denied (0.00s)
+    --- PASS: TestOperationsBoundary/report_cannot_truncate (0.00s)
+    --- PASS: TestOperationsBoundary/no_room_report (0.00s)
+=== RUN   TestPaymentReviewBoundary
+=== RUN   TestPaymentReviewBoundary/anonymous
+=== RUN   TestPaymentReviewBoundary/admissions
+=== RUN   TestPaymentReviewBoundary/temporary
+=== RUN   TestPaymentReviewBoundary/finance
+=== RUN   TestPaymentReviewBoundary/dual
+=== RUN   TestPaymentReviewBoundary/unknown_field
+=== RUN   TestPaymentReviewBoundary/missing_correction_reason
+=== RUN   TestPaymentReviewBoundary/pending_forbidden
+=== RUN   TestPaymentReviewBoundary/empty_receipt
+--- PASS: TestPaymentReviewBoundary (0.00s)
+    --- PASS: TestPaymentReviewBoundary/anonymous (0.00s)
+    --- PASS: TestPaymentReviewBoundary/admissions (0.00s)
+    --- PASS: TestPaymentReviewBoundary/temporary (0.00s)
+    --- PASS: TestPaymentReviewBoundary/finance (0.00s)
+    --- PASS: TestPaymentReviewBoundary/dual (0.00s)
+    --- PASS: TestPaymentReviewBoundary/unknown_field (0.00s)
+    --- PASS: TestPaymentReviewBoundary/missing_correction_reason (0.00s)
+    --- PASS: TestPaymentReviewBoundary/pending_forbidden (0.00s)
+    --- PASS: TestPaymentReviewBoundary/empty_receipt (0.00s)
+=== RUN   TestRegistrationRoutes
+=== RUN   TestRegistrationRoutes/unauthenticated_/v1/registration/profile
+=== RUN   TestRegistrationRoutes/unauthenticated_/v1/reference/provinces
+=== RUN   TestRegistrationRoutes/unauthenticated_/v1/reference/amphures?provinceId=1
+=== RUN   TestRegistrationRoutes/unauthenticated_/v1/reference/districts?amphureId=1
+=== RUN   TestRegistrationRoutes/unauthenticated_/v1/reference/work-dept
+=== RUN   TestRegistrationRoutes/unauthenticated_/v1/reference/churchs?q=test
+=== RUN   TestRegistrationRoutes/read_own_profile
+=== RUN   TestRegistrationRoutes/save_own_profile
+=== RUN   TestRegistrationRoutes/cannot_spoof_owner
+=== RUN   TestRegistrationRoutes/field_errors
+=== RUN   TestRegistrationRoutes/query_parameter_required
+=== RUN   TestRegistrationRoutes/negative_parent_rejected
+=== RUN   TestRegistrationRoutes/scoped_list
+=== RUN   TestRegistrationRoutes/short_query_empty
+=== RUN   TestRegistrationRoutes/query_supported
+=== RUN   TestRegistrationRoutes/unknown_reference
+=== RUN   TestRegistrationRoutes/internal_error
+=== RUN   TestRegistrationRoutes/expired_session_cannot_save
+--- PASS: TestRegistrationRoutes (0.01s)
+    --- PASS: TestRegistrationRoutes/unauthenticated_/v1/registration/profile (0.00s)
+    --- PASS: TestRegistrationRoutes/unauthenticated_/v1/reference/provinces (0.00s)
+    --- PASS: TestRegistrationRoutes/unauthenticated_/v1/reference/amphures?provinceId=1 (0.00s)
+    --- PASS: TestRegistrationRoutes/unauthenticated_/v1/reference/districts?amphureId=1 (0.00s)
+    --- PASS: TestRegistrationRoutes/unauthenticated_/v1/reference/work-dept (0.00s)
+    --- PASS: TestRegistrationRoutes/unauthenticated_/v1/reference/churchs?q=test (0.00s)
+    --- PASS: TestRegistrationRoutes/read_own_profile (0.00s)
+    --- PASS: TestRegistrationRoutes/save_own_profile (0.00s)
+    --- PASS: TestRegistrationRoutes/cannot_spoof_owner (0.00s)
+    --- PASS: TestRegistrationRoutes/field_errors (0.00s)
+    --- PASS: TestRegistrationRoutes/query_parameter_required (0.00s)
+    --- PASS: TestRegistrationRoutes/negative_parent_rejected (0.00s)
+    --- PASS: TestRegistrationRoutes/scoped_list (0.00s)
+    --- PASS: TestRegistrationRoutes/short_query_empty (0.00s)
+    --- PASS: TestRegistrationRoutes/query_supported (0.00s)
+    --- PASS: TestRegistrationRoutes/unknown_reference (0.00s)
+    --- PASS: TestRegistrationRoutes/internal_error (0.00s)
+    --- PASS: TestRegistrationRoutes/expired_session_cannot_save (0.00s)
+=== RUN   TestRegistrationProfileFoodAllergiesPresence
+=== RUN   TestRegistrationProfileFoodAllergiesPresence/missing_preserves
+=== RUN   TestRegistrationProfileFoodAllergiesPresence/null_preserves
+=== RUN   TestRegistrationProfileFoodAllergiesPresence/explicit_empty_clears
+=== RUN   TestRegistrationProfileFoodAllergiesPresence/explicit_value_sets
+=== RUN   TestRegistrationProfileFoodAllergiesPresence/unknown_profile_field_rejected
+--- PASS: TestRegistrationProfileFoodAllergiesPresence (0.00s)
+    --- PASS: TestRegistrationProfileFoodAllergiesPresence/missing_preserves (0.00s)
+    --- PASS: TestRegistrationProfileFoodAllergiesPresence/null_preserves (0.00s)
+    --- PASS: TestRegistrationProfileFoodAllergiesPresence/explicit_empty_clears (0.00s)
+    --- PASS: TestRegistrationProfileFoodAllergiesPresence/explicit_value_sets (0.00s)
+    --- PASS: TestRegistrationProfileFoodAllergiesPresence/unknown_profile_field_rejected (0.00s)
+=== RUN   TestReservationHTTPIdentityAndErrors
+--- PASS: TestReservationHTTPIdentityAndErrors (0.00s)
+=== RUN   TestAuditHTTPPermissionsAndQuery
+--- PASS: TestAuditHTTPPermissionsAndQuery (0.00s)
+=== RUN   TestHealthz
+=== RUN   TestHealthz/healthy
+=== RUN   TestHealthz/database_unavailable
+--- PASS: TestHealthz (0.00s)
+    --- PASS: TestHealthz/healthy (0.00s)
+    --- PASS: TestHealthz/database_unavailable (0.00s)
+=== RUN   TestHealthzDeploymentMarker
+=== RUN   TestHealthzDeploymentMarker/legacy_response_has_no_deployment_fields
+=== RUN   TestHealthzDeploymentMarker/blue_slot_exposes_the_exact_pin_for_postcheck
+=== RUN   TestHealthzDeploymentMarker/green_slot_is_reported_distinctly
+=== RUN   TestHealthzDeploymentMarker/slot_alone_is_allowed_when_image_is_absent
+=== RUN   TestHealthzDeploymentMarker/invalid_or_secret-looking_env_values_are_omitted
+=== RUN   TestHealthzDeploymentMarker/unpinned_or_wrong_repository_image_is_omitted
+=== RUN   TestHealthzDeploymentMarker/database_failure_still_reports_status_and_marker
+--- PASS: TestHealthzDeploymentMarker (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/legacy_response_has_no_deployment_fields (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/blue_slot_exposes_the_exact_pin_for_postcheck (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/green_slot_is_reported_distinctly (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/slot_alone_is_allowed_when_image_is_absent (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/invalid_or_secret-looking_env_values_are_omitted (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/unpinned_or_wrong_repository_image_is_omitted (0.00s)
+    --- PASS: TestHealthzDeploymentMarker/database_failure_still_reports_status_and_marker (0.00s)
+=== RUN   TestCORS
+=== RUN   TestCORS/allows_configured_origin
+=== RUN   TestCORS/rejects_unconfigured_origin
+--- PASS: TestCORS (0.00s)
+    --- PASS: TestCORS/allows_configured_origin (0.00s)
+    --- PASS: TestCORS/rejects_unconfigured_origin (0.00s)
+=== RUN   TestRequestOTP
+--- PASS: TestRequestOTP (0.00s)
+=== RUN   TestVerifySetsRefreshCookie
+--- PASS: TestVerifySetsRefreshCookie (0.00s)
+=== RUN   TestInvalidOriginRejectedBeforeAuth
+--- PASS: TestInvalidOriginRejectedBeforeAuth (0.00s)
+=== RUN   TestRateLimitResponse
+--- PASS: TestRateLimitResponse (0.00s)
+=== RUN   TestStaffDocumentBoundary
+=== RUN   TestStaffDocumentBoundary/anonymous
+=== RUN   TestStaffDocumentBoundary/applicant_or_disabled_token
+=== RUN   TestStaffDocumentBoundary/temporary
+=== RUN   TestStaffDocumentBoundary/no_role
+=== RUN   TestStaffDocumentBoundary/admissions
+=== RUN   TestStaffDocumentBoundary/finance
+--- PASS: TestStaffDocumentBoundary (0.00s)
+    --- PASS: TestStaffDocumentBoundary/anonymous (0.00s)
+    --- PASS: TestStaffDocumentBoundary/applicant_or_disabled_token (0.00s)
+    --- PASS: TestStaffDocumentBoundary/temporary (0.00s)
+    --- PASS: TestStaffDocumentBoundary/no_role (0.00s)
+    --- PASS: TestStaffDocumentBoundary/admissions (0.00s)
+    --- PASS: TestStaffDocumentBoundary/finance (0.00s)
+=== RUN   TestStaffHTTPIntegration
+    staff_integration_test.go:86: PASS HTTP login/session; Secure HttpOnly Strict scoped cookie; no refresh token in JSON
+    staff_integration_test.go:94: PASS applicant token and cookie rejected by Staff
+    staff_integration_test.go:133: PASS HTTP rotation/replay/logout/disable and generic login errors
+--- PASS: TestStaffHTTPIntegration (1.81s)
+=== RUN   TestStaffProfileEditRoutePermissionAndErrorMapping
+--- PASS: TestStaffProfileEditRoutePermissionAndErrorMapping (0.00s)
+=== RUN   TestStaffReferenceRoute
+--- PASS: TestStaffReferenceRoute (0.00s)
+=== RUN   TestStaffHTTPBoundary
+--- PASS: TestStaffHTTPBoundary (0.01s)
+=== RUN   TestStaffPermissionMiddleware
+--- PASS: TestStaffPermissionMiddleware (0.00s)
+=== RUN   TestStaffErrorRedaction
+--- PASS: TestStaffErrorRedaction (0.00s)
+=== RUN   TestStaffPasswordBoundary
+--- PASS: TestStaffPasswordBoundary (0.00s)
+=== RUN   TestSubmissionHTTP
+=== RUN   TestSubmissionHTTP/anonymous
+=== RUN   TestSubmissionHTTP/read
+=== RUN   TestSubmissionHTTP/submit
+=== RUN   TestSubmissionHTTP/spoof_completion
+=== RUN   TestSubmissionHTTP/missing_version
+=== RUN   TestSubmissionHTTP/invalid_requestid
+=== RUN   TestSubmissionHTTP/incomplete
+=== RUN   TestSubmissionHTTP/stale
+=== RUN   TestSubmissionHTTP/request_reused
+=== RUN   TestSubmissionHTTP/approved
+--- PASS: TestSubmissionHTTP (0.00s)
+    --- PASS: TestSubmissionHTTP/anonymous (0.00s)
+    --- PASS: TestSubmissionHTTP/read (0.00s)
+    --- PASS: TestSubmissionHTTP/submit (0.00s)
+    --- PASS: TestSubmissionHTTP/spoof_completion (0.00s)
+    --- PASS: TestSubmissionHTTP/missing_version (0.00s)
+    --- PASS: TestSubmissionHTTP/invalid_requestid (0.00s)
+    --- PASS: TestSubmissionHTTP/incomplete (0.00s)
+    --- PASS: TestSubmissionHTTP/stale (0.00s)
+    --- PASS: TestSubmissionHTTP/request_reused (0.00s)
+    --- PASS: TestSubmissionHTTP/approved (0.00s)
+=== RUN   TestSupportErrorOpenTicketLimitCarriesReason
+--- PASS: TestSupportErrorOpenTicketLimitCarriesReason (0.00s)
+=== RUN   TestSupportErrorBucketRateLimitKeepsGenericCopy
+--- PASS: TestSupportErrorBucketRateLimitKeepsGenericCopy (0.00s)
+=== RUN   TestSupportHTTPFlowAuthValidationAndErrors
+--- PASS: TestSupportHTTPFlowAuthValidationAndErrors (0.16s)
+=== RUN   TestWorkDeptHTTPOptionsOrderDatabase
+    work_dept_order_integration_test.go:89: PASS GET /v1/reference/work-dept returns 1..9 existing and 1..8,10,9 with id=10 student; id=9 อื่นๆ stays last and unchanged
+--- PASS: TestWorkDeptHTTPOptionsOrderDatabase (0.01s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	2.271s

@@ -1,0 +1,198 @@
+{
+ "testedApi": "2ebd7fc",
+ "testedWeb": "ce94cd2c",
+ "environment": "real API branch + isolated PostgreSQL, synthetic only",
+ "checks": [
+  {
+   "name": "V5 missing destination",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_policy"
+   }
+  },
+  {
+   "name": "V5 missing source binding",
+   "ok": true,
+   "detail": {
+    "status": 400,
+    "code": "invalid_request"
+   }
+  },
+  {
+   "name": "V5 other source binding",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_conflict"
+   }
+  },
+  {
+   "name": "V5 target is source",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_conflict"
+   }
+  },
+  {
+   "name": "V5 church does not match target",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_policy"
+   }
+  },
+  {
+   "name": "V5 dissolved target",
+   "ok": true,
+   "detail": {
+    "status": 404,
+    "code": "not_found"
+   }
+  },
+  {
+   "name": "V5 missing confirm dissolve",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_policy"
+   }
+  },
+  {
+   "name": "V5 replacement on dissolve",
+   "ok": true,
+   "detail": {
+    "status": 400,
+    "code": "invalid_request"
+   }
+  },
+  {
+   "name": "V5 finance-only role",
+   "ok": true,
+   "detail": {
+    "status": 403,
+    "code": "forbidden"
+   }
+  },
+  {
+   "name": "V5 POST move sole without destination",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_policy"
+   }
+  },
+  {
+   "name": "V5 unknown extra field",
+   "ok": true,
+   "detail": {
+    "status": 400,
+    "code": "invalid_request"
+   }
+  },
+  {
+   "name": "V5 no staff session returns 401",
+   "ok": true
+  },
+  {
+   "name": "V6 API blank reason rejected 400",
+   "ok": true,
+   "detail": {
+    "status": 400,
+    "code": "invalid_request"
+   }
+  },
+  {
+   "name": "V6 API 501 runes reason rejected 400",
+   "ok": true,
+   "detail": {
+    "status": 400,
+    "code": "invalid_request"
+   }
+  },
+  {
+   "name": "V6 API 1-rune reason accepted and dissolves atomically",
+   "ok": true,
+   "detail": {
+    "status": 200
+   }
+  },
+  {
+   "name": "V8 concurrent identical commands: one success, one conflict",
+   "ok": true,
+   "detail": {
+    "r1": [
+     200,
+     null
+    ],
+    "r2": [
+     409,
+     "group_conflict"
+    ]
+   }
+  },
+  {
+   "name": "V8 replay of same command returns 409 group_conflict",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_conflict"
+   }
+  },
+  {
+   "name": "V8 state has P6 once, A6 dissolved, app version incremented once (1→2)",
+   "ok": true,
+   "detail": {
+    "a": 404,
+    "memberships": 1,
+    "version": 2
+   }
+  },
+  {
+   "name": "V10 leader move without replacement rejected group_policy and state unchanged",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_policy"
+   }
+  },
+  {
+   "name": "V10 with eligible replacement succeeds, A8 remains active with R8 leader and not dissolved",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "source": "00000000-0000-4000-8000-000000001718"
+   }
+  },
+  {
+   "name": "V10 A8 still readable/active with one member",
+   "ok": true
+  },
+  {
+   "name": "V10 confirmDissolveSource on multi-member source rejected conflict",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "group_conflict"
+   }
+  },
+  {
+   "name": "V11 grouped profile standalone church edit blocked grouped_church_move_required",
+   "ok": true,
+   "detail": {
+    "status": 409,
+    "code": "grouped_church_move_required"
+   }
+  },
+  {
+   "name": "V11 ungrouped standalone church edit still succeeds",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "church": 9821
+   }
+  }
+ ],
+ "failures": []
+}
