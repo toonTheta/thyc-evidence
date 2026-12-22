@@ -6,7 +6,7 @@ Result: `/staff/applicants/:id/manage` now renders Editorial Paper v2.2 B6 inste
 
 ## Head / PR
 
-- **Web PR #114** https://github.com/Thai-YC/registration-web/pull/114 — branch `feat/thyc-185-manage-v22-web` — head `d1f399c8` (fresh from Web main `2a97b15a`; 3 commits on top of base, 23 files changed incl. `StaffDocuments/Embedded.tsx`)
+- **Web PR #114** https://github.com/Thai-YC/registration-web/pull/114 — branch `feat/thyc-185-manage-v22-web` — head `c9459f92` (fresh from Web main `2a97b15a`; 4 commits on top of base, 24 files changed incl. `StaffDocuments/Embedded.tsx`)
 - Web-only card: no API/database/permission/migration/deploy changes; synthetic isolated data only.
 
 ## What changed
@@ -21,14 +21,14 @@ Result: `/staff/applicants/:id/manage` now renders Editorial Paper v2.2 B6 inste
 - `ApplicantDetailPage`: removed legacy top back link for B6; B3 route `/staff/applicants/:id` untouched; `StaffWorkspace/styles.css` untouched.
 - Tests: updated role disclosure assertions; added B6 section/actor-UUID/legacy-DOM test and embedded documents summary test.
 
-## Verification Matrix (all rows on tested head `d1f399c8`)
+## Verification Matrix (all rows on tested head `c9459f92`)
 
 - **V1 / AC1 (1440 B6):** all B6 sections present (header/status/reload/meta, 4 chips, profile/contact + allergy, Workshop/seats, history timeline, review/documents/decision column, edit/role card, danger zone, back); 0 `.staff-detail` DOM; 6 cards radius 22/padding 24/warm border; JaoLatte h1 44px; approve orange `rgb(236,117,46)`, reject white, delete `#FF2415`; decision default approve/reject/review button fully visible; reject+reason warning + enabled button; confirm box exact v3 + confirm/cancel visible; no overflow. Evidence: `after/manage-admissions-finance-1440-*.png`, `manage-decision-{default,reject,confirm}-1440.png`, 47/47 checks, metrics.
-- **V2 / AC2 (390 responsive/a11y):** single column, no horizontal overflow, JaoLatte 31px, cards radius 18/padding 16–18, all main buttons/links ≥44px, inputs ≥44px, 4 chips stack, danger zone last before back; focus rings 3px `rgb(31,88,176)` solid offset 3px on reload/docs/reject choice/textarea/change role/delete/back/saved notice; decision default/reject/confirm fully visible; editor heading visible below sticky topbar (~88px) with first fields visible. Evidence: 390 shots + metrics.
+- **V2 / AC2 (390 responsive/a11y):** single column, no horizontal overflow, JaoLatte 31px, cards radius 18/padding 16–18, all main buttons/links ≥44px, inputs ≥44px, 4 chips stack, danger zone last before back; focus rings 3px `rgb(31,88,176)` solid offset 3px on reload/docs/reject choice/textarea/change role/delete/back/saved notice; secondary buttons and default reject choice computed `box-shadow: rgb(227, 212, 189) 3px 3px 0px 0px` (default/docs/dialog/editor/error states verified); decision default/reject/confirm fully visible; editor heading visible below sticky topbar (~88px) with first fields visible. Evidence: 390 shots + metrics.
 - **V3 / AC3 (permissions/actions):** finance-only sees no edit/role/decision/delete buttons/headings and sees documents summary; admissions-only guards for edit/role/workshop link preserved; `deleteApplicant` gate hides danger zone; decision/document review permission flags preserved; role guards tests pass. Evidence: `manage-finance-only-{1440,390}-*.png`, unit tests.
 - **V4 / AC4 (states/dialogs):** loading shows v2.2 card + 4 skeleton bars + `กำลังโหลดรายละเอียดผู้สมัคร…`; error shows alert + secondary `ลองโหลดข้อมูลใหม่`; saved shows focused success notice with 3px `#1F58B0` ring, edited value + v4 history; delete `alertdialog` modal + Escape focus restore; role disclosure and editor heading focus verified (1440 titleTop 20.2/firstField 304.6; 390 titleTop 87.6/firstField 380.8); docs disclosure reveals list; decision states screenshot-verified. Evidence: loading/error/saved/role/docs/editor/delete/decision screenshots + metrics.
 - **V5 / AC5 (regression):** B3 `/staff/applicants/:id` before vs after pixel diff none at 1440×900 and 390×844; standalone `/staff/applicants/:id/documents` before vs after pixel diff none at 1440×900 and 390×844 (`documents-regression.json`); `ds:check` 5/5 PASS; lint 0 errors (1 pre-existing warning); typecheck PASS; test 101 files/779 tests PASS; test:visual 37/37 PASS; production build PASS. Logs in `web-evidence/logs/`.
-- **V6 / AC6 (screenshots/evidence):** 21 before + 34 after = 55 PNG, exact 1440×900/390×844, captioned with page/state/viewport/tested SHA/API fixture; before checks 18/18, after checks 50/50; actor UUID scan after = 0 (before baseline = 72); B3 + standalone documents before/after pixel diff none both viewports; hosted copy `toonTheta/thyc-evidence` `docs/thyc185/`; PR #114 inline comment.
+- **V6 / AC6 (screenshots/evidence):** 21 before + 34 after = 55 PNG, exact 1440×900/390×844, captioned with page/state/viewport/tested SHA/API fixture; before checks 18/18, after checks 55/55; actor UUID scan after = 0 (before baseline = 72); B3 + standalone documents before/after pixel diff none both viewports; hosted copy `toonTheta/thyc-evidence` `docs/thyc185/`; PR #114 inline comment.
 
 ## Design QA round (Mise on 5a3f6267, fixed on 395d2bfc)
 
@@ -43,8 +43,14 @@ Result: `/staff/applicants/:id/manage` now renders Editorial Paper v2.2 B6 inste
 - Added `documents-standalone-1440.png` / `documents-standalone-390.png` before+after + 6 automated checks; evidence now 21 before + 34 after = 55 PNG; before checks 18/18, after checks 50/50; `documents-regression.json` records 0-pixel diffs.
 - Re-ran full gates on d1f399c8: ds:check 5/5 PASS; lint 0 errors (1 pre-existing warning); typecheck PASS; test 101 files/779 PASS; test:visual 37/37 PASS; build PASS.
 
+## Design QA round 2 (Vera on d1f399c8, fixed on c9459f92)
+
+- P2-1 fixed: `components.module.css` secondary button now uses `box-shadow: var(--yc-component-button-secondary-shadow)` and `ApplicationDecision/styles.css` reject choice uses `box-shadow: var(--yc-shadow-button-secondary, 3px 3px 0 #E3D4BD)`; token already includes offsets so computed shadow is valid `rgb(227, 212, 189) 3px 3px 0px 0px` on reload/docs/file/edit/role/editor-cancel/delete-cancel/error-retry/default reject. Visual snapshots stayed 37/37; standalone `/documents` and B3 pixel diff remain 0px both viewports.
+- Added 5 computed-shadow checks: default 1440, documents open, delete dialog, editor open, error retry; after checks now 55/55; evidence remains 21 before + 34 after = 55 PNG; `documents-regression.json` updated.
+- Re-ran full gates on c9459f92: ds:check 5/5 PASS; lint 0 errors (1 pre-existing warning); typecheck PASS; test 101 files/779 PASS; test:visual 37/37 PASS; build PASS.
+
 ## Notes / limits
 
 - Paired synthetic local backend binary is unchanged `e2dc6c3a` (fixture infrastructure only; not under test).
-- Visual harness flake note: earlier 5a3f6267 run dropped its own server once; final d1f399c8 run passed 37/37 in one run (log in `logs/test-visual.log`).
+- Visual harness flake note: earlier 5a3f6267 run dropped its own server once; final c9459f92 run passed 37/37 in one run (log in `logs/test-visual.log`).
 - No merge/deploy/prod writes; synthetic data only.
