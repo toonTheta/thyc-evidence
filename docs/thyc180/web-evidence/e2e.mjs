@@ -26,11 +26,14 @@ const profilePosts = [];
 page.on("pageerror", error => pageErrors.push(String(error).slice(0, 240)));
 page.on("response", response => { if (response.url().endsWith("/v1/registration/profile") && response.request().method() === "POST") profilePosts.push(response.status()); });
 const noOverflow = () => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1);
-async function shot(file, caption) {
-  await page.waitForTimeout(300);
-  await page.screenshot({ path: `${OUT}/shots/${file}`, fullPage: false });
-  const vp = page.viewportSize();
-  report.screenshots.push({ file, caption, viewport: `${vp.width}x${vp.height}`, testedWeb: report.testedWeb, testedApi: report.testedApi });
+async function shot(file, caption, targetPage = page) {
+  await targetPage.waitForTimeout(300);
+  await targetPage.screenshot({ path: `${OUT}/shots/${file}`, fullPage: false });
+  const vp = targetPage.viewportSize();
+  const finalCaption = /^0[1-8]-/.test(file)
+    ? `Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — ${caption}`
+    : caption;
+  report.screenshots.push({ file, caption: finalCaption, viewport: `${vp.width}x${vp.height}`, testedWeb: report.testedWeb, testedApi: report.testedApi });
 }
 const stepNames = ["ข้อมูลทั่วไป", "เลือก Workshop", "ใบเสร็จสมัครค่าย"];
 async function measureStepper(activeIndex) {
@@ -177,6 +180,39 @@ await page.getByRole("heading", { level: 2, name: "เลือก Workshop" }).
 check("forward/back: Workshop selection still checked after navigating all three steps", (await page.locator('input[type="radio"]:checked').count()) >= 1, { checked: await page.locator('input[type="radio"]:checked').count() });
 check("applicant pages no runtime errors", pageErrors.length === 0, pageErrors);
 await context.close();
+
+// ---------- New applicant (no profile, Workshop or receipt yet) — upcoming steps ----------
+const freshContext = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, locale: "th-TH", reducedMotion: "reduce" });
+await freshContext.addCookies([{ name: "registration_refresh", value: "1850".repeat(16), domain: "127.0.0.1", path: "/v1/auth", httpOnly: true, sameSite: "Lax" }]);
+const freshPage = await freshContext.newPage();
+const freshErrors = [];
+freshPage.on("pageerror", error => freshErrors.push(String(error).slice(0, 240)));
+await freshPage.goto(`${WEB}/`, { waitUntil: "domcontentloaded" });
+await freshPage.getByRole("button", { name: /^ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป/ }).waitFor({ timeout: 25000 });
+await freshPage.waitForTimeout(500);
+const upcomingInfo = await freshPage.evaluate(() => {
+  const nav = document.querySelector("[data-step-sticky]");
+  const buttons = nav ? [...nav.querySelectorAll("li")].map(li => ({ status: li.getAttribute("data-status"), label: li.querySelector("button")?.getAttribute("aria-label") ?? "", h: li.querySelector("button")?.getBoundingClientRect().height ?? 0, y: li.querySelector("button")?.getBoundingClientRect().y ?? 0 })) : [];
+  return { navCount: document.querySelectorAll("[data-step-sticky]").length, aside: !!document.querySelector("aside.steps-panel"), buttons, overflow: document.documentElement.scrollWidth - window.innerWidth, firstName: document.querySelector("#firstName")?.value ?? "missing" };
+});
+check("new applicant: step 1 current, steps 2 and 3 upcoming (ยังไม่เริ่ม), same horizontal top stepper",
+  upcomingInfo.navCount === 1 && !upcomingInfo.aside && upcomingInfo.buttons.length === 3 &&
+  upcomingInfo.buttons[0].status === "current" && upcomingInfo.buttons[0].label.startsWith("ขั้นตอนที่ 1 จาก 3") &&
+  upcomingInfo.buttons[1].status === "upcoming" && upcomingInfo.buttons[1].label.includes("ยังไม่เริ่ม") &&
+  upcomingInfo.buttons[2].status === "upcoming" && upcomingInfo.buttons[2].label.includes("ยังไม่เริ่ม") &&
+  upcomingInfo.buttons.every(b => b.h >= 44) && Math.max(...upcomingInfo.buttons.map(b => b.y)) - Math.min(...upcomingInfo.buttons.map(b => b.y)) <= 2 &&
+  upcomingInfo.firstName === "" && upcomingInfo.overflow <= 0,
+  upcomingInfo);
+await freshPage.evaluate(() => window.scrollTo(0, 0));
+await shot("09-applicant-new-upcoming-1440.png", "New synthetic applicant with no profile, Workshop or receipt saved yet — step 1 ข้อมูลทั่วไป is current while steps 2 เลือก Workshop and 3 ใบเสร็จสมัครค่าย show upcoming “ยังไม่เริ่ม”; same single horizontal top stepper, no vertical sidebar/overflow · 1440×900 · web 20525449 / API e2dc6c3a · synthetic", freshPage);
+await freshPage.setViewportSize({ width: 390, height: 844 });
+await freshPage.waitForTimeout(400);
+const upcoming390 = await freshPage.evaluate(() => ({ overflow: document.documentElement.scrollWidth - window.innerWidth, buttons: [...document.querySelectorAll("[data-step-sticky] li")].map(li => ({ status: li.getAttribute("data-status"), label: li.querySelector("button")?.getAttribute("aria-label") ?? "", h: li.querySelector("button")?.getBoundingClientRect().height ?? 0 })) }));
+check("new applicant 390: upcoming steps visible, horizontal row, 44px+ targets, no overflow", upcoming390.overflow <= 0 && upcoming390.buttons.map(b => b.status).join(",") === "current,upcoming,upcoming" && upcoming390.buttons[1].label.includes("ยังไม่เริ่ม") && upcoming390.buttons[2].label.includes("ยังไม่เริ่ม") && upcoming390.buttons.every(b => b.h >= 44), upcoming390);
+await freshPage.evaluate(() => window.scrollTo(0, 0));
+await shot("10-applicant-new-upcoming-390.png", "New synthetic applicant at mobile — step 1 current, steps 2–3 upcoming “ยังไม่เริ่ม” in the same horizontal top stepper; 44px+ targets, no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic", freshPage);
+check("new applicant page no runtime errors", freshErrors.length === 0, freshErrors);
+await freshContext.close();
 
 const summary = { total: report.checks.length, passed: report.checks.filter(c => c.ok).length, failed: report.failures.length, screenshots: report.screenshots.length };
 report.summary = summary;

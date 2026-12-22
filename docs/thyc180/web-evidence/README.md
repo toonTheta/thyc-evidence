@@ -30,13 +30,15 @@ All in `shots/`; exact captions with page/state/viewport/tested SHAs in `e2e-evi
 
 | Files | State |
 |---|---|
-| `01/02-applicant-step1-general-{1440,390}.png` | Step 1 ข้อมูลทั่วไป — top horizontal stepper 1→2→3 |
-| `03/04-applicant-step2-workshop-{1440,390}.png` | Step 2 เลือก Workshop — same top horizontal stepper, no left vertical stepper |
-| `05/06-applicant-step3-receipt-{1440,390}.png` | Step 3 ใบเสร็จสมัครค่าย — same top horizontal stepper, receipt/readiness intact |
+| `01/02-applicant-step1-general-{1440,390}.png` | Returning applicant (profile/Workshop/receipt already saved) — step 1 ข้อมูลทั่วไป top horizontal stepper; steps 2–3 completed |
+| `03/04-applicant-step2-workshop-{1440,390}.png` | Returning applicant — step 2 เลือก Workshop same top horizontal stepper, no left vertical stepper |
+| `05/06-applicant-step3-receipt-{1440,390}.png` | Returning applicant — step 3 ใบเสร็จสมัครค่าย same top horizontal stepper, receipt/readiness intact |
 | `07-applicant-step3-sticky-390.png` | Step 3 mobile scrolled — horizontal stepper pinned below fixed header |
 | `08-applicant-step1-validation-390.png` | Step 1 mobile validation error — stays on step 1 with shared horizontal stepper |
+| `09-applicant-new-upcoming-1440.png` | New applicant (no profile/Workshop/receipt) — step 1 current, steps 2–3 upcoming “ยังไม่เริ่ม” · 1440×900 |
+| `10-applicant-new-upcoming-390.png` | New applicant — steps 2–3 upcoming “ยังไม่เริ่ม” in horizontal top stepper · 390×844 |
 
-All 8 PNGs are exact 1440×900 or 390×844; visually inspected; no horizontal overflow or clipped labels.
+All 10 PNGs are exact 1440×900 or 390×844; visually inspected; no horizontal overflow or clipped labels.
 
 ## Gates on tested Web head `20525449` (logs in `logs/`)
 
@@ -53,6 +55,12 @@ All 8 PNGs are exact 1440×900 or 390×844; visually inspected; no horizontal ov
 - Steps 2–3 retain their existing `application-content` wrapper and WorkshopSelection/DocumentUpload/SubmissionSummary components unchanged; only the stepper placement/layout wrapper changed.
 - Mobile `.stepperNav` is sticky at `top: 58px` (below fixed AppShell header), z-index 35, full-width solid canvas bar with border; 44px+ targets; `prefers-reduced-motion` styles preserved.
 - Unit/styles tests updated: shared top stepper on all 3 steps (DOM order above content, one current, no aside/vertical duplicate) and mobile sticky CSS pinned below header.
+
+## Returning applicant vs new applicant (evidence clarity update)
+
+- Shots 01–08 are a **returning synthetic applicant** with profile, Workshop and passed receipt already saved, so completed steps 2–3 show “บันทึกครบแล้ว”; every caption now states this explicitly.
+- Shots 09–10 add a **new synthetic applicant** (`1850`, no profile/Workshop/receipt saved) showing step 1 current and steps 2–3 upcoming “ยังไม่เริ่ม” at 1440×900 and 390×844; E2E asserts the upcoming labels/statuses and 44px+ targets. No Web code/head change (`20525449`); evidence re-run 37/37 checks, 10 screenshots.
+- E2E fixture seed adds fresh synthetic user `1850` + browser refresh session for this state. No production/synthetic-private data.
 
 ## Notes / limits
 

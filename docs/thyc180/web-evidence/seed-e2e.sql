@@ -16,7 +16,8 @@ INSERT INTO users(id,email,email_verified_at,applicant_role,role_version,role_se
  ('00000000-0000-4000-8000-000000001840','thyc184-a@example.test',now(),'member',1,true,true),
  ('00000000-0000-4000-8000-000000001841','thyc184-b@example.test',now(),'YL',1,true,true),
  ('00000000-0000-4000-8000-000000001842','thyc184-c@example.test',now(),'member',1,true,true),
- ('00000000-0000-4000-8000-000000001843','thyc184-d@example.test',now(),'member',1,true,true);
+ ('00000000-0000-4000-8000-000000001843','thyc184-d@example.test',now(),'member',1,true,true),
+ ('00000000-0000-4000-8000-000000001850','thyc184-n@example.test',now(),'member',1,true,true);
 
 INSERT INTO registration_profiles(user_id,first_name,last_name,nickname,birth_date,marital_status,gender,phone,work_dept_id,occupation_other,address_line,province_id,amphure_id,district_id,postal_code,country,church_id,completed_at) VALUES
  ('00000000-0000-4000-8000-000000001840','ศิรดนัย','ทดสอบส่งได้','ดนัยทดสอบ','1995-05-05','single','male','0800001840',9841,NULL,'10 ถนนทดสอบ',9841,9842,9843,'10100',NULL,9841,now()),
@@ -71,8 +72,10 @@ INSERT INTO registration_group_members(user_id,group_id) VALUES
 -- token A (u 1840) = "1840"*16, token B (u 1841) = "1841"*16.
 INSERT INTO auth_refresh_sessions(id,user_id,user_agent,expires_at) VALUES
  ('00000000-0000-4000-8000-000000003840','00000000-0000-4000-8000-000000001840','thyc184-evidence',now()+interval '7 days'),
- ('00000000-0000-4000-8000-000000003841','00000000-0000-4000-8000-000000001841','thyc184-evidence',now()+interval '7 days');
+ ('00000000-0000-4000-8000-000000003841','00000000-0000-4000-8000-000000001841','thyc184-evidence',now()+interval '7 days'),
+ ('00000000-0000-4000-8000-000000003850','00000000-0000-4000-8000-000000001850','thyc184-evidence-fresh',now()+interval '7 days');
 INSERT INTO auth_refresh_tokens(session_id,token_digest) VALUES
  ('00000000-0000-4000-8000-000000003840',decode('e50d63fd08845e37a4492b0d9cde8ad76299e44b0fef36601e1b24b645a5ebb2','hex')),
- ('00000000-0000-4000-8000-000000003841',decode('7f066d3b347a727aa8fc32aad99203fb4ef8876f676849a3cfad1dd4301422d8','hex'));
+ ('00000000-0000-4000-8000-000000003841',decode('7f066d3b347a727aa8fc32aad99203fb4ef8876f676849a3cfad1dd4301422d8','hex')),
+ ('00000000-0000-4000-8000-000000003850',decode('05896b09ca77ddee72c1927a4be2d467122df66703ada8ca175256ce10f8f4b7','hex'));
 COMMIT;
