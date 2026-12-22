@@ -2,7 +2,7 @@ import pw from "/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83
 import { writeFile, mkdir } from "node:fs/promises";
 
 const { chromium } = pw;
-const WEB = "http://127.0.0.1:3074";
+const WEB = "http://127.0.0.1:3075";
 const API = "http://127.0.0.1:55484";
 const OUT = "/Users/siradanaisutin/OpenBot/Shared/THYC-182/web-evidence";
 const PASS = "Synthetic-182-Staff!";
@@ -13,7 +13,7 @@ const ids = {
   b: "00000000-0000-4000-8000-000000002821",
 };
 const report = {
-  testedWeb: "69534be4", testedApi: "0c620385",
+  testedWeb: "9d209560", testedApi: "0c620385",
   environment: "Next.js production build + registration-api branch fix/thyc-182-yl-demote-api + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   checks: [], failures: [], screenshots: [],
 };
@@ -68,7 +68,7 @@ const tokenP = "1820".repeat(16);
     const card = page.getByText(/สมาชิกทั่วไป · บันทึกบทบาทแล้ว/);
     await card.scrollIntoViewIfNeeded();
     await page.evaluate(() => window.scrollBy(0, -120));
-    await shot(page, `${vp.width === 1440 ? "01" : "02"}-applicant-demoted-member-${vp.width}.png`, `AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · ${vp.width}×${vp.height} · web 69534be4 / API 0c620385 · synthetic`);
+    await shot(page, `${vp.width === 1440 ? "01" : "02"}-applicant-demoted-member-${vp.width}.png`, `AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · ${vp.width}×${vp.height} · web 9d209560 / API 0c620385 · synthetic`);
 
     await page.goto(`${WEB}/yl`, { waitUntil: "domcontentloaded" });
     await page.getByText("บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL").waitFor({ timeout: 20000 });
@@ -76,7 +76,18 @@ const tokenP = "1820".repeat(16);
     const headerText = await page.locator("body").innerText();
     check(`AC3 ${vp.width} /yl shows unavailable, no manage-groups link, account detail is not YL`, await page.getByRole("link", { name: "จัดการกลุ่มผู้สมัคร" }).count() === 0 && await page.getByText("สมาชิกทั่วไป", { exact: true }).count() >= 1 && !headerText.includes("สิทธิ์ YL พร้อมใช้งาน"));
     check(`AC7 ${vp.width} /yl denied no horizontal overflow`, await noOverflow(page));
-    await shot(page, `${vp.width === 1440 ? "03" : "04"}-yl-workspace-denied-${vp.width}.png`, `AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · ${vp.width}×${vp.height} · web 69534be4 / API 0c620385 · synthetic`);
+    await shot(page, `${vp.width === 1440 ? "03" : "04"}-yl-workspace-denied-${vp.width}.png`, `AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · ${vp.width}×${vp.height} · web 9d209560 / API 0c620385 · synthetic`);
+  }
+  // Error state at /yl: role-access failure must not label the header as member.
+  await page.route("**/v1/registration/yl-access", route => route.fulfill({ status: 503, contentType: "application/json", body: JSON.stringify({ code: "unavailable", message: "synthetic failure" }) }));
+  for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
+    await page.setViewportSize(vp);
+    await page.goto(`${WEB}/yl`, { waitUntil: "domcontentloaded" });
+    await page.getByText("โหลดบทบาทไม่สำเร็จ กรุณาลองใหม่").waitFor({ timeout: 20000 });
+    await page.getByText("ตรวจสอบสิทธิ์ไม่สำเร็จ", { exact: true }).waitFor({ state: "attached", timeout: 10000 });
+    check(`AC7 ${vp.width} /yl access error header is neutral, not สมาชิกทั่วไป`, await page.getByText("สมาชิกทั่วไป", { exact: true }).count() === 0 && await page.getByText("ผู้นำกลุ่ม", { exact: true }).count() === 0 && await page.getByRole("button", { name: "โหลดบทบาทล่าสุด" }).count() === 1);
+    check(`AC7 ${vp.width} /yl access error no horizontal overflow`, await noOverflow(page));
+    await shot(page, `${vp.width === 1440 ? "11" : "12"}-yl-access-error-neutral-${vp.width}.png`, `Mise fix 2 — /yl role-access fetch fails (synthetic 503): header account detail shows “ตรวจสอบสิทธิ์ไม่สำเร็จ” (not “สมาชิกทั่วไป”), content shows “โหลดบทบาทไม่สำเร็จ กรุณาลองใหม่” with reload action · ${vp.width}×${vp.height} · web 9d209560 / API 0c620385 · synthetic`);
   }
   check("AC7 P applicant pages no runtime errors", pageErrors.length === 0, pageErrors);
   await context.close();
@@ -94,12 +105,12 @@ const tokenT = "1821".repeat(16);
   await card.scrollIntoViewIfNeeded();
   await page.evaluate(() => window.scrollBy(0, -120));
   check("AC4 active YL leader T still sees YL role label and entry", await ylLink.count() === 1 && await page.getByText(/สมาชิกทั่วไป · บันทึกบทบาทแล้ว/).count() === 0);
-  await shot(page, "05-applicant-active-yl-still-allowed-1440.png", "Regression — target group B leader (unchanged YL) still sees “ผู้นำกลุ่ม · บันทึกบทบาทแล้ว” and “เข้าสู่พื้นที่ YL” after the member move · 1440×900 · web 69534be4 / API 0c620385 · synthetic");
+  await shot(page, "05-applicant-active-yl-still-allowed-1440.png", "Regression — target group B leader (unchanged YL) still sees “ผู้นำกลุ่ม · บันทึกบทบาทแล้ว” and “เข้าสู่พื้นที่ YL” after the member move · 1440×900 · web 9d209560 / API 0c620385 · synthetic");
   await ylLink.click();
   await page.waitForURL(`${WEB}/yl`, { timeout: 15000 });
   await page.getByText("สิทธิ์ YL พร้อมใช้งาน").waitFor({ timeout: 15000 });
   check("AC4 active YL /yl workspace still ready with manage groups", await page.getByRole("link", { name: "จัดการกลุ่มผู้สมัคร" }).count() === 1);
-  await shot(page, "06-yl-workspace-active-1440.png", "Regression — unchanged leader T opens /yl: “สิทธิ์ YL พร้อมใช้งาน”, church reference and “จัดการกลุ่มผู้สมัคร” still available · 1440×900 · web 69534be4 / API 0c620385 · synthetic");
+  await shot(page, "06-yl-workspace-active-1440.png", "Regression — unchanged leader T opens /yl: “สิทธิ์ YL พร้อมใช้งาน”, church reference and “จัดการกลุ่มผู้สมัคร” still available · 1440×900 · web 9d209560 / API 0c620385 · synthetic");
   check("active YL page no runtime errors", pageErrors.length === 0, pageErrors);
   await context.close();
 }
@@ -127,16 +138,16 @@ const tokenT = "1821".repeat(16);
   await page.getByRole("heading", { level: 1 }).first().waitFor({ timeout: 15000 });
   const groupText = await page.locator("body").innerText();
   check("AC4 Staff group B page loads after move without runtime errors", pageErrors.length === 0 && groupText.length > 0, { pageErrors });
-  await shot(page, "07-staff-group-b-after-move-1440.png", "AC4 Staff group B after member moves — original leader card/detail and member count updated, destination leader unchanged · 1440×900 · web 69534be4 / API 0c620385 · synthetic");
+  await shot(page, "07-staff-group-b-after-move-1440.png", "AC4 Staff group B after member moves — original leader card/detail and member count updated, destination leader unchanged · 1440×900 · web 9d209560 / API 0c620385 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(300);
   check("AC7 Staff group B 390 no horizontal overflow", await noOverflow(page));
-  await shot(page, "08-staff-group-b-after-move-390.png", "AC4 Staff group B after member moves at mobile width — leader and member rows readable, no horizontal overflow · 390×844 · web 69534be4 / API 0c620385 · synthetic");
+  await shot(page, "08-staff-group-b-after-move-390.png", "AC4 Staff group B after member moves at mobile width — leader and member rows readable, no horizontal overflow · 390×844 · web 9d209560 / API 0c620385 · synthetic");
 
   // Direct leader demote attempt in real Staff UI: blocked by API, Thai explanation shown.
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto(`${WEB}/staff/applicants/${ids.r3}/manage`, { waitUntil: "domcontentloaded" });
-  const roleSection = page.locator('section[aria-label="บทบาทผู้สมัคร"]');
+  const roleSection = page.locator('section[aria-label="บทบาทผู้สมัคร"]').first();
   await roleSection.waitFor({ timeout: 25000 });
   await roleSection.scrollIntoViewIfNeeded();
   await roleSection.getByRole("radio", { name: "สมาชิก" }).check();
@@ -144,14 +155,19 @@ const tokenT = "1821".repeat(16);
   await roleSection.getByRole("button", { name: "ตรวจสอบการเปลี่ยนบทบาท" }).click();
   await roleSection.getByRole("button", { name: "ยืนยันการเปลี่ยนบทบาท" }).click();
   await roleSection.getByText(/บัญชีนี้ยังเป็นหัวหน้ากลุ่มอยู่/).waitFor({ timeout: 15000 });
-  check("Staff ApplicantRole direct leader demote 409 role_leader_conflict shows specific Thai message and keeps YL", blockedResponse?.status === 409 && blockedResponse?.body?.code === "role_leader_conflict" && await roleSection.getByText(/บทบาทปัจจุบัน: YL · v2/).count() === 1, blockedResponse);
+  const ylChecked = await roleSection.getByRole("radio", { name: "YL" }).isChecked();
+  const memberChecked = await roleSection.getByRole("radio", { name: "สมาชิก" }).isChecked();
+  const reasonValue = await roleSection.locator("#role-reason").inputValue();
+  const submitDisabled = await roleSection.getByRole("button", { name: "ตรวจสอบการเปลี่ยนบทบาท" }).isDisabled();
+  const alertStrong = await roleSection.locator('[role="alert"] strong').innerText().catch(() => "");
+  check("Staff ApplicantRole direct leader demote 409 shows strong Thai alert, resets radio to YL, clears reason and disables resubmit", blockedResponse?.status === 409 && blockedResponse?.body?.code === "role_leader_conflict" && await roleSection.getByText(/บทบาทปัจจุบัน: YL · v2/).count() === 1 && ylChecked && !memberChecked && reasonValue === "" && submitDisabled && alertStrong.includes("บัญชีนี้ยังเป็นหัวหน้ากลุ่มอยู่"), { blockedResponse, ylChecked, memberChecked, reasonValue, submitDisabled, alertStrong });
   await page.evaluate(() => { const el = document.querySelector('section[aria-label="บทบาทผู้สมัคร"]'); if (el) window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.scrollY - 90)); });
-  await shot(page, "09-staff-direct-demote-blocked-1440.png", "Admin guard — Staff tries to change active group leader to member: API 409 role_leader_conflict, Thai alert explains to appoint a new leader or move/dissolve the group, role stays YL · 1440×900 · web 69534be4 / API 0c620385 · synthetic");
+  await shot(page, "09-staff-direct-demote-blocked-1440.png", "Mise fix 1 — Staff tries to change active group leader to member: API 409 role_leader_conflict; strong Thai alert explains to appoint a new leader or move/dissolve the group; role stays YL · v2, radio resets to YL (สมาชิก not selected), reason cleared and submit disabled · 1440×900 · web 9d209560 / API 0c620385 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(300);
   await page.evaluate(() => { const el = document.querySelector('section[aria-label="บทบาทผู้สมัคร"]'); if (el) window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.scrollY - 80)); });
   check("AC7 Staff role alert 390 no horizontal overflow", await noOverflow(page));
-  await shot(page, "10-staff-direct-demote-blocked-390.png", "Admin guard at mobile width — same blocked direct demotion alert readable, role remains YL, no horizontal overflow · 390×844 · web 69534be4 / API 0c620385 · synthetic");
+  await shot(page, "10-staff-direct-demote-blocked-390.png", "Mise fix 1 at mobile width — strong blocked direct-demotion alert readable; role YL · v2, YL radio checked, reason cleared, submit disabled; no horizontal overflow · 390×844 · web 9d209560 / API 0c620385 · synthetic");
   await context.close();
 }
 

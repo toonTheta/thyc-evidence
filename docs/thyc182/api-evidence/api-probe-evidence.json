@@ -1,6 +1,6 @@
 {
   "testedApi": "0c620385",
-  "testedWeb": "69534be4",
+  "testedWeb": "9d209560",
   "environment": "registration-api branch fix/thyc-182-yl-demote-api + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   "checks": [
     {
@@ -253,7 +253,7 @@
             "receipt_not_passed",
             "workshops_incomplete"
           ],
-          "updatedAt": "2026-12-22T15:29:21.33239+07:00",
+          "updatedAt": "2026-12-22T15:50:26.985902+07:00",
           "deadlinePaused": false,
           "workshops": []
         },
@@ -664,8 +664,8 @@
             "foodAllergies": ""
           },
           "churchName": "คริสตจักรทดสอบต้นทาง",
-          "completedAt": "2026-12-22T15:29:19.793281+07:00",
-          "updatedAt": "2026-12-22T15:29:19.793281+07:00"
+          "completedAt": "2026-12-22T15:50:25.419382+07:00",
+          "updatedAt": "2026-12-22T15:50:25.419382+07:00"
         },
         "referenceNames": {
           "province": "จังหวัดทดสอบ",
@@ -904,8 +904,8 @@
             "foodAllergies": ""
           },
           "churchName": "คริสตจักรทดสอบปลายทาง",
-          "completedAt": "2026-12-22T15:29:19.793281+07:00",
-          "updatedAt": "2026-12-22T15:29:21.32942+07:00"
+          "completedAt": "2026-12-22T15:50:25.419382+07:00",
+          "updatedAt": "2026-12-22T15:50:26.982846+07:00"
         },
         "referenceNames": {
           "province": "จังหวัดทดสอบ",
@@ -959,7 +959,7 @@
             "receipt_not_passed",
             "workshops_incomplete"
           ],
-          "updatedAt": "2026-12-22T15:29:21.33239+07:00",
+          "updatedAt": "2026-12-22T15:50:26.985902+07:00",
           "deadlinePaused": false,
           "workshops": []
         },
@@ -969,7 +969,7 @@
             "contentVersion": 2,
             "action": "staff-church-change",
             "actorKind": "staff",
-            "actorId": "22e5baa8-b828-42e6-a72b-d65e9810a3bf",
+            "actorId": "8328c558-2f55-4c76-b524-7914370855a0",
             "reason": "V1 synthetic owner case dissolve + move",
             "status": "Draft",
             "admissions": {
@@ -980,7 +980,7 @@
               "status": "Pending",
               "version": 1
             },
-            "createdAt": "2026-12-22T15:29:21.33239+07:00"
+            "createdAt": "2026-12-22T15:50:26.985902+07:00"
           }
         ],
         "permissions": {

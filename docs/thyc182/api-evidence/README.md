@@ -1,6 +1,6 @@
 # THYC-182 API evidence — real API + isolated database, synthetic only
 
-Tested heads (exact): API `0c6203851a120091f80973191559e1bd1c54c33c` (branch `fix/thyc-182-yl-demote-api`), Web `69534be4695ead2ba2c293cdd2768481d76b1155`.
+Tested heads (exact): API `0c6203851a120091f80973191559e1bd1c54c33c` (branch `fix/thyc-182-yl-demote-api`), Web `9d209560da8ff5f9633370f01d591a2a3a2c6e34`.
 Environment: API built from tested head on `127.0.0.1:55484`; isolated PostgreSQL 17.6 `registration_feature_test` on `127.0.0.1:55433`; synthetic fixtures only (`../web-evidence/seed-e2e.sql`). No production access/writes; no migration added (none required).
 
 ## HTTP evidence (`probe-api.mjs` → `api-probe-evidence.json`, 20/20 PASS)

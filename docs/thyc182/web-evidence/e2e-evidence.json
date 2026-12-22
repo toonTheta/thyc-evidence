@@ -1,5 +1,5 @@
 {
-  "testedWeb": "69534be4",
+  "testedWeb": "9d209560",
   "testedApi": "0c620385",
   "environment": "Next.js production build + registration-api branch fix/thyc-182-yl-demote-api + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   "checks": [
@@ -48,6 +48,22 @@
       "ok": true
     },
     {
+      "name": "AC7 1440 /yl access error header is neutral, not สมาชิกทั่วไป",
+      "ok": true
+    },
+    {
+      "name": "AC7 1440 /yl access error no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 /yl access error header is neutral, not สมาชิกทั่วไป",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 /yl access error no horizontal overflow",
+      "ok": true
+    },
+    {
       "name": "AC7 P applicant pages no runtime errors",
       "ok": true,
       "detail": []
@@ -77,14 +93,21 @@
       "ok": true
     },
     {
-      "name": "Staff ApplicantRole direct leader demote 409 role_leader_conflict shows specific Thai message and keeps YL",
+      "name": "Staff ApplicantRole direct leader demote 409 shows strong Thai alert, resets radio to YL, clears reason and disables resubmit",
       "ok": true,
       "detail": {
-        "status": 409,
-        "body": {
-          "code": "role_leader_conflict",
-          "message": "Appoint another leader or move/dissolve the group before changing this leader's role to member."
-        }
+        "blockedResponse": {
+          "status": 409,
+          "body": {
+            "code": "role_leader_conflict",
+            "message": "Appoint another leader or move/dissolve the group before changing this leader's role to member."
+          }
+        },
+        "ylChecked": true,
+        "memberChecked": false,
+        "reasonValue": "",
+        "submitDisabled": true,
+        "alertStrong": "บัญชีนี้ยังเป็นหัวหน้ากลุ่มอยู่ ต้องแต่งตั้งหัวหน้ากลุ่มคนใหม่หรือย้าย/ยุบกลุ่มก่อนเปลี่ยนเป็นสมาชิก"
       }
     },
     {
@@ -96,79 +119,93 @@
   "screenshots": [
     {
       "file": "01-applicant-demoted-member-1440.png",
-      "caption": "AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "03-yl-workspace-denied-1440.png",
-      "caption": "AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "02-applicant-demoted-member-390.png",
-      "caption": "AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · 390×844 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "390x844",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "04-yl-workspace-denied-390.png",
-      "caption": "AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · 390×844 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "390x844",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "11-yl-access-error-neutral-1440.png",
+      "caption": "Mise fix 2 — /yl role-access fetch fails (synthetic 503): header account detail shows “ตรวจสอบสิทธิ์ไม่สำเร็จ” (not “สมาชิกทั่วไป”), content shows “โหลดบทบาทไม่สำเร็จ กรุณาลองใหม่” with reload action · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "9d209560",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "12-yl-access-error-neutral-390.png",
+      "caption": "Mise fix 2 — /yl role-access fetch fails (synthetic 503): header account detail shows “ตรวจสอบสิทธิ์ไม่สำเร็จ” (not “สมาชิกทั่วไป”), content shows “โหลดบทบาทไม่สำเร็จ กรุณาลองใหม่” with reload action · 390×844 · web 9d209560 / API 0c620385 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "05-applicant-active-yl-still-allowed-1440.png",
-      "caption": "Regression — target group B leader (unchanged YL) still sees “ผู้นำกลุ่ม · บันทึกบทบาทแล้ว” and “เข้าสู่พื้นที่ YL” after the member move · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "Regression — target group B leader (unchanged YL) still sees “ผู้นำกลุ่ม · บันทึกบทบาทแล้ว” and “เข้าสู่พื้นที่ YL” after the member move · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "06-yl-workspace-active-1440.png",
-      "caption": "Regression — unchanged leader T opens /yl: “สิทธิ์ YL พร้อมใช้งาน”, church reference and “จัดการกลุ่มผู้สมัคร” still available · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "Regression — unchanged leader T opens /yl: “สิทธิ์ YL พร้อมใช้งาน”, church reference and “จัดการกลุ่มผู้สมัคร” still available · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "07-staff-group-b-after-move-1440.png",
-      "caption": "AC4 Staff group B after member moves — original leader card/detail and member count updated, destination leader unchanged · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "AC4 Staff group B after member moves — original leader card/detail and member count updated, destination leader unchanged · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "08-staff-group-b-after-move-390.png",
-      "caption": "AC4 Staff group B after member moves at mobile width — leader and member rows readable, no horizontal overflow · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "AC4 Staff group B after member moves at mobile width — leader and member rows readable, no horizontal overflow · 390×844 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "390x844",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "09-staff-direct-demote-blocked-1440.png",
-      "caption": "Admin guard — Staff tries to change active group leader to member: API 409 role_leader_conflict, Thai alert explains to appoint a new leader or move/dissolve the group, role stays YL · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "Mise fix 1 — Staff tries to change active group leader to member: API 409 role_leader_conflict; strong Thai alert explains to appoint a new leader or move/dissolve the group; role stays YL · v2, radio resets to YL (สมาชิก not selected), reason cleared and submit disabled · 1440×900 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     },
     {
       "file": "10-staff-direct-demote-blocked-390.png",
-      "caption": "Admin guard at mobile width — same blocked direct demotion alert readable, role remains YL, no horizontal overflow · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "caption": "Mise fix 1 at mobile width — strong blocked direct-demotion alert readable; role YL · v2, YL radio checked, reason cleared, submit disabled; no horizontal overflow · 390×844 · web 9d209560 / API 0c620385 · synthetic",
       "viewport": "390x844",
-      "testedWeb": "69534be4",
+      "testedWeb": "9d209560",
       "testedApi": "0c620385"
     }
   ],
   "summary": {
-    "total": 16,
-    "passed": 16,
+    "total": 20,
+    "passed": 20,
     "failed": 0,
-    "screenshots": 10
+    "screenshots": 12
   }
 }
