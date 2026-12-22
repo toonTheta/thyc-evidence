@@ -1,7 +1,7 @@
 {
   "testedWeb": "fe3b6458",
-  "testedApi": "7c588231",
-  "environment": "Next.js production build from registration-web branch feat/thyc-184-applicant-submit-web fe3b6458 + registration-api branch feat/thyc-184-applicant-submit-api 7c588231 + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "testedApi": "e2dc6c3a",
+  "environment": "Next.js production build from registration-web branch feat/thyc-184-applicant-submit-web fe3b6458 + registration-api branch feat/thyc-184-applicant-submit-api e2dc6c3a + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   "checks": [
     {
       "name": "AC1/AC2 step 3 ready: submit enabled, no blocking group/endorsement alert, YL follow-ups shown as info",
@@ -102,115 +102,115 @@
   "screenshots": [
     {
       "file": "01-applicant-step3-ready-1440.png",
-      "caption": "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit — no group and no YL endorsement, yet “พร้อมส่งใบสมัครแล้ว” and “ส่งใบสมัคร” is enabled; YL group/endorsement work is shown only as neutral info “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” (no blocking alert) · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit — no group and no YL endorsement, yet “พร้อมส่งใบสมัครแล้ว” and “ส่งใบสมัคร” is enabled; YL group/endorsement work is shown only as neutral info “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” (no blocking alert) · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "02-applicant-step3-ready-390.png",
-      "caption": "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit at mobile — submit enabled, YL follow-up info visible, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit at mobile — submit enabled, YL follow-up info visible, no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "03-applicant-step3-submitted-1440.png",
-      "caption": "Applicant A step 3 after submitting through the UI — terminal status “ส่งใบสมัครแล้ว รอฝ่ายการเงินตรวจ” with YL group/endorsement follow-ups still shown as neutral info, no error alert · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A step 3 after submitting through the UI — terminal status “ส่งใบสมัครแล้ว รอฝ่ายการเงินตรวจ” with YL group/endorsement follow-ups still shown as neutral info, no error alert · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "04-applicant-step3-submitted-390.png",
-      "caption": "Applicant A step 3 after submit at mobile — Submitted status and YL follow-up info, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A step 3 after submit at mobile — Submitted status and YL follow-up info, no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "05-applicant-status-submitted-1440.png",
-      "caption": "Applicant A /status after submit — overview badge “ส่งแล้ว รอ Staff ตรวจ” and message “ส่งใบสมัครแล้ว รอ Staff ตรวจ” with applicant requirements only (profile, receipt, Workshop ready) · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A /status after submit — overview badge “ส่งแล้ว รอ Staff ตรวจ” and message “ส่งใบสมัครแล้ว รอ Staff ตรวจ” with applicant requirements only (profile, receipt, Workshop ready) · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "07-applicant-status-yl-followup-1440.png",
-      "caption": "Applicant A /status — non-blocking YL follow-up card “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” lists missing group and endorsement with note that they do not block submission · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A /status — non-blocking YL follow-up card “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” lists missing group and endorsement with note that they do not block submission · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "06-applicant-status-submitted-390.png",
-      "caption": "Applicant A /status after submit at mobile — “ส่งแล้ว รอ Staff ตรวจ” overview and Submitted message, applicant requirements only, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A /status after submit at mobile — “ส่งแล้ว รอ Staff ตรวจ” overview and Submitted message, applicant requirements only, no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "08-applicant-status-yl-followup-390.png",
-      "caption": "Applicant A /status at mobile — YL follow-up card for group and endorsement shown as non-blocking info, readable at 390 with no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Applicant A /status at mobile — YL follow-up card for group and endorsement shown as non-blocking info, readable at 390 with no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "09-yl-groups-draft-1440.png",
-      "caption": "YL B /yl/groups — YL workspace still shows the draft group (3 members incl. leader, ฉบับร่าง) and “เปิดกลุ่ม”; group confirmation and endorsement-upload work remain YL tasks · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "YL B /yl/groups — YL workspace still shows the draft group (3 members incl. leader, ฉบับร่าง) and “เปิดกลุ่ม”; group confirmation and endorsement-upload work remain YL tasks · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "10-yl-groups-draft-390.png",
-      "caption": "YL B /yl/groups at mobile — draft group card with 3 members and open-group link readable, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "YL B /yl/groups at mobile — draft group card with 3 members and open-group link readable, no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "11-staff-manage-missing-items-1440.png",
-      "caption": "Staff admissions /staff/applicants/{A}/manage after applicant submit — status “ส่งตรวจแล้ว”; completeness checklist marks group and YL endorsement as missing (YL) and lists “ยังอนุมัติไม่ได้ เพราะยังขาดรายการต่อไปนี้” with YL ownership · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Staff admissions /staff/applicants/{A}/manage after applicant submit — status “ส่งตรวจแล้ว”; completeness checklist marks group and YL endorsement as missing (YL) and lists “ยังอนุมัติไม่ได้ เพราะยังขาดรายการต่อไปนี้” with YL ownership · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "13-staff-manage-approval-blocked-1440.png",
-      "caption": "Staff admissions /staff/applicants/{A}/manage — final decision panel disables “อนุมัติใบสมัคร” and shows the missing group/endorsement items as YL work while the applicant has already submitted · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Staff admissions /staff/applicants/{A}/manage — final decision panel disables “อนุมัติใบสมัคร” and shows the missing group/endorsement items as YL work while the applicant has already submitted · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "12-staff-manage-missing-items-390.png",
-      "caption": "Staff admissions /staff/applicants/{A}/manage at mobile — missing approval items clearly listed with YL ownership, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Staff admissions /staff/applicants/{A}/manage at mobile — missing approval items clearly listed with YL ownership, no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "14-staff-manage-approval-blocked-390.png",
-      "caption": "Staff admissions /staff/applicants/{A}/manage at mobile — approval radio disabled with missing-items list (group/endorsement are YL work), no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Staff admissions /staff/applicants/{A}/manage at mobile — approval radio disabled with missing-items list (group/endorsement are YL work), no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "15-staff-applicant-detail-readiness-1440.png",
-      "caption": "Staff /staff/applicants/{A} (v2.2 applicant detail) — read-only readiness card lists missing group and endorsement (YL) and links to manage; approval stays a separate strict action · 1440×900 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Staff /staff/applicants/{A} (v2.2 applicant detail) — read-only readiness card lists missing group and endorsement (YL) and links to manage; approval stays a separate strict action · 1440×900 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     },
     {
       "file": "16-staff-applicant-detail-readiness-390.png",
-      "caption": "Staff /staff/applicants/{A} (v2.2 applicant detail) at mobile — missing approval items with YL ownership readable, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic",
+      "caption": "Staff /staff/applicants/{A} (v2.2 applicant detail) at mobile — missing approval items with YL ownership readable, no horizontal overflow · 390×844 · web fe3b6458 / API e2dc6c3a · synthetic",
       "viewport": "390x844",
       "testedWeb": "fe3b6458",
-      "testedApi": "7c588231"
+      "testedApi": "e2dc6c3a"
     }
   ],
   "summary": {

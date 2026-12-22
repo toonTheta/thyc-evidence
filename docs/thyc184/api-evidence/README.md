@@ -3,7 +3,7 @@
 Card: THYC-184 — applicant submit only checks applicant-owned prerequisites; YL group/endorsement follow-ups stay in full Staff approval readiness; Staff approval strict/unchanged; THYC-151 pending-scan preserved; response fields preserved (additive `submissionBlockers`).
 
 Tested head (exact):
-- API: `7c588231f50106c9c2052be0fb4c324f5d8c37dd` — PR #70, branch `feat/thyc-184-applicant-submit-api`
+- API: `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` — PR #70, branch `feat/thyc-184-applicant-submit-api`
 - Paired Web tested in E2E: `fe3b645825a30a85b8ce492cf45967d61e8e55e6` — PR #111
 
 Environment: registration-api built from tested head, isolated local PostgreSQL 17.6 `registration_feature_test` with migrations + `web-evidence/seed-e2e.sql`. Synthetic fixtures only; no production reads/writes.
@@ -28,7 +28,13 @@ Checks covered:
 Command: `./verify-db.sh` → `db-verify.log` summary `DB_VERIFY total=18 pass=18 fail=0`.
 Checks: A Submitted v5 snapshot/journal/audit once at v5; C no submit history; B no submit audit; A has no group membership; only original draft group exists unchanged (draft v1 leader B, 3 members); A receipt file unchanged current/Passed/activated and no endorsement file created; A/B Workshop seats unchanged; deadline unchanged; roles/church_letter_required unchanged; A submission request row recorded once (replay did not duplicate).
 
-## Go gates on tested API head `7c588231` (logs in `logs/`)
+## Tare CONDITIONAL fix (F-TARE-184-1) on `e2dc6c3a`
+
+- `internal/application/state.go` edit transition now checks `Facts.ApplicantComplete()` (profile, receipt, Workshop) instead of `Facts.Complete()` (which required YL `LetterVersion`), so complete edits on a Submitted application without endorsement stay Submitted; `KeepSubmitted` preserved.
+- Regression test `complete edit after submit without endorsement keeps Submitted` in `internal/submission/thyc184_integration_test.go` covers complete profile edit (invalidates admissions only), complete Workshop `Replace`, readiness after edits (Submitted, submissionBlockers [], full blockers group/endorsement, ready false), and incomplete edit → Changes requested. Docs updated.
+- Re-ran on `e2dc6c3a`: go vet/unit 32 pkgs PASS; DB packages PASS; API probe 15/15; DB readback 18/18; Web E2E 19/19 recaptured against new API head. Tare report: `Shared/THYC-184-review-tare/REPORT.md`.
+
+## Go gates on tested API head `e2dc6c3a` (logs in `logs/`)
 
 - `go vet ./...` PASS (`go-vet.log`)
 - `go test ./... -count=1` PASS — 32 packages (`go-unit-tests.log`)

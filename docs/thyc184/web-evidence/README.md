@@ -4,7 +4,7 @@ Card: THYC-184 — applicant submits without waiting for YL group/endorsement; Y
 
 Tested heads (exact):
 - Web: `fe3b645825a30a85b8ce492cf45967d61e8e55e6` — PR #111, branch `feat/thyc-184-applicant-submit-web`
-- API: `7c588231f50106c9c2052be0fb4c324f5d8c37dd` — PR #70, branch `feat/thyc-184-applicant-submit-api`
+- API: `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` — PR #70, branch `feat/thyc-184-applicant-submit-api`
 
 Environment: Next.js production build from the tested Web head (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`), API binary built from the tested API head, isolated local PostgreSQL 17.6 `registration_feature_test` with migrations + `seed-e2e.sql`. Synthetic fixtures only; no production data or services touched.
 
@@ -51,7 +51,11 @@ Screenshots were visually reviewed (desktop/mobile); no horizontal overflow on 3
 - Copy clarified with “ส่วน” before Staff in step 3, /status, RetentionStatus.
 - Shot 02/04 recaptured so the ready/status content is fully visible below the mobile sticky stepper.
 - Shots 15/16 renamed/captioned as v2.2 Staff applicant detail readiness (no “legacy” wording).
-- Re-ran on `fe3b6458`: ds:check, lint 0 errors (1 pre-existing warning), typecheck, test 101 files / 772 tests, visual 37/37, build; E2E 19/19 with 16 screenshots; API probe 15/15 + DB 18/18 (API unchanged `7c588231`).
+- Re-ran on `fe3b6458`: ds:check, lint 0 errors (1 pre-existing warning), typecheck, test 101 files / 772 tests, visual 37/37, build; E2E 19/19 with 16 screenshots; API probe 15/15 + DB 18/18 (API unchanged `e2dc6c3a`).
+
+## Paired API update (Tare F-TARE-184-1)
+
+- API PR #70 moved to `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` fixing edit-transition completeness for Submitted applications without endorsement. App runtime on Web head `fe3b6458` is unchanged; E2E 19/19 (16 screenshots) was re-run on the new API head with captions/evidence JSON updated to Web `fe3b6458` / API `e2dc6c3a`.
 
 ## Notes / limits
 
