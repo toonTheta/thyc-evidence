@@ -22,7 +22,7 @@ const ids = {
   d: "00000000-0000-4000-8000-000000002826",
 };
 const report = {
-  testedApi: "0c620385", testedWeb: "9d209560",
+  testedApi: "7637c095", testedWeb: "9d209560",
   environment: "registration-api branch fix/thyc-182-yl-demote-api + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   checks: [], failures: [], calls: [],
 };

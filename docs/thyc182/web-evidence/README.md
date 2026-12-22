@@ -1,6 +1,6 @@
 # THYC-182 Web evidence — real app, synthetic fixtures
 
-Tested heads (exact): Web `9d209560da8ff5f9633370f01d591a2a3a2c6e34` (PR #110 `fix/thyc-182-yl-demote-web`, second commit addressing Mise Conditional fixes), API `0c6203851a120091f80973191559e1bd1c54c33c` (PR `fix/thyc-182-yl-demote-api`).
+Tested heads (exact): Web `9d209560da8ff5f9633370f01d591a2a3a2c6e34` (PR #110 `fix/thyc-182-yl-demote-web`, second commit addressing Mise Conditional fixes), API `0c6203851a120091f80973191559e1bd1c54c33c` captured for these Web screenshots. API PR #69 later head `7637c095582ac63d55ed942436a20790efc4cb06` changes only read-only AC6 SQL + MCP metadata/errorCode mapping (HTTP endpoints unchanged); API probe/DB readback re-run 20/20 and 17/17 on `7637c095`.
 Environment: Next.js production build (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`) served on `127.0.0.1:3075`; registration-api built from the tested API head on `127.0.0.1:55484`; isolated PostgreSQL 17.6 `registration_feature_test` on `127.0.0.1:55433` with all migrations from API head.
 Data: 100% synthetic (`seed-e2e.sql`), no production data/access.
 

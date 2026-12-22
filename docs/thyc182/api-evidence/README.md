@@ -1,6 +1,6 @@
 # THYC-182 API evidence — real API + isolated database, synthetic only
 
-Tested heads (exact): API `0c6203851a120091f80973191559e1bd1c54c33c` (branch `fix/thyc-182-yl-demote-api`), Web `9d209560da8ff5f9633370f01d591a2a3a2c6e34`.
+Tested heads (exact): API `7637c095582ac63d55ed942436a20790efc4cb06` (branch `fix/thyc-182-yl-demote-api`; second commit fixes AC6 SQL + MCP metadata), Web `9d209560da8ff5f9633370f01d591a2a3a2c6e34`.
 Environment: API built from tested head on `127.0.0.1:55484`; isolated PostgreSQL 17.6 `registration_feature_test` on `127.0.0.1:55433`; synthetic fixtures only (`../web-evidence/seed-e2e.sql`). No production access/writes; no migration added (none required).
 
 ## HTTP evidence (`probe-api.mjs` → `api-probe-evidence.json`, 20/20 PASS)
@@ -28,6 +28,13 @@ Raw request/response pairs are stored in `api-probe-evidence.json` under `calls`
 - `logs/go-vet.log` PASS; `logs/go-unit-tests.log` PASS (32 packages ok).
 - `logs/go-db-tests.log` PASS on freshly migrated disposable DB: `TestRolesDatabase`, `TestGroupDatabase`, `TestGroupDissolveDatabase`, `./internal/httpserver`, `./internal/mcpserver`.
   - New/updated coverage: sole-leader dissolve demotion + audit/version + target leader unchanged; leader move with replacement demotion + replacement promotion; direct Staff leader demote rejected (`ErrLeadsGroup`/409 `role_leader_conflict`) with no version/audit change; replacement appointment demotes former leader; stale version 409 no change; injected audit failure mid-transaction rolls back role, membership, dissolve, application history and versions; replay rejected without second demotion/audit.
+
+## Tare CONDITIONAL fixes on API `7637c095`
+
+- **F-TARE-182-1 (Medium, AC6 SQL):** Q2 no longer selects non-existent `cg.name`; it joins `churchs cc ON cc.id = cg.church_id` and selects `cc.name AS current_group_church_name`. Q4 selects `g.church_id AS group_church_id` and drops the incorrect leader-profile church alias; uses psql variable `:'group_name'`. Validated on isolated synthetic PostgreSQL with `ON_ERROR_STOP=1`: Q1–Q5 execute with zero errors and return injected stale rows (`validate-reconcile-sql.sh`, `reconcile-sql-validation.log`, `RECONCILE_SQL_VALIDATION_PASS`).
+- **Low MCP (a):** `set_group_leader` description now says the new leader is promoted to YL and former leader auto-demoted to member in the same transaction when no active group remains led (no more “does not silently downgrade”).
+- **Low MCP (b):** `internal/mcpserver/errorCode` maps `applicantrole.ErrLeadsGroup` to `role_leader_conflict`; unit test `TestErrorCodeLeaderConflict` covers direct + wrapped errors.
+- Re-run on `7637c095`: `go vet ./...` PASS; `go test ./...` PASS (32 packages); DB tests `applicantrole/groups/httpserver/mcpserver` PASS; API probe 20/20 PASS; DB readback 17/17 PASS. No HTTP endpoint behavior changed vs `0c620385`; Web PR #110 screenshots remain on Web `9d209560` (captured against API `0c620385`; API probe re-run on `7637c095`).
 
 ## Production reconciliation (AC6)
 

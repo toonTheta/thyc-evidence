@@ -31,13 +31,14 @@ SELECT u.id,
        p.church_id,
        c.name AS profile_church_name,
        m.group_id AS current_group_id,
-       cg.name AS current_group_church_name,
+       cc.name AS current_group_church_name,
        cg.dissolved_at AS current_group_dissolved_at
 FROM users u
 LEFT JOIN registration_profiles p ON p.user_id = u.id
 LEFT JOIN churchs c ON c.id = p.church_id
 LEFT JOIN registration_group_members m ON m.user_id = u.id
 LEFT JOIN registration_groups cg ON cg.id = m.group_id
+LEFT JOIN churchs cc ON cc.id = cg.church_id
 WHERE u.applicant_role = 'YL'
   AND NOT EXISTS (
     SELECT 1 FROM registration_groups g
@@ -75,15 +76,15 @@ WHERE g.dissolved_at IS NULL
   AND (u.applicant_role <> 'YL' OR p.church_id IS DISTINCT FROM g.church_id)
 ORDER BY g.created_at, g.id;
 
--- Q4) Owner-reported case lookup — replace :group_name with a bound parameter
--- (for example 'ไมตรีจิตหลังสวน'); read-only, no wildcard interpolation.
+-- Q4) Owner-reported case lookup — psql variable :'group_name' (or a bound
+-- parameter, for example 'ไมตรีจิตหลังสวน'); read-only, no wildcard interpolation.
 -- Shows the current leader/role, member roles and any stale YL member.
 SELECT g.id AS group_id,
        g.status,
        g.version,
        g.leader_id,
        lu.applicant_role AS leader_role,
-       p.church_id AS group_church_id,
+       g.church_id AS group_church_id,
        (SELECT count(*) FROM registration_group_members m WHERE m.group_id = g.id) AS member_count,
        jsonb_agg(jsonb_build_object(
          'userId', m.user_id,
@@ -97,12 +98,11 @@ SELECT g.id AS group_id,
 FROM registration_groups g
 JOIN churchs gc ON gc.id = g.church_id
 JOIN users lu ON lu.id = g.leader_id
-LEFT JOIN registration_profiles p ON p.user_id = lu.id
 JOIN registration_group_members m ON m.group_id = g.id
 JOIN users mu ON mu.id = m.user_id
 WHERE g.dissolved_at IS NULL
-  AND gc.name = :group_name
-GROUP BY g.id, g.status, g.version, g.leader_id, lu.applicant_role, p.church_id;
+  AND gc.name = :'group_name'
+GROUP BY g.id, g.status, g.version, g.leader_id, lu.applicant_role, g.church_id;
 
 -- Q5) Historical dissolved groups whose retained leader_id is still YL in
 -- users (history keeps leader_id by design; role is the actionable part).

@@ -13,7 +13,7 @@ Gordon/owner may ask Theo to run the read-only queries in `reconcile-readonly.sq
 
 ## 2. Read-only assessment (Theo, owner approval)
 
-1. Run `reconcile-readonly.sql` Q1–Q5 on a read-only connection or restored copy of the production database. Do not run it against a writer role.
+1. Run `reconcile-readonly.sql` Q1–Q5 on a read-only connection or restored copy of the production database. Do not run it against a writer role. (`:group_name` in Q4 is a psql variable; pass e.g. `-v group_name='…'` or replace with a bound parameter.) The prepared SQL is validated on isolated synthetic PostgreSQL with `ON_ERROR_STOP=1` via `api-evidence/validate-reconcile-sql.sh`: Q2 resolves current group church via `churchs cc ON cc.id = cg.church_id`, Q4 selects `g.church_id AS group_church_id`; Q1–Q5 execute with zero errors and return the synthetic stale rows (`api-evidence/reconcile-sql-validation.log`).
 2. Share only counts and synthetic IDs (redact emails/names before pasting into PR/Jira); capture query timestamp, DB snapshot/backup reference, and result checksum.
 3. Expected interpretation:
    - **Q2** = accounts to demote via the normal audited Staff role endpoint (`PUT /v1/staff/applicants/{userID}/role` with `role: member`, `expectedVersion`, reason `ย้ายเข้าเป็นสมาชิกกลุ่มอื่น/ยุบกลุ่มเดิม`).
