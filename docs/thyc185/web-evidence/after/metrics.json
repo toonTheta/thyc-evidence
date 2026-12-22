@@ -1,0 +1,212 @@
+[
+  {
+    "state": "admissions-finance",
+    "viewport": "1440x900",
+    "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+    "overflow": 0,
+    "uuidMatches": 0,
+    "legacyStaffDetail": 0,
+    "h1": "ศิรดนัย ทดสอบจัดการ",
+    "h1Font": {
+      "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+      "size": "44px",
+      "weight": "700",
+      "lineHeight": "56.32px"
+    },
+    "card": {
+      "radius": "22px",
+      "padding": "24px",
+      "border": "1px solid rgb(230, 217, 198)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "cards": 6,
+    "smallTargets": [],
+    "visibleButtons": [
+      "ออกจากระบบ",
+      "โหลดข้อมูลล่าสุด",
+      "เปิดตรวจเอกสาร 2 ฉบับ",
+      "ตรวจสอบการตัดสิน",
+      "แก้ไขข้อมูลผู้สมัคร",
+      "เปลี่ยนบทบาท",
+      "ลบผู้สมัคร",
+      "กลับไปหน้าผู้สมัคร"
+    ],
+    "headings": [
+      "ความครบถ้วนของใบสมัคร",
+      "ข้อมูลส่วนตัวและที่ติดต่อ",
+      "Workshop และที่นั่ง",
+      "ประวัติใบสมัครและการตรวจ",
+      "ตรวจและดูแลใบสมัคร",
+      "แก้ไขข้อมูลและบทบาท",
+      "ลบผู้สมัคร"
+    ]
+  },
+  {
+    "state": "focus-rings",
+    "viewport": "1440x900",
+    "rings": [
+      {
+        "name": "reload",
+        "val": {
+          "target": "button",
+          "style": "solid",
+          "width": "3px",
+          "color": "rgb(31, 88, 176)",
+          "offset": "3px"
+        }
+      },
+      {
+        "name": "docs-toggle",
+        "val": {
+          "target": "button",
+          "style": "solid",
+          "width": "3px",
+          "color": "rgb(31, 88, 176)",
+          "offset": "3px"
+        }
+      },
+      {
+        "name": "reject-choice",
+        "val": {
+          "target": "label",
+          "style": "solid",
+          "width": "3px",
+          "color": "rgb(31, 88, 176)",
+          "offset": "3px"
+        }
+      },
+      {
+        "name": "change-role",
+        "val": {
+          "target": "button",
+          "style": "solid",
+          "width": "3px",
+          "color": "rgb(31, 88, 176)",
+          "offset": "3px"
+        }
+      },
+      {
+        "name": "delete",
+        "val": {
+          "target": "button",
+          "style": "solid",
+          "width": "3px",
+          "color": "rgb(31, 88, 176)",
+          "offset": "3px"
+        }
+      },
+      {
+        "name": "back",
+        "val": {
+          "target": "a",
+          "style": "solid",
+          "width": "3px",
+          "color": "rgb(31, 88, 176)",
+          "offset": "3px"
+        }
+      }
+    ]
+  },
+  {
+    "state": "admissions-finance",
+    "viewport": "390x844",
+    "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+    "overflow": 0,
+    "uuidMatches": 0,
+    "legacyStaffDetail": 0,
+    "h1": "ศิรดนัย ทดสอบจัดการ",
+    "h1Font": {
+      "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+      "size": "31px",
+      "weight": "700",
+      "lineHeight": "41.54px"
+    },
+    "card": {
+      "radius": "18px",
+      "padding": "18px 16px",
+      "border": "1px solid rgb(230, 217, 198)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "cards": 6,
+    "smallTargets": [],
+    "visibleButtons": [
+      "เพิ่มเติมเพิ่มเติม",
+      "โหลดข้อมูลล่าสุด",
+      "เปิดตรวจเอกสาร 2 ฉบับ",
+      "ตรวจสอบการตัดสิน",
+      "แก้ไขข้อมูลผู้สมัคร",
+      "เปลี่ยนบทบาท",
+      "ลบผู้สมัคร",
+      "กลับไปหน้าผู้สมัคร"
+    ],
+    "headings": [
+      "ความครบถ้วนของใบสมัคร",
+      "ข้อมูลส่วนตัวและที่ติดต่อ",
+      "Workshop และที่นั่ง",
+      "ประวัติใบสมัครและการตรวจ",
+      "ตรวจและดูแลใบสมัคร",
+      "แก้ไขข้อมูลและบทบาท",
+      "ลบผู้สมัคร"
+    ]
+  },
+  {
+    "state": "editor-open",
+    "viewport": "1440x900",
+    "y": 2384,
+    "focus": "staff-profile-edit-title",
+    "titleTop": 642.71875
+  },
+  {
+    "state": "loading",
+    "viewport": "390x844",
+    "overflow": 0,
+    "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+    "cards": 1,
+    "skeleton": 4
+  },
+  {
+    "state": "error",
+    "viewport": "390x844",
+    "overflow": 0,
+    "alert": "โหลดข้อมูลผู้สมัครไม่สำเร็จ กรุณาลองใหม่",
+    "retry": true,
+    "cards": 1,
+    "uuid": false
+  },
+  {
+    "state": "finance-only",
+    "viewport": "1440x900",
+    "overflow": 0,
+    "hasEdit": false,
+    "hasRole": false,
+    "hasDecision": false,
+    "hasDelete": false,
+    "hasDocsToggle": true,
+    "uuid": false
+  },
+  {
+    "state": "finance-only",
+    "viewport": "390x844",
+    "overflow": 0,
+    "small": []
+  },
+  {
+    "state": "b3-regression",
+    "viewport": "390x844",
+    "overflow": 0,
+    "legacy": 0
+  },
+  {
+    "state": "saved",
+    "viewport": "1440x900",
+    "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
+    "outlineWidth": "3px",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(31, 88, 176)",
+    "outlineOffset": "3px",
+    "overflow": 0,
+    "editedVisible": true,
+    "uuid": false,
+    "historyText": true
+  }
+]

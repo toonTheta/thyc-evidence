@@ -1,0 +1,394 @@
+{
+  "mode": "before",
+  "testedWeb": "2a97b15a",
+  "testedApi": "e2dc6c3a",
+  "environment": "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "admissions-finance 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "before 1440: legacy UI leaks actor UUIDs (pre-fix baseline)",
+      "ok": true,
+      "detail": 72
+    },
+    {
+      "name": "admissions-finance 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "before 390: legacy UI leaks actor UUIDs (pre-fix baseline)",
+      "ok": true,
+      "detail": 72
+    },
+    {
+      "name": "before: manage page has no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "loading: status text visible, no overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+        "cards": 0,
+        "skeleton": 0
+      }
+    },
+    {
+      "name": "error: alert + secondary retry visible, no overflow, no private data/UUID",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "alert": "โหลดข้อมูลผู้สมัครไม่สำเร็จ กรุณาลองใหม่",
+        "retry": true,
+        "cards": 0,
+        "uuid": false
+      }
+    },
+    {
+      "name": "before finance-only 1440: legacy hides unauthorized actions (pre-fix baseline)",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "hasEdit": false,
+        "hasRole": false,
+        "hasDecision": false,
+        "hasDelete": false,
+        "hasDocsToggle": false,
+        "uuid": true
+      }
+    },
+    {
+      "name": "finance-only 390: no overflow and targets >=44",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "small": []
+      }
+    },
+    {
+      "name": "finance-only: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "B3 regression 390: no overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "legacy": 0
+      }
+    },
+    {
+      "name": "B3 regression: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "before saved 1440: legacy saved notice + edited value + v4 history (pre-fix baseline)",
+      "ok": true,
+      "detail": {
+        "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(8, 93, 58)",
+        "overflow": 0,
+        "editedVisible": true,
+        "uuid": true,
+        "historyText": true
+      }
+    },
+    {
+      "name": "saved 390: no overflow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "saved: no page/console errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "manage-admissions-finance-1440-top.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) top · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-1440-actions.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) review/actions column · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-1440-bottom.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) history/edit/delete/back · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-top.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) top · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-mid.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) workshop/history · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-actions.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) review/documents/decision · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-bottom.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — admissions+finance (full) edit/role/delete/back · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-loading-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — loading · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-loading-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — loading · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-error-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — load error with retry · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-error-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — load error with retry · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-1440-top.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — finance-only top · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-1440-actions.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-390-top.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — finance-only top · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-390-actions.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "b3-applicant-detail-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "b3-applicant-detail-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-saved-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-saved-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    }
+  ],
+  "metrics": [
+    {
+      "state": "admissions-finance",
+      "viewport": "1440x900",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+      "overflow": 0,
+      "uuidMatches": 72,
+      "legacyStaffDetail": 1,
+      "h1": "ศิรดนัย ทดสอบจัดการ",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "32px",
+        "weight": "700",
+        "lineHeight": "48px"
+      },
+      "card": {
+        "radius": "0px",
+        "padding": "0px",
+        "border": "0px solid rgb(34, 32, 33)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "cards": 0,
+      "smallTargets": [],
+      "visibleButtons": [
+        "ออกจากระบบ",
+        "โหลดข้อมูลล่าสุด",
+        "แก้ไขข้อมูล",
+        "ตรวจสอบการเปลี่ยนบทบาท",
+        "รีเฟรชรายการ",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ตรวจสอบการตัดสิน",
+        "ลบผู้สมัคร"
+      ],
+      "headings": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลทั่วไป",
+        "ที่อยู่และคริสตจักร",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร"
+      ]
+    },
+    {
+      "state": "admissions-finance",
+      "viewport": "390x844",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+      "overflow": 0,
+      "uuidMatches": 72,
+      "legacyStaffDetail": 1,
+      "h1": "ศิรดนัย ทดสอบจัดการ",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "28px",
+        "weight": "700",
+        "lineHeight": "42px"
+      },
+      "card": {
+        "radius": "0px",
+        "padding": "0px",
+        "border": "0px solid rgb(34, 32, 33)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "cards": 0,
+      "smallTargets": [],
+      "visibleButtons": [
+        "เพิ่มเติมเพิ่มเติม",
+        "โหลดข้อมูลล่าสุด",
+        "แก้ไขข้อมูล",
+        "ตรวจสอบการเปลี่ยนบทบาท",
+        "รีเฟรชรายการ",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ตรวจสอบการตัดสิน",
+        "ลบผู้สมัคร"
+      ],
+      "headings": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลทั่วไป",
+        "ที่อยู่และคริสตจักร",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร"
+      ]
+    },
+    {
+      "state": "loading",
+      "viewport": "390x844",
+      "overflow": 0,
+      "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+      "cards": 0,
+      "skeleton": 0
+    },
+    {
+      "state": "error",
+      "viewport": "390x844",
+      "overflow": 0,
+      "alert": "โหลดข้อมูลผู้สมัครไม่สำเร็จ กรุณาลองใหม่",
+      "retry": true,
+      "cards": 0,
+      "uuid": false
+    },
+    {
+      "state": "finance-only",
+      "viewport": "1440x900",
+      "overflow": 0,
+      "hasEdit": false,
+      "hasRole": false,
+      "hasDecision": false,
+      "hasDelete": false,
+      "hasDocsToggle": false,
+      "uuid": true
+    },
+    {
+      "state": "finance-only",
+      "viewport": "390x844",
+      "overflow": 0,
+      "small": []
+    },
+    {
+      "state": "b3-regression",
+      "viewport": "390x844",
+      "overflow": 0,
+      "legacy": 0
+    },
+    {
+      "state": "saved",
+      "viewport": "1440x900",
+      "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(8, 93, 58)",
+      "overflow": 0,
+      "editedVisible": true,
+      "uuid": true,
+      "historyText": true
+    }
+  ],
+  "ok": true
+}

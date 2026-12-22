@@ -1,0 +1,802 @@
+{
+  "mode": "after",
+  "testedWeb": "5a3f6267",
+  "testedApi": "e2dc6c3a",
+  "environment": "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "admissions-finance 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "admissions-finance 1440: no actor UUID leaked in visible text/aria",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "admissions-finance 1440: no legacy .staff-detail DOM",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "after 1440: JaoLatte display title 44px",
+      "ok": true,
+      "detail": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "44px",
+        "weight": "700",
+        "lineHeight": "56.32px"
+      }
+    },
+    {
+      "name": "after 1440: card radius 22px / padding 24px / warm #E6D9C6 border (1.5px token)",
+      "ok": true,
+      "detail": {
+        "radius": "22px",
+        "padding": "24px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "bg": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "name": "after 1440: primary interactive targets >=44px height",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "after 1440: B6 section heading ความครบถ้วนของใบสมัคร",
+      "ok": true,
+      "detail": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "name": "after 1440: B6 section heading ข้อมูลส่วนตัวและที่ติดต่อ",
+      "ok": true,
+      "detail": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "name": "after 1440: B6 section heading Workshop และที่นั่ง",
+      "ok": true,
+      "detail": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "name": "after 1440: B6 section heading ประวัติใบสมัครและการตรวจ",
+      "ok": true,
+      "detail": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "name": "after 1440: B6 section heading ตรวจและดูแลใบสมัคร",
+      "ok": true,
+      "detail": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "name": "after 1440: B6 section heading แก้ไขข้อมูลและบทบาท",
+      "ok": true,
+      "detail": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "name": "after 1440: approve uses Editorial orange primary, reject white secondary",
+      "ok": true,
+      "detail": {
+        "approveBg": "rgb(236, 117, 46)",
+        "approveBorder": "rgb(34, 32, 33)",
+        "approveEnabled": true,
+        "rejectBg": "rgb(255, 255, 255)",
+        "rejectBorder": "rgb(230, 217, 198)",
+        "deleteBg": "rgb(255, 36, 21)"
+      }
+    },
+    {
+      "name": "after 1440: delete button uses danger red #FF2415",
+      "ok": true,
+      "detail": {
+        "approveBg": "rgb(236, 117, 46)",
+        "approveBorder": "rgb(34, 32, 33)",
+        "approveEnabled": true,
+        "rejectBg": "rgb(255, 255, 255)",
+        "rejectBorder": "rgb(230, 217, 198)",
+        "deleteBg": "rgb(255, 36, 21)"
+      }
+    },
+    {
+      "name": "after 1440: focus rings are 3px #1F58B0 offset 3px on manage controls",
+      "ok": true,
+      "detail": [
+        {
+          "name": "reload",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "docs-toggle",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "reject-choice",
+          "val": {
+            "target": "label",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "change-role",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "delete",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "back",
+          "val": {
+            "target": "a",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "admissions-finance 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "admissions-finance 390: no actor UUID leaked in visible text/aria",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "after 390: no legacy .staff-detail DOM",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "after 390: JaoLatte display title 31px",
+      "ok": true,
+      "detail": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "31px",
+        "weight": "700",
+        "lineHeight": "41.54px"
+      }
+    },
+    {
+      "name": "after 390: card radius 18px / padding 16-18px / warm #E6D9C6 border (1.5px token)",
+      "ok": true,
+      "detail": {
+        "radius": "18px",
+        "padding": "18px 16px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "bg": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "name": "after 390: main interactive targets >=44px height",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "after 390 role open: no overflow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "after 1440 delete dialog: alertdialog modal with labelled title",
+      "ok": true,
+      "detail": {
+        "label": "_r_4_",
+        "modal": "true",
+        "h2": "ลบผู้สมัครถาวร"
+      }
+    },
+    {
+      "name": "after 1440 delete dialog: Escape closes and restores trigger focus",
+      "ok": true,
+      "detail": "ลบผู้สมัคร"
+    },
+    {
+      "name": "after 390 delete dialog: no overflow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "after 1440 editor: opening scrolls editor heading into view and focuses it",
+      "ok": true,
+      "detail": {
+        "y": 2384,
+        "focus": "staff-profile-edit-title",
+        "titleTop": 642.71875
+      }
+    },
+    {
+      "name": "after 1440 editor: no horizontal overflow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "after 390 editor: no horizontal overflow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "after: manage page has no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "loading: status text visible, no overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+        "cards": 1,
+        "skeleton": 4
+      }
+    },
+    {
+      "name": "after loading: v2.2 card/skeleton layout",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+        "cards": 1,
+        "skeleton": 4
+      }
+    },
+    {
+      "name": "error: alert + secondary retry visible, no overflow, no private data/UUID",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "alert": "โหลดข้อมูลผู้สมัครไม่สำเร็จ กรุณาลองใหม่",
+        "retry": true,
+        "cards": 1,
+        "uuid": false
+      }
+    },
+    {
+      "name": "after error: framed in v2.2 card",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "finance-only 1440: no edit/role/decision/delete controls, docs toggle shown, no UUID, overflow 0",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "hasEdit": false,
+        "hasRole": false,
+        "hasDecision": false,
+        "hasDelete": false,
+        "hasDocsToggle": true,
+        "uuid": false
+      }
+    },
+    {
+      "name": "finance-only 390: no overflow and targets >=44",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "small": []
+      }
+    },
+    {
+      "name": "finance-only: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "B3 regression 390: no overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0,
+        "legacy": 0
+      }
+    },
+    {
+      "name": "B3 regression: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "saved 1440: success notice visible and focused #1F58B0, edited value + v4 history, no UUID/overflow",
+      "ok": true,
+      "detail": {
+        "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
+        "outlineWidth": "3px",
+        "outlineStyle": "solid",
+        "outlineColor": "rgb(31, 88, 176)",
+        "outlineOffset": "3px",
+        "overflow": 0,
+        "editedVisible": true,
+        "uuid": false,
+        "historyText": true
+      }
+    },
+    {
+      "name": "saved 390: no overflow",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "saved: no page/console errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "manage-admissions-finance-1440-top.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) top · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-1440-actions.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) review/actions column · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-1440-bottom.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) history/edit/delete/back · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-top.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) top · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-mid.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) workshop/history · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-actions.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) review/documents/decision · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-admissions-finance-390-bottom.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — admissions+finance (full) edit/role/delete/back · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-role-open-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — role change disclosure opened · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-role-open-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — role change disclosure opened · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-documents-open-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — documents summary expanded with review list · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-delete-dialog-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — delete applicant confirmation dialog · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-delete-dialog-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — delete applicant confirmation dialog · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-editor-open-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — inline profile editor opened (Editorial v2.2) · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-editor-open-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — inline profile editor opened (Editorial v2.2) · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-loading-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — loading · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-loading-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — loading · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-error-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — load error with retry · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-error-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — load error with retry · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-1440-top.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — finance-only top · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-1440-actions.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-390-top.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — finance-only top · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-finance-only-390-actions.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "b3-applicant-detail-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "b3-applicant-detail-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-saved-1440.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 1440×900 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "manage-saved-390.png",
+      "caption": "AFTER (head 5a3f6267) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 390×844 · web 5a3f6267 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "5a3f6267",
+      "testedApi": "e2dc6c3a"
+    }
+  ],
+  "metrics": [
+    {
+      "state": "admissions-finance",
+      "viewport": "1440x900",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+      "overflow": 0,
+      "uuidMatches": 0,
+      "legacyStaffDetail": 0,
+      "h1": "ศิรดนัย ทดสอบจัดการ",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "44px",
+        "weight": "700",
+        "lineHeight": "56.32px"
+      },
+      "card": {
+        "radius": "22px",
+        "padding": "24px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "cards": 6,
+      "smallTargets": [],
+      "visibleButtons": [
+        "ออกจากระบบ",
+        "โหลดข้อมูลล่าสุด",
+        "เปิดตรวจเอกสาร 2 ฉบับ",
+        "ตรวจสอบการตัดสิน",
+        "แก้ไขข้อมูลผู้สมัคร",
+        "เปลี่ยนบทบาท",
+        "ลบผู้สมัคร",
+        "กลับไปหน้าผู้สมัคร"
+      ],
+      "headings": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "state": "focus-rings",
+      "viewport": "1440x900",
+      "rings": [
+        {
+          "name": "reload",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "docs-toggle",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "reject-choice",
+          "val": {
+            "target": "label",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "change-role",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "delete",
+          "val": {
+            "target": "button",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        },
+        {
+          "name": "back",
+          "val": {
+            "target": "a",
+            "style": "solid",
+            "width": "3px",
+            "color": "rgb(31, 88, 176)",
+            "offset": "3px"
+          }
+        }
+      ]
+    },
+    {
+      "state": "admissions-finance",
+      "viewport": "390x844",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+      "overflow": 0,
+      "uuidMatches": 0,
+      "legacyStaffDetail": 0,
+      "h1": "ศิรดนัย ทดสอบจัดการ",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "31px",
+        "weight": "700",
+        "lineHeight": "41.54px"
+      },
+      "card": {
+        "radius": "18px",
+        "padding": "18px 16px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "cards": 6,
+      "smallTargets": [],
+      "visibleButtons": [
+        "เพิ่มเติมเพิ่มเติม",
+        "โหลดข้อมูลล่าสุด",
+        "เปิดตรวจเอกสาร 2 ฉบับ",
+        "ตรวจสอบการตัดสิน",
+        "แก้ไขข้อมูลผู้สมัคร",
+        "เปลี่ยนบทบาท",
+        "ลบผู้สมัคร",
+        "กลับไปหน้าผู้สมัคร"
+      ],
+      "headings": [
+        "ความครบถ้วนของใบสมัคร",
+        "ข้อมูลส่วนตัวและที่ติดต่อ",
+        "Workshop และที่นั่ง",
+        "ประวัติใบสมัครและการตรวจ",
+        "ตรวจและดูแลใบสมัคร",
+        "แก้ไขข้อมูลและบทบาท",
+        "ลบผู้สมัคร"
+      ]
+    },
+    {
+      "state": "editor-open",
+      "viewport": "1440x900",
+      "y": 2384,
+      "focus": "staff-profile-edit-title",
+      "titleTop": 642.71875
+    },
+    {
+      "state": "loading",
+      "viewport": "390x844",
+      "overflow": 0,
+      "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+      "cards": 1,
+      "skeleton": 4
+    },
+    {
+      "state": "error",
+      "viewport": "390x844",
+      "overflow": 0,
+      "alert": "โหลดข้อมูลผู้สมัครไม่สำเร็จ กรุณาลองใหม่",
+      "retry": true,
+      "cards": 1,
+      "uuid": false
+    },
+    {
+      "state": "finance-only",
+      "viewport": "1440x900",
+      "overflow": 0,
+      "hasEdit": false,
+      "hasRole": false,
+      "hasDecision": false,
+      "hasDelete": false,
+      "hasDocsToggle": true,
+      "uuid": false
+    },
+    {
+      "state": "finance-only",
+      "viewport": "390x844",
+      "overflow": 0,
+      "small": []
+    },
+    {
+      "state": "b3-regression",
+      "viewport": "390x844",
+      "overflow": 0,
+      "legacy": 0
+    },
+    {
+      "state": "saved",
+      "viewport": "1440x900",
+      "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
+      "outlineWidth": "3px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(31, 88, 176)",
+      "outlineOffset": "3px",
+      "overflow": 0,
+      "editedVisible": true,
+      "uuid": false,
+      "historyText": true
+    }
+  ],
+  "ok": true
+}

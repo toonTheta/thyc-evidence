@@ -1,0 +1,141 @@
+[
+  {
+    "state": "admissions-finance",
+    "viewport": "1440x900",
+    "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+    "overflow": 0,
+    "uuidMatches": 72,
+    "legacyStaffDetail": 1,
+    "h1": "ศิรดนัย ทดสอบจัดการ",
+    "h1Font": {
+      "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+      "size": "32px",
+      "weight": "700",
+      "lineHeight": "48px"
+    },
+    "card": {
+      "radius": "0px",
+      "padding": "0px",
+      "border": "0px solid rgb(34, 32, 33)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    "cards": 0,
+    "smallTargets": [],
+    "visibleButtons": [
+      "ออกจากระบบ",
+      "โหลดข้อมูลล่าสุด",
+      "แก้ไขข้อมูล",
+      "ตรวจสอบการเปลี่ยนบทบาท",
+      "รีเฟรชรายการ",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1",
+      "ตรวจสอบการตัดสิน",
+      "ลบผู้สมัคร"
+    ],
+    "headings": [
+      "ความครบถ้วนของใบสมัคร",
+      "ข้อมูลทั่วไป",
+      "ที่อยู่และคริสตจักร",
+      "Workshop และที่นั่ง",
+      "ประวัติใบสมัครและการตรวจ",
+      "ตรวจและดูแลใบสมัคร"
+    ]
+  },
+  {
+    "state": "admissions-finance",
+    "viewport": "390x844",
+    "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
+    "overflow": 0,
+    "uuidMatches": 72,
+    "legacyStaffDetail": 1,
+    "h1": "ศิรดนัย ทดสอบจัดการ",
+    "h1Font": {
+      "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+      "size": "28px",
+      "weight": "700",
+      "lineHeight": "42px"
+    },
+    "card": {
+      "radius": "0px",
+      "padding": "0px",
+      "border": "0px solid rgb(34, 32, 33)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    "cards": 0,
+    "smallTargets": [],
+    "visibleButtons": [
+      "เพิ่มเติมเพิ่มเติม",
+      "โหลดข้อมูลล่าสุด",
+      "แก้ไขข้อมูล",
+      "ตรวจสอบการเปลี่ยนบทบาท",
+      "รีเฟรชรายการ",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1",
+      "ตรวจสอบการตัดสิน",
+      "ลบผู้สมัคร"
+    ],
+    "headings": [
+      "ความครบถ้วนของใบสมัคร",
+      "ข้อมูลทั่วไป",
+      "ที่อยู่และคริสตจักร",
+      "Workshop และที่นั่ง",
+      "ประวัติใบสมัครและการตรวจ",
+      "ตรวจและดูแลใบสมัคร"
+    ]
+  },
+  {
+    "state": "loading",
+    "viewport": "390x844",
+    "overflow": 0,
+    "status": "กำลังโหลดรายละเอียดผู้สมัคร…",
+    "cards": 0,
+    "skeleton": 0
+  },
+  {
+    "state": "error",
+    "viewport": "390x844",
+    "overflow": 0,
+    "alert": "โหลดข้อมูลผู้สมัครไม่สำเร็จ กรุณาลองใหม่",
+    "retry": true,
+    "cards": 0,
+    "uuid": false
+  },
+  {
+    "state": "finance-only",
+    "viewport": "1440x900",
+    "overflow": 0,
+    "hasEdit": false,
+    "hasRole": false,
+    "hasDecision": false,
+    "hasDelete": false,
+    "hasDocsToggle": false,
+    "uuid": true
+  },
+  {
+    "state": "finance-only",
+    "viewport": "390x844",
+    "overflow": 0,
+    "small": []
+  },
+  {
+    "state": "b3-regression",
+    "viewport": "390x844",
+    "overflow": 0,
+    "legacy": 0
+  },
+  {
+    "state": "saved",
+    "viewport": "1440x900",
+    "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
+    "outlineWidth": "3px",
+    "outlineColor": "rgb(8, 93, 58)",
+    "overflow": 0,
+    "editedVisible": true,
+    "uuid": true,
+    "historyText": true
+  }
+]
