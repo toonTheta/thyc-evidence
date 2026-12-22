@@ -1,5 +1,5 @@
 {
-  "testedWeb": "90a757fb",
+  "testedWeb": "ec7ed1ae",
   "testedApi": "e2dc6c3a",
   "metrics": [
     {
@@ -191,7 +191,7 @@
       },
       "account": {
         "bg": "rgb(250, 249, 246)",
-        "radius": "14px",
+        "radius": "0px",
         "border": "0px rgb(34, 32, 33)",
         "rect": {
           "x": 326,
@@ -625,7 +625,7 @@
       },
       "account": {
         "bg": "rgb(250, 249, 246)",
-        "radius": "14px",
+        "radius": "0px",
         "border": "0px rgb(34, 32, 33)",
         "rect": {
           "x": 326,
@@ -1059,7 +1059,7 @@
       },
       "account": {
         "bg": "rgb(250, 249, 246)",
-        "radius": "14px",
+        "radius": "0px",
         "border": "0px rgb(34, 32, 33)",
         "rect": {
           "x": 326,
@@ -1493,7 +1493,7 @@
       },
       "account": {
         "bg": "rgb(250, 249, 246)",
-        "radius": "14px",
+        "radius": "0px",
         "border": "0px rgb(34, 32, 33)",
         "rect": {
           "x": 326,

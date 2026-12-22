@@ -1,6 +1,6 @@
 {
   "mode": "after",
-  "testedWeb": "90a757fb",
+  "testedWeb": "ec7ed1ae",
   "testedApi": "e2dc6c3a",
   "environment": "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   "checks": [
@@ -1740,6 +1740,75 @@
       }
     },
     {
+      "name": "mobile hover on inactive tab keeps muted icon+label and transparent background",
+      "ok": true,
+      "detail": {
+        "label": "rgb(98, 93, 91)",
+        "mark": "rgb(98, 93, 91)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "name": "desktop 1440 ALL applicant chrome focusables (skip link + 4 nav links + sign-out) use 3px solid #1F58B0 offset 3px (not legacy #387EE7)",
+      "ok": true,
+      "detail": [
+        {
+          "tag": "A",
+          "label": "ข้ามไปยังเนื้อหา",
+          "isSkip": true,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(31, 88, 176)",
+          "outlineOffset": "3px"
+        },
+        {
+          "tag": "A",
+          "label": "ใบสมัครของฉัน",
+          "isSkip": false,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(31, 88, 176)",
+          "outlineOffset": "3px"
+        },
+        {
+          "tag": "A",
+          "label": "สถานะใบสมัคร",
+          "isSkip": false,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(31, 88, 176)",
+          "outlineOffset": "3px"
+        },
+        {
+          "tag": "A",
+          "label": "ข้อความถึงทีมงาน",
+          "isSkip": false,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(31, 88, 176)",
+          "outlineOffset": "3px"
+        },
+        {
+          "tag": "A",
+          "label": "คู่มือการสมัคร",
+          "isSkip": false,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(31, 88, 176)",
+          "outlineOffset": "3px"
+        },
+        {
+          "tag": "BUTTON",
+          "label": "ออกจากระบบ",
+          "isSkip": false,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(31, 88, 176)",
+          "outlineOffset": "3px"
+        }
+      ]
+    },
+    {
       "name": "applicant pages: zero runtime pageerrors",
       "ok": true,
       "detail": []
@@ -1793,179 +1862,193 @@
   "screenshots": [
     {
       "file": "apply-390.png",
-      "caption": "AFTER (head 90a757fb) — applicant / shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant / shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "apply-1440.png",
-      "caption": "AFTER (head 90a757fb) — applicant / shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant / shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-topbar-apply-390.png",
-      "caption": "AFTER zoom — applicant / mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant / mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-tabbar-apply-390.png",
-      "caption": "AFTER zoom — applicant / mobile 4-tab bar active=ใบสมัครของฉัน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant / mobile 4-tab bar active=ใบสมัครของฉัน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "status-390.png",
-      "caption": "AFTER (head 90a757fb) — applicant /status shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /status shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "status-1440.png",
-      "caption": "AFTER (head 90a757fb) — applicant /status shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /status shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-topbar-status-390.png",
-      "caption": "AFTER zoom — applicant /status mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /status mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-tabbar-status-390.png",
-      "caption": "AFTER zoom — applicant /status mobile 4-tab bar active=สถานะใบสมัคร (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /status mobile 4-tab bar active=สถานะใบสมัคร (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "messages-390.png",
-      "caption": "AFTER (head 90a757fb) — applicant /messages shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /messages shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "messages-1440.png",
-      "caption": "AFTER (head 90a757fb) — applicant /messages shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /messages shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-topbar-messages-390.png",
-      "caption": "AFTER zoom — applicant /messages mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /messages mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-tabbar-messages-390.png",
-      "caption": "AFTER zoom — applicant /messages mobile 4-tab bar active=ข้อความถึงทีมงาน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /messages mobile 4-tab bar active=ข้อความถึงทีมงาน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "thread-390.png",
-      "caption": "AFTER (head 90a757fb) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "thread-1440.png",
-      "caption": "AFTER (head 90a757fb) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-topbar-thread-390.png",
-      "caption": "AFTER zoom — applicant /messages/00000000-0000-4000-8000-000000004183 mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /messages/00000000-0000-4000-8000-000000004183 mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-tabbar-thread-390.png",
-      "caption": "AFTER zoom — applicant /messages/00000000-0000-4000-8000-000000004183 mobile 4-tab bar active=ข้อความถึงทีมงาน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /messages/00000000-0000-4000-8000-000000004183 mobile 4-tab bar active=ข้อความถึงทีมงาน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "help-390.png",
-      "caption": "AFTER (head 90a757fb) — applicant /help shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /help shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "help-1440.png",
-      "caption": "AFTER (head 90a757fb) — applicant /help shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "caption": "AFTER (head ec7ed1ae) — applicant /help shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-topbar-help-390.png",
-      "caption": "AFTER zoom — applicant /help mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status, no account sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /help mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status, no account sign-out) · 390×844 crop · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "zoom-tabbar-help-390.png",
-      "caption": "AFTER zoom — applicant /help mobile 4-tab bar active=คู่มือการสมัคร (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "caption": "AFTER zoom — applicant /help mobile 4-tab bar active=คู่มือการสมัคร (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web ec7ed1ae / synthetic",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "focus-desktop-nav-1440.png",
+      "caption": "AFTER desktop focus state — applicant / at 1440×900, keyboard focus on sidebar nav link shows 3px solid #1F58B0 ring (offset 3px), Staff-pattern sidebar/white active card; synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "ec7ed1ae",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "focus-desktop-signout-1440.png",
+      "caption": "AFTER desktop focus state — applicant / at 1440×900, keyboard focus on account-card sign-out shows 3px solid #1F58B0 ring (offset 3px), Staff-pattern account card; synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "yl-390.png",
-      "caption": "AFTER (head 90a757fb) regression — YL /yl stays paper tone (unchanged) · 390×844 · synthetic leader B",
+      "caption": "AFTER (head ec7ed1ae) regression — YL /yl stays paper tone (unchanged) · 390×844 · synthetic leader B",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "yl-1440.png",
-      "caption": "AFTER (head 90a757fb) regression — YL /yl stays paper tone (unchanged) · 1440×900 · synthetic leader B",
+      "caption": "AFTER (head ec7ed1ae) regression — YL /yl stays paper tone (unchanged) · 1440×900 · synthetic leader B",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "staff-applicants-390.png",
-      "caption": "AFTER (head 90a757fb) regression — Staff /staff/applicants stays staff tone (unchanged) · 390×844 · synthetic admissions account",
+      "caption": "AFTER (head ec7ed1ae) regression — Staff /staff/applicants stays staff tone (unchanged) · 390×844 · synthetic admissions account",
       "viewport": "390x844",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "staff-applicants-1440.png",
-      "caption": "AFTER (head 90a757fb) regression — Staff /staff/applicants stays staff tone (unchanged) · 1440×900 · synthetic admissions account",
+      "caption": "AFTER (head ec7ed1ae) regression — Staff /staff/applicants stays staff tone (unchanged) · 1440×900 · synthetic admissions account",
       "viewport": "1440x900",
-      "testedWeb": "90a757fb",
+      "testedWeb": "ec7ed1ae",
       "testedApi": "e2dc6c3a"
     }
   ],
   "summary": {
     "mode": "after",
-    "testedWeb": "90a757fb",
-    "checks": 51,
-    "passed": 51,
+    "testedWeb": "ec7ed1ae",
+    "checks": 53,
+    "passed": 53,
     "failed": 0,
-    "screenshots": 24
+    "screenshots": 26
   }
 }

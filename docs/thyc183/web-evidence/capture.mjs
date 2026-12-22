@@ -6,7 +6,7 @@ const MODE = process.argv[2] === "before" ? "before" : "after";
 const WEB = "http://127.0.0.1:3075";
 const ROOT = "/Users/siradanaisutin/OpenBot/Shared/THYC-183/web-evidence";
 const OUT = `${ROOT}/${MODE}`;
-const testedWeb = MODE === "before" ? "2a97b15a" : "90a757fb";
+const testedWeb = MODE === "before" ? "2a97b15a" : "ec7ed1ae";
 const report = { mode: MODE, testedWeb, testedApi: "e2dc6c3a", environment: "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only", checks: [], failures: [], screenshots: [] };
 const check = (name, ok, detail) => { const rec = { name, ok: !!ok, detail }; report.checks.push(rec); if (!ok) { report.failures.push(rec); console.log("FAIL", name, JSON.stringify(detail).slice(0, 500)); } return !!ok; };
 await mkdir(OUT, { recursive: true });
@@ -89,7 +89,7 @@ for (const [name, path, activeLabel, waitMs] of applicantRoutes) {
     await applicantPage.setViewportSize(vp);
     await applicantPage.waitForTimeout(350);
     await applicantPage.evaluate(() => window.scrollTo(0, 0));
-    await shoot(applicantPage, `${name}-${vp.width}`, `${MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head 90a757fb)"} — applicant ${path} shell at ${vp.width}×${vp.height} · ${MODE === "before" ? "old paper tone with solid orange active tab" : "applicant tone Staff editorial chrome"} · synthetic returning applicant`);
+    await shoot(applicantPage, `${name}-${vp.width}`, `${MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head ec7ed1ae)"} — applicant ${path} shell at ${vp.width}×${vp.height} · ${MODE === "before" ? "old paper tone with solid orange active tab" : "applicant tone Staff editorial chrome"} · synthetic returning applicant`);
     if (IS_AFTER) {
       const m = await readApplicantShell(applicantPage);
       afterMetrics.push({ page: name, viewport: `${vp.width}x${vp.height}`, ...m });
@@ -115,7 +115,7 @@ for (const [name, path, activeLabel, waitMs] of applicantRoutes) {
           Math.abs(m.dot?.rect.w - 7) <= 0.5 && Math.abs(m.dot?.rect.h - 7) <= 0.5 && m.dot?.bg === "rgb(236, 117, 46)" &&
           (name === "help"
             ? m.signout === null && m.signoutCount === 0 && m.topbar.rect.right <= 390 - 12
-            : m.signout && Math.abs(m.signout.rect.w - 44) <= 0.5 && Math.abs(m.signout.rect.h - 44) <= 0.5 && m.signout.bg === "rgba(0, 0, 0, 0)" && m.topbar.rect.right <= m.signout.rect.x) &&
+            : m.signout && m.account?.radius === "0px" && Math.abs(m.signout.rect.w - 44) <= 0.5 && Math.abs(m.signout.rect.h - 44) <= 0.5 && m.signout.bg === "rgba(0, 0, 0, 0)" && m.topbar.rect.right <= m.signout.rect.x) &&
           m.brand?.text.includes("Youth Challenge 2027"),
           { brand: m.brand, logo: m.logo, topbar: m.topbar, dot: m.dot, signout: m.signout, signoutCount: m.signoutCount });
         check(`${name} 390: reduced-motion disables nav animation/transition`, m.reducedMotion?.animationName === "none" && (m.reducedMotion?.transitionDuration === "0s" || m.reducedMotion?.transitionDuration === "0s, 0s"), m.reducedMotion);
@@ -128,7 +128,7 @@ for (const [name, path, activeLabel, waitMs] of applicantRoutes) {
           m.active?.mark?.bg === "rgb(236, 117, 46)" && m.active?.mark?.color === "rgb(34, 32, 33)" && Math.abs(m.active.mark.rect.w - 28) <= 0.5 && Math.abs(m.active.mark.rect.h - 28) <= 0.5 &&
           m.active?.indicator?.w === "4px" && m.active?.indicator?.h === "24px" && m.active?.indicator?.bg === "rgb(236, 117, 46)" &&
           m.inactive?.mark?.bg === "rgb(248, 243, 234)" && m.inactive?.mark?.color === "rgb(98, 93, 91)" &&
-          (name === "help" ? m.account === null && m.avatar === null : m.account?.bg === "rgb(255, 255, 255)" && m.avatar?.bg === "rgb(34, 32, 33)" && Math.abs(m.avatar?.rect.w - 34) <= 0.5),
+          (name === "help" ? m.account === null && m.avatar === null : m.account?.bg === "rgb(255, 255, 255)" && m.account?.radius === "14px" && m.avatar?.bg === "rgb(34, 32, 33)" && Math.abs(m.avatar?.rect.w - 34) <= 0.5),
           { sidebar: m.sidebar, brandCopy: m.brandCopy, workspace: m.workspace, navSection: m.navSection, active: m.active, inactive: m.inactive, account: m.account, avatar: m.avatar });
         check(`${name} 1440: no topbar mobile strip, logo 52px, no overflow`, m.topbar?.display === "none" && Math.abs(m.logo?.rect.w - 52) <= 0.5 && m.overflow <= 0, { topbar: m.topbar?.display, logo: m.logo, overflow: m.overflow });
       }
@@ -166,6 +166,52 @@ if (IS_AFTER) {
     if (focusInfo?.inNav) break;
   }
   check("keyboard: Tab reaches applicant tabbar with 3px #1F58B0 focus ring offset 3px", focusInfo?.inNav && focusInfo.outlineStyle === "solid" && parseFloat(focusInfo.outlineWidth) === 3 && focusInfo.outlineColor === "rgb(31, 88, 176)" && focusInfo.outlineOffset === "3px", focusInfo);
+  // mobile hover inactive tab keeps muted icon/label per guidance
+  await applicantPage.locator('nav[aria-label="เมนูผู้สมัคร"] a[aria-label="สถานะใบสมัคร"]').hover();
+  await applicantPage.waitForTimeout(200);
+  const mobileHover = await applicantPage.evaluate(() => {
+    const a = document.querySelector('nav[aria-label="เมนูผู้สมัคร"] a[aria-label="สถานะใบสมัคร"]');
+    const m = a?.querySelector('[class*="navMark"]');
+    return a && m ? { label: getComputedStyle(a).color, mark: getComputedStyle(m).color, bg: getComputedStyle(a).backgroundColor } : null;
+  });
+  check("mobile hover on inactive tab keeps muted icon+label and transparent background", mobileHover?.label === "rgb(98, 93, 91)" && mobileHover?.mark === "rgb(98, 93, 91)" && mobileHover?.bg === "rgba(0, 0, 0, 0)", mobileHover);
+
+  // desktop keyboard focus rings: nav + sign-out must use #1F58B0 (not legacy #387EE7)
+  await applicantPage.setViewportSize({ width: 1440, height: 900 });
+  await applicantPage.goto(WEB + "/", { waitUntil: "domcontentloaded" });
+  await applicantPage.locator('nav[aria-label="เมนูผู้สมัคร"]').waitFor({ timeout: 20000 });
+  await applicantPage.waitForTimeout(800);
+  const desktopChromeFocus = [];
+  let navShot = false, signoutShot = false;
+  for (let i = 0; i < 45; i++) {
+    await applicantPage.keyboard.press("Tab");
+    const info = await applicantPage.evaluate(() => {
+      const el = document.activeElement;
+      if (!el) return null;
+      const isSkip = el.matches('[class*="skipLink"]');
+      const inAside = !!el.closest("aside");
+      if (!isSkip && !inAside) return null;
+      const cs = getComputedStyle(el);
+      return { tag: el.tagName, label: el.getAttribute("aria-label") || el.textContent?.trim().slice(0, 40), isSkip, outlineWidth: cs.outlineWidth, outlineStyle: cs.outlineStyle, outlineColor: cs.outlineColor, outlineOffset: cs.outlineOffset };
+    });
+    if (!info) continue;
+    desktopChromeFocus.push(info);
+    if (!navShot && info.label === "ใบสมัครของฉัน") {
+      navShot = true;
+      await applicantPage.screenshot({ path: `${OUT}/focus-desktop-nav-1440.png`, fullPage: false });
+      report.screenshots.push({ file: "focus-desktop-nav-1440.png", caption: "AFTER desktop focus state — applicant / at 1440×900, keyboard focus on sidebar nav link shows 3px solid #1F58B0 ring (offset 3px), Staff-pattern sidebar/white active card; synthetic", viewport: "1440x900", testedWeb, testedApi: report.testedApi });
+    }
+    if (!signoutShot && info.label === "ออกจากระบบ") {
+      signoutShot = true;
+      await applicantPage.screenshot({ path: `${OUT}/focus-desktop-signout-1440.png`, fullPage: false });
+      report.screenshots.push({ file: "focus-desktop-signout-1440.png", caption: "AFTER desktop focus state — applicant / at 1440×900, keyboard focus on account-card sign-out shows 3px solid #1F58B0 ring (offset 3px), Staff-pattern account card; synthetic", viewport: "1440x900", testedWeb, testedApi: report.testedApi });
+    }
+    if (desktopChromeFocus.length >= 6 && navShot && signoutShot) break;
+  }
+  const chromeOk = item => item.outlineStyle === "solid" && parseFloat(item.outlineWidth) === 3 && item.outlineColor === "rgb(31, 88, 176)" && item.outlineOffset === "3px";
+  check("desktop 1440 ALL applicant chrome focusables (skip link + 4 nav links + sign-out) use 3px solid #1F58B0 offset 3px (not legacy #387EE7)",
+    desktopChromeFocus.length >= 6 && desktopChromeFocus.some(f => f.isSkip) && desktopChromeFocus.filter(f => f.label === "ออกจากระบบ").length === 1 && desktopChromeFocus.every(chromeOk), desktopChromeFocus);
+
   check("applicant pages: zero runtime pageerrors", pageErrors.length === 0, pageErrors);
 }
 await applicantContext.close();
@@ -178,7 +224,7 @@ await ylPage.goto(WEB + "/yl", { waitUntil: "domcontentloaded" });
 await ylPage.waitForTimeout(1800);
 for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
   await ylPage.setViewportSize(vp); await ylPage.waitForTimeout(350); await ylPage.evaluate(() => window.scrollTo(0, 0));
-  await shoot(ylPage, `yl-${vp.width}`, `${MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head 90a757fb)"} regression — YL /yl stays paper tone (unchanged) · ${vp.width}×${vp.height} · synthetic leader B`);
+  await shoot(ylPage, `yl-${vp.width}`, `${MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head ec7ed1ae)"} regression — YL /yl stays paper tone (unchanged) · ${vp.width}×${vp.height} · synthetic leader B`);
   if (IS_AFTER) {
     const tone = await ylPage.evaluate(() => ({ tones: [...document.querySelectorAll("[data-tone]")].map(e => e.getAttribute("data-tone")), overflow: document.documentElement.scrollWidth - window.innerWidth }));
     check(`YL /yl ${vp.width}: paper tone unchanged (no applicant tone) and no overflow`, tone.tones.includes("paper") && !tone.tones.includes("applicant") && tone.overflow <= 0, tone);
@@ -199,7 +245,7 @@ await staffPage.getByRole("heading", { name: "ผู้สมัครทั้�
 await staffPage.waitForTimeout(1200);
 for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
   await staffPage.setViewportSize(vp); await staffPage.waitForTimeout(350); await staffPage.evaluate(() => window.scrollTo(0, 0));
-  await shoot(staffPage, `staff-applicants-${vp.width}`, `${MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head 90a757fb)"} regression — Staff /staff/applicants stays staff tone (unchanged) · ${vp.width}×${vp.height} · synthetic admissions account`);
+  await shoot(staffPage, `staff-applicants-${vp.width}`, `${MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head ec7ed1ae)"} regression — Staff /staff/applicants stays staff tone (unchanged) · ${vp.width}×${vp.height} · synthetic admissions account`);
   if (IS_AFTER) {
     const tone = await staffPage.evaluate(() => ({ tones: [...document.querySelectorAll("[data-tone]")].map(e => e.getAttribute("data-tone")), overflow: document.documentElement.scrollWidth - window.innerWidth }));
     check(`Staff /staff/applicants ${vp.width}: staff tone unchanged (no applicant tone) and no overflow`, tone.tones.includes("staff") && !tone.tones.includes("applicant") && tone.overflow <= 0, tone);
