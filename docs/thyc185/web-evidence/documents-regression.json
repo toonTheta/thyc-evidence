@@ -1,6 +1,6 @@
 {
   "testedBefore": "2a97b15a",
-  "testedAfter": "6f6e43cd",
+  "testedAfter": "e3a74c8e",
   "comparisons": {
     "documents-standalone-1440": {
       "bbox": null,
@@ -15,6 +15,46 @@
       "pixels": 0
     },
     "b3-applicant-detail-390": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-staff-completed-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-staff-completed-390": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-staff-expired-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-staff-expired-390": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-public-home-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-public-home-390": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-public-status-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-public-status-390": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-public-messages-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "regression-public-messages-390": {
       "bbox": null,
       "pixels": 0
     }

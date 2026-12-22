@@ -182,6 +182,56 @@
     "headings": []
   },
   {
+    "state": "regression-staff-completed",
+    "viewport": "1440x900",
+    "overflow": 0
+  },
+  {
+    "state": "regression-staff-completed",
+    "viewport": "390x844",
+    "overflow": 0
+  },
+  {
+    "state": "regression-staff-expired",
+    "viewport": "1440x900",
+    "overflow": 0
+  },
+  {
+    "state": "regression-staff-expired",
+    "viewport": "390x844",
+    "overflow": 0
+  },
+  {
+    "state": "regression-public-home",
+    "viewport": "1440x900",
+    "overflow": 0
+  },
+  {
+    "state": "regression-public-home",
+    "viewport": "390x844",
+    "overflow": 0
+  },
+  {
+    "state": "regression-public-status",
+    "viewport": "1440x900",
+    "overflow": 0
+  },
+  {
+    "state": "regression-public-status",
+    "viewport": "390x844",
+    "overflow": 0
+  },
+  {
+    "state": "regression-public-messages",
+    "viewport": "1440x900",
+    "overflow": 0
+  },
+  {
+    "state": "regression-public-messages",
+    "viewport": "390x844",
+    "overflow": 0
+  },
+  {
     "state": "saved",
     "viewport": "1440x900",
     "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",

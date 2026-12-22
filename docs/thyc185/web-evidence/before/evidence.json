@@ -105,6 +105,81 @@
       "detail": []
     },
     {
+      "name": "regression /staff/completed 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /staff/completed 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /staff/completed: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "regression /staff/expired 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /staff/expired 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /staff/expired: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "regression / 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression / 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /: no page errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "regression /status 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /status 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /status: no page errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "regression /messages 1440: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /messages 390: no horizontal overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "regression /messages: no page errors",
+      "ok": true,
+      "detail": []
+    },
+    {
       "name": "before saved 1440: legacy saved notice + edited value + v4 history (pre-fix baseline)",
       "ok": true,
       "detail": {
@@ -261,6 +336,76 @@
     {
       "file": "documents-standalone-390.png",
       "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/documents — standalone documents route regression (unchanged page) · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-staff-completed-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/completed — out-of-scope regression check · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-staff-completed-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/completed — out-of-scope regression check · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-staff-expired-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/expired — out-of-scope regression check · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-staff-expired-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/expired — out-of-scope regression check · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-public-home-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — / — public LoginPage regression check · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-public-home-390.png",
+      "caption": "BEFORE (base 2a97b15a) — / — public LoginPage regression check · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-public-status-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /status — public LoginPage regression check · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-public-status-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /status — public LoginPage regression check · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-public-messages-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /messages — public LoginPage regression check · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "regression-public-messages-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /messages — public LoginPage regression check · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
       "viewport": "390x844",
       "testedWeb": "2a97b15a",
       "testedApi": "e2dc6c3a"
@@ -462,6 +607,56 @@
         "ดาวน์โหลด v1"
       ],
       "headings": []
+    },
+    {
+      "state": "regression-staff-completed",
+      "viewport": "1440x900",
+      "overflow": 0
+    },
+    {
+      "state": "regression-staff-completed",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "state": "regression-staff-expired",
+      "viewport": "1440x900",
+      "overflow": 0
+    },
+    {
+      "state": "regression-staff-expired",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "state": "regression-public-home",
+      "viewport": "1440x900",
+      "overflow": 0
+    },
+    {
+      "state": "regression-public-home",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "state": "regression-public-status",
+      "viewport": "1440x900",
+      "overflow": 0
+    },
+    {
+      "state": "regression-public-status",
+      "viewport": "390x844",
+      "overflow": 0
+    },
+    {
+      "state": "regression-public-messages",
+      "viewport": "1440x900",
+      "overflow": 0
+    },
+    {
+      "state": "regression-public-messages",
+      "viewport": "390x844",
+      "overflow": 0
     },
     {
       "state": "saved",

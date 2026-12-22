@@ -1,6 +1,6 @@
 {
   "issue": "F-VERA-185-P2-1 secondary button / default reject hard shadow",
-  "fixHead": "6f6e43cd",
+  "fixHead": "e3a74c8e",
   "beforeHead": "d1f399c86bc9f26fd28089f58ea164cd0c4ad66d",
   "beforeEvidenceCommit": "f9986b32efd777b5bdfd337078b0a4feeb5e76d2",
   "cause": "token --yc-shadow-button-secondary already includes 3px 3px 0 #E3D4BD; CSS prepended offsets twice",
