@@ -1,7 +1,7 @@
 {
-  "testedWeb": "20525449",
+  "testedWeb": "4ca99e8a",
   "testedApi": "e2dc6c3a",
-  "environment": "Next.js production build from registration-web branch fix/thyc-180-horizontal-stepper-web 20525449 + registration-api synthetic fixture head e2dc6c3a + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only (Web-only card; API not changed)",
+  "environment": "Next.js production build from registration-web branch fix/thyc-180-horizontal-stepper-web 4ca99e8a + registration-api synthetic fixture head e2dc6c3a + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only (Web-only card; API not changed)",
   "checks": [
     {
       "name": "step 1 1440: single top horizontal stepper (no vertical sidebar)",
@@ -532,15 +532,73 @@
             "y": 204.796875
           }
         ],
+        "discs": [
+          {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "w": 30,
+            "h": 30
+          },
+          {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "w": 30,
+            "h": 30
+          },
+          {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "w": 30,
+            "h": 30
+          }
+        ],
         "overflow": 0,
         "firstName": ""
       }
     },
     {
-      "name": "new applicant 390: upcoming steps visible, horizontal row, 44px+ targets, no overflow",
+      "name": "new applicant upcoming discs use sunken/muted style (not completed ink fill) while current disc uses brand orange",
+      "ok": true,
+      "detail": [
+        {
+          "bg": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "w": 30,
+          "h": 30
+        },
+        {
+          "bg": "rgb(248, 243, 234)",
+          "color": "rgb(98, 93, 91)",
+          "w": 30,
+          "h": 30
+        },
+        {
+          "bg": "rgb(248, 243, 234)",
+          "color": "rgb(98, 93, 91)",
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "name": "new applicant 390: upcoming steps visible, horizontal row, 44px+ targets, sunken/muted upcoming discs, no overflow",
       "ok": true,
       "detail": {
         "overflow": 0,
+        "discs": [
+          {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)"
+          },
+          {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          },
+          {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          }
+        ],
         "buttons": [
           {
             "status": "current",
@@ -570,78 +628,78 @@
   "screenshots": [
     {
       "file": "01-applicant-step1-general-1440.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 1 “ข้อมูลทั่วไป” — single horizontal top stepper 1 → 2 → 3 (current ข้อมูลทั่วไป, completed เลือก Workshop, completed ใบเสร็จสมัครค่าย; no left vertical sidebar) · 1440×900 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 1 “ข้อมูลทั่วไป” — single horizontal top stepper 1 → 2 → 3 (current ข้อมูลทั่วไป, completed เลือก Workshop, completed ใบเสร็จสมัครค่าย; no left vertical sidebar) · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "02-applicant-step1-general-390.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 1 “ข้อมูลทั่วไป” at mobile — top stepper stays horizontal 1 → 2 → 3 with 44px+ targets and no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 1 “ข้อมูลทั่วไป” at mobile — top stepper stays horizontal 1 → 2 → 3 with 44px+ targets and no overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "390x844",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "04-applicant-step2-workshop-390.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 2 “เลือก Workshop” at mobile — same horizontal top stepper (step 1 complete, step 2 current, step 3 complete), Workshop selection preserved, no vertical sidebar/overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 2 “เลือก Workshop” at mobile — same horizontal top stepper (step 1 complete, step 2 current, step 3 complete), Workshop selection preserved, no vertical sidebar/overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "390x844",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "03-applicant-step2-workshop-1440.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 2 “เลือก Workshop” — same single horizontal top stepper 1 → 2 → 3 at the top above content (step 2 current; steps 1/3 complete), same width/alignment as step 1, no left vertical stepper · 1440×900 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 2 “เลือก Workshop” — same single horizontal top stepper 1 → 2 → 3 at the top above content (step 2 current; steps 1/3 complete), same width/alignment as step 1, no left vertical stepper · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "05-applicant-step3-receipt-1440.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 3 “ใบเสร็จสมัครค่าย” — same single horizontal top stepper 1 → 2 → 3 at the top (step 3 current; steps 1/2 complete), receipt file and submission readiness unchanged, no left vertical stepper · 1440×900 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 3 “ใบเสร็จสมัครค่าย” — same single horizontal top stepper 1 → 2 → 3 at the top (step 3 current; steps 1/2 complete), receipt file and submission readiness unchanged, no left vertical stepper · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "06-applicant-step3-receipt-390.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 3 “ใบเสร็จสมัครค่าย” at mobile — horizontal top stepper 1 → 2 → 3 (step 3 current), receipt card/readiness intact, no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 3 “ใบเสร็จสมัครค่าย” at mobile — horizontal top stepper 1 → 2 → 3 (step 3 current), receipt card/readiness intact, no overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "390x844",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "07-applicant-step3-sticky-390.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 3 at mobile while scrolled — the same horizontal top stepper stays pinned below the fixed header (top 58px, solid bar, 3 equal steps, 44px+ targets), no vertical sidebar/overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 3 at mobile while scrolled — the same horizontal top stepper stays pinned below the fixed header (top 58px, solid bar, 3 equal steps, 44px+ targets), no vertical sidebar/overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "390x844",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "08-applicant-step1-validation-390.png",
-      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 1 at mobile after submitting an empty required field — validation still blocks and stays on step 1 with the same horizontal stepper (current ข้อมูลทั่วไป); field error shown, no API save · 390×844 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "Returning synthetic applicant with profile, Workshop and passed receipt already saved (so completed steps 2–3 show “บันทึกครบแล้ว”) — Applicant step 1 at mobile after submitting an empty required field — validation still blocks and stays on step 1 with the same horizontal stepper (current ข้อมูลทั่วไป); field error shown, no API save · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "390x844",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "09-applicant-new-upcoming-1440.png",
-      "caption": "New synthetic applicant with no profile, Workshop or receipt saved yet — step 1 ข้อมูลทั่วไป is current while steps 2 เลือก Workshop and 3 ใบเสร็จสมัครค่าย show upcoming “ยังไม่เริ่ม”; same single horizontal top stepper, no vertical sidebar/overflow · 1440×900 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "New synthetic applicant with no profile, Workshop or receipt saved yet — step 1 ข้อมูลทั่วไป current (orange disc) while steps 2 เลือก Workshop and 3 ใบเสร็จสมัครค่าย show upcoming “ยังไม่เริ่ม” with sunken/muted discs (not completed ink fill); single horizontal top stepper, no vertical sidebar/overflow · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "1440x900",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "10-applicant-new-upcoming-390.png",
-      "caption": "New synthetic applicant at mobile — step 1 current, steps 2–3 upcoming “ยังไม่เริ่ม” in the same horizontal top stepper; 44px+ targets, no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic",
+      "caption": "New synthetic applicant at mobile — step 1 current, steps 2–3 upcoming “ยังไม่เริ่ม” with sunken/muted discs (distinct from completed ink fill) in the same horizontal top stepper; 44px+ targets, no overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic",
       "viewport": "390x844",
-      "testedWeb": "20525449",
+      "testedWeb": "4ca99e8a",
       "testedApi": "e2dc6c3a"
     }
   ],
   "summary": {
-    "total": 37,
-    "passed": 37,
+    "total": 38,
+    "passed": 38,
     "failed": 0,
     "screenshots": 10
   }

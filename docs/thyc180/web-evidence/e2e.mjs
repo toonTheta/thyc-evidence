@@ -5,9 +5,9 @@ const { chromium } = pw;
 const WEB = "http://127.0.0.1:3075";
 const OUT = "/Users/siradanaisutin/OpenBot/Shared/THYC-180/web-evidence";
 const report = {
-  testedWeb: "20525449",
+  testedWeb: "4ca99e8a",
   testedApi: "e2dc6c3a",
-  environment: "Next.js production build from registration-web branch fix/thyc-180-horizontal-stepper-web 20525449 + registration-api synthetic fixture head e2dc6c3a + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only (Web-only card; API not changed)",
+  environment: "Next.js production build from registration-web branch fix/thyc-180-horizontal-stepper-web 4ca99e8a + registration-api synthetic fixture head e2dc6c3a + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only (Web-only card; API not changed)",
   checks: [], failures: [], screenshots: [],
 };
 const check = (name, ok, detail) => {
@@ -80,11 +80,11 @@ await page.getByRole("button", { name: /^ขั้นตอนที่ 1 จา
 await page.getByText("ข้อมูลทั่วไป").first().waitFor();
 // ---------- Step 1 general info ----------
 validateStepper(await measureStepper(0), 0, "step 1 1440");
-await shot("01-applicant-step1-general-1440.png", "Applicant step 1 “ข้อมูลทั่วไป” — single horizontal top stepper 1 → 2 → 3 (current ข้อมูลทั่วไป, completed เลือก Workshop, completed ใบเสร็จสมัครค่าย; no left vertical sidebar) · 1440×900 · web 20525449 / API e2dc6c3a · synthetic");
+await shot("01-applicant-step1-general-1440.png", "Applicant step 1 “ข้อมูลทั่วไป” — single horizontal top stepper 1 → 2 → 3 (current ข้อมูลทั่วไป, completed เลือก Workshop, completed ใบเสร็จสมัครค่าย; no left vertical sidebar) · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic");
 await page.setViewportSize({ width: 390, height: 844 });
 await page.waitForTimeout(400);
 validateStepper(await measureStepper(0), 0, "step 1 390");
-await shot("02-applicant-step1-general-390.png", "Applicant step 1 “ข้อมูลทั่วไป” at mobile — top stepper stays horizontal 1 → 2 → 3 with 44px+ targets and no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic");
+await shot("02-applicant-step1-general-390.png", "Applicant step 1 “ข้อมูลทั่วไป” at mobile — top stepper stays horizontal 1 → 2 → 3 with 44px+ targets and no overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic");
 
 // ---------- Keyboard tab to step 2 and activate with Enter ----------
 let keyboardFocused = false, focusOutline = null;
@@ -106,7 +106,7 @@ check("navigation: keyboard Enter changes to step 2 without profile POST", profi
 check("step 2 mobile: top stepper current step 2 and Workshop selection visible", (await page.locator("body").innerText()).includes("รอบที่ 1 · THYC-184") && (await page.locator('input[type="radio"]:checked').count()) >= 1, { checked: await page.locator('input[type="radio"]:checked').count() });
 await page.evaluate(() => window.scrollTo(0, 0));
   await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); });
-  await shot("04-applicant-step2-workshop-390.png", "Applicant step 2 “เลือก Workshop” at mobile — same horizontal top stepper (step 1 complete, step 2 current, step 3 complete), Workshop selection preserved, no vertical sidebar/overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic");
+  await shot("04-applicant-step2-workshop-390.png", "Applicant step 2 “เลือก Workshop” at mobile — same horizontal top stepper (step 1 complete, step 2 current, step 3 complete), Workshop selection preserved, no vertical sidebar/overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic");
 
 // ---------- Step 2 desktop ----------
 await page.setViewportSize({ width: 1440, height: 900 });
@@ -114,7 +114,7 @@ await page.waitForTimeout(400);
 validateStepper(await measureStepper(1), 1, "step 2 1440");
 await page.evaluate(() => window.scrollTo(0, 0));
   await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); });
-  await shot("03-applicant-step2-workshop-1440.png", "Applicant step 2 “เลือก Workshop” — same single horizontal top stepper 1 → 2 → 3 at the top above content (step 2 current; steps 1/3 complete), same width/alignment as step 1, no left vertical stepper · 1440×900 · web 20525449 / API e2dc6c3a · synthetic");
+  await shot("03-applicant-step2-workshop-1440.png", "Applicant step 2 “เลือก Workshop” — same single horizontal top stepper 1 → 2 → 3 at the top above content (step 2 current; steps 1/3 complete), same width/alignment as step 1, no left vertical stepper · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic");
 
 // ---------- Step 3 receipt (keyboard) ----------
 const step3Button = page.getByRole("button", { name: /^ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย/ });
@@ -128,7 +128,7 @@ validateStepper(await measureStepper(2), 2, "step 3 1440");
 check("navigation: keyboard Enter changes to step 3; receipt and submit readiness unchanged", profilePosts.length === 0 && (await page.locator("body").innerText()).includes("ส่งใบสมัคร"), { profilePosts });
 await page.evaluate(() => window.scrollTo(0, 0));
   await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); });
-  await shot("05-applicant-step3-receipt-1440.png", "Applicant step 3 “ใบเสร็จสมัครค่าย” — same single horizontal top stepper 1 → 2 → 3 at the top (step 3 current; steps 1/2 complete), receipt file and submission readiness unchanged, no left vertical stepper · 1440×900 · web 20525449 / API e2dc6c3a · synthetic");
+  await shot("05-applicant-step3-receipt-1440.png", "Applicant step 3 “ใบเสร็จสมัครค่าย” — same single horizontal top stepper 1 → 2 → 3 at the top (step 3 current; steps 1/2 complete), receipt file and submission readiness unchanged, no left vertical stepper · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic");
 
 // ---------- Step 3 mobile + sticky ----------
 await page.setViewportSize({ width: 390, height: 844 });
@@ -136,7 +136,7 @@ await page.waitForTimeout(400);
 validateStepper(await measureStepper(2), 2, "step 3 390");
 await page.evaluate(() => window.scrollTo(0, 0));
   await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); });
-  await shot("06-applicant-step3-receipt-390.png", "Applicant step 3 “ใบเสร็จสมัครค่าย” at mobile — horizontal top stepper 1 → 2 → 3 (step 3 current), receipt card/readiness intact, no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic");
+  await shot("06-applicant-step3-receipt-390.png", "Applicant step 3 “ใบเสร็จสมัครค่าย” at mobile — horizontal top stepper 1 → 2 → 3 (step 3 current), receipt card/readiness intact, no overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic");
 await page.evaluate(() => window.scrollTo(0, 420));
 await page.waitForTimeout(500);
 const sticky = await page.evaluate(() => {
@@ -147,7 +147,7 @@ const sticky = await page.evaluate(() => {
 });
 check("mobile sticky: horizontal stepper pins below fixed 58px header while scrolling and stays horizontal/readable", sticky.scrollY > 100 && sticky.top !== null && sticky.top >= 57 && sticky.top <= 60 && sticky.position === "sticky" && sticky.buttons.length === 3 && sticky.buttons.every(b => b.h >= 44) && Math.max(...sticky.buttons.map(b => b.y)) - Math.min(...sticky.buttons.map(b => b.y)) <= 2, sticky);
 await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); });
-  await shot("07-applicant-step3-sticky-390.png", "Applicant step 3 at mobile while scrolled — the same horizontal top stepper stays pinned below the fixed header (top 58px, solid bar, 3 equal steps, 44px+ targets), no vertical sidebar/overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic");
+  await shot("07-applicant-step3-sticky-390.png", "Applicant step 3 at mobile while scrolled — the same horizontal top stepper stays pinned below the fixed header (top 58px, solid bar, 3 equal steps, 44px+ targets), no vertical sidebar/overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic");
 await page.evaluate(() => window.scrollTo(0, 0));
 
 // ---------- Back navigation preserves values; validation and draft behavior unchanged ----------
@@ -169,7 +169,7 @@ await page.locator("#firstName").scrollIntoViewIfNeeded();
 await page.evaluate(() => window.scrollBy(0, -180));
 await page.waitForTimeout(300);
 await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); });
-await shot("08-applicant-step1-validation-390.png", "Applicant step 1 at mobile after submitting an empty required field — validation still blocks and stays on step 1 with the same horizontal stepper (current ข้อมูลทั่วไป); field error shown, no API save · 390×844 · web 20525449 / API e2dc6c3a · synthetic");
+await shot("08-applicant-step1-validation-390.png", "Applicant step 1 at mobile after submitting an empty required field — validation still blocks and stays on step 1 with the same horizontal stepper (current ข้อมูลทั่วไป); field error shown, no API save · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic");
 await firstName.fill("ศิรดนัย");
 await page.getByRole("button", { name: "บันทึกร่าง" }).click();
 await page.waitForTimeout(1200);
@@ -193,7 +193,8 @@ await freshPage.waitForTimeout(500);
 const upcomingInfo = await freshPage.evaluate(() => {
   const nav = document.querySelector("[data-step-sticky]");
   const buttons = nav ? [...nav.querySelectorAll("li")].map(li => ({ status: li.getAttribute("data-status"), label: li.querySelector("button")?.getAttribute("aria-label") ?? "", h: li.querySelector("button")?.getBoundingClientRect().height ?? 0, y: li.querySelector("button")?.getBoundingClientRect().y ?? 0 })) : [];
-  return { navCount: document.querySelectorAll("[data-step-sticky]").length, aside: !!document.querySelector("aside.steps-panel"), buttons, overflow: document.documentElement.scrollWidth - window.innerWidth, firstName: document.querySelector("#firstName")?.value ?? "missing" };
+  const discs = nav ? [...nav.querySelectorAll('li button [class*="stepNumber"]')].map(el => { const cs = getComputedStyle(el); const r = el.getBoundingClientRect(); return { bg: cs.backgroundColor, color: cs.color, w: r.width, h: r.height }; }) : [];
+  return { navCount: document.querySelectorAll("[data-step-sticky]").length, aside: !!document.querySelector("aside.steps-panel"), buttons, discs, overflow: document.documentElement.scrollWidth - window.innerWidth, firstName: document.querySelector("#firstName")?.value ?? "missing" };
 });
 check("new applicant: step 1 current, steps 2 and 3 upcoming (ยังไม่เริ่ม), same horizontal top stepper",
   upcomingInfo.navCount === 1 && !upcomingInfo.aside && upcomingInfo.buttons.length === 3 &&
@@ -203,14 +204,18 @@ check("new applicant: step 1 current, steps 2 and 3 upcoming (ยังไม่
   upcomingInfo.buttons.every(b => b.h >= 44) && Math.max(...upcomingInfo.buttons.map(b => b.y)) - Math.min(...upcomingInfo.buttons.map(b => b.y)) <= 2 &&
   upcomingInfo.firstName === "" && upcomingInfo.overflow <= 0,
   upcomingInfo);
+check("new applicant upcoming discs use sunken/muted style (not completed ink fill) while current disc uses brand orange",
+  upcomingInfo.discs.length === 3 && upcomingInfo.discs[0].bg !== upcomingInfo.discs[1].bg && upcomingInfo.discs[1].bg === upcomingInfo.discs[2].bg &&
+  upcomingInfo.discs[1].bg !== "rgb(34, 32, 33)" && upcomingInfo.discs[1].color !== "rgb(255, 255, 255)" &&
+  upcomingInfo.discs[0].bg !== "rgb(34, 32, 33)", upcomingInfo.discs);
 await freshPage.evaluate(() => window.scrollTo(0, 0));
-await shot("09-applicant-new-upcoming-1440.png", "New synthetic applicant with no profile, Workshop or receipt saved yet — step 1 ข้อมูลทั่วไป is current while steps 2 เลือก Workshop and 3 ใบเสร็จสมัครค่าย show upcoming “ยังไม่เริ่ม”; same single horizontal top stepper, no vertical sidebar/overflow · 1440×900 · web 20525449 / API e2dc6c3a · synthetic", freshPage);
+await shot("09-applicant-new-upcoming-1440.png", "New synthetic applicant with no profile, Workshop or receipt saved yet — step 1 ข้อมูลทั่วไป current (orange disc) while steps 2 เลือก Workshop and 3 ใบเสร็จสมัครค่าย show upcoming “ยังไม่เริ่ม” with sunken/muted discs (not completed ink fill); single horizontal top stepper, no vertical sidebar/overflow · 1440×900 · web 4ca99e8a / API e2dc6c3a · synthetic", freshPage);
 await freshPage.setViewportSize({ width: 390, height: 844 });
 await freshPage.waitForTimeout(400);
-const upcoming390 = await freshPage.evaluate(() => ({ overflow: document.documentElement.scrollWidth - window.innerWidth, buttons: [...document.querySelectorAll("[data-step-sticky] li")].map(li => ({ status: li.getAttribute("data-status"), label: li.querySelector("button")?.getAttribute("aria-label") ?? "", h: li.querySelector("button")?.getBoundingClientRect().height ?? 0 })) }));
-check("new applicant 390: upcoming steps visible, horizontal row, 44px+ targets, no overflow", upcoming390.overflow <= 0 && upcoming390.buttons.map(b => b.status).join(",") === "current,upcoming,upcoming" && upcoming390.buttons[1].label.includes("ยังไม่เริ่ม") && upcoming390.buttons[2].label.includes("ยังไม่เริ่ม") && upcoming390.buttons.every(b => b.h >= 44), upcoming390);
+const upcoming390 = await freshPage.evaluate(() => ({ overflow: document.documentElement.scrollWidth - window.innerWidth, discs: [...document.querySelectorAll('[data-step-sticky] li button [class*="stepNumber"]')].map(el => { const cs = getComputedStyle(el); return { bg: cs.backgroundColor, color: cs.color }; }), buttons: [...document.querySelectorAll("[data-step-sticky] li")].map(li => ({ status: li.getAttribute("data-status"), label: li.querySelector("button")?.getAttribute("aria-label") ?? "", h: li.querySelector("button")?.getBoundingClientRect().height ?? 0 })) }));
+check("new applicant 390: upcoming steps visible, horizontal row, 44px+ targets, sunken/muted upcoming discs, no overflow", upcoming390.overflow <= 0 && upcoming390.buttons.map(b => b.status).join(",") === "current,upcoming,upcoming" && upcoming390.buttons[1].label.includes("ยังไม่เริ่ม") && upcoming390.buttons[2].label.includes("ยังไม่เริ่ม") && upcoming390.buttons.every(b => b.h >= 44) && upcoming390.discs[1].bg === upcoming390.discs[2].bg && upcoming390.discs[1].bg !== "rgb(34, 32, 33)" && upcoming390.discs[1].color !== "rgb(255, 255, 255)", upcoming390);
 await freshPage.evaluate(() => window.scrollTo(0, 0));
-await shot("10-applicant-new-upcoming-390.png", "New synthetic applicant at mobile — step 1 current, steps 2–3 upcoming “ยังไม่เริ่ม” in the same horizontal top stepper; 44px+ targets, no overflow · 390×844 · web 20525449 / API e2dc6c3a · synthetic", freshPage);
+await shot("10-applicant-new-upcoming-390.png", "New synthetic applicant at mobile — step 1 current, steps 2–3 upcoming “ยังไม่เริ่ม” with sunken/muted discs (distinct from completed ink fill) in the same horizontal top stepper; 44px+ targets, no overflow · 390×844 · web 4ca99e8a / API e2dc6c3a · synthetic", freshPage);
 check("new applicant page no runtime errors", freshErrors.length === 0, freshErrors);
 await freshContext.close();
 

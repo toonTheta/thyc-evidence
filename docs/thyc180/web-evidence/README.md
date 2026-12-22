@@ -2,7 +2,7 @@
 
 Card: THYC-180 — every applicant registration step uses the same horizontal top stepper (1 → 2 → 3); no vertical sidebar duplicate; keep navigation/status/validation/draft/Workshop/receipt/API behavior and mobile sticky behavior.
 
-Tested head (exact): Web `205254499bc06990f6307cfd223c856a91298cc4` — PR #112, branch `fix/thyc-180-horizontal-stepper-web`, fresh from Web main `5130904b` (post-THYC-184 deploy).
+Tested head (exact): Web `4ca99e8a7e4d7970c2c9b60e266d43ef52f877c3` — PR #112, branch `fix/thyc-180-horizontal-stepper-web`, fresh from Web main `5130904b` (post-THYC-184 deploy).
 
 Web-only card; no API/source changes. Synthetic fixture API binary built from `e2dc6c3a` (THYC-184 API content) is used only as the isolated local backend for fixture data, not under test.
 
@@ -11,7 +11,7 @@ Environment: Next.js production build from tested Web head (`NEXT_PUBLIC_API_URL
 ## Real-app E2E (Playwright, Chromium)
 
 Command: `node e2e.mjs` after reset/seed + API on 55484 + Web on 3075.
-Result: `e2e-evidence.json` summary `total: 37, passed: 37, failed: 0, screenshots: 10`.
+Result: `e2e-evidence.json` summary `total: 38, passed: 38, failed: 0, screenshots: 10`.
 
 Checks on exact head:
 - Single top horizontal stepper on steps 1, 2, 3 at 1440×900 and 390×844: exactly one `[data-step-sticky]`, zero `aside.steps-panel`, zero `.registration-stepper`; order left→right ข้อมูลทั่วไป → เลือก Workshop → ใบเสร็จสมัครค่าย; same y/row for all 3 buttons (≤2px difference), x strictly increasing; 3 buttons all height ≥44px; stepper bounds within viewport; stepper bottom above visible step heading; no horizontal overflow at 1440/390.
@@ -40,12 +40,12 @@ All in `shots/`; exact captions with page/state/viewport/tested SHAs in `e2e-evi
 
 All 10 PNGs are exact 1440×900 or 390×844; visually inspected; no horizontal overflow or clipped labels.
 
-## Gates on tested Web head `20525449` (logs in `logs/`)
+## Gates on tested Web head `4ca99e8a` (logs in `logs/`)
 
 - `npm run ds:check` PASS
 - `npm run lint` PASS (0 errors; 1 pre-existing warning `import/no-anonymous-default-export` in `src/modules/staff/services/operations/index.ts`)
 - `npm run typecheck` PASS
-- `npm test` PASS — 101 test files / 776 tests (plus tooling specs)
+- `npm test` PASS — 101 test files / 777 tests (plus tooling specs)
 - `npm run test:visual` PASS — 37/37
 - production build PASS (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`)
 
@@ -59,7 +59,7 @@ All 10 PNGs are exact 1440×900 or 390×844; visually inspected; no horizontal o
 ## Returning applicant vs new applicant (evidence clarity update)
 
 - Shots 01–08 are a **returning synthetic applicant** with profile, Workshop and passed receipt already saved, so completed steps 2–3 show “บันทึกครบแล้ว”; every caption now states this explicitly.
-- Shots 09–10 add a **new synthetic applicant** (`1850`, no profile/Workshop/receipt saved) showing step 1 current and steps 2–3 upcoming “ยังไม่เริ่ม” at 1440×900 and 390×844; E2E asserts the upcoming labels/statuses and 44px+ targets. No Web code/head change (`20525449`); evidence re-run 37/37 checks, 10 screenshots.
+- Shots 09–10 add a **new synthetic applicant** (`1850`, no profile/Workshop/receipt saved) showing step 1 current and steps 2–3 upcoming “ยังไม่เริ่ม” at 1440×900 and 390×844; E2E asserts the upcoming labels/statuses and 44px+ targets. No Web code/head change (`4ca99e8a`); evidence re-run 38/38 checks, 10 screenshots.
 - E2E fixture seed adds fresh synthetic user `1850` + browser refresh session for this state. No production/synthetic-private data.
 
 ## Notes / limits
