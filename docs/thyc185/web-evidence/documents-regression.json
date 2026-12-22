@@ -1,6 +1,6 @@
 {
   "testedBefore": "2a97b15a",
-  "testedAfter": "c9459f92",
+  "testedAfter": "6f6e43cd",
   "comparisons": {
     "documents-standalone-1440": {
       "bbox": null,

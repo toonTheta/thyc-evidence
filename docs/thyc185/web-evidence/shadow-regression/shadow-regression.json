@@ -1,6 +1,6 @@
 {
   "issue": "F-VERA-185-P2-1 secondary button / default reject hard shadow",
-  "fixHead": "c9459f92609a893c03a25c3ac518dc45ae067f0b",
+  "fixHead": "6f6e43cd",
   "beforeHead": "d1f399c86bc9f26fd28089f58ea164cd0c4ad66d",
   "beforeEvidenceCommit": "f9986b32efd777b5bdfd337078b0a4feeb5e76d2",
   "cause": "token --yc-shadow-button-secondary already includes 3px 3px 0 #E3D4BD; CSS prepended offsets twice",
@@ -10,10 +10,31 @@
   ],
   "beforeComputedShadow": "none",
   "afterComputedShadow": "rgb(227, 212, 189) 3px 3px 0px 0px",
-  "afterComputedAssertions": ["default 1440 (reload, docs toggle, edit profile, change role, reject choice)", "documents open (file view/download)", "delete dialog (cancel)", "editor open (cancel)", "error state (retry)"],
+  "afterComputedAssertions": [
+    "default 1440 (reload, docs toggle, edit profile, change role, reject choice)",
+    "documents open (file view/download)",
+    "delete dialog (cancel)",
+    "editor open (cancel)",
+    "error state (retry)"
+  ],
   "crops": [
-    {"name": "shadow-decision-reject-1440", "viewport": "1440x900 crop 420x240", "source": "manage-decision-default-1440.png", "caption": "default reject choice shadow restored"},
-    {"name": "shadow-reload-button-1440", "viewport": "1440x900 crop 230x100", "source": "manage-admissions-finance-1440-top.png", "caption": "reload secondary button shadow restored"},
-    {"name": "shadow-decision-reject-390", "viewport": "390x844 crop 390x220", "source": "manage-decision-default-390.png", "caption": "mobile default reject choice shadow restored"}
+    {
+      "name": "shadow-decision-reject-1440",
+      "viewport": "1440x900 crop 420x240",
+      "source": "manage-decision-default-1440.png",
+      "caption": "default reject choice shadow restored"
+    },
+    {
+      "name": "shadow-reload-button-1440",
+      "viewport": "1440x900 crop 230x100",
+      "source": "manage-admissions-finance-1440-top.png",
+      "caption": "reload secondary button shadow restored"
+    },
+    {
+      "name": "shadow-decision-reject-390",
+      "viewport": "390x844 crop 390x220",
+      "source": "manage-decision-default-390.png",
+      "caption": "mobile default reject choice shadow restored"
+    }
   ]
 }
