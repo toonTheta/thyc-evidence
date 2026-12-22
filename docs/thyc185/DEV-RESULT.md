@@ -46,7 +46,8 @@ Result: `/staff/applicants/:id/manage` now renders Editorial Paper v2.2 B6 inste
 ## Design QA round 2 (Vera on d1f399c8, fixed on c9459f92)
 
 - P2-1 fixed: `components.module.css` secondary button now uses `box-shadow: var(--yc-component-button-secondary-shadow)` and `ApplicationDecision/styles.css` reject choice uses `box-shadow: var(--yc-shadow-button-secondary, 3px 3px 0 #E3D4BD)`; token already includes offsets so computed shadow is valid `rgb(227, 212, 189) 3px 3px 0px 0px` on reload/docs/file/edit/role/editor-cancel/delete-cancel/error-retry/default reject. Visual snapshots stayed 37/37; standalone `/documents` and B3 pixel diff remain 0px both viewports.
-- Added 5 computed-shadow checks: default 1440, documents open, delete dialog, editor open, error retry; after checks now 55/55; evidence remains 21 before + 34 after = 55 PNG; `documents-regression.json` updated.
+- Added 5 computed-shadow checks: default 1440, documents open, delete dialog, editor open, error retry; after checks now 55/55; evidence 21 before + 34 after = 55 PNG; `documents-regression.json` updated.
+- Added explicit before/after shadow zoom crops in `shadow-regression/` (6 PNG + `shadow-regression.json`): before = previous PR head d1f399c8 0px shadow (`none`), after = c9459f92 restored beige hard shadow `3px 3px 0 #E3D4BD` on default reject choice 1440/390 and reload secondary button 1440; total evidence PNGs 61 (21 + 34 + 6 crops).
 - Re-ran full gates on c9459f92: ds:check 5/5 PASS; lint 0 errors (1 pre-existing warning); typecheck PASS; test 101 files/779 PASS; test:visual 37/37 PASS; build PASS.
 
 ## Notes / limits
