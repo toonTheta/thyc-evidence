@@ -11,7 +11,7 @@ Environment: Next.js production build from tested Web head (`NEXT_PUBLIC_API_URL
 ## Real-app E2E (Playwright, Chromium)
 
 Command: `node e2e.mjs` after reset/seed + API on 55484 + Web on 3075.
-Result: `e2e-evidence.json` summary `total: 34, passed: 34, failed: 0, screenshots: 8`.
+Result: `e2e-evidence.json` summary `total: 37, passed: 37, failed: 0, screenshots: 10`.
 
 Checks on exact head:
 - Single top horizontal stepper on steps 1, 2, 3 at 1440×900 and 390×844: exactly one `[data-step-sticky]`, zero `aside.steps-panel`, zero `.registration-stepper`; order left→right ข้อมูลทั่วไป → เลือก Workshop → ใบเสร็จสมัครค่าย; same y/row for all 3 buttons (≤2px difference), x strictly increasing; 3 buttons all height ≥44px; stepper bounds within viewport; stepper bottom above visible step heading; no horizontal overflow at 1440/390.
