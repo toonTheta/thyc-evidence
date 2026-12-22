@@ -21,13 +21,13 @@ INSERT INTO workshop_seats(user_id,round_id,workshop_id,status) VALUES
  ('00000000-0000-4000-8000-000000001860','thyc185-round2','thyc185-work2','Confirmed')
 ON CONFLICT DO NOTHING;
 
-INSERT INTO registration_file_uploads(id,user_id,request_id,kind,name,content_type,size,state,sha256) VALUES
- ('00000000-0000-4000-8000-000000001960','00000000-0000-4000-8000-000000001860',gen_random_uuid(),'endorsement','thyc185-endorsement.png','image/png',68,'finalized','synthetic-thyc185-endorsement'),
- ('00000000-0000-4000-8000-000000001961','00000000-0000-4000-8000-000000001860',gen_random_uuid(),'receipt','thyc185-receipt.png','image/png',68,'finalized','synthetic-thyc185-receipt')
+INSERT INTO registration_file_uploads(id,user_id,request_id,kind,name,content_type,size,state,sha256,created_at) VALUES
+ ('00000000-0000-4000-8000-000000001960','00000000-0000-4000-8000-000000001860',gen_random_uuid(),'endorsement','thyc185-endorsement.png','image/png',68,'finalized','synthetic-thyc185-endorsement','2026-12-22T02:10:00Z'::timestamptz),
+ ('00000000-0000-4000-8000-000000001961','00000000-0000-4000-8000-000000001860',gen_random_uuid(),'receipt','thyc185-receipt.png','image/png',68,'finalized','synthetic-thyc185-receipt','2026-12-22T02:10:00Z'::timestamptz)
 ON CONFLICT (id) DO NOTHING;
-INSERT INTO registration_files(id,user_id,kind,version,name,content_type,size,sha256,current,scan_status,activated) VALUES
- ('00000000-0000-4000-8000-000000001960','00000000-0000-4000-8000-000000001860','endorsement',1,'thyc185-endorsement.png','image/png',68,'synthetic-thyc185-endorsement',true,'Pending',true),
- ('00000000-0000-4000-8000-000000001961','00000000-0000-4000-8000-000000001860','receipt',1,'thyc185-receipt.png','image/png',68,'synthetic-thyc185-receipt',true,'Passed',true)
+INSERT INTO registration_files(id,user_id,kind,version,name,content_type,size,sha256,current,scan_status,activated,created_at) VALUES
+ ('00000000-0000-4000-8000-000000001960','00000000-0000-4000-8000-000000001860','endorsement',1,'thyc185-endorsement.png','image/png',68,'synthetic-thyc185-endorsement',true,'Pending',true,'2026-12-22T02:10:00Z'::timestamptz),
+ ('00000000-0000-4000-8000-000000001961','00000000-0000-4000-8000-000000001860','receipt',1,'thyc185-receipt.png','image/png',68,'synthetic-thyc185-receipt',true,'Passed',true,'2026-12-22T02:10:00Z'::timestamptz)
 ON CONFLICT (user_id,kind,version) DO NOTHING;
 
 -- workshopVersion = sha256('[{"roundId":"thyc184-round","workshopId":"thyc184-work"},{"roundId":"thyc185-round2","workshopId":"thyc185-work2"}]')

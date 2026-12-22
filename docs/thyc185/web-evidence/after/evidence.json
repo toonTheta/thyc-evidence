@@ -1,6 +1,6 @@
 {
   "mode": "after",
-  "testedWeb": "395d2bfc",
+  "testedWeb": "d1f399c8",
   "testedApi": "e2dc6c3a",
   "environment": "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   "checks": [
@@ -506,6 +506,21 @@
       "detail": []
     },
     {
+      "name": "documents standalone 1440: no overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "documents standalone 390: no overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "documents standalone: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
       "name": "saved 1440: success notice visible and focused #1F58B0, edited value + v4 history, no UUID/overflow",
       "ok": true,
       "detail": {
@@ -535,226 +550,240 @@
   "screenshots": [
     {
       "file": "manage-admissions-finance-1440-top.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) top · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) top · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-admissions-finance-1440-actions.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) review/actions column · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) review/actions column · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-admissions-finance-1440-bottom.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) history/edit/delete/back · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) history/edit/delete/back · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-admissions-finance-390-top.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) top · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) top · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-admissions-finance-390-mid.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) workshop/history · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) workshop/history · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-admissions-finance-390-actions.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) review/documents/decision · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) review/documents/decision · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-admissions-finance-390-bottom.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — admissions+finance (full) edit/role/delete/back · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — admissions+finance (full) edit/role/delete/back · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-decision-default-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — decision default: approve primary orange / reject secondary white · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — decision default: approve primary orange / reject secondary white · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-decision-default-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — decision default: approve primary orange / reject secondary white · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — decision default: approve primary orange / reject secondary white · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-decision-reject-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — decision reject selected + reason + enabled review button · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — decision reject selected + reason + enabled review button · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-decision-reject-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — decision reject selected + reason + enabled review button · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — decision reject selected + reason + enabled review button · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-decision-confirm-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — decision confirmation box with confirm/cancel · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — decision confirmation box with confirm/cancel · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-decision-confirm-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — decision confirmation box with confirm/cancel · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — decision confirmation box with confirm/cancel · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-role-open-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — role change disclosure opened · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — role change disclosure opened · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-role-open-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — role change disclosure opened · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — role change disclosure opened · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-documents-open-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — documents summary expanded with review list · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — documents summary expanded with review list · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-delete-dialog-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — delete applicant confirmation dialog · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — delete applicant confirmation dialog · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-delete-dialog-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — delete applicant confirmation dialog · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — delete applicant confirmation dialog · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-editor-open-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — inline profile editor opened (Editorial v2.2) · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — inline profile editor opened (Editorial v2.2) · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-editor-open-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — inline profile editor opened showing heading + first fields (Editorial v2.2) · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — inline profile editor opened showing heading + first fields (Editorial v2.2) · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-loading-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — loading · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — loading · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-loading-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — loading · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — loading · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-error-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — load error with retry · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — load error with retry · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-error-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — load error with retry · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — load error with retry · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-finance-only-1440-top.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — finance-only top · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — finance-only top · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-finance-only-1440-actions.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-finance-only-390-top.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — finance-only top · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — finance-only top · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-finance-only-390-actions.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — finance-only review/documents (no edit/role/decision/delete) · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "b3-applicant-detail-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "b3-applicant-detail-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "documents-standalone-1440.png",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/documents — standalone documents route regression (unchanged page) · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "d1f399c8",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "documents-standalone-390.png",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/documents — standalone documents route regression (unchanged page) · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-saved-1440.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 1440×900 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 1440×900 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "1440x900",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     },
     {
       "file": "manage-saved-390.png",
-      "caption": "AFTER (head 395d2bfc) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 390×844 · web 395d2bfc / API fixture e2dc6c3a",
+      "caption": "AFTER (head d1f399c8) — /staff/applicants/:id/manage — saved profile edit with success notice focused · 390×844 · web d1f399c8 / API fixture e2dc6c3a",
       "viewport": "390x844",
-      "testedWeb": "395d2bfc",
+      "testedWeb": "d1f399c8",
       "testedApi": "e2dc6c3a"
     }
   ],
@@ -1067,6 +1096,60 @@
       "viewport": "390x844",
       "overflow": 0,
       "legacy": 0
+    },
+    {
+      "state": "documents-standalone",
+      "viewport": "1440x900",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/documents",
+      "overflow": 0,
+      "uuidMatches": 0,
+      "legacyStaffDetail": 0,
+      "h1": "เอกสารผู้สมัคร",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "20px",
+        "weight": "700",
+        "lineHeight": "30px"
+      },
+      "card": null,
+      "cards": 0,
+      "smallTargets": [],
+      "visibleButtons": [
+        "ออกจากระบบ",
+        "รีเฟรชรายการ",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1"
+      ],
+      "headings": []
+    },
+    {
+      "state": "documents-standalone",
+      "viewport": "390x844",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/documents",
+      "overflow": 0,
+      "uuidMatches": 0,
+      "legacyStaffDetail": 0,
+      "h1": "เอกสารผู้สมัคร",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "20px",
+        "weight": "700",
+        "lineHeight": "30px"
+      },
+      "card": null,
+      "cards": 0,
+      "smallTargets": [],
+      "visibleButtons": [
+        "เพิ่มเติมเพิ่มเติม",
+        "รีเฟรชรายการ",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1"
+      ],
+      "headings": []
     },
     {
       "state": "saved",

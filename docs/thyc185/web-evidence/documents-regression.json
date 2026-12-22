@@ -1,0 +1,22 @@
+{
+  "testedBefore": "2a97b15a",
+  "testedAfter": "d1f399c8",
+  "comparisons": {
+    "documents-standalone-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "documents-standalone-390": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "b3-applicant-detail-1440": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "b3-applicant-detail-390": {
+      "bbox": null,
+      "pixels": 0
+    }
+  }
+}

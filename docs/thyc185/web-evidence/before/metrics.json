@@ -128,11 +128,67 @@
     "legacy": 0
   },
   {
+    "state": "documents-standalone",
+    "viewport": "1440x900",
+    "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/documents",
+    "overflow": 0,
+    "uuidMatches": 0,
+    "legacyStaffDetail": 0,
+    "h1": "เอกสารผู้สมัคร",
+    "h1Font": {
+      "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+      "size": "20px",
+      "weight": "700",
+      "lineHeight": "30px"
+    },
+    "card": null,
+    "cards": 0,
+    "smallTargets": [],
+    "visibleButtons": [
+      "ออกจากระบบ",
+      "รีเฟรชรายการ",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1"
+    ],
+    "headings": []
+  },
+  {
+    "state": "documents-standalone",
+    "viewport": "390x844",
+    "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/documents",
+    "overflow": 0,
+    "uuidMatches": 0,
+    "legacyStaffDetail": 0,
+    "h1": "เอกสารผู้สมัคร",
+    "h1Font": {
+      "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+      "size": "20px",
+      "weight": "700",
+      "lineHeight": "30px"
+    },
+    "card": null,
+    "cards": 0,
+    "smallTargets": [],
+    "visibleButtons": [
+      "เพิ่มเติมเพิ่มเติม",
+      "รีเฟรชรายการ",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1",
+      "ดูไฟล์ v1",
+      "ดาวน์โหลด v1"
+    ],
+    "headings": []
+  },
+  {
     "state": "saved",
     "viewport": "1440x900",
     "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
     "outlineWidth": "3px",
+    "outlineStyle": "none",
     "outlineColor": "rgb(8, 93, 58)",
+    "outlineOffset": "0px",
     "overflow": 0,
     "editedVisible": true,
     "uuid": true,

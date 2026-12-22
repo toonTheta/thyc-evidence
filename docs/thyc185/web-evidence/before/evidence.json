@@ -90,12 +90,29 @@
       "detail": []
     },
     {
+      "name": "documents standalone 1440: no overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "documents standalone 390: no overflow",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "documents standalone: no page/console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
       "name": "before saved 1440: legacy saved notice + edited value + v4 history (pre-fix baseline)",
       "ok": true,
       "detail": {
         "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
         "outlineWidth": "3px",
+        "outlineStyle": "none",
         "outlineColor": "rgb(8, 93, 58)",
+        "outlineOffset": "0px",
         "overflow": 0,
         "editedVisible": true,
         "uuid": true,
@@ -230,6 +247,20 @@
     {
       "file": "b3-applicant-detail-390.png",
       "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id — B3 applicant detail regression (unchanged page) · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "documents-standalone-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/documents — standalone documents route regression (unchanged page) · 1440×900 · web 2a97b15a / API fixture e2dc6c3a",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "documents-standalone-390.png",
+      "caption": "BEFORE (base 2a97b15a) — /staff/applicants/:id/documents — standalone documents route regression (unchanged page) · 390×844 · web 2a97b15a / API fixture e2dc6c3a",
       "viewport": "390x844",
       "testedWeb": "2a97b15a",
       "testedApi": "e2dc6c3a"
@@ -379,11 +410,67 @@
       "legacy": 0
     },
     {
+      "state": "documents-standalone",
+      "viewport": "1440x900",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/documents",
+      "overflow": 0,
+      "uuidMatches": 0,
+      "legacyStaffDetail": 0,
+      "h1": "เอกสารผู้สมัคร",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "20px",
+        "weight": "700",
+        "lineHeight": "30px"
+      },
+      "card": null,
+      "cards": 0,
+      "smallTargets": [],
+      "visibleButtons": [
+        "ออกจากระบบ",
+        "รีเฟรชรายการ",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1"
+      ],
+      "headings": []
+    },
+    {
+      "state": "documents-standalone",
+      "viewport": "390x844",
+      "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/documents",
+      "overflow": 0,
+      "uuidMatches": 0,
+      "legacyStaffDetail": 0,
+      "h1": "เอกสารผู้สมัคร",
+      "h1Font": {
+        "family": "JaoLatte, \"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+        "size": "20px",
+        "weight": "700",
+        "lineHeight": "30px"
+      },
+      "card": null,
+      "cards": 0,
+      "smallTargets": [],
+      "visibleButtons": [
+        "เพิ่มเติมเพิ่มเติม",
+        "รีเฟรชรายการ",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1",
+        "ดูไฟล์ v1",
+        "ดาวน์โหลด v1"
+      ],
+      "headings": []
+    },
+    {
       "state": "saved",
       "viewport": "1440x900",
       "activeText": "บันทึกข้อมูลผู้สมัครแล้ว",
       "outlineWidth": "3px",
+      "outlineStyle": "none",
       "outlineColor": "rgb(8, 93, 58)",
+      "outlineOffset": "0px",
       "overflow": 0,
       "editedVisible": true,
       "uuid": true,
