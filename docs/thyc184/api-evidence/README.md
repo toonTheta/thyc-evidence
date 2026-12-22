@@ -4,7 +4,7 @@ Card: THYC-184 — applicant submit only checks applicant-owned prerequisites; Y
 
 Tested head (exact):
 - API: `7c588231f50106c9c2052be0fb4c324f5d8c37dd` — PR #70, branch `feat/thyc-184-applicant-submit-api`
-- Paired Web tested in E2E: `dc5eaf51ad5d1844eb4804bf0653763a0ddfbf72` — PR #111
+- Paired Web tested in E2E: `fe3b645825a30a85b8ce492cf45967d61e8e55e6` — PR #111
 
 Environment: registration-api built from tested head, isolated local PostgreSQL 17.6 `registration_feature_test` with migrations + `web-evidence/seed-e2e.sql`. Synthetic fixtures only; no production reads/writes.
 

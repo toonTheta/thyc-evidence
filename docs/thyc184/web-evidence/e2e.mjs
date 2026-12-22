@@ -12,9 +12,9 @@ const ids = {
   groupB: "00000000-0000-4000-8000-000000002841",
 };
 const report = {
-  testedWeb: "dc5eaf51",
+  testedWeb: "fe3b6458",
   testedApi: "7c588231",
-  environment: "Next.js production build from registration-web branch feat/thyc-184-applicant-submit-web dc5eaf51 + registration-api branch feat/thyc-184-applicant-submit-api 7c588231 + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  environment: "Next.js production build from registration-web branch feat/thyc-184-applicant-submit-web fe3b6458 + registration-api branch feat/thyc-184-applicant-submit-api 7c588231 + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   checks: [], failures: [], screenshots: [],
 };
 const check = (name, ok, detail) => {
@@ -74,12 +74,12 @@ let submitResponse = null;
     draftText.includes("รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ"),
     { disabled: await submitButton.isDisabled() });
   await scrollTo(page, ".submission-action-bar", 70);
-  await shot(page, "01-applicant-step3-ready-1440.png", "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit — no group and no YL endorsement, yet “พร้อมส่งใบสมัครแล้ว” and “ส่งใบสมัคร” is enabled; YL group/endorsement work is shown only as neutral info “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” (no blocking alert) · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "01-applicant-step3-ready-1440.png", "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit — no group and no YL endorsement, yet “พร้อมส่งใบสมัครแล้ว” and “ส่งใบสมัคร” is enabled; YL group/endorsement work is shown only as neutral info “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” (no blocking alert) · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(400);
   check("AC7 390 step 3 ready no horizontal overflow", await noOverflow(page));
-  await scrollTo(page, ".submission-action-bar", 190);
-  await shot(page, "02-applicant-step3-ready-390.png", "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit at mobile — submit enabled, YL follow-up info visible, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await scrollTo(page, ".submission-action-bar", 235);
+  await shot(page, "02-applicant-step3-ready-390.png", "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit at mobile — submit enabled, YL follow-up info visible, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
 
   // Submit through the real UI confirmation.
   await page.setViewportSize({ width: 1440, height: 900 });
@@ -98,12 +98,12 @@ let submitResponse = null;
   check("AC3 after submit step 3 shows Submitted status and YL follow-ups as info, no blocking alert",
     (await page.locator("body").innerText()).includes("ส่งใบสมัครแล้ว รอฝ่ายการเงินตรวจ") && !(await page.locator("body").innerText()).includes("ยังส่งใบสมัครไม่ได้"));
   await scrollTo(page, ".submission-action-bar", 70);
-  await shot(page, "03-applicant-step3-submitted-1440.png", "Applicant A step 3 after submitting through the UI — terminal status “ส่งใบสมัครแล้ว รอฝ่ายการเงินตรวจ” with YL group/endorsement follow-ups still shown as neutral info, no error alert · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "03-applicant-step3-submitted-1440.png", "Applicant A step 3 after submitting through the UI — terminal status “ส่งใบสมัครแล้ว รอฝ่ายการเงินตรวจ” with YL group/endorsement follow-ups still shown as neutral info, no error alert · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(400);
   check("AC7 390 step 3 submitted no horizontal overflow", await noOverflow(page));
-  await scrollTo(page, ".submission-action-bar", 190);
-  await shot(page, "04-applicant-step3-submitted-390.png", "Applicant A step 3 after submit at mobile — Submitted status and YL follow-up info, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await scrollTo(page, ".submission-action-bar", 235);
+  await shot(page, "04-applicant-step3-submitted-390.png", "Applicant A step 3 after submit at mobile — Submitted status and YL follow-up info, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
 
   // Status page.
   await page.goto(`${WEB}/status`, { waitUntil: "domcontentloaded" });
@@ -119,17 +119,17 @@ let submitResponse = null;
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.waitForTimeout(350);
   await page.evaluate(() => window.scrollTo(0, 0));
-  await shot(page, "05-applicant-status-submitted-1440.png", "Applicant A /status after submit — overview badge “ส่งแล้ว รอ Staff ตรวจ” and message “ส่งใบสมัครแล้ว รอ Staff ตรวจ” with applicant requirements only (profile, receipt, Workshop ready) · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "05-applicant-status-submitted-1440.png", "Applicant A /status after submit — overview badge “ส่งแล้ว รอ Staff ตรวจ” and message “ส่งใบสมัครแล้ว รอ Staff ตรวจ” with applicant requirements only (profile, receipt, Workshop ready) · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await scrollTo(page, "#status-yl-followup-heading", 120);
   check("AC7 1440 status YL follow-up card visible", true);
-  await shot(page, "07-applicant-status-yl-followup-1440.png", "Applicant A /status — non-blocking YL follow-up card “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” lists missing group and endorsement with note that they do not block submission · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "07-applicant-status-yl-followup-1440.png", "Applicant A /status — non-blocking YL follow-up card “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” lists missing group and endorsement with note that they do not block submission · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(400);
   check("AC7 390 status no horizontal overflow", await noOverflow(page));
   await page.evaluate(() => window.scrollTo(0, 0));
-  await shot(page, "06-applicant-status-submitted-390.png", "Applicant A /status after submit at mobile — “ส่งแล้ว รอ Staff ตรวจ” overview and Submitted message, applicant requirements only, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "06-applicant-status-submitted-390.png", "Applicant A /status after submit at mobile — “ส่งแล้ว รอ Staff ตรวจ” overview and Submitted message, applicant requirements only, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
   await scrollTo(page, "#status-yl-followup-heading", 80);
-  await shot(page, "08-applicant-status-yl-followup-390.png", "Applicant A /status at mobile — YL follow-up card for group and endorsement shown as non-blocking info, readable at 390 with no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "08-applicant-status-yl-followup-390.png", "Applicant A /status at mobile — YL follow-up card for group and endorsement shown as non-blocking info, readable at 390 with no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
   check("AC7 applicant pages no runtime errors", pageErrors.length === 0, pageErrors);
   await context.close();
 }
@@ -146,12 +146,12 @@ const tokenB = "1841".repeat(16);
   const ylListText = await page.locator("body").innerText();
   check("AC4 YL /yl/groups still shows draft group 3 members and open-group action", ylListText.includes("ฉบับร่าง") && ylListText.includes("สมาชิก 3 คน รวมผู้นำกลุ่ม") && openGroup && await page.getByText(ids.groupB).count() > 0);
   await page.evaluate(() => window.scrollTo(0, 0));
-  await shot(page, "09-yl-groups-draft-1440.png", "YL B /yl/groups — YL workspace still shows the draft group (3 members incl. leader, ฉบับร่าง) and “เปิดกลุ่ม”; group confirmation and endorsement-upload work remain YL tasks · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "09-yl-groups-draft-1440.png", "YL B /yl/groups — YL workspace still shows the draft group (3 members incl. leader, ฉบับร่าง) and “เปิดกลุ่ม”; group confirmation and endorsement-upload work remain YL tasks · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(400);
   check("AC7 390 YL groups no horizontal overflow", await noOverflow(page));
   await page.evaluate(() => window.scrollTo(0, 0));
-  await shot(page, "10-yl-groups-draft-390.png", "YL B /yl/groups at mobile — draft group card with 3 members and open-group link readable, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "10-yl-groups-draft-390.png", "YL B /yl/groups at mobile — draft group card with 3 members and open-group link readable, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.waitForTimeout(250);
   await openGroup.click();
@@ -191,33 +191,33 @@ const tokenB = "1841".repeat(16);
     await approveRadio.isDisabled() && decisionStatus.includes("ยังอนุมัติไม่ได้") && decisionStatus.includes("รายการที่ยังขาดก่อนอนุมัติ") &&
     decisionStatus.includes("ยังไม่มีกลุ่ม (งานของ YL)") && decisionStatus.includes("จดหมายรับรองจาก YL ของกลุ่มยังไม่พร้อมใช้งาน (งานของ YL)"));
   await page.evaluate(() => window.scrollTo(0, 0));
-  await shot(page, "11-staff-manage-missing-items-1440.png", "Staff admissions /staff/applicants/{A}/manage after applicant submit — status “ส่งตรวจแล้ว”; completeness checklist marks group and YL endorsement as missing (YL) and lists “ยังอนุมัติไม่ได้ เพราะยังขาดรายการต่อไปนี้” with YL ownership · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "11-staff-manage-missing-items-1440.png", "Staff admissions /staff/applicants/{A}/manage after applicant submit — status “ส่งตรวจแล้ว”; completeness checklist marks group and YL endorsement as missing (YL) and lists “ยังอนุมัติไม่ได้ เพราะยังขาดรายการต่อไปนี้” with YL ownership · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await scrollTo(page, ".staff-application-decision", 100);
-  await shot(page, "13-staff-manage-approval-blocked-1440.png", "Staff admissions /staff/applicants/{A}/manage — final decision panel disables “อนุมัติใบสมัคร” and shows the missing group/endorsement items as YL work while the applicant has already submitted · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "13-staff-manage-approval-blocked-1440.png", "Staff admissions /staff/applicants/{A}/manage — final decision panel disables “อนุมัติใบสมัคร” and shows the missing group/endorsement items as YL work while the applicant has already submitted · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(400);
   check("AC7 390 Staff manage no horizontal overflow", await noOverflow(page));
   await scrollTo(page, ".staff-detail-approval-blockers", 70);
-  await shot(page, "12-staff-manage-missing-items-390.png", "Staff admissions /staff/applicants/{A}/manage at mobile — missing approval items clearly listed with YL ownership, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "12-staff-manage-missing-items-390.png", "Staff admissions /staff/applicants/{A}/manage at mobile — missing approval items clearly listed with YL ownership, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
   await scrollTo(page, ".staff-application-decision", 90);
-  await shot(page, "14-staff-manage-approval-blocked-390.png", "Staff admissions /staff/applicants/{A}/manage at mobile — approval radio disabled with missing-items list (group/endorsement are YL work), no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "14-staff-manage-approval-blocked-390.png", "Staff admissions /staff/applicants/{A}/manage at mobile — approval radio disabled with missing-items list (group/endorsement are YL work), no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
 
   // Legacy read-only Staff detail link also surfaces readiness.
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto(`${WEB}/staff/applicants/${ids.a}`, { waitUntil: "domcontentloaded" });
   const readinessCard = page.locator('section[aria-labelledby="staff-approval-readiness-title"]');
   await readinessCard.waitFor({ timeout: 25000 });
-  const legacyText = await readinessCard.innerText();
-  check("AC4 legacy Staff applicant detail readiness card lists missing group/endorsement (YL)",
-    legacyText.includes("ความพร้อมก่อนอนุมัติ") && legacyText.includes("ยังไม่มีกลุ่ม (งานของ YL)") && legacyText.includes("จดหมายรับรองจาก YL ของกลุ่มยังไม่พร้อมใช้งาน (งานของ YL)"));
+  const detailText = await readinessCard.innerText();
+  check("AC4 v2.2 Staff applicant detail readiness card lists missing group/endorsement (YL)",
+    detailText.includes("ความพร้อมก่อนอนุมัติ") && detailText.includes("ยังไม่มีกลุ่ม (งานของ YL)") && detailText.includes("จดหมายรับรองจาก YL ของกลุ่มยังไม่พร้อมใช้งาน (งานของ YL)"));
   await readinessCard.scrollIntoViewIfNeeded();
   await scrollTo(page, 'section[aria-labelledby="staff-approval-readiness-title"]', 120);
-  await shot(page, "15-staff-legacy-readiness-1440.png", "Staff legacy /staff/applicants/{A} — read-only readiness card lists missing group and endorsement (YL) and links to manage; approval stays a separate strict action · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "15-staff-applicant-detail-readiness-1440.png", "Staff /staff/applicants/{A} (v2.2 applicant detail) — read-only readiness card lists missing group and endorsement (YL) and links to manage; approval stays a separate strict action · 1440×900 · web fe3b6458 / API 7c588231 · synthetic");
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(400);
-  check("AC7 390 Staff legacy detail no horizontal overflow", await noOverflow(page));
+  check("AC7 390 Staff v2.2 applicant detail no horizontal overflow", await noOverflow(page));
   await scrollTo(page, 'section[aria-labelledby="staff-approval-readiness-title"]', 80);
-  await shot(page, "16-staff-legacy-readiness-390.png", "Staff legacy /staff/applicants/{A} at mobile — missing approval items with YL ownership readable, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic");
+  await shot(page, "16-staff-applicant-detail-readiness-390.png", "Staff /staff/applicants/{A} (v2.2 applicant detail) at mobile — missing approval items with YL ownership readable, no horizontal overflow · 390×844 · web fe3b6458 / API 7c588231 · synthetic");
   check("AC4 Staff pages no runtime errors", pageErrors.length === 0, pageErrors);
   await context.close();
 }

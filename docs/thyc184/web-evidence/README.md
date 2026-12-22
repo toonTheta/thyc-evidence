@@ -3,7 +3,7 @@
 Card: THYC-184 — applicant submits without waiting for YL group/endorsement; YL follow-up shown as info; Staff approval gates unchanged.
 
 Tested heads (exact):
-- Web: `dc5eaf51ad5d1844eb4804bf0653763a0ddfbf72` — PR #111, branch `feat/thyc-184-applicant-submit-web`
+- Web: `fe3b645825a30a85b8ce492cf45967d61e8e55e6` — PR #111, branch `feat/thyc-184-applicant-submit-web`
 - API: `7c588231f50106c9c2052be0fb4c324f5d8c37dd` — PR #70, branch `feat/thyc-184-applicant-submit-api`
 
 Environment: Next.js production build from the tested Web head (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`), API binary built from the tested API head, isolated local PostgreSQL 17.6 `registration_feature_test` with migrations + `seed-e2e.sql`. Synthetic fixtures only; no production data or services touched.
@@ -32,18 +32,26 @@ All 16 PNGs are in `shots/`; exact captions (page/state/viewport/tested SHAs) ar
 | `09/10-yl-groups-draft-{1440,390}.png` | YL `/yl/groups` draft group still listed with management entry |
 | `11/12-staff-manage-missing-items-{1440,390}.png` | Staff manage completeness checklist + missing approval items with YL ownership |
 | `13/14-staff-manage-approval-blocked-{1440,390}.png` | Staff final decision disabled + missing-items list |
-| `15/16-staff-legacy-readiness-{1440,390}.png` | Staff legacy applicant detail readiness card |
+| `15/16-staff-applicant-detail-readiness-{1440,390}.png` | Staff v2.2 applicant detail readiness card |
 
 Screenshots were visually reviewed (desktop/mobile); no horizontal overflow on 390 checked in E2E; runtime `pageerror` count 0 across applicant/YL/Staff contexts.
 
-## Gates on tested Web head `dc5eaf51` (logs in `logs/`)
+## Gates on tested Web head `fe3b6458` (logs in `logs/`)
 
 - `npm run ds:check` PASS
 - `npm run lint` PASS (0 errors; 1 pre-existing warning `import/no-anonymous-default-export` in `src/modules/staff/services/operations/index.ts`)
 - `npm run typecheck` PASS
-- `npm test` PASS — 101 test files / 771 tests (plus tooling specs)
-- `npm run test:visual` PASS — 37/37 (updated Staff legacy `applicant-detail-1440.png` baseline for the intentional readiness card)
+- `npm test` PASS — 101 test files / 772 tests (plus tooling specs)
+- `npm run test:visual` PASS — 37/37 (updated Staff applicant-detail `1440.png` baseline for the intentional readiness card)
 - production build PASS (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`)
+
+## Mise Design QA PASS polish on `fe3b6458`
+
+- Disabled approve radio stays unselected while approval is not ready (effective action null); Staff can only choose reject until strict readiness returns; unit test added.
+- Copy clarified with “ส่วน” before Staff in step 3, /status, RetentionStatus.
+- Shot 02/04 recaptured so the ready/status content is fully visible below the mobile sticky stepper.
+- Shots 15/16 renamed/captioned as v2.2 Staff applicant detail readiness (no “legacy” wording).
+- Re-ran on `fe3b6458`: ds:check, lint 0 errors (1 pre-existing warning), typecheck, test 101 files / 772 tests, visual 37/37, build; E2E 19/19 with 16 screenshots; API probe 15/15 + DB 18/18 (API unchanged `7c588231`).
 
 ## Notes / limits
 

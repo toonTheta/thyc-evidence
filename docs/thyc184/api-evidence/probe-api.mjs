@@ -14,7 +14,7 @@ const ids = {
 };
 const report = {
   testedApi: "7c588231",
-  testedWeb: "dc5eaf51",
+  testedWeb: "fe3b6458",
   environment: "registration-api branch feat/thyc-184-applicant-submit-api 7c588231 + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   checks: [], failures: [], calls: [],
 };
