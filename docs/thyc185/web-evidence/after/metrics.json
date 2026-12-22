@@ -121,6 +121,15 @@
     "rejectShadow": "rgb(227, 212, 189) 3px 3px 0px 0px"
   },
   {
+    "state": "secondary-interactive-shadows",
+    "control": "reload",
+    "viewport": "1440x900",
+    "before": "rgb(227, 212, 189) 3px 3px 0px 0px",
+    "hover": "rgb(247, 211, 166) 4px 4px 0px 0px",
+    "active": "rgb(230, 217, 198) 1px 1px 0px 0px",
+    "rest": "rgb(227, 212, 189) 3px 3px 0px 0px"
+  },
+  {
     "state": "admissions-finance",
     "viewport": "390x844",
     "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
@@ -273,6 +282,15 @@
     "focus": "staff-profile-edit-title",
     "titleTop": 20.21875,
     "firstFieldTop": 304.625
+  },
+  {
+    "state": "secondary-interactive-shadows",
+    "control": "editor-cancel",
+    "viewport": "1440x900",
+    "before": "rgb(227, 212, 189) 3px 3px 0px 0px",
+    "hover": "rgb(247, 211, 166) 4px 4px 0px 0px",
+    "active": "rgb(230, 217, 198) 1px 1px 0px 0px",
+    "rest": "rgb(227, 212, 189) 3px 3px 0px 0px"
   },
   {
     "state": "editor-open",
