@@ -1,6 +1,6 @@
 {
   "testedApi": "e2dc6c3a",
-  "testedWeb": "fe3b6458",
+  "testedWeb": "3151c827",
   "environment": "registration-api branch feat/thyc-184-applicant-submit-api e2dc6c3a + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
   "checks": [
     {
@@ -585,7 +585,7 @@
           "endorsement_not_passed"
         ],
         "submissionBlockers": [],
-        "updatedAt": "2026-12-22T17:30:54.565918+07:00",
+        "updatedAt": "2026-12-22T17:43:35.838432+07:00",
         "deadlinePaused": false,
         "workshops": [
           {
@@ -820,8 +820,8 @@
             "foodAllergies": ""
           },
           "churchName": "คริสตจักรทดสอบ THYC-184",
-          "completedAt": "2026-12-22T17:30:52.055104+07:00",
-          "updatedAt": "2026-12-22T17:30:52.055104+07:00"
+          "completedAt": "2026-12-22T17:43:34.308963+07:00",
+          "updatedAt": "2026-12-22T17:43:34.308963+07:00"
         },
         "referenceNames": {
           "province": "จังหวัดทดสอบ THYC-184",
@@ -867,7 +867,7 @@
             "endorsement_not_passed"
           ],
           "submissionBlockers": [],
-          "updatedAt": "2026-12-22T17:30:54.565918+07:00",
+          "updatedAt": "2026-12-22T17:43:35.838432+07:00",
           "deadlinePaused": false,
           "workshops": [
             {
@@ -897,7 +897,7 @@
               "status": "Pending",
               "version": 1
             },
-            "createdAt": "2026-12-22T17:30:54.565918+07:00"
+            "createdAt": "2026-12-22T17:43:35.838432+07:00"
           }
         ],
         "permissions": {
@@ -954,8 +954,8 @@
             "foodAllergies": ""
           },
           "churchName": "คริสตจักรทดสอบ THYC-184",
-          "completedAt": "2026-12-22T17:30:52.055104+07:00",
-          "updatedAt": "2026-12-22T17:30:52.055104+07:00"
+          "completedAt": "2026-12-22T17:43:34.308963+07:00",
+          "updatedAt": "2026-12-22T17:43:34.308963+07:00"
         },
         "referenceNames": {
           "province": "จังหวัดทดสอบ THYC-184",
@@ -1001,7 +1001,7 @@
             "endorsement_not_passed"
           ],
           "submissionBlockers": [],
-          "updatedAt": "2026-12-22T17:30:54.565918+07:00",
+          "updatedAt": "2026-12-22T17:43:35.838432+07:00",
           "deadlinePaused": false,
           "workshops": [
             {
@@ -1031,7 +1031,7 @@
               "status": "Pending",
               "version": 1
             },
-            "createdAt": "2026-12-22T17:30:54.565918+07:00"
+            "createdAt": "2026-12-22T17:43:35.838432+07:00"
           }
         ],
         "permissions": {

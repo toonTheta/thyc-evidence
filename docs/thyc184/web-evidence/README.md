@@ -3,7 +3,7 @@
 Card: THYC-184 — applicant submits without waiting for YL group/endorsement; YL follow-up shown as info; Staff approval gates unchanged.
 
 Tested heads (exact):
-- Web: `fe3b645825a30a85b8ce492cf45967d61e8e55e6` — PR #111, branch `feat/thyc-184-applicant-submit-web`
+- Web: `3151c8275eb2b2ae741fe672530e6d93053a1eac` — PR #111, branch `feat/thyc-184-applicant-submit-web`
 - API: `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` — PR #70, branch `feat/thyc-184-applicant-submit-api`
 
 Environment: Next.js production build from the tested Web head (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`), API binary built from the tested API head, isolated local PostgreSQL 17.6 `registration_feature_test` with migrations + `seed-e2e.sql`. Synthetic fixtures only; no production data or services touched.
@@ -33,29 +33,40 @@ All 16 PNGs are in `shots/`; exact captions (page/state/viewport/tested SHAs) ar
 | `11/12-staff-manage-missing-items-{1440,390}.png` | Staff manage completeness checklist + missing approval items with YL ownership |
 | `13/14-staff-manage-approval-blocked-{1440,390}.png` | Staff final decision disabled + missing-items list |
 | `15/16-staff-applicant-detail-readiness-{1440,390}.png` | Staff v2.2 applicant detail readiness card |
+| `17/18-applicant-status-new-church-only-{1440,390}.png` | /status YL follow-up new-church letter only: single endorsement row, mobile wraps cleanly |
+| `19/20-applicant-status-ineligible-new-church-{1440,390}.png` | /status YL follow-up ineligible group + missing endorsement + new-church letter |
+| `21/22-applicant-step3-endorsement-pending-scan-ready-{1440,390}.png` | Step 3 ready with only YL endorsement pending scan: no finance scan note, YL follow-up info |
+| `23/24-applicant-step3-endorsement-pending-scan-submitted-{1440,390}.png` | Step 3 Submitted with only YL endorsement pending scan: normal finance status, YL follow-up info |
 
 Screenshots were visually reviewed (desktop/mobile); no horizontal overflow on 390 checked in E2E; runtime `pageerror` count 0 across applicant/YL/Staff contexts.
 
-## Gates on tested Web head `fe3b6458` (logs in `logs/`)
+## Gates on tested Web head `3151c827` (logs in `logs/`)
 
 - `npm run ds:check` PASS
 - `npm run lint` PASS (0 errors; 1 pre-existing warning `import/no-anonymous-default-export` in `src/modules/staff/services/operations/index.ts`)
 - `npm run typecheck` PASS
-- `npm test` PASS — 101 test files / 772 tests (plus tooling specs)
+- `npm test` PASS — 101 test files / 775 tests (plus tooling specs)
 - `npm run test:visual` PASS — 37/37 (updated Staff applicant-detail `1440.png` baseline for the intentional readiness card)
 - production build PASS (`NEXT_PUBLIC_API_URL=http://127.0.0.1:55484`)
 
-## Mise Design QA PASS polish on `fe3b6458`
+## Vera Design QA CONDITIONAL fixes on `3151c827` (same PR #111 branch, new head)
+
+Vera Design QA on `fe3b6458` = CONDITIONAL (P1 + P2 must-fix); both fixed on `3151c827`:
+- **P1 /status new-church follow-up:** merged new-church requirement into the single endorsement row (no duplicate endorsement label); mobile info rows stack label/status at ≤640px so long Thai statuses wrap under the full-width label without collapsing. E2E 390 checks label width ≥150px and row height <150px for both new-church-only and ineligible+missing+new-church payloads.
+- **P2 step 3 endorsement pending scan:** `SubmissionSummary` finance scan-pending status/note/hint uses only `receiptPendingScan`; YL `endorsementPendingScan` is shown as neutral follow-up info `จดหมายรับรองจาก YL ของกลุ่มกำลังรอตรวจไฟล์ (ไม่บล็อกการส่งใบสมัคร)`. Added unit tests for ready + submitted states and real-app E2E route-fixture screenshots 21–24.
+- Re-ran on `3151c827`: ds:check PASS, lint 0 errors (1 pre-existing warning), typecheck PASS, test **101 files / 775 tests** PASS, visual 37/37 PASS, build PASS; real-app E2E **28/28** with **24 screenshots** (16 real-flow + 8 new edge-state fixtures at 1440×900 + 390×844); API unchanged `e2dc6c3a` probe 15/15 + DB 18/18.
+
+## Mise Design QA PASS polish on `3151c827`
 
 - Disabled approve radio stays unselected while approval is not ready (effective action null); Staff can only choose reject until strict readiness returns; unit test added.
 - Copy clarified with “ส่วน” before Staff in step 3, /status, RetentionStatus.
 - Shot 02/04 recaptured so the ready/status content is fully visible below the mobile sticky stepper.
 - Shots 15/16 renamed/captioned as v2.2 Staff applicant detail readiness (no “legacy” wording).
-- Re-ran on `fe3b6458`: ds:check, lint 0 errors (1 pre-existing warning), typecheck, test 101 files / 772 tests, visual 37/37, build; E2E 19/19 with 16 screenshots; API probe 15/15 + DB 18/18 (API unchanged `e2dc6c3a`).
+- Re-ran on `3151c827`: ds:check, lint 0 errors (1 pre-existing warning), typecheck, test 101 files / 775 tests, visual 37/37, build; E2E 28/28 with 24 screenshots; API probe 15/15 + DB 18/18 (API unchanged `e2dc6c3a`).
 
 ## Paired API update (Tare F-TARE-184-1)
 
-- API PR #70 moved to `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` fixing edit-transition completeness for Submitted applications without endorsement. App runtime on Web head `fe3b6458` is unchanged; E2E 19/19 (16 screenshots) was re-run on the new API head with captions/evidence JSON updated to Web `fe3b6458` / API `e2dc6c3a`.
+- API PR #70 moved to `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` fixing edit-transition completeness for Submitted applications without endorsement. App runtime was later updated on Web `3151c827` for Vera fixes; E2E 28/28 (24 screenshots) was re-run with Web `3151c827` / API `e2dc6c3a`.
 
 ## Notes / limits
 

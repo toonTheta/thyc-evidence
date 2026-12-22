@@ -4,7 +4,7 @@ Card: THYC-184 — applicant submit only checks applicant-owned prerequisites; Y
 
 Tested head (exact):
 - API: `e2dc6c3a4a5d6e7d1048c556c13a350c661671e5` — PR #70, branch `feat/thyc-184-applicant-submit-api`
-- Paired Web tested in E2E: `fe3b645825a30a85b8ce492cf45967d61e8e55e6` — PR #111
+- Paired Web tested in E2E: `3151c8275eb2b2ae741fe672530e6d93053a1eac` — PR #111
 
 Environment: registration-api built from tested head, isolated local PostgreSQL 17.6 `registration_feature_test` with migrations + `web-evidence/seed-e2e.sql`. Synthetic fixtures only; no production reads/writes.
 
@@ -32,7 +32,7 @@ Checks: A Submitted v5 snapshot/journal/audit once at v5; C no submit history; B
 
 - `internal/application/state.go` edit transition now checks `Facts.ApplicantComplete()` (profile, receipt, Workshop) instead of `Facts.Complete()` (which required YL `LetterVersion`), so complete edits on a Submitted application without endorsement stay Submitted; `KeepSubmitted` preserved.
 - Regression test `complete edit after submit without endorsement keeps Submitted` in `internal/submission/thyc184_integration_test.go` covers complete profile edit (invalidates admissions only), complete Workshop `Replace`, readiness after edits (Submitted, submissionBlockers [], full blockers group/endorsement, ready false), and incomplete edit → Changes requested. Docs updated.
-- Re-ran on `e2dc6c3a`: go vet/unit 32 pkgs PASS; DB packages PASS; API probe 15/15; DB readback 18/18; Web E2E 19/19 recaptured against new API head. Tare report: `Shared/THYC-184-review-tare/REPORT.md`.
+- Re-ran on `e2dc6c3a`: go vet/unit 32 pkgs PASS; DB packages PASS; API probe 15/15; DB readback 18/18; Web E2E 28/28 recaptured against new API head. Tare report: `Shared/THYC-184-review-tare/REPORT.md`.
 
 ## Go gates on tested API head `e2dc6c3a` (logs in `logs/`)
 
@@ -45,6 +45,11 @@ Checks: A Submitted v5 snapshot/journal/audit once at v5; C no submit history; B
   - `internal/submission/TestApplicantSubmitWithoutGroupOrEndorsement` — applicant-owned blockers; no group, draft group, confirmed ineligible group with no endorsement; pending-scan receipt without group/endorsement (THYC-151); idempotency/version conflict/audit/DB diff invariant.
   - `internal/admissionsreview/TestApprovalStillRequiresGroupAndEndorsement` — approval denied `ErrIncomplete` with zero state mutation for no group and draft group.
   - Updated `TestLegacyEndorsementChurchChangeNotProvisional` for YL-only blocker classification.
+
+## Paired Web updates (API unchanged `e2dc6c3a`)
+
+- Paired Web PR #111 moved to `3151c827` for Mise PASS polish + Vera CONDITIONAL fixes (P1 new-church follow-up layout/de-dupe, P2 step 3 finance scan-pending uses receiptPendingScan only; YL endorsement pending scan is follow-up info). Web gates 101 files/775 tests, visual 37/37, build PASS; E2E 28/28 with 24 screenshots (16 real-flow + 8 edge-state fixtures at 1440×900 + 390×844). API probe 15/15 + DB 18/18 re-run paired with Web `3151c827` against unchanged API `e2dc6c3a`.
+- Tare re-review on API `e2dc6c3a` = PASS; F-TARE-184-1 CLOSED (18 independent probes PASS, 33 packages ok, DB 365 PASS, applicantview isolated schema PASS).
 
 ## Contract notes
 
