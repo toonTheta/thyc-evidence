@@ -4,7 +4,7 @@ Synthetic local evidence only. No production data or external services were touc
 
 ## Environment
 
-- Web after: PR #114 branch `feat/thyc-185-manage-v22-web`, head `d1f399c8` (fresh from Web main `2a97b15a`; 3 commits incl. Mise QA polish + standalone documents scope fix).
+- Web after: PR #114 branch `feat/thyc-185-manage-v22-web`, head `c9459f92` (fresh from Web main `2a97b15a`; 4 commits incl. Mise QA polish, standalone documents scope fix, Vera secondary-shadow token fix).
 - Web before: base `2a97b15a`.
 - API fixture: local binary `e2dc6c3a` (unchanged; fixture infrastructure only; not under test) on `127.0.0.1:55484`, isolated PostgreSQL 17.6 `registration_feature_test` on `127.0.0.1:55433`.
 - Browser: Playwright Chromium, `th-TH`, `Asia/Bangkok`, `reducedMotion: reduce`, viewports 1440×900 and 390×844.
@@ -20,7 +20,7 @@ Synthetic local evidence only. No production data or external services were touc
 # reset isolated DB + base seed + staff accounts + manage seed
 bash reset-185.sh   # temp harness wrapper around reset-db183.sh + psql seed-manage.sql
 node capture.mjs before   # base 2a97b15a on :3074
-node capture.mjs after    # head d1f399c8 on :3075
+node capture.mjs after    # head c9459f92 on :3075
 ```
 
 `capture.mjs` writes viewport PNGs (exact 1440×900 / 390×844; no full-page images), `before/evidence.json`, `after/evidence.json`, `after/metrics.json`. Every caption includes page/state/viewport/web SHA/API fixture SHA.
@@ -28,7 +28,7 @@ node capture.mjs after    # head d1f399c8 on :3075
 ## Results
 
 - Before: 21 PNG, 18/18 checks, baseline shows legacy `.staff-detail`, old gray/Arc styling, 72 visible actor UUID matches, no docs summary/role disclosure; saved notice uses legacy green focus.
-- After: 34 PNG (21 matching states + role open 1440/390, documents open 1440, delete dialog 1440/390, editor open 1440/390, decision default/reject/confirm 1440/390), 50/50 checks: 0 overflow at both viewports; 0 actor UUIDs in visible text/aria; no `.staff-detail` DOM; JaoLatte 44px desktop / 31px mobile; cards 22px/24px desktop and 18px/16–18px mobile; targets ≥44px; 3px `#1F58B0` offset 3px focus rings on reload, docs toggle, reject choice, textarea, change role, delete, back and saved notice; approve primary orange, reject white secondary, delete danger `#FF2415`; loading skeleton, error alert + retry, saved notice focused; finance-only has no edit/role/decision/delete controls and shows documents; delete dialog alertdialog modal + Escape focus restore; editor heading top 20.2px desktop / 87.6px mobile with first field visible; decision default approve/reject fully visible, reject+reason warning + enabled button, confirm box buttons visible.
+- After: 34 PNG (21 matching states + role open 1440/390, documents open 1440, delete dialog 1440/390, editor open 1440/390, decision default/reject/confirm 1440/390), 55/55 checks: 0 overflow at both viewports; 0 actor UUIDs in visible text/aria; no `.staff-detail` DOM; JaoLatte 44px desktop / 31px mobile; cards 22px/24px desktop and 18px/16–18px mobile; targets ≥44px; 3px `#1F58B0` offset 3px focus rings on reload, docs toggle, reject choice, textarea, change role, delete, back and saved notice; secondary buttons + default reject choice computed shadow = `rgb(227, 212, 189) 3px 3px 0px 0px`; approve primary orange, reject white secondary, delete danger `#FF2415`; loading skeleton, error alert + retry, saved notice focused; finance-only has no edit/role/decision/delete controls and shows documents; delete dialog alertdialog modal + Escape focus restore; editor heading top 20.2px desktop / 87.6px mobile with first field visible; decision default approve/reject fully visible, reject+reason warning + enabled button, confirm box buttons visible.
 - B3 regression: `/staff/applicants/:id` before vs after pixel diff = none at 1440×900 and 390×844.
 - Standalone documents regression: `/staff/applicants/:id/documents` before vs after pixel diff = none at 1440×900 and 390×844 (`documents-regression.json`); default StaffDocuments markup/CSS restored to base, B6 variant scoped to `.staff-documents--embedded` for `/manage` only.
-- Gate logs in `logs/` on final head `d1f399c8` (ds:check 5/5, lint 0 errors / 1 pre-existing warning, typecheck, test 101 files/779, visual 37/37, build PASS).
+- Gate logs in `logs/` on final head `c9459f92` (ds:check 5/5, lint 0 errors / 1 pre-existing warning, typecheck, test 101 files/779, visual 37/37, build PASS).

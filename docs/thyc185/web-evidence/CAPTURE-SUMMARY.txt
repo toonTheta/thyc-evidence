@@ -1,2 +1,2 @@
 before: checks=18 failures=0 screenshots=21
-after: checks=50 failures=0 screenshots=34
+after: checks=55 failures=0 screenshots=34

@@ -108,6 +108,19 @@
     ]
   },
   {
+    "state": "secondary-shadows",
+    "viewport": "1440x900",
+    "count": 4,
+    "labels": [
+      "โหลดข้อมูลล่าสุด",
+      "เปิดตรวจเอกสาร 2 ฉบับ",
+      "แก้ไขข้อมูลผู้สมัคร",
+      "เปลี่ยนบทบาท"
+    ],
+    "bad": [],
+    "rejectShadow": "rgb(227, 212, 189) 3px 3px 0px 0px"
+  },
+  {
     "state": "admissions-finance",
     "viewport": "390x844",
     "path": "/staff/applicants/00000000-0000-4000-8000-000000001860/manage",
@@ -284,6 +297,15 @@
     "retry": true,
     "cards": 1,
     "uuid": false
+  },
+  {
+    "state": "secondary-shadows-error",
+    "viewport": "390x844",
+    "count": 1,
+    "labels": [
+      "ลองโหลดข้อมูลใหม่"
+    ],
+    "bad": []
   },
   {
     "state": "finance-only",

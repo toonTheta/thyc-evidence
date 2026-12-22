@@ -7,7 +7,7 @@ const WEB = MODE === "before" ? "http://127.0.0.1:3074" : "http://127.0.0.1:3075
 const ID = "00000000-0000-4000-8000-000000001860";
 const ROOT = "/Users/siradanaisutin/OpenBot/Shared/THYC-185/web-evidence";
 const OUT = `${ROOT}/${MODE}`;
-const testedWeb = MODE === "before" ? "2a97b15a" : "d1f399c8";
+const testedWeb = MODE === "before" ? "2a97b15a" : "c9459f92";
 const testedApi = "e2dc6c3a";
 const PASSWORD = "Synthetic-184-Staff!";
 const UUID_RE = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
@@ -115,6 +115,16 @@ async function baseMetrics(page) {
   });
 }
 
+async function secondaryShadowInfo(page, root = ".staff-manage") {
+  return page.evaluate(root => {
+    const scope = document.querySelector(root) || document.body;
+    const visible = el => { const r = el.getBoundingClientRect(); return r.width > 1 && r.height > 1 && getComputedStyle(el).visibility !== "hidden"; };
+    const list = [...scope.querySelectorAll("button")].filter(el => visible(el) && !el.disabled && getComputedStyle(el).backgroundColor === "rgb(255, 255, 255)" && getComputedStyle(el).borderTopColor === "rgb(230, 217, 198)");
+    const bad = list.filter(el => getComputedStyle(el).boxShadow !== "rgb(227, 212, 189) 3px 3px 0px 0px").map(el => ({ text: (el.textContent || "").trim().slice(0, 34), shadow: getComputedStyle(el).boxShadow }));
+    return { count: list.length, labels: list.map(el => (el.textContent || "").trim().slice(0, 34)), bad };
+  }, root);
+}
+
 async function focusRingCheck(page) {
   const selectors = [
     ["reload", 'button:has-text("โหลดข้อมูลล่าสุด")'],
@@ -157,7 +167,7 @@ async function focusRingCheck(page) {
 async function captureCore() {
   const { context, page, errors } = await newPage("thyc184-combined", { width: 1440, height: 900 });
   await readyManage(page);
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id/manage`;
   // top / actions / bottom desktop
   await page.evaluate(() => window.scrollTo(0, 0));
@@ -193,6 +203,10 @@ async function captureCore() {
     const rings = await focusRingCheck(page);
     report.metrics.push({ state: "focus-rings", viewport: "1440x900", rings });
     check("after 1440: focus rings are 3px #1F58B0 offset 3px on manage controls", rings.length >= 5 && rings.every(r => r.val && r.val.width === "3px" && r.val.color === "rgb(31, 88, 176)" && r.val.offset === "3px"), rings);
+    const shadows = await secondaryShadowInfo(page);
+    const rejectShadow = await page.evaluate(() => { const el = document.querySelector(".staff-decision-choice--reject"); return el ? getComputedStyle(el).boxShadow : null; });
+    report.metrics.push({ state: "secondary-shadows", viewport: "1440x900", ...shadows, rejectShadow });
+    check("after 1440: secondary buttons + default reject choice have valid 3px 3px 0 #E3D4BD shadow", shadows.count >= 4 && shadows.bad.length === 0 && rejectShadow === "rgb(227, 212, 189) 3px 3px 0px 0px", { ...shadows, rejectShadow });
   }
   await scrollToText(page, "ตรวจและดูแลใบสมัคร", 24);
   await shot(page, "manage-admissions-finance-1440-actions", `${stateTag} — ${base} — admissions+finance (full) review/actions column · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
@@ -228,14 +242,14 @@ async function captureCore() {
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(200);
     await scrollToSelector(page, ".staff-decision-head", 16);
-    await shot(page, "manage-decision-default-1440", `AFTER (head d1f399c8) — ${base} — decision default: approve primary orange / reject secondary white · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-decision-default-1440", `AFTER (head c9459f92) — ${base} — decision default: approve primary orange / reject secondary white · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
     const d1440 = { approve: await rectInfo(page, ".staff-decision-choice--approve"), reject: await rectInfo(page, ".staff-decision-choice--reject"), submit: await rectInfo(page, ".staff-decision-form button[type=submit]") };
     report.metrics.push({ state: "decision-default", viewport: "1440x900", ...d1440 });
     check("after 1440 decision default: approve/reject choices and review button fully visible in viewport", d1440.approve?.visible && d1440.reject?.visible && d1440.submit?.visible, d1440);
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(250);
     await scrollToSelector(page, ".staff-decision-head", 16);
-    await shot(page, "manage-decision-default-390", `AFTER (head d1f399c8) — ${base} — decision default: approve primary orange / reject secondary white · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-decision-default-390", `AFTER (head c9459f92) — ${base} — decision default: approve primary orange / reject secondary white · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
     const d390 = { approve: await rectInfo(page, ".staff-decision-choice--approve"), reject: await rectInfo(page, ".staff-decision-choice--reject"), submit: await rectInfo(page, ".staff-decision-form button[type=submit]"), overflow: await page.evaluate(() => document.documentElement.scrollWidth - innerWidth) };
     report.metrics.push({ state: "decision-default", viewport: "390x844", ...d390 });
     check("after 390 decision default: approve/reject choices visible, no overflow", d390.approve?.visible && d390.reject?.visible && d390.overflow <= 0, d390);
@@ -243,7 +257,7 @@ async function captureCore() {
     await page.locator("textarea.staff-decision-reason").fill("ตรวจแล้วไม่ผ่านเงื่อนไข (synthetic)");
     await page.waitForTimeout(200);
     await scrollToSelector(page, ".staff-decision-head", 16);
-    await shot(page, "manage-decision-reject-390", `AFTER (head d1f399c8) — ${base} — decision reject selected + reason + enabled review button · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-decision-reject-390", `AFTER (head c9459f92) — ${base} — decision reject selected + reason + enabled review button · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
     const r390 = await page.evaluate(() => ({ checked: document.querySelector(".staff-decision-choice--reject input")?.checked, warning: (document.querySelector(".staff-decision-form .alert, .staff-decision-form [role=alert]")?.textContent || ""), submitDisabled: document.querySelector(".staff-decision-form button[type=submit]")?.disabled, overflow: document.documentElement.scrollWidth - innerWidth }));
     const r390Submit = await rectInfo(page, ".staff-decision-form button[type=submit]");
     report.metrics.push({ state: "decision-reject", viewport: "390x844", ...r390, submitRect: r390Submit });
@@ -251,21 +265,21 @@ async function captureCore() {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.waitForTimeout(250);
     await scrollToSelector(page, ".staff-decision-head", 16);
-    await shot(page, "manage-decision-reject-1440", `AFTER (head d1f399c8) — ${base} — decision reject selected + reason + enabled review button · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-decision-reject-1440", `AFTER (head c9459f92) — ${base} — decision reject selected + reason + enabled review button · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
     const r1440Submit = await rectInfo(page, ".staff-decision-form button[type=submit]");
     check("after 1440 decision reject: review button visible, no overflow", r1440Submit?.visible && await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), r1440Submit);
     await page.getByRole("button", { name: "ตรวจสอบการตัดสิน" }).click();
     await page.getByRole("group", { name: "ยืนยันการตัดสิน" }).waitFor();
     await page.waitForTimeout(250);
     await scrollToSelector(page, ".staff-decision-confirm", 20);
-    await shot(page, "manage-decision-confirm-1440", `AFTER (head d1f399c8) — ${base} — decision confirmation box with confirm/cancel · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-decision-confirm-1440", `AFTER (head c9459f92) — ${base} — decision confirmation box with confirm/cancel · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
     const c1440 = await page.evaluate(() => { const g = document.querySelector(".staff-decision-confirm"); const b = [...(g?.querySelectorAll("button") || [])]; const r = g?.getBoundingClientRect(); return { text: g?.textContent || "", rect: r ? { top: Math.round(r.top), bottom: Math.round(r.bottom) } : null, buttons: b.map(x => ({ text: x.textContent.trim(), visible: x.getBoundingClientRect().top >= 0 && x.getBoundingClientRect().bottom <= innerHeight })) }; });
     report.metrics.push({ state: "decision-confirm", viewport: "1440x900", ...c1440 });
     check("after 1440 decision confirm: exact version text + confirm/cancel buttons visible", (c1440.text || "").includes("สำหรับใบสมัคร v3?") && c1440.buttons.length >= 2 && c1440.buttons.every(x => x.visible), c1440);
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(250);
     await scrollToSelector(page, ".staff-decision-confirm", 20);
-    await shot(page, "manage-decision-confirm-390", `AFTER (head d1f399c8) — ${base} — decision confirmation box with confirm/cancel · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-decision-confirm-390", `AFTER (head c9459f92) — ${base} — decision confirmation box with confirm/cancel · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
     const c390 = await page.evaluate(() => { const g = document.querySelector(".staff-decision-confirm"); const b = [...(g?.querySelectorAll("button") || [])]; const r = g?.getBoundingClientRect(); return { rect: r ? { top: Math.round(r.top), bottom: Math.round(r.bottom) } : null, buttons: b.map(x => ({ text: x.textContent.trim(), visible: x.getBoundingClientRect().top >= 0 && x.getBoundingClientRect().bottom <= innerHeight })), overflow: document.documentElement.scrollWidth - innerWidth }; });
     report.metrics.push({ state: "decision-confirm", viewport: "390x844", ...c390 });
     check("after 390 decision confirm: confirm/cancel buttons visible and no overflow", c390.buttons.length >= 2 && c390.buttons.every(x => x.visible) && c390.overflow <= 0, c390);
@@ -278,14 +292,14 @@ async function captureCore() {
     await page.getByRole("button", { name: "เปลี่ยนบทบาท", exact: true }).click();
     await page.getByRole("radio", { name: "YL" }).waitFor();
     await scrollToText(page, "แก้ไขข้อมูลและบทบาท", 60);
-    await shot(page, "manage-role-open-1440", `AFTER (head d1f399c8) — ${base} — role change disclosure opened · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-role-open-1440", `AFTER (head c9459f92) — ${base} — role change disclosure opened · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
     await page.getByRole("button", { name: "ปิดการเปลี่ยนบทบาท", exact: true }).click();
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(250);
     await page.getByRole("button", { name: "เปลี่ยนบทบาท", exact: true }).click();
     await page.getByRole("radio", { name: "YL" }).waitFor();
     await scrollToText(page, "แก้ไขข้อมูลและบทบาท", 20);
-    await shot(page, "manage-role-open-390", `AFTER (head d1f399c8) — ${base} — role change disclosure opened · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-role-open-390", `AFTER (head c9459f92) — ${base} — role change disclosure opened · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
     check("after 390 role open: no overflow", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), null);
     await page.getByRole("button", { name: "ปิดการเปลี่ยนบทบาท", exact: true }).click();
 
@@ -295,14 +309,18 @@ async function captureCore() {
     await page.getByRole("button", { name: "เปิดตรวจเอกสาร 2 ฉบับ" }).click();
     await page.getByRole("button", { name: "ดูไฟล์ v1" }).first().waitFor();
     await scrollToText(page, "เอกสารประกอบ", 40);
-    await shot(page, "manage-documents-open-1440", `AFTER (head d1f399c8) — ${base} — documents summary expanded with review list · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-documents-open-1440", `AFTER (head c9459f92) — ${base} — documents summary expanded with review list · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    const docShadows = await secondaryShadowInfo(page);
+    check("after 1440 documents open: file action secondary buttons have valid 3px 3px 0 #E3D4BD shadow", docShadows.count >= 6 && docShadows.bad.length === 0, docShadows);
 
     await page.getByRole("button", { name: "ลบผู้สมัคร", exact: true }).click();
     await page.getByRole("alertdialog").waitFor();
     await page.waitForTimeout(600);
-    await shot(page, "manage-delete-dialog-1440", `AFTER (head d1f399c8) — ${base} — delete applicant confirmation dialog · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-delete-dialog-1440", `AFTER (head c9459f92) — ${base} — delete applicant confirmation dialog · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
     const dialogInfo = await page.evaluate(() => { const d = document.querySelector('[role="alertdialog"]'); return { label: d?.getAttribute("aria-labelledby"), modal: d?.getAttribute("aria-modal"), h2: d?.querySelector("h2")?.textContent }; });
     check("after 1440 delete dialog: alertdialog modal with labelled title", dialogInfo.modal === "true" && !!dialogInfo.label && dialogInfo.h2 === "ลบผู้สมัครถาวร", dialogInfo);
+    const delShadows = await secondaryShadowInfo(page, '[role="alertdialog"]');
+    check("after 1440 delete dialog: cancel secondary button has valid 3px 3px 0 #E3D4BD shadow", delShadows.count >= 1 && delShadows.bad.length === 0, delShadows);
     await page.keyboard.press("Escape");
     await page.getByRole("alertdialog").waitFor({ state: "detached" });
     check("after 1440 delete dialog: Escape closes and restores trigger focus", await page.evaluate(() => (document.activeElement?.textContent || "").includes("ลบผู้สมัคร")), await page.evaluate(() => document.activeElement?.textContent));
@@ -311,7 +329,7 @@ async function captureCore() {
     await page.getByRole("button", { name: "ลบผู้สมัคร", exact: true }).click();
     await page.getByRole("alertdialog").waitFor();
     await page.waitForTimeout(500);
-    await shot(page, "manage-delete-dialog-390", `AFTER (head d1f399c8) — ${base} — delete applicant confirmation dialog · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-delete-dialog-390", `AFTER (head c9459f92) — ${base} — delete applicant confirmation dialog · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
     check("after 390 delete dialog: no overflow", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), null);
     await page.keyboard.press("Escape");
 
@@ -324,15 +342,17 @@ async function captureCore() {
     const editorTop = await page.evaluate(() => ({ y: window.scrollY, focus: document.activeElement?.id, titleTop: document.getElementById("staff-profile-edit-title")?.getBoundingClientRect().top, firstFieldTop: document.getElementById("profile-firstName")?.getBoundingClientRect().top }));
     report.metrics.push({ state: "editor-open", viewport: "1440x900", ...editorTop });
     check("after 1440 editor: heading near top (0-120px), first field visible, heading focused", editorTop.focus === "staff-profile-edit-title" && (editorTop.titleTop ?? -1) >= 0 && (editorTop.titleTop ?? 9999) <= 120 && (editorTop.firstFieldTop ?? 9999) <= 900, editorTop);
-    await shot(page, "manage-editor-open-1440", `AFTER (head d1f399c8) — ${base} — inline profile editor opened (Editorial v2.2) · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-editor-open-1440", `AFTER (head c9459f92) — ${base} — inline profile editor opened (Editorial v2.2) · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
     check("after 1440 editor: no horizontal overflow", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), null);
+    const editorShadows = await secondaryShadowInfo(page);
+    check("after 1440 editor: cancel/other secondary buttons have valid 3px 3px 0 #E3D4BD shadow", editorShadows.count >= 5 && editorShadows.bad.length === 0, editorShadows);
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(300);
     await page.evaluate(() => { const h = document.getElementById("staff-profile-edit-title"); if (h) window.scrollTo(0, Math.max(0, h.getBoundingClientRect().top + window.scrollY - 88)); });
     await page.waitForTimeout(200);
     const editor390 = await page.evaluate(() => ({ titleTop: document.getElementById("staff-profile-edit-title")?.getBoundingClientRect().top, firstFieldTop: document.getElementById("profile-firstName")?.getBoundingClientRect().top, overflow: document.documentElement.scrollWidth - innerWidth }));
     report.metrics.push({ state: "editor-open", viewport: "390x844", ...editor390 });
-    await shot(page, "manage-editor-open-390", `AFTER (head d1f399c8) — ${base} — inline profile editor opened showing heading + first fields (Editorial v2.2) · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
+    await shot(page, "manage-editor-open-390", `AFTER (head c9459f92) — ${base} — inline profile editor opened showing heading + first fields (Editorial v2.2) · 390×844 · web ${testedWeb} / API fixture ${testedApi}`);
     check("after 390 editor: heading visible below sticky topbar (60-160px), first field visible, no horizontal overflow", (editor390.titleTop ?? -1) >= 60 && (editor390.titleTop ?? 9999) <= 160 && (editor390.firstFieldTop ?? 9999) <= 844 && editor390.overflow <= 0, editor390);
     await page.getByRole("button", { name: "ยกเลิกและโหลดค่าล่าสุด" }).click().catch(() => {});
   }
@@ -343,7 +363,7 @@ async function captureCore() {
 async function captureFinance() {
   const { context, page, errors } = await newPage("thyc184-finance", { width: 1440, height: 900 });
   await readyManage(page);
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id/manage`;
   await page.evaluate(() => window.scrollTo(0, 0));
   await shot(page, "manage-finance-only-1440-top", `${stateTag} — ${base} — finance-only top · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
@@ -390,7 +410,7 @@ async function captureLoading() {
   });
   await page.goto(`${WEB}/staff/applicants/${ID}/manage`, { waitUntil: "domcontentloaded" });
   await page.getByText("กำลังโหลดรายละเอียดผู้สมัคร…").waitFor({ timeout: 15000 });
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id/manage`;
   await shot(page, "manage-loading-1440", `${stateTag} — ${base} — loading · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
   await page.setViewportSize({ width: 390, height: 844 });
@@ -418,7 +438,7 @@ async function captureError() {
   });
   await page.goto(`${WEB}/staff/applicants/${ID}/manage`, { waitUntil: "domcontentloaded" });
   await page.getByRole("alert").filter({ hasText: "โหลดข้อมูลผู้สมัครไม่สำเร็จ" }).waitFor({ timeout: 15000 });
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id/manage`;
   await shot(page, "manage-error-1440", `${stateTag} — ${base} — load error with retry · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
   await page.setViewportSize({ width: 390, height: 844 });
@@ -427,7 +447,12 @@ async function captureError() {
   const info = await page.evaluate(() => ({ overflow: document.documentElement.scrollWidth - innerWidth, alert: document.querySelector('[role="alert"]')?.textContent, retry: [...document.querySelectorAll("button")].some(b => (b.textContent || "").trim() === "ลองโหลดข้อมูลใหม่"), cards: document.querySelectorAll(".staff-manage__state-card").length, uuid: /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i.test(document.body.innerText) }));
   report.metrics.push({ state: "error", viewport: "390x844", ...info });
   check("error: alert + secondary retry visible, no overflow, no private data/UUID", (info.alert || "").includes("โหลดข้อมูลผู้สมัครไม่สำเร็จ") && info.retry && info.overflow <= 0 && !info.uuid && !info.alert?.includes("synthetic"), info);
-  if (MODE === "after") check("after error: framed in v2.2 card", info.cards >= 1, info.cards);
+  if (MODE === "after") {
+    check("after error: framed in v2.2 card", info.cards >= 1, info.cards);
+    const errShadows = await secondaryShadowInfo(page, ".staff-manage");
+    report.metrics.push({ state: "secondary-shadows-error", viewport: "390x844", ...errShadows });
+    check("after error: secondary retry button has valid 3px 3px 0 #E3D4BD shadow", errShadows.count >= 1 && errShadows.bad.length === 0, errShadows);
+  }
   await context.close();
 }
 
@@ -444,7 +469,7 @@ async function captureSaved() {
   await notice.waitFor({ timeout: 25000 });
   await notice.scrollIntoViewIfNeeded();
   await page.waitForTimeout(800);
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id/manage`;
   await shot(page, "manage-saved-1440", `${stateTag} — ${base} — saved profile edit with success notice focused · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
   const s1440 = await page.evaluate(() => {
@@ -470,7 +495,7 @@ async function captureDocuments() {
   await page.getByText("จดหมายรับรอง · v1", { exact: false }).first().waitFor({ timeout: 15000 });
   await page.evaluate(() => document.fonts?.ready);
   await page.waitForTimeout(500);
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id/documents`;
   await shot(page, "documents-standalone-1440", `${stateTag} — ${base} — standalone documents route regression (unchanged page) · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
   const m1440 = await baseMetrics(page);
@@ -494,7 +519,7 @@ async function captureB3() {
   await page.getByText("แพ้ถั่ว แพ้นม · อาหารทะเล").first().waitFor({ timeout: 15000 });
   await page.evaluate(() => document.fonts?.ready);
   await page.waitForTimeout(450);
-  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head d1f399c8)";
+  const stateTag = MODE === "before" ? "BEFORE (base 2a97b15a)" : "AFTER (head c9459f92)";
   const base = `/staff/applicants/:id`;
   await shot(page, "b3-applicant-detail-1440", `${stateTag} — ${base} — B3 applicant detail regression (unchanged page) · 1440×900 · web ${testedWeb} / API fixture ${testedApi}`);
   await page.setViewportSize({ width: 390, height: 844 });
