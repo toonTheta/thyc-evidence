@@ -1,0 +1,1971 @@
+{
+  "mode": "after",
+  "testedWeb": "90a757fb",
+  "testedApi": "e2dc6c3a",
+  "environment": "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "apply 390: tone=applicant, 4 links, exactly one current=ใบสมัครของฉัน, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "apply 390: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "apply 390: Staff-style tabbar (paper-light surface, shadow, transparent active tab, peach navMark, orange label/indicator, muted inactive)",
+      "ok": true,
+      "detail": {
+        "nav": {
+          "bg": "rgba(255, 255, 255, 0.97)",
+          "borderTop": "1px rgb(230, 217, 198)",
+          "shadow": "rgba(34, 32, 33, 0.06) 0px -4px 16px 0px",
+          "rect": {
+            "x": 0,
+            "y": 776,
+            "w": 390,
+            "h": 68,
+            "right": 390
+          },
+          "tag": "NAV"
+        },
+        "active": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(168, 68, 0)",
+          "weight": "600",
+          "bg": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 4,
+            "y": 779,
+            "w": 95.5,
+            "h": 61,
+            "right": 99.5
+          },
+          "mark": {
+            "bg": "rgb(255, 230, 190)",
+            "color": "rgb(168, 68, 0)",
+            "rect": {
+              "x": 36.75,
+              "y": 789.8125,
+              "w": 30,
+              "h": 26,
+              "right": 66.75
+            }
+          },
+          "indicator": {
+            "w": "28px",
+            "h": "3px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "0px",
+            "radius": "0px 0px 4px 4px"
+          }
+        },
+        "inactive": {
+          "label": "สถานะใบสมัคร",
+          "color": "rgb(98, 93, 91)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "links": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "สถานะใบสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "คู่มือการสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "apply 390: single paper-light topbar with logo 44px + title + dot 7px + existing status text + transparent 44×44 sign-out (or no sign-out on /help)",
+      "ok": true,
+      "detail": {
+        "brand": {
+          "bg": "rgb(250, 249, 246)",
+          "borderBottom": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 58,
+            "right": 390
+          },
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027"
+        },
+        "logo": {
+          "rect": {
+            "x": 12,
+            "y": 14.25,
+            "w": 44,
+            "h": 28.484375,
+            "right": 56
+          }
+        },
+        "topbar": {
+          "display": "flex",
+          "color": "rgb(98, 93, 91)",
+          "fontSize": "11.5px",
+          "weight": "600",
+          "gap": "7px",
+          "text": "ผู้สมัคร YC Camp 2027",
+          "rect": {
+            "x": 195,
+            "y": 20.453125,
+            "w": 131,
+            "h": 16.09375,
+            "right": 326
+          },
+          "textOverflow": "clip"
+        },
+        "dot": {
+          "rect": {
+            "x": 195,
+            "y": 25,
+            "w": 7,
+            "h": 7,
+            "right": 202
+          },
+          "bg": "rgb(236, 117, 46)"
+        },
+        "signout": {
+          "rect": {
+            "x": 336,
+            "y": 6.5,
+            "w": 44,
+            "h": 44,
+            "right": 380
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(98, 93, 91)",
+          "border": "0px none rgb(98, 93, 91)"
+        },
+        "signoutCount": 1
+      }
+    },
+    {
+      "name": "apply 390: reduced-motion disables nav animation/transition",
+      "ok": true,
+      "detail": {
+        "animationName": "none",
+        "transitionDuration": "0s"
+      }
+    },
+    {
+      "name": "apply 1440: tone=applicant, 4 links, exactly one current=ใบสมัครของฉัน, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": "page",
+            "h": 48,
+            "w": 219,
+            "color": "rgb(34, 32, 33)",
+            "weight": "600",
+            "bg": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "apply 1440: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "apply 1440: Staff-pattern desktop sidebar (canvas surface, 252px, brand copy 2 lines, orange eyebrow, เมนูหลัก, white active card, orange 28×28 navMark, 4×24 indicator, white account card + 34px ink avatar)",
+      "ok": true,
+      "detail": {
+        "sidebar": {
+          "bg": "rgb(250, 249, 246)",
+          "borderRight": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 252,
+            "h": 900,
+            "right": 252
+          }
+        },
+        "brandCopy": {
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027",
+          "display": "grid",
+          "rect": {
+            "x": 82,
+            "y": 28.625,
+            "w": 135,
+            "h": 32.390625,
+            "right": 217
+          }
+        },
+        "workspace": {
+          "text": "ผู้สมัคร YC Camp 2027",
+          "display": "flex"
+        },
+        "navSection": {
+          "display": "flex",
+          "text": "เมนูหลัก"
+        },
+        "active": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(34, 32, 33)",
+          "weight": "600",
+          "bg": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 16,
+            "y": 151.203125,
+            "w": 219,
+            "h": 48,
+            "right": 235
+          },
+          "mark": {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "rect": {
+              "x": 27,
+              "y": 161.203125,
+              "w": 28,
+              "h": 28,
+              "right": 55
+            }
+          },
+          "indicator": {
+            "w": "4px",
+            "h": "24px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "23px",
+            "radius": "0px 4px 4px 0px"
+          }
+        },
+        "inactive": {
+          "label": "สถานะใบสมัคร",
+          "color": "rgb(58, 51, 48)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "account": {
+          "bg": "rgb(255, 255, 255)",
+          "radius": "14px",
+          "border": "1px rgb(239, 228, 212)",
+          "rect": {
+            "x": 16,
+            "y": 747.640625,
+            "w": 219,
+            "h": 132.359375,
+            "right": 235
+          }
+        },
+        "avatar": {
+          "bg": "rgb(34, 32, 33)",
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 29,
+            "y": 770.8125,
+            "w": 34,
+            "h": 34,
+            "right": 63
+          }
+        }
+      }
+    },
+    {
+      "name": "apply 1440: no topbar mobile strip, logo 52px, no overflow",
+      "ok": true,
+      "detail": {
+        "topbar": "none",
+        "logo": {
+          "rect": {
+            "x": 22,
+            "y": 28,
+            "w": 52,
+            "h": 33.65625,
+            "right": 74
+          }
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "status 390: tone=applicant, 4 links, exactly one current=สถานะใบสมัคร, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "สถานะใบสมัคร",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "status 390: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "status 390: Staff-style tabbar (paper-light surface, shadow, transparent active tab, peach navMark, orange label/indicator, muted inactive)",
+      "ok": true,
+      "detail": {
+        "nav": {
+          "bg": "rgba(255, 255, 255, 0.97)",
+          "borderTop": "1px rgb(230, 217, 198)",
+          "shadow": "rgba(34, 32, 33, 0.06) 0px -4px 16px 0px",
+          "rect": {
+            "x": 0,
+            "y": 776,
+            "w": 390,
+            "h": 68,
+            "right": 390
+          },
+          "tag": "NAV"
+        },
+        "active": {
+          "label": "สถานะใบสมัคร",
+          "color": "rgb(168, 68, 0)",
+          "weight": "600",
+          "bg": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 99.5,
+            "y": 779,
+            "w": 95.5,
+            "h": 61,
+            "right": 195
+          },
+          "mark": {
+            "bg": "rgb(255, 230, 190)",
+            "color": "rgb(168, 68, 0)",
+            "rect": {
+              "x": 132.25,
+              "y": 789.8125,
+              "w": 30,
+              "h": 26,
+              "right": 162.25
+            }
+          },
+          "indicator": {
+            "w": "28px",
+            "h": "3px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "0px",
+            "radius": "0px 0px 4px 4px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(98, 93, 91)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "links": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "สถานะใบสมัคร",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "คู่มือการสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "status 390: single paper-light topbar with logo 44px + title + dot 7px + existing status text + transparent 44×44 sign-out (or no sign-out on /help)",
+      "ok": true,
+      "detail": {
+        "brand": {
+          "bg": "rgb(250, 249, 246)",
+          "borderBottom": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 58,
+            "right": 390
+          },
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027"
+        },
+        "logo": {
+          "rect": {
+            "x": 12,
+            "y": 14.25,
+            "w": 44,
+            "h": 28.484375,
+            "right": 56
+          }
+        },
+        "topbar": {
+          "display": "flex",
+          "color": "rgb(98, 93, 91)",
+          "fontSize": "11.5px",
+          "weight": "600",
+          "gap": "7px",
+          "text": "ผู้สมัคร YC Camp 2027",
+          "rect": {
+            "x": 195,
+            "y": 20.453125,
+            "w": 131,
+            "h": 16.09375,
+            "right": 326
+          },
+          "textOverflow": "clip"
+        },
+        "dot": {
+          "rect": {
+            "x": 195,
+            "y": 25,
+            "w": 7,
+            "h": 7,
+            "right": 202
+          },
+          "bg": "rgb(236, 117, 46)"
+        },
+        "signout": {
+          "rect": {
+            "x": 336,
+            "y": 6.5,
+            "w": 44,
+            "h": 44,
+            "right": 380
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(98, 93, 91)",
+          "border": "0px none rgb(98, 93, 91)"
+        },
+        "signoutCount": 1
+      }
+    },
+    {
+      "name": "status 390: reduced-motion disables nav animation/transition",
+      "ok": true,
+      "detail": {
+        "animationName": "none",
+        "transitionDuration": "0s"
+      }
+    },
+    {
+      "name": "status 1440: tone=applicant, 4 links, exactly one current=สถานะใบสมัคร, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "สถานะใบสมัคร",
+            "current": "page",
+            "h": 48,
+            "w": 219,
+            "color": "rgb(34, 32, 33)",
+            "weight": "600",
+            "bg": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "status 1440: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "status 1440: Staff-pattern desktop sidebar (canvas surface, 252px, brand copy 2 lines, orange eyebrow, เมนูหลัก, white active card, orange 28×28 navMark, 4×24 indicator, white account card + 34px ink avatar)",
+      "ok": true,
+      "detail": {
+        "sidebar": {
+          "bg": "rgb(250, 249, 246)",
+          "borderRight": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 252,
+            "h": 900,
+            "right": 252
+          }
+        },
+        "brandCopy": {
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027",
+          "display": "grid",
+          "rect": {
+            "x": 82,
+            "y": 28.625,
+            "w": 135,
+            "h": 32.390625,
+            "right": 217
+          }
+        },
+        "workspace": {
+          "text": "ผู้สมัคร YC Camp 2027",
+          "display": "flex"
+        },
+        "navSection": {
+          "display": "flex",
+          "text": "เมนูหลัก"
+        },
+        "active": {
+          "label": "สถานะใบสมัคร",
+          "color": "rgb(34, 32, 33)",
+          "weight": "600",
+          "bg": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 16,
+            "y": 203.203125,
+            "w": 219,
+            "h": 48,
+            "right": 235
+          },
+          "mark": {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "rect": {
+              "x": 27,
+              "y": 213.203125,
+              "w": 28,
+              "h": 28,
+              "right": 55
+            }
+          },
+          "indicator": {
+            "w": "4px",
+            "h": "24px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "23px",
+            "radius": "0px 4px 4px 0px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(58, 51, 48)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "account": {
+          "bg": "rgb(255, 255, 255)",
+          "radius": "14px",
+          "border": "1px rgb(239, 228, 212)",
+          "rect": {
+            "x": 16,
+            "y": 747.640625,
+            "w": 219,
+            "h": 132.359375,
+            "right": 235
+          }
+        },
+        "avatar": {
+          "bg": "rgb(34, 32, 33)",
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 29,
+            "y": 770.8125,
+            "w": 34,
+            "h": 34,
+            "right": 63
+          }
+        }
+      }
+    },
+    {
+      "name": "status 1440: no topbar mobile strip, logo 52px, no overflow",
+      "ok": true,
+      "detail": {
+        "topbar": "none",
+        "logo": {
+          "rect": {
+            "x": 22,
+            "y": 28,
+            "w": 52,
+            "h": 33.65625,
+            "right": 74
+          }
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "messages 390: tone=applicant, 4 links, exactly one current=ข้อความถึงทีมงาน, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "messages 390: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "messages 390: Staff-style tabbar (paper-light surface, shadow, transparent active tab, peach navMark, orange label/indicator, muted inactive)",
+      "ok": true,
+      "detail": {
+        "nav": {
+          "bg": "rgba(255, 255, 255, 0.97)",
+          "borderTop": "1px rgb(230, 217, 198)",
+          "shadow": "rgba(34, 32, 33, 0.06) 0px -4px 16px 0px",
+          "rect": {
+            "x": 0,
+            "y": 776,
+            "w": 390,
+            "h": 68,
+            "right": 390
+          },
+          "tag": "NAV"
+        },
+        "active": {
+          "label": "ข้อความถึงทีมงาน",
+          "color": "rgb(168, 68, 0)",
+          "weight": "600",
+          "bg": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 195,
+            "y": 779,
+            "w": 95.5,
+            "h": 61,
+            "right": 290.5
+          },
+          "mark": {
+            "bg": "rgb(255, 230, 190)",
+            "color": "rgb(168, 68, 0)",
+            "rect": {
+              "x": 227.75,
+              "y": 789.8125,
+              "w": 30,
+              "h": 26,
+              "right": 257.75
+            }
+          },
+          "indicator": {
+            "w": "28px",
+            "h": "3px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "0px",
+            "radius": "0px 0px 4px 4px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(98, 93, 91)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "links": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "สถานะใบสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "คู่มือการสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "messages 390: single paper-light topbar with logo 44px + title + dot 7px + existing status text + transparent 44×44 sign-out (or no sign-out on /help)",
+      "ok": true,
+      "detail": {
+        "brand": {
+          "bg": "rgb(250, 249, 246)",
+          "borderBottom": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 58,
+            "right": 390
+          },
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027"
+        },
+        "logo": {
+          "rect": {
+            "x": 12,
+            "y": 14.25,
+            "w": 44,
+            "h": 28.484375,
+            "right": 56
+          }
+        },
+        "topbar": {
+          "display": "flex",
+          "color": "rgb(98, 93, 91)",
+          "fontSize": "11.5px",
+          "weight": "600",
+          "gap": "7px",
+          "text": "ผู้สมัคร YC Camp 2027",
+          "rect": {
+            "x": 195,
+            "y": 20.453125,
+            "w": 131,
+            "h": 16.09375,
+            "right": 326
+          },
+          "textOverflow": "clip"
+        },
+        "dot": {
+          "rect": {
+            "x": 195,
+            "y": 25,
+            "w": 7,
+            "h": 7,
+            "right": 202
+          },
+          "bg": "rgb(236, 117, 46)"
+        },
+        "signout": {
+          "rect": {
+            "x": 336,
+            "y": 6.5,
+            "w": 44,
+            "h": 44,
+            "right": 380
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(98, 93, 91)",
+          "border": "0px none rgb(98, 93, 91)"
+        },
+        "signoutCount": 1
+      }
+    },
+    {
+      "name": "messages 390: reduced-motion disables nav animation/transition",
+      "ok": true,
+      "detail": {
+        "animationName": "none",
+        "transitionDuration": "0s"
+      }
+    },
+    {
+      "name": "messages 1440: tone=applicant, 4 links, exactly one current=ข้อความถึงทีมงาน, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": "page",
+            "h": 48,
+            "w": 219,
+            "color": "rgb(34, 32, 33)",
+            "weight": "600",
+            "bg": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "messages 1440: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "messages 1440: Staff-pattern desktop sidebar (canvas surface, 252px, brand copy 2 lines, orange eyebrow, เมนูหลัก, white active card, orange 28×28 navMark, 4×24 indicator, white account card + 34px ink avatar)",
+      "ok": true,
+      "detail": {
+        "sidebar": {
+          "bg": "rgb(250, 249, 246)",
+          "borderRight": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 252,
+            "h": 900,
+            "right": 252
+          }
+        },
+        "brandCopy": {
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027",
+          "display": "grid",
+          "rect": {
+            "x": 82,
+            "y": 28.625,
+            "w": 135,
+            "h": 32.390625,
+            "right": 217
+          }
+        },
+        "workspace": {
+          "text": "ผู้สมัคร YC Camp 2027",
+          "display": "flex"
+        },
+        "navSection": {
+          "display": "flex",
+          "text": "เมนูหลัก"
+        },
+        "active": {
+          "label": "ข้อความถึงทีมงาน",
+          "color": "rgb(34, 32, 33)",
+          "weight": "600",
+          "bg": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 16,
+            "y": 255.203125,
+            "w": 219,
+            "h": 48,
+            "right": 235
+          },
+          "mark": {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "rect": {
+              "x": 27,
+              "y": 265.203125,
+              "w": 28,
+              "h": 28,
+              "right": 55
+            }
+          },
+          "indicator": {
+            "w": "4px",
+            "h": "24px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "23px",
+            "radius": "0px 4px 4px 0px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(58, 51, 48)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "account": {
+          "bg": "rgb(255, 255, 255)",
+          "radius": "14px",
+          "border": "1px rgb(239, 228, 212)",
+          "rect": {
+            "x": 16,
+            "y": 747.640625,
+            "w": 219,
+            "h": 132.359375,
+            "right": 235
+          }
+        },
+        "avatar": {
+          "bg": "rgb(34, 32, 33)",
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 29,
+            "y": 770.8125,
+            "w": 34,
+            "h": 34,
+            "right": 63
+          }
+        }
+      }
+    },
+    {
+      "name": "messages 1440: no topbar mobile strip, logo 52px, no overflow",
+      "ok": true,
+      "detail": {
+        "topbar": "none",
+        "logo": {
+          "rect": {
+            "x": 22,
+            "y": 28,
+            "w": 52,
+            "h": 33.65625,
+            "right": 74
+          }
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "thread 390: tone=applicant, 4 links, exactly one current=ข้อความถึงทีมงาน, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "thread 390: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "thread 390: Staff-style tabbar (paper-light surface, shadow, transparent active tab, peach navMark, orange label/indicator, muted inactive)",
+      "ok": true,
+      "detail": {
+        "nav": {
+          "bg": "rgba(255, 255, 255, 0.97)",
+          "borderTop": "1px rgb(230, 217, 198)",
+          "shadow": "rgba(34, 32, 33, 0.06) 0px -4px 16px 0px",
+          "rect": {
+            "x": 0,
+            "y": 776,
+            "w": 390,
+            "h": 68,
+            "right": 390
+          },
+          "tag": "NAV"
+        },
+        "active": {
+          "label": "ข้อความถึงทีมงาน",
+          "color": "rgb(168, 68, 0)",
+          "weight": "600",
+          "bg": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 195,
+            "y": 779,
+            "w": 95.5,
+            "h": 61,
+            "right": 290.5
+          },
+          "mark": {
+            "bg": "rgb(255, 230, 190)",
+            "color": "rgb(168, 68, 0)",
+            "rect": {
+              "x": 227.75,
+              "y": 789.8125,
+              "w": 30,
+              "h": 26,
+              "right": 257.75
+            }
+          },
+          "indicator": {
+            "w": "28px",
+            "h": "3px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "0px",
+            "radius": "0px 0px 4px 4px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(98, 93, 91)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "links": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "สถานะใบสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "คู่มือการสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "thread 390: single paper-light topbar with logo 44px + title + dot 7px + existing status text + transparent 44×44 sign-out (or no sign-out on /help)",
+      "ok": true,
+      "detail": {
+        "brand": {
+          "bg": "rgb(250, 249, 246)",
+          "borderBottom": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 58,
+            "right": 390
+          },
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027"
+        },
+        "logo": {
+          "rect": {
+            "x": 12,
+            "y": 14.25,
+            "w": 44,
+            "h": 28.484375,
+            "right": 56
+          }
+        },
+        "topbar": {
+          "display": "flex",
+          "color": "rgb(98, 93, 91)",
+          "fontSize": "11.5px",
+          "weight": "600",
+          "gap": "7px",
+          "text": "ผู้สมัคร YC Camp 2027",
+          "rect": {
+            "x": 195,
+            "y": 20.453125,
+            "w": 131,
+            "h": 16.09375,
+            "right": 326
+          },
+          "textOverflow": "clip"
+        },
+        "dot": {
+          "rect": {
+            "x": 195,
+            "y": 25,
+            "w": 7,
+            "h": 7,
+            "right": 202
+          },
+          "bg": "rgb(236, 117, 46)"
+        },
+        "signout": {
+          "rect": {
+            "x": 336,
+            "y": 6.5,
+            "w": 44,
+            "h": 44,
+            "right": 380
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(98, 93, 91)",
+          "border": "0px none rgb(98, 93, 91)"
+        },
+        "signoutCount": 1
+      }
+    },
+    {
+      "name": "thread 390: reduced-motion disables nav animation/transition",
+      "ok": true,
+      "detail": {
+        "animationName": "none",
+        "transitionDuration": "0s"
+      }
+    },
+    {
+      "name": "thread 1440: tone=applicant, 4 links, exactly one current=ข้อความถึงทีมงาน, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": "page",
+            "h": 48,
+            "w": 219,
+            "color": "rgb(34, 32, 33)",
+            "weight": "600",
+            "bg": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "thread 1440: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "thread 1440: Staff-pattern desktop sidebar (canvas surface, 252px, brand copy 2 lines, orange eyebrow, เมนูหลัก, white active card, orange 28×28 navMark, 4×24 indicator, white account card + 34px ink avatar)",
+      "ok": true,
+      "detail": {
+        "sidebar": {
+          "bg": "rgb(250, 249, 246)",
+          "borderRight": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 252,
+            "h": 900,
+            "right": 252
+          }
+        },
+        "brandCopy": {
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027",
+          "display": "grid",
+          "rect": {
+            "x": 82,
+            "y": 28.625,
+            "w": 135,
+            "h": 32.390625,
+            "right": 217
+          }
+        },
+        "workspace": {
+          "text": "ผู้สมัคร YC Camp 2027",
+          "display": "flex"
+        },
+        "navSection": {
+          "display": "flex",
+          "text": "เมนูหลัก"
+        },
+        "active": {
+          "label": "ข้อความถึงทีมงาน",
+          "color": "rgb(34, 32, 33)",
+          "weight": "600",
+          "bg": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 16,
+            "y": 255.203125,
+            "w": 219,
+            "h": 48,
+            "right": 235
+          },
+          "mark": {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "rect": {
+              "x": 27,
+              "y": 265.203125,
+              "w": 28,
+              "h": 28,
+              "right": 55
+            }
+          },
+          "indicator": {
+            "w": "4px",
+            "h": "24px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "23px",
+            "radius": "0px 4px 4px 0px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(58, 51, 48)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "account": {
+          "bg": "rgb(255, 255, 255)",
+          "radius": "14px",
+          "border": "1px rgb(239, 228, 212)",
+          "rect": {
+            "x": 16,
+            "y": 747.640625,
+            "w": 219,
+            "h": 132.359375,
+            "right": 235
+          }
+        },
+        "avatar": {
+          "bg": "rgb(34, 32, 33)",
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 29,
+            "y": 770.8125,
+            "w": 34,
+            "h": 34,
+            "right": 63
+          }
+        }
+      }
+    },
+    {
+      "name": "thread 1440: no topbar mobile strip, logo 52px, no overflow",
+      "ok": true,
+      "detail": {
+        "topbar": "none",
+        "logo": {
+          "rect": {
+            "x": 22,
+            "y": 28,
+            "w": 52,
+            "h": 33.65625,
+            "right": 74
+          }
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "help 390: tone=applicant, 4 links, exactly one current=คู่มือการสมัคร, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "คู่มือการสมัคร",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "help 390: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "help 390: Staff-style tabbar (paper-light surface, shadow, transparent active tab, peach navMark, orange label/indicator, muted inactive)",
+      "ok": true,
+      "detail": {
+        "nav": {
+          "bg": "rgba(255, 255, 255, 0.97)",
+          "borderTop": "1px rgb(230, 217, 198)",
+          "shadow": "rgba(34, 32, 33, 0.06) 0px -4px 16px 0px",
+          "rect": {
+            "x": 0,
+            "y": 776,
+            "w": 390,
+            "h": 68,
+            "right": 390
+          },
+          "tag": "NAV"
+        },
+        "active": {
+          "label": "คู่มือการสมัคร",
+          "color": "rgb(168, 68, 0)",
+          "weight": "600",
+          "bg": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 290.5,
+            "y": 779,
+            "w": 95.5,
+            "h": 61,
+            "right": 386
+          },
+          "mark": {
+            "bg": "rgb(255, 230, 190)",
+            "color": "rgb(168, 68, 0)",
+            "rect": {
+              "x": 323.25,
+              "y": 789.8125,
+              "w": 30,
+              "h": 26,
+              "right": 353.25
+            }
+          },
+          "indicator": {
+            "w": "28px",
+            "h": "3px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "0px",
+            "radius": "0px 0px 4px 4px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(98, 93, 91)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "links": [
+          {
+            "label": "ใบสมัครของฉัน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "สถานะใบสมัคร",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "ข้อความถึงทีมงาน",
+            "current": null,
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(98, 93, 91)",
+            "weight": "500",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "label": "คู่มือการสมัคร",
+            "current": "page",
+            "h": 61,
+            "w": 95.5,
+            "color": "rgb(168, 68, 0)",
+            "weight": "600",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "help 390: single paper-light topbar with logo 44px + title + dot 7px + existing status text + transparent 44×44 sign-out (or no sign-out on /help)",
+      "ok": true,
+      "detail": {
+        "brand": {
+          "bg": "rgb(250, 249, 246)",
+          "borderBottom": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 61,
+            "right": 390
+          },
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027"
+        },
+        "logo": {
+          "rect": {
+            "x": 12,
+            "y": 15.75,
+            "w": 44,
+            "h": 28.484375,
+            "right": 56
+          }
+        },
+        "topbar": {
+          "display": "flex",
+          "color": "rgb(98, 93, 91)",
+          "fontSize": "11.5px",
+          "weight": "600",
+          "gap": "7px",
+          "text": "ผู้สมัคร YC Camp 2027",
+          "rect": {
+            "x": 247,
+            "y": 21.953125,
+            "w": 131,
+            "h": 16.09375,
+            "right": 378
+          },
+          "textOverflow": "clip"
+        },
+        "dot": {
+          "rect": {
+            "x": 247,
+            "y": 26.5,
+            "w": 7,
+            "h": 7,
+            "right": 254
+          },
+          "bg": "rgb(236, 117, 46)"
+        },
+        "signout": null,
+        "signoutCount": 0
+      }
+    },
+    {
+      "name": "help 390: reduced-motion disables nav animation/transition",
+      "ok": true,
+      "detail": {
+        "animationName": "none",
+        "transitionDuration": "0s"
+      }
+    },
+    {
+      "name": "help 1440: tone=applicant, 4 links, exactly one current=คู่มือการสมัคร, no More sheet",
+      "ok": true,
+      "detail": {
+        "tone": "applicant",
+        "links": [
+          "ใบสมัครของฉัน",
+          "สถานะใบสมัคร",
+          "ข้อความถึงทีมงาน",
+          "คู่มือการสมัคร"
+        ],
+        "currentLinks": [
+          {
+            "label": "คู่มือการสมัคร",
+            "current": "page",
+            "h": 48,
+            "w": 219,
+            "color": "rgb(34, 32, 33)",
+            "weight": "600",
+            "bg": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "help 1440: no horizontal overflow",
+      "ok": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "help 1440: Staff-pattern desktop sidebar (canvas surface, 252px, brand copy 2 lines, orange eyebrow, เมนูหลัก, white active card, orange 28×28 navMark, 4×24 indicator, white account card + 34px ink avatar)",
+      "ok": true,
+      "detail": {
+        "sidebar": {
+          "bg": "rgb(250, 249, 246)",
+          "borderRight": "1px rgb(230, 217, 198)",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 252,
+            "h": 900,
+            "right": 252
+          }
+        },
+        "brandCopy": {
+          "text": "Youth Challenge 2027 | ผู้สมัคร YC Camp 2027",
+          "display": "grid",
+          "rect": {
+            "x": 82,
+            "y": 33.796875,
+            "w": 135,
+            "h": 32.390625,
+            "right": 217
+          }
+        },
+        "workspace": {
+          "text": "ผู้สมัคร YC Camp 2027",
+          "display": "flex"
+        },
+        "navSection": {
+          "display": "flex",
+          "text": "เมนูหลัก"
+        },
+        "active": {
+          "label": "คู่มือการสมัคร",
+          "color": "rgb(34, 32, 33)",
+          "weight": "600",
+          "bg": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 16,
+            "y": 317.546875,
+            "w": 219,
+            "h": 48,
+            "right": 235
+          },
+          "mark": {
+            "bg": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "rect": {
+              "x": 27,
+              "y": 327.546875,
+              "w": 28,
+              "h": 28,
+              "right": 55
+            }
+          },
+          "indicator": {
+            "w": "4px",
+            "h": "24px",
+            "bg": "rgb(236, 117, 46)",
+            "top": "23px",
+            "radius": "0px 4px 4px 0px"
+          }
+        },
+        "inactive": {
+          "label": "ใบสมัครของฉัน",
+          "color": "rgb(58, 51, 48)",
+          "weight": "500",
+          "bg": "rgba(0, 0, 0, 0)",
+          "mark": {
+            "bg": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)"
+          }
+        },
+        "account": null,
+        "avatar": null
+      }
+    },
+    {
+      "name": "help 1440: no topbar mobile strip, logo 52px, no overflow",
+      "ok": true,
+      "detail": {
+        "topbar": "none",
+        "logo": {
+          "rect": {
+            "x": 22,
+            "y": 33.171875,
+            "w": 52,
+            "h": 33.65625,
+            "right": 74
+          }
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "keyboard: Tab reaches applicant tabbar with 3px #1F58B0 focus ring offset 3px",
+      "ok": true,
+      "detail": {
+        "inNav": true,
+        "label": "ใบสมัครของฉัน",
+        "outlineWidth": "3px",
+        "outlineStyle": "solid",
+        "outlineColor": "rgb(31, 88, 176)",
+        "outlineOffset": "3px"
+      }
+    },
+    {
+      "name": "applicant pages: zero runtime pageerrors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "YL /yl 390: paper tone unchanged (no applicant tone) and no overflow",
+      "ok": true,
+      "detail": {
+        "tones": [
+          "paper",
+          "paper"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "YL /yl 1440: paper tone unchanged (no applicant tone) and no overflow",
+      "ok": true,
+      "detail": {
+        "tones": [
+          "paper",
+          "paper"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "Staff /staff/applicants 390: staff tone unchanged (no applicant tone) and no overflow",
+      "ok": true,
+      "detail": {
+        "tones": [
+          "staff",
+          "staff"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "Staff /staff/applicants 1440: staff tone unchanged (no applicant tone) and no overflow",
+      "ok": true,
+      "detail": {
+        "tones": [
+          "staff",
+          "staff"
+        ],
+        "overflow": 0
+      }
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "apply-390.png",
+      "caption": "AFTER (head 90a757fb) — applicant / shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "apply-1440.png",
+      "caption": "AFTER (head 90a757fb) — applicant / shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-topbar-apply-390.png",
+      "caption": "AFTER zoom — applicant / mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-tabbar-apply-390.png",
+      "caption": "AFTER zoom — applicant / mobile 4-tab bar active=ใบสมัครของฉัน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "status-390.png",
+      "caption": "AFTER (head 90a757fb) — applicant /status shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "status-1440.png",
+      "caption": "AFTER (head 90a757fb) — applicant /status shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-topbar-status-390.png",
+      "caption": "AFTER zoom — applicant /status mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-tabbar-status-390.png",
+      "caption": "AFTER zoom — applicant /status mobile 4-tab bar active=สถานะใบสมัคร (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "messages-390.png",
+      "caption": "AFTER (head 90a757fb) — applicant /messages shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "messages-1440.png",
+      "caption": "AFTER (head 90a757fb) — applicant /messages shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-topbar-messages-390.png",
+      "caption": "AFTER zoom — applicant /messages mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-tabbar-messages-390.png",
+      "caption": "AFTER zoom — applicant /messages mobile 4-tab bar active=ข้อความถึงทีมงาน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "thread-390.png",
+      "caption": "AFTER (head 90a757fb) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "thread-1440.png",
+      "caption": "AFTER (head 90a757fb) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-topbar-thread-390.png",
+      "caption": "AFTER zoom — applicant /messages/00000000-0000-4000-8000-000000004183 mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status + transparent 44×44 sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-tabbar-thread-390.png",
+      "caption": "AFTER zoom — applicant /messages/00000000-0000-4000-8000-000000004183 mobile 4-tab bar active=ข้อความถึงทีมงาน (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "help-390.png",
+      "caption": "AFTER (head 90a757fb) — applicant /help shell at 390×844 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "help-1440.png",
+      "caption": "AFTER (head 90a757fb) — applicant /help shell at 1440×900 · applicant tone Staff editorial chrome · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-topbar-help-390.png",
+      "caption": "AFTER zoom — applicant /help mobile topbar strip (logo + Youth Challenge 2027 + orange dot/status, no account sign-out) · 390×844 crop · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "zoom-tabbar-help-390.png",
+      "caption": "AFTER zoom — applicant /help mobile 4-tab bar active=คู่มือการสมัคร (transparent active tab, peach navMark, orange label/28×3 indicator, muted inactive, paper-light surface) · 390×844 element · web 90a757fb / synthetic",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "yl-390.png",
+      "caption": "AFTER (head 90a757fb) regression — YL /yl stays paper tone (unchanged) · 390×844 · synthetic leader B",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "yl-1440.png",
+      "caption": "AFTER (head 90a757fb) regression — YL /yl stays paper tone (unchanged) · 1440×900 · synthetic leader B",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "staff-applicants-390.png",
+      "caption": "AFTER (head 90a757fb) regression — Staff /staff/applicants stays staff tone (unchanged) · 390×844 · synthetic admissions account",
+      "viewport": "390x844",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "staff-applicants-1440.png",
+      "caption": "AFTER (head 90a757fb) regression — Staff /staff/applicants stays staff tone (unchanged) · 1440×900 · synthetic admissions account",
+      "viewport": "1440x900",
+      "testedWeb": "90a757fb",
+      "testedApi": "e2dc6c3a"
+    }
+  ],
+  "summary": {
+    "mode": "after",
+    "testedWeb": "90a757fb",
+    "checks": 51,
+    "passed": 51,
+    "failed": 0,
+    "screenshots": 24
+  }
+}

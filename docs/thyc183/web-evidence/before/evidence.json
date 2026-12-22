@@ -1,0 +1,116 @@
+{
+  "mode": "before",
+  "testedWeb": "2a97b15a",
+  "testedApi": "e2dc6c3a",
+  "environment": "Next.js production build + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "apply-390.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant / shell at 390×844 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "apply-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant / shell at 1440×900 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "status-390.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /status shell at 390×844 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "status-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /status shell at 1440×900 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "messages-390.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /messages shell at 390×844 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "messages-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /messages shell at 1440×900 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "thread-390.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 390×844 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "thread-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /messages/00000000-0000-4000-8000-000000004183 shell at 1440×900 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "help-390.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /help shell at 390×844 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "help-1440.png",
+      "caption": "BEFORE (base 2a97b15a) — applicant /help shell at 1440×900 · old paper tone with solid orange active tab · synthetic returning applicant",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "yl-390.png",
+      "caption": "BEFORE (base 2a97b15a) regression — YL /yl stays paper tone (unchanged) · 390×844 · synthetic leader B",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "yl-1440.png",
+      "caption": "BEFORE (base 2a97b15a) regression — YL /yl stays paper tone (unchanged) · 1440×900 · synthetic leader B",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "staff-applicants-390.png",
+      "caption": "BEFORE (base 2a97b15a) regression — Staff /staff/applicants stays staff tone (unchanged) · 390×844 · synthetic admissions account",
+      "viewport": "390x844",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    },
+    {
+      "file": "staff-applicants-1440.png",
+      "caption": "BEFORE (base 2a97b15a) regression — Staff /staff/applicants stays staff tone (unchanged) · 1440×900 · synthetic admissions account",
+      "viewport": "1440x900",
+      "testedWeb": "2a97b15a",
+      "testedApi": "e2dc6c3a"
+    }
+  ],
+  "summary": {
+    "mode": "before",
+    "testedWeb": "2a97b15a",
+    "checks": 0,
+    "passed": 0,
+    "failed": 0,
+    "screenshots": 14
+  }
+}
