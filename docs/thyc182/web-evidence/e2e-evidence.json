@@ -1,0 +1,174 @@
+{
+  "testedWeb": "69534be4",
+  "testedApi": "0c620385",
+  "environment": "Next.js production build + registration-api branch fix/thyc-182-yl-demote-api + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "AC3 1440 P applicant page shows selected member and no YL entry",
+      "ok": true,
+      "detail": {
+        "linkCount": 0,
+        "accessStatus": 200,
+        "role": "member",
+        "active": false
+      }
+    },
+    {
+      "name": "AC7 1440 P applicant no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC3 1440 /yl shows unavailable, no manage-groups link, account detail is not YL",
+      "ok": true
+    },
+    {
+      "name": "AC7 1440 /yl denied no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC3 390 P applicant page shows selected member and no YL entry",
+      "ok": true,
+      "detail": {
+        "linkCount": 0,
+        "accessStatus": 200,
+        "role": "member",
+        "active": false
+      }
+    },
+    {
+      "name": "AC7 390 P applicant no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC3 390 /yl shows unavailable, no manage-groups link, account detail is not YL",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 /yl denied no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC7 P applicant pages no runtime errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "AC4 active YL leader T still sees YL role label and entry",
+      "ok": true
+    },
+    {
+      "name": "AC4 active YL /yl workspace still ready with manage groups",
+      "ok": true
+    },
+    {
+      "name": "active YL page no runtime errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "AC4 Staff group B page loads after move without runtime errors",
+      "ok": true,
+      "detail": {
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "AC7 Staff group B 390 no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "Staff ApplicantRole direct leader demote 409 role_leader_conflict shows specific Thai message and keeps YL",
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "body": {
+          "code": "role_leader_conflict",
+          "message": "Appoint another leader or move/dissolve the group before changing this leader's role to member."
+        }
+      }
+    },
+    {
+      "name": "AC7 Staff role alert 390 no horizontal overflow",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "01-applicant-demoted-member-1440.png",
+      "caption": "AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "03-yl-workspace-denied-1440.png",
+      "caption": "AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "02-applicant-demoted-member-390.png",
+      "caption": "AC3 applicant step 1 after Staff moved the leader as a member — role card shows “สมาชิกทั่วไป · บันทึกบทบาทแล้ว” with no “เข้าสู่พื้นที่ YL” link or YL label · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "04-yl-workspace-denied-390.png",
+      "caption": "AC3 /yl after reload for the demoted member — header account detail “สมาชิกทั่วไป”, “บัญชีนี้ไม่มีสิทธิ์ใช้พื้นที่ YL”, no manage-groups action · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "05-applicant-active-yl-still-allowed-1440.png",
+      "caption": "Regression — target group B leader (unchanged YL) still sees “ผู้นำกลุ่ม · บันทึกบทบาทแล้ว” and “เข้าสู่พื้นที่ YL” after the member move · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "06-yl-workspace-active-1440.png",
+      "caption": "Regression — unchanged leader T opens /yl: “สิทธิ์ YL พร้อมใช้งาน”, church reference and “จัดการกลุ่มผู้สมัคร” still available · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "07-staff-group-b-after-move-1440.png",
+      "caption": "AC4 Staff group B after member moves — original leader card/detail and member count updated, destination leader unchanged · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "08-staff-group-b-after-move-390.png",
+      "caption": "AC4 Staff group B after member moves at mobile width — leader and member rows readable, no horizontal overflow · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "09-staff-direct-demote-blocked-1440.png",
+      "caption": "Admin guard — Staff tries to change active group leader to member: API 409 role_leader_conflict, Thai alert explains to appoint a new leader or move/dissolve the group, role stays YL · 1440×900 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    },
+    {
+      "file": "10-staff-direct-demote-blocked-390.png",
+      "caption": "Admin guard at mobile width — same blocked direct demotion alert readable, role remains YL, no horizontal overflow · 390×844 · web 69534be4 / API 0c620385 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "69534be4",
+      "testedApi": "0c620385"
+    }
+  ],
+  "summary": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "screenshots": 10
+  }
+}

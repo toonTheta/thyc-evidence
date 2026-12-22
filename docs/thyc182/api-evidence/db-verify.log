@@ -1,0 +1,18 @@
+PASS [P applicant_role/version/selected/override] = member|2|true|true
+PASS [P audit demote exactly once with staff actor + version 2] = 1|staff|2
+PASS [P current group is B] = 00000000-0000-4000-8000-000000002821
+PASS [A dissolved, leader_id history preserved P, zero members] = true|00000000-0000-4000-8000-000000001820|0
+PASS [A version snapshot keeps leaderId P and empty memberIds] = 00000000-0000-4000-8000-000000001820|0
+PASS [P application Draft v2, profile church Y] = Draft|2|9822
+PASS [B leader T unchanged YL v1 active church Y] = 00000000-0000-4000-8000-000000001821|YL|1|9822
+PASS [B members count 5 incl P,L2; M1/M2 still member v1] = 5|00000000-0000-4000-8000-000000001822|member|1|00000000-0000-4000-8000-000000001823|member|1
+PASS [L2 demoted member v2, audit once, now in B] = member|2|1|00000000-0000-4000-8000-000000002821
+PASS [C active not dissolved, leader R2, member count 1, R2 YL active] = 00000000-0000-4000-8000-000000001825|true|1|YL
+PASS [L3 demoted member v2, audit once] = member|2|1
+PASS [D active leader R3, R3 promoted YL v1, group v2] = 00000000-0000-4000-8000-000000001827|YL|2|2
+PASS [Total demote audits exactly 3 and no duplicate per user] = 3|3
+PASS [No active group points to non-YL leader] = 0
+PASS [No stale YL without active leadership] = 0
+PASS [Role audit versions match user role_version for P/L2/L3] = 3
+PASS [P/L2/L3 selected+staffOverride flags] = member|2|true|true
+DB_VERIFY total=17 pass=17 fail=0

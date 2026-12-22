@@ -1,0 +1,1847 @@
+{
+  "testedApi": "0c620385",
+  "testedWeb": "69534be4",
+  "environment": "registration-api branch fix/thyc-182-yl-demote-api + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "V1 preconditions: P is YL v1 leading A, B leader T is YL with 3 members",
+      "ok": true,
+      "detail": {
+        "a": "00000000-0000-4000-8000-000000001820",
+        "p": {
+          "role": "YL",
+          "version": 1,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        },
+        "b": {
+          "leader": "00000000-0000-4000-8000-000000001821",
+          "count": 3
+        }
+      }
+    },
+    {
+      "name": "V1 ChangeChurch dissolve+move succeeds 200 and reports dissolvedSourceGroupId + target",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": {
+          "source": null,
+          "dissolvedSourceGroupId": "00000000-0000-4000-8000-000000002820",
+          "target": {
+            "id": "00000000-0000-4000-8000-000000002821",
+            "leaderId": "00000000-0000-4000-8000-000000001821",
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "memberCount": 4,
+            "status": "draft",
+            "version": 2,
+            "staffSizeException": false,
+            "mixedChurchException": false,
+            "leaderActive": true,
+            "eligible": false,
+            "members": [
+              {
+                "profileComplete": true,
+                "applicationVersion": 1,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001821",
+                "firstName": "เนิฟพร",
+                "lastName": "หัวหน้าปลายทาง",
+                "nickname": "นินพรทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": false
+              },
+              {
+                "profileComplete": true,
+                "applicationVersion": 2,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001820",
+                "firstName": "ศิรดนัย",
+                "lastName": "ทดสอบย้าย",
+                "nickname": "ดนัยทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": true
+              },
+              {
+                "profileComplete": true,
+                "applicationVersion": 1,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001823",
+                "firstName": "สมาชิก",
+                "lastName": "สองปลายทาง",
+                "nickname": "สองทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": false
+              },
+              {
+                "profileComplete": true,
+                "applicationVersion": 1,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001822",
+                "firstName": "สมาชิก",
+                "lastName": "หนึ่งปลายทาง",
+                "nickname": "หนึ่งทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": false
+              }
+            ]
+          },
+          "requiresNewChurchLetter": true
+        }
+      }
+    },
+    {
+      "name": "V1 AC1 P auto-demoted to member v2 selected/staffOverride, active=false, manageGroups=false",
+      "ok": true,
+      "detail": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "V1 AC4 target leader T remains YL active v1 and target church/members include P",
+      "ok": true,
+      "detail": {
+        "t": {
+          "role": "YL",
+          "version": 1,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9822,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        },
+        "target": {
+          "leaderId": "00000000-0000-4000-8000-000000001821",
+          "churchId": 9822,
+          "memberCount": 4
+        }
+      }
+    },
+    {
+      "name": "V1 source A is dissolved (404 group read)",
+      "ok": true,
+      "detail": {
+        "status": 404,
+        "code": "not_found"
+      }
+    },
+    {
+      "name": "V1 AC4 P application status Draft preserved, version incremented once by church change (1->2), profile church Y",
+      "ok": true,
+      "detail": {
+        "before": {
+          "group": {
+            "eligible": false,
+            "id": "00000000-0000-4000-8000-000000002820",
+            "memberCount": 1,
+            "staffSizeException": false,
+            "status": "draft",
+            "version": 1
+          },
+          "retention": {
+            "originalDeadline": null,
+            "retainedAt": null,
+            "startedAt": null,
+            "state": "not-started"
+          },
+          "version": 1,
+          "contentVersion": 1,
+          "status": "Draft",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": "2027-01-05T02:00:00Z",
+          "seatsHeld": false,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": true,
+            "endorsementPassed": false,
+            "receiptPassed": false,
+            "workshopsComplete": false,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_not_confirmed",
+            "endorsement_not_passed",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ],
+          "updatedAt": "2026-12-18T09:10:00+07:00",
+          "deadlinePaused": false,
+          "workshops": []
+        },
+        "after": {
+          "group": {
+            "eligible": false,
+            "id": "00000000-0000-4000-8000-000000002821",
+            "memberCount": 4,
+            "staffSizeException": false,
+            "status": "draft",
+            "version": 2
+          },
+          "retention": {
+            "originalDeadline": null,
+            "retainedAt": null,
+            "startedAt": null,
+            "state": "not-started"
+          },
+          "version": 2,
+          "contentVersion": 2,
+          "status": "Draft",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": "2027-01-05T02:00:00Z",
+          "seatsHeld": false,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": true,
+            "endorsementPassed": false,
+            "receiptPassed": false,
+            "workshopsComplete": false,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_not_confirmed",
+            "endorsement_not_passed",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ],
+          "updatedAt": "2026-12-22T15:29:21.33239+07:00",
+          "deadlinePaused": false,
+          "workshops": []
+        },
+        "church": 9822
+      }
+    },
+    {
+      "name": "V3 AC3 P yl-access shows member selected/override, active=false, no manageGroups",
+      "ok": true,
+      "detail": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "V3 AC3 demoted P gets 403 on YL-only list",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "name": "V3 AC3 demoted P gets 403 on YL-only create",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "name": "V3/V4 target leader T still has active YL workspace and can list own group B",
+      "ok": true,
+      "detail": {
+        "access": {
+          "role": "YL",
+          "version": 1,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9822,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        },
+        "listStatus": 200
+      }
+    },
+    {
+      "name": "V2 move leader with replacement succeeds 200; C stays active, leader becomes R2, B leader still T",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "source": {
+          "leaderId": "00000000-0000-4000-8000-000000001825",
+          "memberCount": 1
+        },
+        "target": {
+          "leaderId": "00000000-0000-4000-8000-000000001821",
+          "memberCount": 5
+        }
+      }
+    },
+    {
+      "name": "V2 former leader L2 demoted to member v2 inactive; replacement R2 promoted YL active; B leader T unchanged YL",
+      "ok": true,
+      "detail": {
+        "l2": {
+          "role": "member",
+          "version": 2,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": false,
+          "capabilities": {
+            "manageGroups": false
+          }
+        },
+        "r2": {
+          "role": "YL",
+          "version": 2,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        },
+        "t": {
+          "role": "YL",
+          "version": 1,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9822,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        }
+      }
+    },
+    {
+      "name": "V2/V3 demoted L2 yl-access inactive and YL list 403",
+      "ok": true,
+      "detail": {
+        "access": {
+          "role": "member",
+          "version": 2,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": false,
+          "capabilities": {
+            "manageGroups": false
+          }
+        },
+        "yl": 403
+      }
+    },
+    {
+      "name": "V5 direct Staff YL->member on active leader rejected 409 role_leader_conflict",
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "code": "role_leader_conflict",
+        "body": {
+          "code": "role_leader_conflict",
+          "message": "Appoint another leader or move/dissolve the group before changing this leader's role to member."
+        }
+      }
+    },
+    {
+      "name": "V5 rejected direct demote changes neither role nor group",
+      "ok": true,
+      "detail": {
+        "role": {
+          "role": "YL",
+          "version": 1,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        },
+        "groupVersion": 1
+      }
+    },
+    {
+      "name": "V5 stale version returns 409 role_conflict and keeps role YL v1",
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "code": "role_conflict"
+      }
+    },
+    {
+      "name": "V5 finance-only Staff role change 403",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "code": "forbidden"
+      }
+    },
+    {
+      "name": "V5/THYC-114 appoint replacement R3 succeeds 200 and group leader becomes R3",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "leaderId": "00000000-0000-4000-8000-000000001827",
+        "version": 2
+      }
+    },
+    {
+      "name": "V5/THYC-114 former leader L3 auto-demoted member v2 inactive; R3 promoted YL active",
+      "ok": true,
+      "detail": {
+        "l3Before": {
+          "role": "YL",
+          "version": 1,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        },
+        "l3After": {
+          "role": "member",
+          "version": 2,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": false,
+          "capabilities": {
+            "manageGroups": false
+          }
+        },
+        "r3Before": {
+          "role": "member",
+          "version": 1,
+          "selected": false,
+          "staffOverride": false,
+          "churchId": 9821,
+          "active": false,
+          "capabilities": {
+            "manageGroups": false
+          }
+        },
+        "r3After": {
+          "role": "YL",
+          "version": 2,
+          "selected": true,
+          "staffOverride": true,
+          "churchId": 9821,
+          "active": true,
+          "capabilities": {
+            "manageGroups": true
+          }
+        }
+      }
+    },
+    {
+      "name": "V5 new active leader R3 direct demote also rejected 409 role_leader_conflict",
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "code": "role_leader_conflict"
+      }
+    }
+  ],
+  "failures": [],
+  "calls": [
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002820",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002820",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002820",
+        "leaderId": "00000000-0000-4000-8000-000000001820",
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "memberCount": 1,
+        "status": "draft",
+        "version": 1,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001820",
+            "firstName": "ศิรดนัย",
+            "lastName": "ทดสอบย้าย",
+            "nickname": "ดนัยทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002820",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002821",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002821",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002821",
+        "leaderId": "00000000-0000-4000-8000-000000001821",
+        "churchId": 9822,
+        "churchName": "คริสตจักรทดสอบปลายทาง",
+        "memberCount": 3,
+        "status": "draft",
+        "version": 1,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001821",
+            "firstName": "เนิฟพร",
+            "lastName": "หัวหน้าปลายทาง",
+            "nickname": "นินพรทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001823",
+            "firstName": "สมาชิก",
+            "lastName": "สองปลายทาง",
+            "nickname": "สองทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001822",
+            "firstName": "สมาชิก",
+            "lastName": "หนึ่งปลายทาง",
+            "nickname": "หนึ่งทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001820/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001820/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001820",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001820",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000001820",
+        "email": "thyc182-p@example.test",
+        "profile": {
+          "profile": {
+            "firstName": "ศิรดนัย",
+            "lastName": "ทดสอบย้าย",
+            "nickname": "ดนัยทดสอบ",
+            "birthDate": "1995-05-05",
+            "maritalStatus": "single",
+            "gender": "male",
+            "phone": "0800001820",
+            "workDeptId": 9701,
+            "occupationOther": "",
+            "addressLine": "10 ถนนทดสอบ",
+            "provinceId": 9701,
+            "amphureId": 9702,
+            "districtId": 9703,
+            "postalCode": "10100",
+            "country": "",
+            "churchId": 9821,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "churchName": "คริสตจักรทดสอบต้นทาง",
+          "completedAt": "2026-12-22T15:29:19.793281+07:00",
+          "updatedAt": "2026-12-22T15:29:19.793281+07:00"
+        },
+        "referenceNames": {
+          "province": "จังหวัดทดสอบ",
+          "amphure": "เขตทดสอบ",
+          "district": "แขวงทดสอบ",
+          "occupation": "นักศึกษา"
+        },
+        "application": {
+          "group": {
+            "eligible": false,
+            "id": "00000000-0000-4000-8000-000000002820",
+            "memberCount": 1,
+            "staffSizeException": false,
+            "status": "draft",
+            "version": 1
+          },
+          "retention": {
+            "originalDeadline": null,
+            "retainedAt": null,
+            "startedAt": null,
+            "state": "not-started"
+          },
+          "version": 1,
+          "contentVersion": 1,
+          "status": "Draft",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": "2027-01-05T02:00:00Z",
+          "seatsHeld": false,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": true,
+            "endorsementPassed": false,
+            "receiptPassed": false,
+            "workshopsComplete": false,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_not_confirmed",
+            "endorsement_not_passed",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ],
+          "updatedAt": "2026-12-18T09:10:00+07:00",
+          "deadlinePaused": false,
+          "workshops": []
+        },
+        "history": [],
+        "permissions": {
+          "admissions": true,
+          "finance": false,
+          "deleteApplicant": true,
+          "editProfile": true
+        },
+        "grouped": true,
+        "currentGroupId": "00000000-0000-4000-8000-000000002820"
+      }
+    },
+    {
+      "name": "thyc182-admissions PUT /v1/staff/applicants/00000000-0000-4000-8000-000000001820/church",
+      "method": "PUT",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001820/church",
+      "request": {
+        "churchId": 9822,
+        "toGroupId": "00000000-0000-4000-8000-000000002821",
+        "expectedApplicationVersion": 1,
+        "expectedSourceGroupId": "00000000-0000-4000-8000-000000002820",
+        "expectedSourceGroupVersion": 1,
+        "expectedTargetGroupVersion": 1,
+        "confirmDissolveSource": true,
+        "reason": "V1 synthetic owner case dissolve + move"
+      },
+      "status": 200,
+      "response": {
+        "source": null,
+        "dissolvedSourceGroupId": "00000000-0000-4000-8000-000000002820",
+        "target": {
+          "id": "00000000-0000-4000-8000-000000002821",
+          "leaderId": "00000000-0000-4000-8000-000000001821",
+          "churchId": 9822,
+          "churchName": "คริสตจักรทดสอบปลายทาง",
+          "memberCount": 4,
+          "status": "draft",
+          "version": 2,
+          "staffSizeException": false,
+          "mixedChurchException": false,
+          "leaderActive": true,
+          "eligible": false,
+          "members": [
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001821",
+              "firstName": "เนิฟพร",
+              "lastName": "หัวหน้าปลายทาง",
+              "nickname": "นินพรทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 2,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001820",
+              "firstName": "ศิรดนัย",
+              "lastName": "ทดสอบย้าย",
+              "nickname": "ดนัยทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": true
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001823",
+              "firstName": "สมาชิก",
+              "lastName": "สองปลายทาง",
+              "nickname": "สองทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001822",
+              "firstName": "สมาชิก",
+              "lastName": "หนึ่งปลายทาง",
+              "nickname": "หนึ่งทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            }
+          ]
+        },
+        "requiresNewChurchLetter": true
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001820/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001820/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002820",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002820",
+      "request": null,
+      "status": 404,
+      "response": {
+        "code": "not_found",
+        "message": "Group resource not found."
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001820",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001820",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000001820",
+        "email": "thyc182-p@example.test",
+        "profile": {
+          "profile": {
+            "firstName": "ศิรดนัย",
+            "lastName": "ทดสอบย้าย",
+            "nickname": "ดนัยทดสอบ",
+            "birthDate": "1995-05-05",
+            "maritalStatus": "single",
+            "gender": "male",
+            "phone": "0800001820",
+            "workDeptId": 9701,
+            "occupationOther": "",
+            "addressLine": "10 ถนนทดสอบ",
+            "provinceId": 9701,
+            "amphureId": 9702,
+            "districtId": 9703,
+            "postalCode": "10100",
+            "country": "",
+            "churchId": 9822,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "churchName": "คริสตจักรทดสอบปลายทาง",
+          "completedAt": "2026-12-22T15:29:19.793281+07:00",
+          "updatedAt": "2026-12-22T15:29:21.32942+07:00"
+        },
+        "referenceNames": {
+          "province": "จังหวัดทดสอบ",
+          "amphure": "เขตทดสอบ",
+          "district": "แขวงทดสอบ",
+          "occupation": "นักศึกษา"
+        },
+        "application": {
+          "group": {
+            "eligible": false,
+            "id": "00000000-0000-4000-8000-000000002821",
+            "memberCount": 4,
+            "staffSizeException": false,
+            "status": "draft",
+            "version": 2
+          },
+          "retention": {
+            "originalDeadline": null,
+            "retainedAt": null,
+            "startedAt": null,
+            "state": "not-started"
+          },
+          "version": 2,
+          "contentVersion": 2,
+          "status": "Draft",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": "2027-01-05T02:00:00Z",
+          "seatsHeld": false,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": true,
+            "endorsementPassed": false,
+            "receiptPassed": false,
+            "workshopsComplete": false,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_not_confirmed",
+            "endorsement_not_passed",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ],
+          "updatedAt": "2026-12-22T15:29:21.33239+07:00",
+          "deadlinePaused": false,
+          "workshops": []
+        },
+        "history": [
+          {
+            "version": 2,
+            "contentVersion": 2,
+            "action": "staff-church-change",
+            "actorKind": "staff",
+            "actorId": "22e5baa8-b828-42e6-a72b-d65e9810a3bf",
+            "reason": "V1 synthetic owner case dissolve + move",
+            "status": "Draft",
+            "admissions": {
+              "status": "Pending",
+              "version": 1
+            },
+            "finance": {
+              "status": "Pending",
+              "version": 1
+            },
+            "createdAt": "2026-12-22T15:29:21.33239+07:00"
+          }
+        ],
+        "permissions": {
+          "admissions": true,
+          "finance": false,
+          "deleteApplicant": true,
+          "editProfile": true
+        },
+        "grouped": true,
+        "currentGroupId": "00000000-0000-4000-8000-000000002821"
+      }
+    },
+    {
+      "name": "P GET /v1/registration/yl-access",
+      "method": "GET",
+      "path": "/v1/registration/yl-access",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "P GET /v1/yl/groups (must be 403)",
+      "method": "GET",
+      "path": "/v1/yl/groups",
+      "request": null,
+      "status": 403,
+      "response": {
+        "code": "forbidden",
+        "message": "You do not have permission for this group action."
+      }
+    },
+    {
+      "name": "P POST /v1/yl/groups (must be 403)",
+      "method": "POST",
+      "path": "/v1/yl/groups",
+      "request": {
+        "requestId": "00000000-0000-4000-8000-000000009901"
+      },
+      "status": 403,
+      "response": {
+        "code": "forbidden",
+        "message": "You do not have permission for this group action."
+      }
+    },
+    {
+      "name": "T GET /v1/registration/yl-access",
+      "method": "GET",
+      "path": "/v1/registration/yl-access",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "T GET /v1/yl/groups",
+      "method": "GET",
+      "path": "/v1/yl/groups",
+      "request": null,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "id": "00000000-0000-4000-8000-000000002821",
+            "leaderId": "00000000-0000-4000-8000-000000001821",
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "memberCount": 4,
+            "status": "draft",
+            "version": 2,
+            "staffSizeException": false,
+            "mixedChurchException": false,
+            "leaderActive": true,
+            "eligible": false,
+            "members": [
+              {
+                "profileComplete": true,
+                "applicationVersion": 1,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001821",
+                "firstName": "เนิฟพร",
+                "lastName": "หัวหน้าปลายทาง",
+                "nickname": "นินพรทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": false
+              },
+              {
+                "profileComplete": true,
+                "applicationVersion": 2,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001820",
+                "firstName": "ศิรดนัย",
+                "lastName": "ทดสอบย้าย",
+                "nickname": "ดนัยทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": true
+              },
+              {
+                "profileComplete": true,
+                "applicationVersion": 1,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001823",
+                "firstName": "สมาชิก",
+                "lastName": "สองปลายทาง",
+                "nickname": "สองทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": false
+              },
+              {
+                "profileComplete": true,
+                "applicationVersion": 1,
+                "churchId": 9822,
+                "churchName": "คริสตจักรทดสอบปลายทาง",
+                "id": "00000000-0000-4000-8000-000000001822",
+                "firstName": "สมาชิก",
+                "lastName": "หนึ่งปลายทาง",
+                "nickname": "หนึ่งทดสอบ",
+                "applicationStatus": "Draft",
+                "workshops": [],
+                "currentGroupId": "00000000-0000-4000-8000-000000002821",
+                "requiresNewChurchLetter": false
+              }
+            ]
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "pageSize": 20
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002824",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002824",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002824",
+        "leaderId": "00000000-0000-4000-8000-000000001824",
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "memberCount": 2,
+        "status": "draft",
+        "version": 1,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001824",
+            "firstName": "สมชาย",
+            "lastName": "มีผู้แทน",
+            "nickname": "ชายทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002824",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001825",
+            "firstName": "สมหญิง",
+            "lastName": "ผู้แทนคนใหม่",
+            "nickname": "หญิงทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002824",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002821",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002821",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002821",
+        "leaderId": "00000000-0000-4000-8000-000000001821",
+        "churchId": 9822,
+        "churchName": "คริสตจักรทดสอบปลายทาง",
+        "memberCount": 4,
+        "status": "draft",
+        "version": 2,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001821",
+            "firstName": "เนิฟพร",
+            "lastName": "หัวหน้าปลายทาง",
+            "nickname": "นินพรทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 2,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001820",
+            "firstName": "ศิรดนัย",
+            "lastName": "ทดสอบย้าย",
+            "nickname": "ดนัยทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": true
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001823",
+            "firstName": "สมาชิก",
+            "lastName": "สองปลายทาง",
+            "nickname": "สองทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9822,
+            "churchName": "คริสตจักรทดสอบปลายทาง",
+            "id": "00000000-0000-4000-8000-000000001822",
+            "firstName": "สมาชิก",
+            "lastName": "หนึ่งปลายทาง",
+            "nickname": "หนึ่งทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002821",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions POST /v1/staff/groups/move",
+      "method": "POST",
+      "path": "/v1/staff/groups/move",
+      "request": {
+        "applicantId": "00000000-0000-4000-8000-000000001824",
+        "toGroupId": "00000000-0000-4000-8000-000000002821",
+        "expectedSourceGroupVersion": 1,
+        "expectedTargetGroupVersion": 2,
+        "replacementLeaderId": "00000000-0000-4000-8000-000000001825",
+        "reason": "V2 synthetic leader move with replacement"
+      },
+      "status": 200,
+      "response": {
+        "source": {
+          "id": "00000000-0000-4000-8000-000000002824",
+          "leaderId": "00000000-0000-4000-8000-000000001825",
+          "churchId": 9821,
+          "churchName": "คริสตจักรทดสอบต้นทาง",
+          "memberCount": 1,
+          "status": "draft",
+          "version": 2,
+          "staffSizeException": false,
+          "mixedChurchException": false,
+          "leaderActive": true,
+          "eligible": false,
+          "members": [
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9821,
+              "churchName": "คริสตจักรทดสอบต้นทาง",
+              "id": "00000000-0000-4000-8000-000000001825",
+              "firstName": "สมหญิง",
+              "lastName": "ผู้แทนคนใหม่",
+              "nickname": "หญิงทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002824",
+              "requiresNewChurchLetter": false
+            }
+          ]
+        },
+        "target": {
+          "id": "00000000-0000-4000-8000-000000002821",
+          "leaderId": "00000000-0000-4000-8000-000000001821",
+          "churchId": 9822,
+          "churchName": "คริสตจักรทดสอบปลายทาง",
+          "memberCount": 5,
+          "status": "draft",
+          "version": 3,
+          "staffSizeException": false,
+          "mixedChurchException": true,
+          "leaderActive": true,
+          "eligible": false,
+          "members": [
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001821",
+              "firstName": "เนิฟพร",
+              "lastName": "หัวหน้าปลายทาง",
+              "nickname": "นินพรทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 2,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001820",
+              "firstName": "ศิรดนัย",
+              "lastName": "ทดสอบย้าย",
+              "nickname": "ดนัยทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": true
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9821,
+              "churchName": "คริสตจักรทดสอบต้นทาง",
+              "id": "00000000-0000-4000-8000-000000001824",
+              "firstName": "สมชาย",
+              "lastName": "มีผู้แทน",
+              "nickname": "ชายทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001823",
+              "firstName": "สมาชิก",
+              "lastName": "สองปลายทาง",
+              "nickname": "สองทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            },
+            {
+              "profileComplete": true,
+              "applicationVersion": 1,
+              "churchId": 9822,
+              "churchName": "คริสตจักรทดสอบปลายทาง",
+              "id": "00000000-0000-4000-8000-000000001822",
+              "firstName": "สมาชิก",
+              "lastName": "หนึ่งปลายทาง",
+              "nickname": "หนึ่งทดสอบ",
+              "applicationStatus": "Draft",
+              "workshops": [],
+              "currentGroupId": "00000000-0000-4000-8000-000000002821",
+              "requiresNewChurchLetter": false
+            }
+          ]
+        },
+        "requiresNewChurchLetter": false
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001824/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001824/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001825/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001825/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001821/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9822,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "L2 GET /v1/registration/yl-access",
+      "method": "GET",
+      "path": "/v1/registration/yl-access",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "L2 GET /v1/yl/groups (must be 403)",
+      "method": "GET",
+      "path": "/v1/yl/groups",
+      "request": null,
+      "status": 403,
+      "response": {
+        "code": "forbidden",
+        "message": "You do not have permission for this group action."
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002826",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002826",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002826",
+        "leaderId": "00000000-0000-4000-8000-000000001826",
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "memberCount": 2,
+        "status": "draft",
+        "version": 1,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001826",
+            "firstName": "สมหมาย",
+            "lastName": "ป้องกันลดบทบาท",
+            "nickname": "หมายทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002826",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001827",
+            "firstName": "สมปอง",
+            "lastName": "ผู้แทนกลุ่มป้องกัน",
+            "nickname": "ปองทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002826",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001827/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001827/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "member",
+        "version": 1,
+        "selected": false,
+        "staffOverride": false,
+        "churchId": 9821,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions PUT /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "PUT",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "V5 synthetic direct leader demote must block"
+      },
+      "status": 409,
+      "response": {
+        "code": "role_leader_conflict",
+        "message": "Appoint another leader or move/dissolve the group before changing this leader's role to member."
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/groups/00000000-0000-4000-8000-000000002826",
+      "method": "GET",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002826",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002826",
+        "leaderId": "00000000-0000-4000-8000-000000001826",
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "memberCount": 2,
+        "status": "draft",
+        "version": 1,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001826",
+            "firstName": "สมหมาย",
+            "lastName": "ป้องกันลดบทบาท",
+            "nickname": "หมายทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002826",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001827",
+            "firstName": "สมปอง",
+            "lastName": "ผู้แทนกลุ่มป้องกัน",
+            "nickname": "ปองทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002826",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions PUT /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "PUT",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": {
+        "role": "member",
+        "expectedVersion": 0,
+        "reason": "V5 stale version"
+      },
+      "status": 409,
+      "response": {
+        "code": "role_conflict",
+        "message": "Reload the current role; Staff decisions cannot be overridden by signup."
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 1,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-finance PUT /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "PUT",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "V5 finance must fail"
+      },
+      "status": 403,
+      "response": {
+        "code": "forbidden",
+        "message": "You do not have permission for this action."
+      }
+    },
+    {
+      "name": "thyc182-admissions PUT /v1/staff/groups/00000000-0000-4000-8000-000000002826/leader",
+      "method": "PUT",
+      "path": "/v1/staff/groups/00000000-0000-4000-8000-000000002826/leader",
+      "request": {
+        "applicantId": "00000000-0000-4000-8000-000000001827",
+        "expectedGroupVersion": 1,
+        "reason": "V5 synthetic replacement leader"
+      },
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000002826",
+        "leaderId": "00000000-0000-4000-8000-000000001827",
+        "churchId": 9821,
+        "churchName": "คริสตจักรทดสอบต้นทาง",
+        "memberCount": 2,
+        "status": "draft",
+        "version": 2,
+        "staffSizeException": false,
+        "mixedChurchException": false,
+        "leaderActive": true,
+        "eligible": false,
+        "members": [
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001827",
+            "firstName": "สมปอง",
+            "lastName": "ผู้แทนกลุ่มป้องกัน",
+            "nickname": "ปองทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002826",
+            "requiresNewChurchLetter": false
+          },
+          {
+            "profileComplete": true,
+            "applicationVersion": 1,
+            "churchId": 9821,
+            "churchName": "คริสตจักรทดสอบต้นทาง",
+            "id": "00000000-0000-4000-8000-000000001826",
+            "firstName": "สมหมาย",
+            "lastName": "ป้องกันลดบทบาท",
+            "nickname": "หมายทดสอบ",
+            "applicationStatus": "Draft",
+            "workshops": [],
+            "currentGroupId": "00000000-0000-4000-8000-000000002826",
+            "requiresNewChurchLetter": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001826/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "member",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": false,
+        "capabilities": {
+          "manageGroups": false
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions GET /v1/staff/applicants/00000000-0000-4000-8000-000000001827/role",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001827/role",
+      "request": null,
+      "status": 200,
+      "response": {
+        "role": "YL",
+        "version": 2,
+        "selected": true,
+        "staffOverride": true,
+        "churchId": 9821,
+        "active": true,
+        "capabilities": {
+          "manageGroups": true
+        }
+      }
+    },
+    {
+      "name": "thyc182-admissions PUT /v1/staff/applicants/00000000-0000-4000-8000-000000001827/role",
+      "method": "PUT",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001827/role",
+      "request": {
+        "role": "member",
+        "expectedVersion": 2,
+        "reason": "V5 new leader also protected"
+      },
+      "status": 409,
+      "response": {
+        "code": "role_leader_conflict",
+        "message": "Appoint another leader or move/dissolve the group before changing this leader's role to member."
+      }
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0
+  }
+}

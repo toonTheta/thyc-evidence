@@ -1,0 +1,20 @@
+== applicantrole+groups ==
+=== RUN   TestRolesDatabase
+    store_integration_test.go:232: V1–V4 role persistence/guard, 2-caller barrier one success/one409, audit count=3, rollback and migration defaults passed; preservation fixture only
+--- PASS: TestRolesDatabase (0.05s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/applicantrole	0.365s
+=== RUN   TestGroupDatabase
+    store_integration_test.go:574: Immediate direct-leader and move-current-leader replacement responses match subsequent GET canonical church ID/name
+    store_integration_test.go:576: Real review/group and expiry/group start-barrier races completed without deadlock; controlled scan/status/deadline boundary fixtures
+    store_integration_test.go:593: V1–V4 API boundaries, same-member/last-slot barriers, revoke ordering, Approved Staff correction, profile guard, audit rollback passed; approval status is controlled boundary fixture
+--- PASS: TestGroupDatabase (0.14s)
+=== RUN   TestGroupDissolveDatabase
+    store_integration_test.go:1333: THYC-181 V2/V3/V5–V12 dissolve coverage passed with synthetic fixtures; migrations applied; no production data
+--- PASS: TestGroupDissolveDatabase (0.12s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/groups	0.579s
+== httpserver ==
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	2.321s
+== mcpserver ==
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	9.103s
