@@ -43,6 +43,11 @@
 - **Low MCP (b):** `errorCode(applicantrole.ErrLeadsGroup)` now returns `role_leader_conflict`; unit test `TestErrorCodeLeaderConflict` covers direct/wrapped.
 - Re-run on `7637c095`: go vet PASS; go test ./... PASS (32 packages); DB tests applicantrole/groups/httpserver/mcpserver PASS; API probe 20/20; DB readback 17/17. No HTTP endpoint behavior changed; Web screenshots remain on Web `9d209560` captured with API `0c620385` (API probe re-run 20/20 on `7637c095`). No production reads/writes; reconcile still unexecuted on production.
 
+## Independent review status (updated 2026-12-22)
+
+- **Vera Design QA PASS on Web `9d209560`:** P0 0 / P1 0 / P2 0 / P3 4 pre-existing/out-of-scope; both Mise must-fixes verified (409 resets YL checked/member unchecked/reason cleared/submit disabled + strong alert + recovery succeeds; `/yl` access-error header neutral `ตรวจสอบสิทธิ์ไม่สำเร็จ`, single GET, retry recovers header to `ผู้นำกลุ่ม`); prior AC3/AC4 applicant/YL states, role_conflict reload and finance-only Staff regression pass. Independent QA 102/102 (51/viewport) at 1440×900 + 390×844; gates ds 5/5, lint 0 errors, typecheck, test 101 files/769 tests, visual 37/37, build; CI SUCCESS MERGEABLE/CLEAN; web evidence SHA 23/23, E2E 20/20, DEV-RESULT byte-identical pin `7b77b5f7`, PR comment `7944139900` 12 inline images. Report `Shared/THYC-182-review-vera-20261222/DESIGN-QA-THYC-182-9d209560.md` + `verdict-9d209560.json` + `SHA256SUMS` 38/38 + `checks/qa-182.json` + `raw/` 24 PNGs.
+- Pending: Tare re-check on API `7637c095` (CONDITIONAL fixes committed), Mara re-check on API `7637c095` + Web `9d209560`, Mise delta on Web `9d209560`, owner merge approval. No merge/deploy/prod writes.
+
 ## Notes / limits
 
 - No new migration: current schema (`registration_groups_active_owner` CHECK requires active leader) is kept; legacy THYC-114 groups with no eligible replacement member need owner decision/migration separately (documented in reconcile plan).
