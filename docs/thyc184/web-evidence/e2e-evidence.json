@@ -1,0 +1,222 @@
+{
+  "testedWeb": "dc5eaf51",
+  "testedApi": "7c588231",
+  "environment": "Next.js production build from registration-web branch feat/thyc-184-applicant-submit-web dc5eaf51 + registration-api branch feat/thyc-184-applicant-submit-api 7c588231 + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "AC1/AC2 step 3 ready: submit enabled, no blocking group/endorsement alert, YL follow-ups shown as info",
+      "ok": true,
+      "detail": {
+        "disabled": false
+      }
+    },
+    {
+      "name": "AC7 390 step 3 ready no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC1 real UI POST submit returns 200 Submitted without group/endorsement",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": {
+          "status": "Submitted",
+          "blockers": [
+            "group_missing",
+            "endorsement_not_passed"
+          ],
+          "submissionBlockers": [],
+          "ready": false
+        }
+      }
+    },
+    {
+      "name": "AC3 after submit step 3 shows Submitted status and YL follow-ups as info, no blocking alert",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 step 3 submitted no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC3 /status Submitted: shows ส่งแล้ว รอ Staff ตรวจ and YL group/endorsement follow-up info not as failure",
+      "ok": true
+    },
+    {
+      "name": "AC7 1440 status YL follow-up card visible",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 status no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC7 applicant pages no runtime errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "AC4 YL /yl/groups still shows draft group 3 members and open-group action",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 YL groups no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC4 YL group detail still exposes confirm-group and endorsement-letter actions",
+      "ok": true
+    },
+    {
+      "name": "AC4 YL pages no runtime errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "AC4 Staff manage checklist shows group/endorsement (YL) missing and blockers with YL ownership",
+      "ok": true
+    },
+    {
+      "name": "AC4 Staff approval remains disabled and missing-items list visible",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 Staff manage no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC4 legacy Staff applicant detail readiness card lists missing group/endorsement (YL)",
+      "ok": true
+    },
+    {
+      "name": "AC7 390 Staff legacy detail no horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "AC4 Staff pages no runtime errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "01-applicant-step3-ready-1440.png",
+      "caption": "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit — no group and no YL endorsement, yet “พร้อมส่งใบสมัครแล้ว” and “ส่งใบสมัคร” is enabled; YL group/endorsement work is shown only as neutral info “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” (no blocking alert) · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "02-applicant-step3-ready-390.png",
+      "caption": "Applicant A step 3 “ใบเสร็จสมัครค่าย” before submit at mobile — submit enabled, YL follow-up info visible, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "03-applicant-step3-submitted-1440.png",
+      "caption": "Applicant A step 3 after submitting through the UI — terminal status “ส่งใบสมัครแล้ว รอฝ่ายการเงินตรวจ” with YL group/endorsement follow-ups still shown as neutral info, no error alert · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "04-applicant-step3-submitted-390.png",
+      "caption": "Applicant A step 3 after submit at mobile — Submitted status and YL follow-up info, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "05-applicant-status-submitted-1440.png",
+      "caption": "Applicant A /status after submit — overview badge “ส่งแล้ว รอ Staff ตรวจ” and message “ส่งใบสมัครแล้ว รอ Staff ตรวจ” with applicant requirements only (profile, receipt, Workshop ready) · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "07-applicant-status-yl-followup-1440.png",
+      "caption": "Applicant A /status — non-blocking YL follow-up card “สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ” lists missing group and endorsement with note that they do not block submission · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "06-applicant-status-submitted-390.png",
+      "caption": "Applicant A /status after submit at mobile — “ส่งแล้ว รอ Staff ตรวจ” overview and Submitted message, applicant requirements only, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "08-applicant-status-yl-followup-390.png",
+      "caption": "Applicant A /status at mobile — YL follow-up card for group and endorsement shown as non-blocking info, readable at 390 with no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "09-yl-groups-draft-1440.png",
+      "caption": "YL B /yl/groups — YL workspace still shows the draft group (3 members incl. leader, ฉบับร่าง) and “เปิดกลุ่ม”; group confirmation and endorsement-upload work remain YL tasks · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "10-yl-groups-draft-390.png",
+      "caption": "YL B /yl/groups at mobile — draft group card with 3 members and open-group link readable, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "11-staff-manage-missing-items-1440.png",
+      "caption": "Staff admissions /staff/applicants/{A}/manage after applicant submit — status “ส่งตรวจแล้ว”; completeness checklist marks group and YL endorsement as missing (YL) and lists “ยังอนุมัติไม่ได้ เพราะยังขาดรายการต่อไปนี้” with YL ownership · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "13-staff-manage-approval-blocked-1440.png",
+      "caption": "Staff admissions /staff/applicants/{A}/manage — final decision panel disables “อนุมัติใบสมัคร” and shows the missing group/endorsement items as YL work while the applicant has already submitted · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "12-staff-manage-missing-items-390.png",
+      "caption": "Staff admissions /staff/applicants/{A}/manage at mobile — missing approval items clearly listed with YL ownership, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "14-staff-manage-approval-blocked-390.png",
+      "caption": "Staff admissions /staff/applicants/{A}/manage at mobile — approval radio disabled with missing-items list (group/endorsement are YL work), no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "15-staff-legacy-readiness-1440.png",
+      "caption": "Staff legacy /staff/applicants/{A} — read-only readiness card lists missing group and endorsement (YL) and links to manage; approval stays a separate strict action · 1440×900 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "1440x900",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    },
+    {
+      "file": "16-staff-legacy-readiness-390.png",
+      "caption": "Staff legacy /staff/applicants/{A} at mobile — missing approval items with YL ownership readable, no horizontal overflow · 390×844 · web dc5eaf51 / API 7c588231 · synthetic",
+      "viewport": "390x844",
+      "testedWeb": "dc5eaf51",
+      "testedApi": "7c588231"
+    }
+  ],
+  "summary": {
+    "total": 19,
+    "passed": 19,
+    "failed": 0,
+    "screenshots": 16
+  }
+}

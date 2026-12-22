@@ -1,0 +1,1052 @@
+{
+  "testedApi": "7c588231",
+  "testedWeb": "dc5eaf51",
+  "environment": "registration-api branch feat/thyc-184-applicant-submit-api 7c588231 + isolated PostgreSQL 17.6 registration_feature_test, synthetic fixtures only",
+  "checks": [
+    {
+      "name": "V1 A GET submission: 200, canSubmit=true, ready=false, submissionBlockers=[]",
+      "ok": true,
+      "detail": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T02:00:00Z",
+          "retainedAt": null,
+          "startedAt": null,
+          "state": "pending"
+        },
+        "version": 4,
+        "contentVersion": 2,
+        "status": "Draft",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T02:00:00Z",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": true,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "V1 A full blockers keep group_missing + endorsement_not_passed (Staff approval readiness)",
+      "ok": true,
+      "detail": {
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "V1 A requirements: profile/receipt/workshops true; endorsement/group false",
+      "ok": true,
+      "detail": {
+        "groupConfirmed": false,
+        "groupEligible": false,
+        "profileComplete": true,
+        "endorsementPassed": false,
+        "receiptPassed": true,
+        "workshopsComplete": true,
+        "endorsementPendingScan": false,
+        "receiptPendingScan": false
+      }
+    },
+    {
+      "name": "V1 AC1 A POST submit 200, status Submitted, version+1, canSubmit=false",
+      "ok": true,
+      "detail": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T09:00:00+07:00",
+          "retainedAt": null,
+          "startedAt": "2027-01-02T09:00:00+07:00",
+          "state": "pending"
+        },
+        "version": 5,
+        "contentVersion": 2,
+        "status": "Submitted",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T09:00:00+07:00",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "V1 AC1 post-submit response keeps full blockers/requirements while submissionBlockers=[] and ready=false",
+      "ok": true,
+      "detail": {
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": [],
+        "ready": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        }
+      }
+    },
+    {
+      "name": "V6 same requestId+expectedVersion returns original 200 Submitted version 5 without another transition",
+      "ok": true,
+      "detail": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T09:00:00+07:00",
+          "retainedAt": null,
+          "startedAt": "2027-01-02T09:00:00+07:00",
+          "state": "pending"
+        },
+        "version": 5,
+        "contentVersion": 2,
+        "status": "Submitted",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T09:00:00+07:00",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "V6 reused requestId with different version returns 409 request_conflict",
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "code": "request_conflict"
+      }
+    },
+    {
+      "name": "V6 stale expectedVersion returns 409 version_conflict",
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "code": "version_conflict"
+      }
+    },
+    {
+      "name": "V3 AC3 A status: Submitted, YL blockers visible as full blockers, submissionBlockers=[], ready=false",
+      "ok": true,
+      "detail": {
+        "status": "Submitted",
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "V2 AC2 B draft group/no endorsement: canSubmit=true, submissionBlockers=[], full blockers group_not_confirmed+endorsement_not_passed",
+      "ok": true,
+      "detail": {
+        "canSubmit": true,
+        "blockers": [
+          "group_not_confirmed",
+          "endorsement_not_passed"
+        ],
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "group": {
+          "eligible": false,
+          "id": "00000000-0000-4000-8000-000000002841",
+          "memberCount": 3,
+          "staffSizeException": false,
+          "status": "draft",
+          "version": 1
+        }
+      }
+    },
+    {
+      "name": "V5 AC5 C applicant-owned blockers: canSubmit=false, submissionBlockers receipt_not_passed+workshops_incomplete",
+      "ok": true,
+      "detail": {
+        "canSubmit": false,
+        "blockers": [
+          "group_not_confirmed",
+          "profile_incomplete",
+          "endorsement_not_passed",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ],
+        "submissionBlockers": [
+          "profile_incomplete",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ]
+      }
+    },
+    {
+      "name": "V5 AC5 C POST 422 application_incomplete with applicant-owned top-level blockers + submission result",
+      "ok": true,
+      "detail": {
+        "blockers": [
+          "profile_incomplete",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ],
+        "code": "application_incomplete",
+        "message": "กรุณากรอกข้อมูลและเตรียมเอกสารกับ Workshop ให้ครบก่อนส่งใบสมัคร",
+        "submission": {
+          "group": {
+            "eligible": false,
+            "id": "00000000-0000-4000-8000-000000002841",
+            "memberCount": 3,
+            "staffSizeException": false,
+            "status": "draft",
+            "version": 1
+          },
+          "retention": {
+            "originalDeadline": null,
+            "retainedAt": null,
+            "startedAt": null,
+            "state": "not-started"
+          },
+          "version": 1,
+          "contentVersion": 1,
+          "status": "Draft",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": null,
+          "seatsHeld": false,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": false,
+            "endorsementPassed": false,
+            "receiptPassed": false,
+            "workshopsComplete": false,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_not_confirmed",
+            "profile_incomplete",
+            "endorsement_not_passed",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ],
+          "submissionBlockers": [
+            "profile_incomplete",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ]
+        },
+        "submissionBlockers": [
+          "profile_incomplete",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ]
+      }
+    },
+    {
+      "name": "V4 AC4 Staff detail A: Submitted, ready=false, missing group/endorsement visible for YL follow-up",
+      "ok": true,
+      "detail": {
+        "status": "Submitted",
+        "ready": false,
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        }
+      }
+    },
+    {
+      "name": "V4 AC4 Staff approve without group/endorsement returns 422 application_incomplete",
+      "ok": true,
+      "detail": {
+        "status": 422,
+        "code": "application_incomplete"
+      }
+    },
+    {
+      "name": "V4 AC4 failed approve leaves A Submitted at same version (no state mutation)",
+      "ok": true,
+      "detail": {
+        "status": "Submitted",
+        "version": 5,
+        "admissions": "Pending",
+        "finance": "Pending"
+      }
+    }
+  ],
+  "failures": [],
+  "calls": [
+    {
+      "name": "A GET /v1/registration/submission before submit",
+      "method": "GET",
+      "path": "/v1/registration/submission",
+      "request": null,
+      "status": 200,
+      "response": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T02:00:00Z",
+          "retainedAt": null,
+          "startedAt": null,
+          "state": "pending"
+        },
+        "version": 4,
+        "contentVersion": 2,
+        "status": "Draft",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T02:00:00Z",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": true,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "A POST /v1/registration/submission (no group, no endorsement)",
+      "method": "POST",
+      "path": "/v1/registration/submission",
+      "request": {
+        "expectedVersion": 4,
+        "requestId": "00000000-0000-4000-8000-000000009184"
+      },
+      "status": 200,
+      "response": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T09:00:00+07:00",
+          "retainedAt": null,
+          "startedAt": "2027-01-02T09:00:00+07:00",
+          "state": "pending"
+        },
+        "version": 5,
+        "contentVersion": 2,
+        "status": "Submitted",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T09:00:00+07:00",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "A idempotent replay same requestId+expectedVersion",
+      "method": "POST",
+      "path": "/v1/registration/submission",
+      "request": {
+        "expectedVersion": 4,
+        "requestId": "00000000-0000-4000-8000-000000009184"
+      },
+      "status": 200,
+      "response": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T09:00:00+07:00",
+          "retainedAt": null,
+          "startedAt": "2027-01-02T09:00:00+07:00",
+          "state": "pending"
+        },
+        "version": 5,
+        "contentVersion": 2,
+        "status": "Submitted",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T09:00:00+07:00",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "A reused requestId with different expectedVersion",
+      "method": "POST",
+      "path": "/v1/registration/submission",
+      "request": {
+        "expectedVersion": 5,
+        "requestId": "00000000-0000-4000-8000-000000009184"
+      },
+      "status": 409,
+      "response": {
+        "code": "request_conflict",
+        "message": "Request ID already used with a different version."
+      }
+    },
+    {
+      "name": "A stale expectedVersion new requestId",
+      "method": "POST",
+      "path": "/v1/registration/submission",
+      "request": {
+        "expectedVersion": 4,
+        "requestId": "00000000-0000-4000-8000-000000009185"
+      },
+      "status": 409,
+      "response": {
+        "code": "version_conflict",
+        "message": "Reload the current application before saving."
+      }
+    },
+    {
+      "name": "A GET /v1/registration/status after submit",
+      "method": "GET",
+      "path": "/v1/registration/status",
+      "request": null,
+      "status": 200,
+      "response": {
+        "group": null,
+        "retention": {
+          "originalDeadline": "2027-01-05T09:00:00+07:00",
+          "retainedAt": null,
+          "startedAt": "2027-01-02T09:00:00+07:00",
+          "state": "pending"
+        },
+        "version": 5,
+        "contentVersion": 2,
+        "status": "Submitted",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T09:00:00+07:00",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_missing",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": [],
+        "updatedAt": "2026-12-22T17:09:37.291445+07:00",
+        "deadlinePaused": false,
+        "workshops": [
+          {
+            "roundId": "thyc184-round",
+            "roundName": "รอบที่ 1 · THYC-184",
+            "workshopId": "thyc184-work",
+            "workshopName": "Workshop ทดสอบ THYC-184",
+            "description": "Workshop สังเคราะห์สำหรับหลักฐาน THYC-184",
+            "status": "Pending verification"
+          }
+        ]
+      }
+    },
+    {
+      "name": "B GET /v1/registration/submission (draft group, no endorsement)",
+      "method": "GET",
+      "path": "/v1/registration/submission",
+      "request": null,
+      "status": 200,
+      "response": {
+        "group": {
+          "eligible": false,
+          "id": "00000000-0000-4000-8000-000000002841",
+          "memberCount": 3,
+          "staffSizeException": false,
+          "status": "draft",
+          "version": 1
+        },
+        "retention": {
+          "originalDeadline": "2027-01-05T02:00:00Z",
+          "retainedAt": null,
+          "startedAt": null,
+          "state": "pending"
+        },
+        "version": 4,
+        "contentVersion": 2,
+        "status": "Draft",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": "2027-01-05T02:00:00Z",
+        "seatsHeld": true,
+        "ready": false,
+        "canSubmit": true,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": true,
+          "endorsementPassed": false,
+          "receiptPassed": true,
+          "workshopsComplete": true,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_not_confirmed",
+          "endorsement_not_passed"
+        ],
+        "submissionBlockers": []
+      }
+    },
+    {
+      "name": "C GET /v1/registration/submission (applicant-owned blockers)",
+      "method": "GET",
+      "path": "/v1/registration/submission",
+      "request": null,
+      "status": 200,
+      "response": {
+        "group": {
+          "eligible": false,
+          "id": "00000000-0000-4000-8000-000000002841",
+          "memberCount": 3,
+          "staffSizeException": false,
+          "status": "draft",
+          "version": 1
+        },
+        "retention": {
+          "originalDeadline": null,
+          "retainedAt": null,
+          "startedAt": null,
+          "state": "not-started"
+        },
+        "version": 1,
+        "contentVersion": 1,
+        "status": "Draft",
+        "admissions": {
+          "status": "Pending",
+          "version": 1
+        },
+        "finance": {
+          "status": "Pending",
+          "version": 1
+        },
+        "deadline": null,
+        "seatsHeld": false,
+        "ready": false,
+        "canSubmit": false,
+        "requirements": {
+          "groupConfirmed": false,
+          "groupEligible": false,
+          "profileComplete": false,
+          "endorsementPassed": false,
+          "receiptPassed": false,
+          "workshopsComplete": false,
+          "endorsementPendingScan": false,
+          "receiptPendingScan": false
+        },
+        "blockers": [
+          "group_not_confirmed",
+          "profile_incomplete",
+          "endorsement_not_passed",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ],
+        "submissionBlockers": [
+          "profile_incomplete",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ]
+      }
+    },
+    {
+      "name": "C POST /v1/registration/submission (must be 422)",
+      "method": "POST",
+      "path": "/v1/registration/submission",
+      "request": {
+        "expectedVersion": 1,
+        "requestId": "00000000-0000-4000-8000-000000009186"
+      },
+      "status": 422,
+      "response": {
+        "blockers": [
+          "profile_incomplete",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ],
+        "code": "application_incomplete",
+        "message": "กรุณากรอกข้อมูลและเตรียมเอกสารกับ Workshop ให้ครบก่อนส่งใบสมัคร",
+        "submission": {
+          "group": {
+            "eligible": false,
+            "id": "00000000-0000-4000-8000-000000002841",
+            "memberCount": 3,
+            "staffSizeException": false,
+            "status": "draft",
+            "version": 1
+          },
+          "retention": {
+            "originalDeadline": null,
+            "retainedAt": null,
+            "startedAt": null,
+            "state": "not-started"
+          },
+          "version": 1,
+          "contentVersion": 1,
+          "status": "Draft",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": null,
+          "seatsHeld": false,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": false,
+            "endorsementPassed": false,
+            "receiptPassed": false,
+            "workshopsComplete": false,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_not_confirmed",
+            "profile_incomplete",
+            "endorsement_not_passed",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ],
+          "submissionBlockers": [
+            "profile_incomplete",
+            "receipt_not_passed",
+            "workshops_incomplete"
+          ]
+        },
+        "submissionBlockers": [
+          "profile_incomplete",
+          "receipt_not_passed",
+          "workshops_incomplete"
+        ]
+      }
+    },
+    {
+      "name": "staff GET /v1/staff/applicants/00000000-0000-4000-8000-000000001840",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001840",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000001840",
+        "email": "thyc184-a@example.test",
+        "profile": {
+          "profile": {
+            "firstName": "ศิรดนัย",
+            "lastName": "ทดสอบส่งได้",
+            "nickname": "ดนัยทดสอบ",
+            "birthDate": "1995-05-05",
+            "maritalStatus": "single",
+            "gender": "male",
+            "phone": "0800001840",
+            "workDeptId": 9841,
+            "occupationOther": "",
+            "addressLine": "10 ถนนทดสอบ",
+            "provinceId": 9841,
+            "amphureId": 9842,
+            "districtId": 9843,
+            "postalCode": "10100",
+            "country": "",
+            "churchId": 9841,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "churchName": "คริสตจักรทดสอบ THYC-184",
+          "completedAt": "2026-12-22T17:09:35.757713+07:00",
+          "updatedAt": "2026-12-22T17:09:35.757713+07:00"
+        },
+        "referenceNames": {
+          "province": "จังหวัดทดสอบ THYC-184",
+          "amphure": "เขตทดสอบ THYC-184",
+          "district": "แขวงทดสอบ THYC-184",
+          "occupation": "นักศึกษา"
+        },
+        "application": {
+          "group": null,
+          "retention": {
+            "originalDeadline": "2027-01-05T09:00:00+07:00",
+            "retainedAt": null,
+            "startedAt": "2027-01-02T09:00:00+07:00",
+            "state": "pending"
+          },
+          "version": 5,
+          "contentVersion": 2,
+          "status": "Submitted",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": "2027-01-05T09:00:00+07:00",
+          "seatsHeld": true,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": true,
+            "endorsementPassed": false,
+            "receiptPassed": true,
+            "workshopsComplete": true,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_missing",
+            "endorsement_not_passed"
+          ],
+          "submissionBlockers": [],
+          "updatedAt": "2026-12-22T17:09:37.291445+07:00",
+          "deadlinePaused": false,
+          "workshops": [
+            {
+              "roundId": "thyc184-round",
+              "roundName": "รอบที่ 1 · THYC-184",
+              "workshopId": "thyc184-work",
+              "workshopName": "Workshop ทดสอบ THYC-184",
+              "description": "Workshop สังเคราะห์สำหรับหลักฐาน THYC-184",
+              "status": "Pending verification"
+            }
+          ]
+        },
+        "history": [
+          {
+            "version": 5,
+            "contentVersion": 2,
+            "action": "submit",
+            "actorKind": "applicant",
+            "actorId": "00000000-0000-4000-8000-000000001840",
+            "reason": "",
+            "status": "Submitted",
+            "admissions": {
+              "status": "Pending",
+              "version": 1
+            },
+            "finance": {
+              "status": "Pending",
+              "version": 1
+            },
+            "createdAt": "2026-12-22T17:09:37.291445+07:00"
+          }
+        ],
+        "permissions": {
+          "admissions": true,
+          "finance": false,
+          "deleteApplicant": true,
+          "editProfile": true
+        },
+        "grouped": false
+      }
+    },
+    {
+      "name": "staff POST /v1/staff/applicants/00000000-0000-4000-8000-000000001840/approve",
+      "method": "POST",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001840/approve",
+      "request": {
+        "expectedVersion": 5,
+        "reason": "ตรวจสอบหลักฐาน THYC-184 ก่อนอนุมัติ"
+      },
+      "status": 422,
+      "response": {
+        "code": "application_incomplete",
+        "message": "Current profile, document reviews and Workshop seats must be complete."
+      }
+    },
+    {
+      "name": "staff GET /v1/staff/applicants/00000000-0000-4000-8000-000000001840",
+      "method": "GET",
+      "path": "/v1/staff/applicants/00000000-0000-4000-8000-000000001840",
+      "request": null,
+      "status": 200,
+      "response": {
+        "id": "00000000-0000-4000-8000-000000001840",
+        "email": "thyc184-a@example.test",
+        "profile": {
+          "profile": {
+            "firstName": "ศิรดนัย",
+            "lastName": "ทดสอบส่งได้",
+            "nickname": "ดนัยทดสอบ",
+            "birthDate": "1995-05-05",
+            "maritalStatus": "single",
+            "gender": "male",
+            "phone": "0800001840",
+            "workDeptId": 9841,
+            "occupationOther": "",
+            "addressLine": "10 ถนนทดสอบ",
+            "provinceId": 9841,
+            "amphureId": 9842,
+            "districtId": 9843,
+            "postalCode": "10100",
+            "country": "",
+            "churchId": 9841,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "churchName": "คริสตจักรทดสอบ THYC-184",
+          "completedAt": "2026-12-22T17:09:35.757713+07:00",
+          "updatedAt": "2026-12-22T17:09:35.757713+07:00"
+        },
+        "referenceNames": {
+          "province": "จังหวัดทดสอบ THYC-184",
+          "amphure": "เขตทดสอบ THYC-184",
+          "district": "แขวงทดสอบ THYC-184",
+          "occupation": "นักศึกษา"
+        },
+        "application": {
+          "group": null,
+          "retention": {
+            "originalDeadline": "2027-01-05T09:00:00+07:00",
+            "retainedAt": null,
+            "startedAt": "2027-01-02T09:00:00+07:00",
+            "state": "pending"
+          },
+          "version": 5,
+          "contentVersion": 2,
+          "status": "Submitted",
+          "admissions": {
+            "status": "Pending",
+            "version": 1
+          },
+          "finance": {
+            "status": "Pending",
+            "version": 1
+          },
+          "deadline": "2027-01-05T09:00:00+07:00",
+          "seatsHeld": true,
+          "ready": false,
+          "canSubmit": false,
+          "requirements": {
+            "groupConfirmed": false,
+            "groupEligible": false,
+            "profileComplete": true,
+            "endorsementPassed": false,
+            "receiptPassed": true,
+            "workshopsComplete": true,
+            "endorsementPendingScan": false,
+            "receiptPendingScan": false
+          },
+          "blockers": [
+            "group_missing",
+            "endorsement_not_passed"
+          ],
+          "submissionBlockers": [],
+          "updatedAt": "2026-12-22T17:09:37.291445+07:00",
+          "deadlinePaused": false,
+          "workshops": [
+            {
+              "roundId": "thyc184-round",
+              "roundName": "รอบที่ 1 · THYC-184",
+              "workshopId": "thyc184-work",
+              "workshopName": "Workshop ทดสอบ THYC-184",
+              "description": "Workshop สังเคราะห์สำหรับหลักฐาน THYC-184",
+              "status": "Pending verification"
+            }
+          ]
+        },
+        "history": [
+          {
+            "version": 5,
+            "contentVersion": 2,
+            "action": "submit",
+            "actorKind": "applicant",
+            "actorId": "00000000-0000-4000-8000-000000001840",
+            "reason": "",
+            "status": "Submitted",
+            "admissions": {
+              "status": "Pending",
+              "version": 1
+            },
+            "finance": {
+              "status": "Pending",
+              "version": 1
+            },
+            "createdAt": "2026-12-22T17:09:37.291445+07:00"
+          }
+        ],
+        "permissions": {
+          "admissions": true,
+          "finance": false,
+          "deleteApplicant": true,
+          "editProfile": true
+        },
+        "grouped": false
+      }
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  }
+}

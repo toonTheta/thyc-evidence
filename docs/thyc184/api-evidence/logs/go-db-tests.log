@@ -1,0 +1,12 @@
+== ./internal/application ==
+ok  	github.com/Thai-YC/registration-api/internal/application	0.451s
+== ./internal/submission ==
+ok  	github.com/Thai-YC/registration-api/internal/submission	0.680s
+== ./internal/admissionsreview ==
+ok  	github.com/Thai-YC/registration-api/internal/admissionsreview	0.512s
+== ./internal/httpserver ==
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	2.352s
+== ./internal/mcpserver ==
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	9.235s
+== ./internal/applicantview (isolated schema avtest) ==
+ok  	github.com/Thai-YC/registration-api/internal/applicantview	0.662s

@@ -1,0 +1,19 @@
+PASS A status Submitted version 5
+PASS A snapshot status Submitted
+PASS A submit history exactly 1
+PASS A submit history version 5
+PASS C draft has no submit history
+PASS A audit application.submit exactly 1 at v5 Submitted
+PASS B has no submit audit
+PASS A has no group membership
+PASS only original draft group exists
+PASS B group unchanged draft v1 leader B 3 members
+PASS A receipt file unchanged current/Passed/activated
+PASS A has no endorsement file
+PASS A workshop seat unchanged
+PASS B workshop seat unchanged
+PASS A deadline unchanged = original deadline
+PASS A role member and church_letter_required false
+PASS B role YL unchanged
+PASS A submission request recorded once (replay reused)
+DB_VERIFY total=18 pass=18 fail=0
