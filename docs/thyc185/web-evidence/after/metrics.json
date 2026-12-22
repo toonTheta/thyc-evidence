@@ -150,11 +150,123 @@
     ]
   },
   {
+    "state": "decision-default",
+    "viewport": "1440x900",
+    "approve": {
+      "top": 99,
+      "bottom": 144,
+      "left": 1017,
+      "right": 1359,
+      "visible": true
+    },
+    "reject": {
+      "top": 154,
+      "bottom": 198,
+      "left": 1017,
+      "right": 1359,
+      "visible": true
+    },
+    "submit": {
+      "top": 400,
+      "bottom": 450,
+      "left": 1017,
+      "right": 1359,
+      "visible": true
+    }
+  },
+  {
+    "state": "decision-default",
+    "viewport": "390x844",
+    "approve": {
+      "top": 204,
+      "bottom": 249,
+      "left": 35,
+      "right": 355,
+      "visible": true
+    },
+    "reject": {
+      "top": 259,
+      "bottom": 303,
+      "left": 35,
+      "right": 355,
+      "visible": true
+    },
+    "submit": {
+      "top": 505,
+      "bottom": 559,
+      "left": 35,
+      "right": 355,
+      "visible": true
+    },
+    "overflow": 0
+  },
+  {
+    "state": "decision-reject",
+    "viewport": "390x844",
+    "checked": true,
+    "warning": "ปฏิเสธถาวรจะคืนที่นั่งและผู้สมัครแก้ไขใบสมัครนี้ไม่ได้ หากต้องการให้แก้เอกสาร ให้ใช้ “ส่งกลับแก้ไข” ในผลตรวจเอกสาร",
+    "submitDisabled": false,
+    "overflow": 0,
+    "submitRect": {
+      "top": 625,
+      "bottom": 679,
+      "left": 35,
+      "right": 355,
+      "visible": true
+    }
+  },
+  {
+    "state": "decision-confirm",
+    "viewport": "1440x900",
+    "text": "ยืนยันปฏิเสธถาวรและคืนที่นั่งสำหรับใบสมัคร v3?ผลตรวจฝ่ายรับสมัคร: Passed · เอกสาร v1 · ผลตรวจการเงิน: Passed · ใบเสร็จ v1เหตุผล: ตรวจแล้วไม่ผ่านเงื่อนไข (synthetic)ยืนยันการตัดสินใบสมัครกลับไปแก้ไขการตัดสิน",
+    "rect": {
+      "top": 20,
+      "bottom": 272
+    },
+    "buttons": [
+      {
+        "text": "ยืนยันการตัดสินใบสมัคร",
+        "visible": true
+      },
+      {
+        "text": "กลับไปแก้ไขการตัดสิน",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "state": "decision-confirm",
+    "viewport": "390x844",
+    "rect": {
+      "top": 104,
+      "bottom": 361
+    },
+    "buttons": [
+      {
+        "text": "ยืนยันการตัดสินใบสมัคร",
+        "visible": true
+      },
+      {
+        "text": "กลับไปแก้ไขการตัดสิน",
+        "visible": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
     "state": "editor-open",
     "viewport": "1440x900",
-    "y": 2384,
+    "y": 463,
     "focus": "staff-profile-edit-title",
-    "titleTop": 642.71875
+    "titleTop": 20.21875,
+    "firstFieldTop": 304.625
+  },
+  {
+    "state": "editor-open",
+    "viewport": "390x844",
+    "titleTop": 87.625,
+    "firstFieldTop": 380.796875,
+    "overflow": 0
   },
   {
     "state": "loading",

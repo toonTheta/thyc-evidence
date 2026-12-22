@@ -4,11 +4,11 @@
 
 YC27: 82 tokens validated (/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc185-web/src/common/design-system/tokens.css)
 YC27 editorial: 284 tokens validated (src/common/design-system/editorial/tokens.css)
-✔ editorial tokens v2.2 compile every alias with Off White canvas, role buttons and JaoLatte display (2.595209ms)
-✔ editorial token compiler rejects missing aliases, cycles and stale-looking invalid sections (0.642792ms)
-✔ rejects missing aliases, cycles, duplicate names and type mismatches before emitting CSS (0.799333ms)
-✔ rejects invalid identifiers and invalid CSS values (0.145333ms)
-✔ the full Penpot source resolves every alias and yields reproducible checked-in CSS (0.585125ms)
+✔ editorial tokens v2.2 compile every alias with Off White canvas, role buttons and JaoLatte display (2.474917ms)
+✔ editorial token compiler rejects missing aliases, cycles and stale-looking invalid sections (0.581166ms)
+✔ rejects missing aliases, cycles, duplicate names and type mismatches before emitting CSS (0.810292ms)
+✔ rejects invalid identifiers and invalid CSS values (0.149875ms)
+✔ the full Penpot source resolves every alias and yields reproducible checked-in CSS (0.565625ms)
 ℹ tests 5
 ℹ suites 0
 ℹ pass 5
@@ -16,4 +16,4 @@ YC27 editorial: 284 tokens validated (src/common/design-system/editorial/tokens.
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 55.683208
+ℹ duration_ms 55.697292

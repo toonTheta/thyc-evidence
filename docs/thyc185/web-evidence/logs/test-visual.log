@@ -2,51 +2,51 @@
 > registration-web@0.1.0 test:visual
 > playwright test --config tooling/visual/playwright.config.ts
 
-[WebServer] (node:9318) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 [WebServer] 
 [WebServer] > registration-web@0.1.0 build /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc185-web
 [WebServer] > next build
 [WebServer] 
 [WebServer] ▲ Next.js 16.3.0 (Turbopack)
-[WebServer] (node:9346) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16077) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 [WebServer] ✓ Running next.config.ts took 59ms
 [WebServer] 
 [WebServer]   Creating an optimized production build ...
-[WebServer] (node:9346) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16077) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9356) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9359) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16089) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] ✓ Compiled successfully in 1000ms
+[WebServer] ✓ Compiled successfully in 1016ms
 [WebServer]   Running TypeScript ...
-[WebServer]   Finished TypeScript in 1471ms ...
+[WebServer]   Finished TypeScript in 1514ms ...
 [WebServer]   Collecting page data using 9 workers ...
-[WebServer] (node:9366) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16102) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9369) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16103) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9365) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16095) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9370) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16097) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9371) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16098) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9363) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16096) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9367) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16099) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9368) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16101) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 [WebServer]   Generating static pages using 9 workers (0/24) ...
 [WebServer]   Generating static pages using 9 workers (6/24) 
 [WebServer]   Generating static pages using 9 workers (12/24) 
 [WebServer]   Generating static pages using 9 workers (18/24) 
-[WebServer] ✓ Generating static pages using 9 workers (24/24) in 338ms
+[WebServer] ✓ Generating static pages using 9 workers (24/24) in 352ms
 [WebServer]   Finalizing page optimization ...
 [WebServer] 
 [WebServer] Route (app)
@@ -88,38 +88,38 @@
 [WebServer] ○  (Static)   prerendered as static content
 [WebServer] ƒ  (Dynamic)  server-rendered on demand
 [WebServer] 
-[WebServer] (node:9372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:9373) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:16105) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 [WebServer] ▲ Next.js 16.3.0
 [WebServer] - Local:         http://localhost:3118
 [WebServer] - Network:       http://192.168.1.41:3118
-[WebServer] ✓ Ready in 88ms
-[WebServer] ✓ Running next.config.ts took 23ms
+[WebServer] ✓ Ready in 99ms
+[WebServer] ✓ Running next.config.ts took 25ms
 [WebServer] ⚠ "next start" does not work with "output: standalone" configuration. Use "node .next/standalone/server.js" instead.
 
 Running 37 tests using 1 worker
 
-(node:9379) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:16116) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-  ✓   1 tooling/visual/staff-shell.spec.ts:173:3 › staff shell + pages visual snapshots › overview — 1440x900 (1.5s)
+  ✓   1 tooling/visual/staff-shell.spec.ts:173:3 › staff shell + pages visual snapshots › overview — 1440x900 (1.4s)
   ✓   2 tooling/visual/staff-shell.spec.ts:178:3 › staff shell + pages visual snapshots › overview — 390x844 (1.3s)
-  ✓   3 tooling/visual/staff-shell.spec.ts:182:3 › staff shell + pages visual snapshots › applicants — 1440x900 (1.4s)
+  ✓   3 tooling/visual/staff-shell.spec.ts:182:3 › staff shell + pages visual snapshots › applicants — 1440x900 (1.3s)
   ✓   4 tooling/visual/staff-shell.spec.ts:187:3 › staff shell + pages visual snapshots › applicants — 390x844 (1.3s)
   ✓   5 tooling/visual/staff-shell.spec.ts:191:3 › staff shell + pages visual snapshots › applicant detail — 1440x900 (1.1s)
-  ✓   6 tooling/visual/staff-shell.spec.ts:196:3 › staff shell + pages visual snapshots › applicant detail — 390x844 (988ms)
-  ✓   7 tooling/visual/staff-shell.spec.ts:200:3 › staff shell + pages visual snapshots › workshops — 1440x900 (1.0s)
-  ✓   8 tooling/visual/staff-shell.spec.ts:205:3 › staff shell + pages visual snapshots › workshops — 390x844 (991ms)
-  ✓   9 tooling/visual/staff-shell.spec.ts:209:3 › staff shell + pages visual snapshots › check-in normal — 1440x900 (1.0s)
-  ✓  10 tooling/visual/staff-shell.spec.ts:214:3 › staff shell + pages visual snapshots › check-in normal — 390x844 (1.0s)
+  ✓   6 tooling/visual/staff-shell.spec.ts:196:3 › staff shell + pages visual snapshots › applicant detail — 390x844 (994ms)
+  ✓   7 tooling/visual/staff-shell.spec.ts:200:3 › staff shell + pages visual snapshots › workshops — 1440x900 (1.1s)
+  ✓   8 tooling/visual/staff-shell.spec.ts:205:3 › staff shell + pages visual snapshots › workshops — 390x844 (989ms)
+  ✓   9 tooling/visual/staff-shell.spec.ts:209:3 › staff shell + pages visual snapshots › check-in normal — 1440x900 (1.1s)
+  ✓  10 tooling/visual/staff-shell.spec.ts:214:3 › staff shell + pages visual snapshots › check-in normal — 390x844 (989ms)
   ✓  11 tooling/visual/staff-shell.spec.ts:218:3 › staff shell + pages visual snapshots › check-in confirm — 1440x900 (2.2s)
-  ✓  12 tooling/visual/staff-shell.spec.ts:224:3 › staff shell + pages visual snapshots › check-in confirm — 390x844 (2.2s)
+  ✓  12 tooling/visual/staff-shell.spec.ts:224:3 › staff shell + pages visual snapshots › check-in confirm — 390x844 (1.7s)
   ✓  13 tooling/visual/staff-shell.spec.ts:230:3 › staff shell + pages visual snapshots › reports — 1440x900 (1.3s)
   ✓  14 tooling/visual/staff-shell.spec.ts:235:3 › staff shell + pages visual snapshots › reports — 390x844 (1.3s)
-  ✓  15 tooling/visual/staff-shell.spec.ts:239:3 › staff shell + pages visual snapshots › groups — 1440x900 (1.1s)
-  ✓  16 tooling/visual/staff-shell.spec.ts:244:3 › staff shell + pages visual snapshots › groups — 390x844 (989ms)
-  ✓  17 tooling/visual/staff-shell.spec.ts:248:3 › staff shell + pages visual snapshots › More sheet open — 390x844 (1.6s)
+  ✓  15 tooling/visual/staff-shell.spec.ts:239:3 › staff shell + pages visual snapshots › groups — 1440x900 (1.0s)
+  ✓  16 tooling/visual/staff-shell.spec.ts:244:3 › staff shell + pages visual snapshots › groups — 390x844 (987ms)
+  ✓  17 tooling/visual/staff-shell.spec.ts:248:3 › staff shell + pages visual snapshots › More sheet open — 390x844 (1.7s)
   ✓  18 tooling/visual/staff-shell.spec.ts:255:3 › staff shell + pages visual snapshots › staff login — 1440x900 (1.4s)
   ✓  19 tooling/visual/staff-shell.spec.ts:260:3 › staff shell + pages visual snapshots › staff login — 390x844 (1.3s)
   ✓  20 tooling/visual/staff-shell.spec.ts:268:3 › staff pages behaviour › staff login top bar spans the full viewport without horizontal overflow (2.6s)
@@ -131,12 +131,12 @@ Running 37 tests using 1 worker
   ✓  26 tooling/visual/staff-shell.spec.ts:340:3 › staff pages behaviour › reports export triggers a CSV download and shows the success notice (1.3s)
   ✓  27 tooling/visual/staff-shell.spec.ts:348:3 › staff pages behaviour › overview links reach messages, password and applicant detail; applicants chip reaches expired filter (2.1s)
   ✓  28 tooling/visual/staff-shell.spec.ts:358:3 › staff pages behaviour › applicants search, queue, status and page-size filters reach the API (3.4s)
-  ✓  29 tooling/visual/staff-shell.spec.ts:373:3 › staff pages behaviour › check-in search uses name/email copy and paginates beyond 20 results (2.6s)
-  ✓  30 tooling/visual/staff-shell.spec.ts:387:3 › staff pages behaviour › check-in ambiguous failure shows the error and blocks duplicate confirm until a fresh load succeeds (2.7s)
+  ✓  29 tooling/visual/staff-shell.spec.ts:373:3 › staff pages behaviour › check-in search uses name/email copy and paginates beyond 20 results (2.2s)
+  ✓  30 tooling/visual/staff-shell.spec.ts:387:3 › staff pages behaviour › check-in ambiguous failure shows the error and blocks duplicate confirm until a fresh load succeeds (2.8s)
   ✓  31 tooling/visual/staff-shell.spec.ts:408:3 › staff pages behaviour › finance-only accounts see financePending on overview, applicants and reports (2.0s)
   ✓  32 tooling/visual/staff-shell.spec.ts:421:3 › staff pages behaviour › reports finance filters reach the CSV export query (1.3s)
-  ✓  33 tooling/visual/staff-shell.spec.ts:435:3 › staff pages behaviour › temporary-password deep links redirect to /staff/password without rendering protected content (353ms)
-  ✓  34 tooling/visual/staff-shell.spec.ts:451:3 › staff pages behaviour › applicant detail shows real profile and food allergy info read-only (980ms)
+  ✓  33 tooling/visual/staff-shell.spec.ts:435:3 › staff pages behaviour › temporary-password deep links redirect to /staff/password without rendering protected content (362ms)
+  ✓  34 tooling/visual/staff-shell.spec.ts:451:3 › staff pages behaviour › applicant detail shows real profile and food allergy info read-only (990ms)
   ✓  35 tooling/visual/staff-shell.spec.ts:460:3 › staff pages behaviour › applicants expired filter shows expiry details and links to completed and expired lists (2.1s)
   ✓  36 tooling/visual/staff-shell.spec.ts:473:3 › staff pages behaviour › login returns to an implemented protected deep link (1.4s)
   ✓  37 tooling/visual/staff-shell.spec.ts:483:3 › staff pages behaviour › mobile staff top bar stays sticky while scrolling (1.2s)

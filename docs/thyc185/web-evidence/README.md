@@ -4,7 +4,7 @@ Synthetic local evidence only. No production data or external services were touc
 
 ## Environment
 
-- Web after: PR #114 branch `feat/thyc-185-manage-v22-web`, head `5a3f6267a71cd61d34fc0a3860f70cf2d03a58a2` (fresh from Web main `2a97b15a`).
+- Web after: PR #114 branch `feat/thyc-185-manage-v22-web`, head `395d2bfca8d03320aa519d450cc81d20c27ce558` (fresh from Web main `2a97b15a`; 2 commits incl. Mise QA polish).
 - Web before: base `2a97b15a`.
 - API fixture: local binary `e2dc6c3a` (unchanged; fixture infrastructure only; not under test) on `127.0.0.1:55484`, isolated PostgreSQL 17.6 `registration_feature_test` on `127.0.0.1:55433`.
 - Browser: Playwright Chromium, `th-TH`, `Asia/Bangkok`, `reducedMotion: reduce`, viewports 1440×900 and 390×844.
@@ -20,7 +20,7 @@ Synthetic local evidence only. No production data or external services were touc
 # reset isolated DB + base seed + staff accounts + manage seed
 bash reset-185.sh   # temp harness wrapper around reset-db183.sh + psql seed-manage.sql
 node capture.mjs before   # base 2a97b15a on :3074
-node capture.mjs after    # head 5a3f6267 on :3075
+node capture.mjs after    # head 395d2bfc on :3075
 ```
 
 `capture.mjs` writes viewport PNGs (exact 1440×900 / 390×844; no full-page images), `before/evidence.json`, `after/evidence.json`, `after/metrics.json`. Every caption includes page/state/viewport/web SHA/API fixture SHA.
@@ -28,6 +28,6 @@ node capture.mjs after    # head 5a3f6267 on :3075
 ## Results
 
 - Before: 19 PNG, 15/15 checks, baseline shows legacy `.staff-detail`, old gray/Arc styling, 72 visible actor UUID matches, no docs summary/role disclosure; saved notice uses legacy green focus.
-- After: 26 PNG (19 matching states + role open 1440/390, documents open 1440, delete dialog 1440/390, editor open 1440/390), 41/41 checks: 0 overflow at both viewports; 0 actor UUIDs in visible text/aria; no `.staff-detail` DOM; JaoLatte 44px desktop / 31px mobile; cards 22px/24px desktop and 18px/16–18px mobile; targets ≥44px; 3px `#1F58B0` offset 3px focus rings on reload, docs toggle, reject choice, textarea, change role, delete, back and saved notice; approve primary orange, reject white secondary, delete danger `#FF2415`; loading skeleton, error alert + retry, saved notice focused; finance-only has no edit/role/decision/delete controls and shows documents; delete dialog alertdialog modal + Escape focus restore.
+- After: 32 PNG (19 matching states + role open 1440/390, documents open 1440, delete dialog 1440/390, editor open 1440/390, decision default/reject/confirm 1440/390), 47/47 checks: 0 overflow at both viewports; 0 actor UUIDs in visible text/aria; no `.staff-detail` DOM; JaoLatte 44px desktop / 31px mobile; cards 22px/24px desktop and 18px/16–18px mobile; targets ≥44px; 3px `#1F58B0` offset 3px focus rings on reload, docs toggle, reject choice, textarea, change role, delete, back and saved notice; approve primary orange, reject white secondary, delete danger `#FF2415`; loading skeleton, error alert + retry, saved notice focused; finance-only has no edit/role/decision/delete controls and shows documents; delete dialog alertdialog modal + Escape focus restore; editor heading top 20.2px desktop / 87.6px mobile with first field visible; decision default approve/reject fully visible, reject+reason warning + enabled button, confirm box buttons visible.
 - B3 regression: `/staff/applicants/:id` before vs after pixel diff = none at 1440×900 and 390×844.
-- Gate logs in `logs/` on final head `5a3f6267`.
+- Gate logs in `logs/` on final head `395d2bfc` (ds:check 5/5, lint 0 errors / 1 pre-existing warning, typecheck, test 101 files/779, visual 37/37, build PASS).
