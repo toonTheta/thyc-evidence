@@ -1,0 +1,98 @@
+{
+  "testedBefore": "14a64fe3",
+  "testedAfter": "334c0fc8",
+  "regression": {
+    "applicant-apply-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "applicant-apply-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "applicant-help-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "applicant-help-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "applicant-messages-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "applicant-messages-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "applicant-status-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "applicant-status-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "staff-applicants-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "staff-applicants-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "staff-b3-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "staff-b3-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "staff-documents-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "staff-documents-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    },
+    "staff-overview-1440.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "1440x900"
+    },
+    "staff-overview-390.png": {
+      "pixels": 0,
+      "bbox": null,
+      "viewport": "390x844"
+    }
+  },
+  "ylChanged": {
+    "yl-1440.png": 51097,
+    "yl-390.png": 22486,
+    "yl-endorsement-1440.png": 51751,
+    "yl-endorsement-390.png": 28023,
+    "yl-group-1440.png": 51751,
+    "yl-group-390.png": 27592,
+    "yl-groups-1440.png": 51751,
+    "yl-groups-390.png": 22703,
+    "yl-workshops-1440.png": 51751,
+    "yl-workshops-390.png": 27129
+  }
+}

@@ -1,0 +1,3639 @@
+[
+  {
+    "area": "yl",
+    "route": "yl",
+    "viewport": "1440x900",
+    "path": "/yl",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "flex",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 900,
+        "right": 252,
+        "bottom": 900
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderBottom": "0px solid rgb(34, 32, 33)",
+      "rect": {
+        "x": 18,
+        "y": 28,
+        "w": 215,
+        "h": 57,
+        "right": 233,
+        "bottom": 85
+      },
+      "padding": "0px 8px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 26,
+        "y": 28,
+        "w": 88,
+        "h": 57,
+        "right": 114,
+        "bottom": 85
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "block",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 18,
+        "y": 107,
+        "w": 215,
+        "h": 19.6,
+        "right": 233,
+        "bottom": 126.6
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderTop": "0px solid rgb(34, 32, 33)",
+      "shadow": "none",
+      "rect": {
+        "x": 18,
+        "y": 148.6,
+        "w": 215,
+        "h": 250,
+        "right": 233,
+        "bottom": 398.6
+      },
+      "minHeight": "auto",
+      "position": "static"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": "page",
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "14px",
+        "border": "1px rgb(34, 32, 33)",
+        "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgb(34, 32, 33)",
+      "radius": "14px",
+      "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "กลุ่มของฉัน",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": false,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [],
+    "account": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "border": "1px rgb(239, 228, 212)",
+      "radius": "0px",
+      "padding": "18px 10px 0px",
+      "display": "grid",
+      "rect": {
+        "x": 18,
+        "y": 755.3,
+        "w": 215,
+        "h": 124.7,
+        "right": 233,
+        "bottom": 880
+      },
+      "borderColor": "rgb(239, 228, 212)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 28,
+        "y": 833.6,
+        "w": 150.6,
+        "h": 46.4,
+        "right": 178.6,
+        "bottom": 880
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "44px"
+    },
+    "activeLinkLabel": "ภาพรวมการเป็นผู้นำ",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 151,
+        "h": 46,
+        "fs": "16px"
+      },
+      {
+        "text": "จัดการกลุ่มผู้สมัคร",
+        "tag": "A",
+        "w": 1136,
+        "h": 52,
+        "fs": "16px"
+      },
+      {
+        "text": "← กลับใบสมัคร",
+        "tag": "A",
+        "w": 1136,
+        "h": 46,
+        "fs": "16px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 26,
+      "y": 28,
+      "w": 88,
+      "h": 57,
+      "right": 114,
+      "bottom": 85
+    },
+    "brandRect": {
+      "x": 18,
+      "y": 28,
+      "w": 215,
+      "h": 57,
+      "right": 233,
+      "bottom": 85
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl",
+    "viewport": "390x844",
+    "path": "/yl",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "contents",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgb(250, 249, 246)",
+      "borderBottom": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 274,
+        "h": 58,
+        "right": 274,
+        "bottom": 58
+      },
+      "padding": "0px 16px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 16,
+        "y": 5.2,
+        "w": 72,
+        "h": 46.6,
+        "right": 88,
+        "bottom": 51.8
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "none",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgb(255, 255, 255)",
+      "borderTop": "1px solid rgb(230, 217, 198)",
+      "shadow": "none",
+      "rect": {
+        "x": 0,
+        "y": 777,
+        "w": 390,
+        "h": 67,
+        "right": 390,
+        "bottom": 844
+      },
+      "minHeight": "0px",
+      "position": "fixed"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": "page",
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": false,
+        "h": 0,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "12px",
+      "shadow": "none",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "กลุ่มของฉัน",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": true,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 311.2,
+        "y": 784,
+        "w": 74.8,
+        "h": 54,
+        "right": 386,
+        "bottom": 838
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [
+      {
+        "rect": {
+          "x": 4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 78.8,
+          "bottom": 838
+        },
+        "text": "ภาพรวมการเป็นผู้นำภา"
+      },
+      {
+        "rect": {
+          "x": 80.8,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 155.6,
+          "bottom": 838
+        },
+        "text": "กลุ่มของฉันกลุ่ม"
+      },
+      {
+        "rect": {
+          "x": 157.6,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 232.4,
+          "bottom": 838
+        },
+        "text": "สถานะใบสมัครสถานะ"
+      },
+      {
+        "rect": {
+          "x": 234.4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 309.2,
+          "bottom": 838
+        },
+        "text": "ข้อความถึงทีมงานข้อค"
+      },
+      {
+        "rect": {
+          "x": 311.2,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 386,
+          "bottom": 838
+        },
+        "text": "เพิ่มเติมเพิ่มเติม"
+      }
+    ],
+    "account": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "0px rgb(34, 32, 33)",
+      "radius": "0px",
+      "padding": "0px 12px",
+      "display": "flex",
+      "rect": {
+        "x": 274,
+        "y": 0,
+        "w": 116,
+        "h": 58,
+        "right": 390,
+        "bottom": 58
+      },
+      "borderColor": "rgb(34, 32, 33)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 334,
+        "y": 1.5,
+        "w": 44,
+        "h": 54,
+        "right": 378,
+        "bottom": 55.5
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "54px"
+    },
+    "activeLinkLabel": "ภาพรวมการเป็นผู้นำ",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "เพิ่มเติมเพิ่มเติม",
+        "tag": "BUTTON",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 44,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "จัดการกลุ่มผู้สมัคร",
+        "tag": "A",
+        "w": 338,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "← กลับใบสมัคร",
+        "tag": "A",
+        "w": 338,
+        "h": 54,
+        "fs": "16px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 16,
+      "y": 5.2,
+      "w": 72,
+      "h": 46.6,
+      "right": 88,
+      "bottom": 51.8
+    },
+    "brandRect": {
+      "x": 0,
+      "y": 0,
+      "w": 274,
+      "h": 58,
+      "right": 274,
+      "bottom": 58
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-groups",
+    "viewport": "1440x900",
+    "path": "/yl/groups",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "flex",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 900,
+        "right": 252,
+        "bottom": 900
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderBottom": "0px solid rgb(34, 32, 33)",
+      "rect": {
+        "x": 18,
+        "y": 28,
+        "w": 215,
+        "h": 57,
+        "right": 233,
+        "bottom": 85
+      },
+      "padding": "0px 8px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 26,
+        "y": 28,
+        "w": 88,
+        "h": 57,
+        "right": 114,
+        "bottom": 85
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "block",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 18,
+        "y": 107,
+        "w": 215,
+        "h": 19.6,
+        "right": 233,
+        "bottom": 126.6
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderTop": "0px solid rgb(34, 32, 33)",
+      "shadow": "none",
+      "rect": {
+        "x": 18,
+        "y": 148.6,
+        "w": 215,
+        "h": 250,
+        "right": 233,
+        "bottom": 398.6
+      },
+      "minHeight": "auto",
+      "position": "static"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "14px",
+        "border": "1px rgb(34, 32, 33)",
+        "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgb(34, 32, 33)",
+      "radius": "14px",
+      "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": false,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [],
+    "account": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "border": "1px rgb(239, 228, 212)",
+      "radius": "0px",
+      "padding": "18px 10px 0px",
+      "display": "grid",
+      "rect": {
+        "x": 18,
+        "y": 755.3,
+        "w": 215,
+        "h": 124.7,
+        "right": 233,
+        "bottom": 880
+      },
+      "borderColor": "rgb(239, 228, 212)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 28,
+        "y": 833.6,
+        "w": 150.6,
+        "h": 46.4,
+        "right": 178.6,
+        "bottom": 880
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "44px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 151,
+        "h": 46,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับพื้นที่หลัก",
+        "tag": "A",
+        "w": 84,
+        "h": 44,
+        "fs": "13.5px"
+      },
+      {
+        "text": "เปิดกลุ่ม",
+        "tag": "A",
+        "w": 97,
+        "h": 44,
+        "fs": "16px"
+      },
+      {
+        "text": "ก่อนหน้า",
+        "tag": "BUTTON",
+        "w": 106,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "ถัดไป",
+        "tag": "BUTTON",
+        "w": 86,
+        "h": 44,
+        "fs": "14px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 26,
+      "y": 28,
+      "w": 88,
+      "h": 57,
+      "right": 114,
+      "bottom": 85
+    },
+    "brandRect": {
+      "x": 18,
+      "y": 28,
+      "w": 215,
+      "h": 57,
+      "right": 233,
+      "bottom": 85
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-groups",
+    "viewport": "390x844",
+    "path": "/yl/groups",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "contents",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgb(250, 249, 246)",
+      "borderBottom": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 274,
+        "h": 58,
+        "right": 274,
+        "bottom": 58
+      },
+      "padding": "0px 16px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 16,
+        "y": 5.2,
+        "w": 72,
+        "h": 46.6,
+        "right": 88,
+        "bottom": 51.8
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "none",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgb(255, 255, 255)",
+      "borderTop": "1px solid rgb(230, 217, 198)",
+      "shadow": "none",
+      "rect": {
+        "x": 0,
+        "y": 777,
+        "w": 390,
+        "h": 67,
+        "right": 390,
+        "bottom": 844
+      },
+      "minHeight": "0px",
+      "position": "fixed"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": false,
+        "h": 0,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "12px",
+      "shadow": "none",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": true,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 311.2,
+        "y": 784,
+        "w": 74.8,
+        "h": 54,
+        "right": 386,
+        "bottom": 838
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [
+      {
+        "rect": {
+          "x": 4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 78.8,
+          "bottom": 838
+        },
+        "text": "ภาพรวมการเป็นผู้นำภา"
+      },
+      {
+        "rect": {
+          "x": 80.8,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 155.6,
+          "bottom": 838
+        },
+        "text": "กลุ่มของฉันกลุ่ม"
+      },
+      {
+        "rect": {
+          "x": 157.6,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 232.4,
+          "bottom": 838
+        },
+        "text": "สถานะใบสมัครสถานะ"
+      },
+      {
+        "rect": {
+          "x": 234.4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 309.2,
+          "bottom": 838
+        },
+        "text": "ข้อความถึงทีมงานข้อค"
+      },
+      {
+        "rect": {
+          "x": 311.2,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 386,
+          "bottom": 838
+        },
+        "text": "เพิ่มเติมเพิ่มเติม"
+      }
+    ],
+    "account": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "0px rgb(34, 32, 33)",
+      "radius": "0px",
+      "padding": "0px 12px",
+      "display": "flex",
+      "rect": {
+        "x": 274,
+        "y": 0,
+        "w": 116,
+        "h": 58,
+        "right": 390,
+        "bottom": 58
+      },
+      "borderColor": "rgb(34, 32, 33)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 334,
+        "y": 1.5,
+        "w": 44,
+        "h": 54,
+        "right": 378,
+        "bottom": 55.5
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "54px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "เพิ่มเติมเพิ่มเติม",
+        "tag": "BUTTON",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 44,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับพื้นที่หลัก",
+        "tag": "A",
+        "w": 84,
+        "h": 44,
+        "fs": "13.5px"
+      },
+      {
+        "text": "เปิดกลุ่ม",
+        "tag": "A",
+        "w": 97,
+        "h": 44,
+        "fs": "16px"
+      },
+      {
+        "text": "ก่อนหน้า",
+        "tag": "BUTTON",
+        "w": 102,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "ถัดไป",
+        "tag": "BUTTON",
+        "w": 82,
+        "h": 44,
+        "fs": "14px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 16,
+      "y": 5.2,
+      "w": 72,
+      "h": 46.6,
+      "right": 88,
+      "bottom": 51.8
+    },
+    "brandRect": {
+      "x": 0,
+      "y": 0,
+      "w": 274,
+      "h": 58,
+      "right": 274,
+      "bottom": 58
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-group",
+    "viewport": "1440x900",
+    "path": "/yl/groups/00000000-0000-4000-8000-000000002841",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "flex",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 900,
+        "right": 252,
+        "bottom": 900
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderBottom": "0px solid rgb(34, 32, 33)",
+      "rect": {
+        "x": 18,
+        "y": 28,
+        "w": 215,
+        "h": 57,
+        "right": 233,
+        "bottom": 85
+      },
+      "padding": "0px 8px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 26,
+        "y": 28,
+        "w": 88,
+        "h": 57,
+        "right": 114,
+        "bottom": 85
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "block",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 18,
+        "y": 107,
+        "w": 215,
+        "h": 19.6,
+        "right": 233,
+        "bottom": 126.6
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderTop": "0px solid rgb(34, 32, 33)",
+      "shadow": "none",
+      "rect": {
+        "x": 18,
+        "y": 148.6,
+        "w": 215,
+        "h": 250,
+        "right": 233,
+        "bottom": 398.6
+      },
+      "minHeight": "auto",
+      "position": "static"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "14px",
+        "border": "1px rgb(34, 32, 33)",
+        "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgb(34, 32, 33)",
+      "radius": "14px",
+      "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": false,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [],
+    "account": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "border": "1px rgb(239, 228, 212)",
+      "radius": "0px",
+      "padding": "18px 10px 0px",
+      "display": "grid",
+      "rect": {
+        "x": 18,
+        "y": 755.3,
+        "w": 215,
+        "h": 124.7,
+        "right": 233,
+        "bottom": 880
+      },
+      "borderColor": "rgb(239, 228, 212)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 28,
+        "y": 833.6,
+        "w": 150.6,
+        "h": 46.4,
+        "right": 178.6,
+        "bottom": 880
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "44px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 151,
+        "h": 46,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับพื้นที่หลัก",
+        "tag": "A",
+        "w": 84,
+        "h": 44,
+        "fs": "13.5px"
+      },
+      {
+        "text": "สมาชิก สองกลุ่มฉบับร่าง (สองทดสอบ) · เลื",
+        "tag": "A",
+        "w": 251,
+        "h": 44,
+        "fs": "15.5px"
+      },
+      {
+        "text": "ถอนออกจากกลุ่ม",
+        "tag": "BUTTON",
+        "w": 72,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "สมาชิก หนึ่งกลุ่มฉบับร่าง (หนึ่งทดสอบ) ·",
+        "tag": "A",
+        "w": 251,
+        "h": 44,
+        "fs": "15.5px"
+      },
+      {
+        "text": "ถอนออกจากกลุ่ม",
+        "tag": "BUTTON",
+        "w": 72,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "ค้นหา",
+        "tag": "BUTTON",
+        "w": 110,
+        "h": 50,
+        "fs": "16px"
+      },
+      {
+        "text": "เพิ่มเข้ากลุ่ม",
+        "tag": "BUTTON",
+        "w": 85,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "ยืนยันกลุ่ม",
+        "tag": "BUTTON",
+        "w": 1034,
+        "h": 50,
+        "fs": "16px"
+      },
+      {
+        "text": "จดหมายรับรองของกลุ่ม",
+        "tag": "A",
+        "w": 134,
+        "h": 44,
+        "fs": "13.5px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 26,
+      "y": 28,
+      "w": 88,
+      "h": 57,
+      "right": 114,
+      "bottom": 85
+    },
+    "brandRect": {
+      "x": 18,
+      "y": 28,
+      "w": 215,
+      "h": 57,
+      "right": 233,
+      "bottom": 85
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-group",
+    "viewport": "390x844",
+    "path": "/yl/groups/00000000-0000-4000-8000-000000002841",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "contents",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgb(250, 249, 246)",
+      "borderBottom": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 274,
+        "h": 58,
+        "right": 274,
+        "bottom": 58
+      },
+      "padding": "0px 16px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 16,
+        "y": 5.2,
+        "w": 72,
+        "h": 46.6,
+        "right": 88,
+        "bottom": 51.8
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "none",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgb(255, 255, 255)",
+      "borderTop": "1px solid rgb(230, 217, 198)",
+      "shadow": "none",
+      "rect": {
+        "x": 0,
+        "y": 777,
+        "w": 390,
+        "h": 67,
+        "right": 390,
+        "bottom": 844
+      },
+      "minHeight": "0px",
+      "position": "fixed"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": false,
+        "h": 0,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "12px",
+      "shadow": "none",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": true,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 311.2,
+        "y": 784,
+        "w": 74.8,
+        "h": 54,
+        "right": 386,
+        "bottom": 838
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [
+      {
+        "rect": {
+          "x": 4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 78.8,
+          "bottom": 838
+        },
+        "text": "ภาพรวมการเป็นผู้นำภา"
+      },
+      {
+        "rect": {
+          "x": 80.8,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 155.6,
+          "bottom": 838
+        },
+        "text": "กลุ่มของฉันกลุ่ม"
+      },
+      {
+        "rect": {
+          "x": 157.6,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 232.4,
+          "bottom": 838
+        },
+        "text": "สถานะใบสมัครสถานะ"
+      },
+      {
+        "rect": {
+          "x": 234.4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 309.2,
+          "bottom": 838
+        },
+        "text": "ข้อความถึงทีมงานข้อค"
+      },
+      {
+        "rect": {
+          "x": 311.2,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 386,
+          "bottom": 838
+        },
+        "text": "เพิ่มเติมเพิ่มเติม"
+      }
+    ],
+    "account": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "0px rgb(34, 32, 33)",
+      "radius": "0px",
+      "padding": "0px 12px",
+      "display": "flex",
+      "rect": {
+        "x": 274,
+        "y": 0,
+        "w": 116,
+        "h": 58,
+        "right": 390,
+        "bottom": 58
+      },
+      "borderColor": "rgb(34, 32, 33)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 334,
+        "y": 1.5,
+        "w": 44,
+        "h": 54,
+        "right": 378,
+        "bottom": 55.5
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "54px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "เพิ่มเติมเพิ่มเติม",
+        "tag": "BUTTON",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 44,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับพื้นที่หลัก",
+        "tag": "A",
+        "w": 84,
+        "h": 44,
+        "fs": "13.5px"
+      },
+      {
+        "text": "สมาชิก สองกลุ่มฉบับร่าง (สองทดสอบ) · เลื",
+        "tag": "A",
+        "w": 200,
+        "h": 55,
+        "fs": "15.5px"
+      },
+      {
+        "text": "ถอนออกจากกลุ่ม",
+        "tag": "BUTTON",
+        "w": 72,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "สมาชิก หนึ่งกลุ่มฉบับร่าง (หนึ่งทดสอบ) ·",
+        "tag": "A",
+        "w": 200,
+        "h": 55,
+        "fs": "15.5px"
+      },
+      {
+        "text": "ถอนออกจากกลุ่ม",
+        "tag": "BUTTON",
+        "w": 72,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "ค้นหา",
+        "tag": "BUTTON",
+        "w": 332,
+        "h": 50,
+        "fs": "16px"
+      },
+      {
+        "text": "เพิ่มเข้ากลุ่ม",
+        "tag": "BUTTON",
+        "w": 85,
+        "h": 44,
+        "fs": "14px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 16,
+      "y": 5.2,
+      "w": 72,
+      "h": 46.6,
+      "right": 88,
+      "bottom": 51.8
+    },
+    "brandRect": {
+      "x": 0,
+      "y": 0,
+      "w": 274,
+      "h": 58,
+      "right": 274,
+      "bottom": 58
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-endorsement",
+    "viewport": "1440x900",
+    "path": "/yl/groups/00000000-0000-4000-8000-000000002841/endorsement",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "flex",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 900,
+        "right": 252,
+        "bottom": 900
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderBottom": "0px solid rgb(34, 32, 33)",
+      "rect": {
+        "x": 18,
+        "y": 28,
+        "w": 215,
+        "h": 57,
+        "right": 233,
+        "bottom": 85
+      },
+      "padding": "0px 8px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 26,
+        "y": 28,
+        "w": 88,
+        "h": 57,
+        "right": 114,
+        "bottom": 85
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "block",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 18,
+        "y": 107,
+        "w": 215,
+        "h": 19.6,
+        "right": 233,
+        "bottom": 126.6
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderTop": "0px solid rgb(34, 32, 33)",
+      "shadow": "none",
+      "rect": {
+        "x": 18,
+        "y": 148.6,
+        "w": 215,
+        "h": 250,
+        "right": 233,
+        "bottom": 398.6
+      },
+      "minHeight": "auto",
+      "position": "static"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "14px",
+        "border": "1px rgb(34, 32, 33)",
+        "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgb(34, 32, 33)",
+      "radius": "14px",
+      "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": false,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [],
+    "account": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "border": "1px rgb(239, 228, 212)",
+      "radius": "0px",
+      "padding": "18px 10px 0px",
+      "display": "grid",
+      "rect": {
+        "x": 18,
+        "y": 755.3,
+        "w": 215,
+        "h": 124.7,
+        "right": 233,
+        "bottom": 880
+      },
+      "borderColor": "rgb(239, 228, 212)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 28,
+        "y": 833.6,
+        "w": 150.6,
+        "h": 46.4,
+        "right": 178.6,
+        "bottom": 880
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "44px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 151,
+        "h": 46,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับไปดูกลุ่ม",
+        "tag": "A",
+        "w": 100,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "โหลดข้อมูลล่าสุด",
+        "tag": "BUTTON",
+        "w": 153,
+        "h": 50,
+        "fs": "16px"
+      },
+      {
+        "text": "ดาวน์โหลดแบบฟอร์มรับรอง (PDF)",
+        "tag": "A",
+        "w": 308,
+        "h": 52,
+        "fs": "16px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 26,
+      "y": 28,
+      "w": 88,
+      "h": 57,
+      "right": 114,
+      "bottom": 85
+    },
+    "brandRect": {
+      "x": 18,
+      "y": 28,
+      "w": 215,
+      "h": 57,
+      "right": 233,
+      "bottom": 85
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-endorsement",
+    "viewport": "390x844",
+    "path": "/yl/groups/00000000-0000-4000-8000-000000002841/endorsement",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "contents",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgb(250, 249, 246)",
+      "borderBottom": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 274,
+        "h": 58,
+        "right": 274,
+        "bottom": 58
+      },
+      "padding": "0px 16px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 16,
+        "y": 5.2,
+        "w": 72,
+        "h": 46.6,
+        "right": 88,
+        "bottom": 51.8
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "none",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgb(255, 255, 255)",
+      "borderTop": "1px solid rgb(230, 217, 198)",
+      "shadow": "none",
+      "rect": {
+        "x": 0,
+        "y": 777,
+        "w": 390,
+        "h": 67,
+        "right": 390,
+        "bottom": 844
+      },
+      "minHeight": "0px",
+      "position": "fixed"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": false,
+        "h": 0,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "12px",
+      "shadow": "none",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": true,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 311.2,
+        "y": 784,
+        "w": 74.8,
+        "h": 54,
+        "right": 386,
+        "bottom": 838
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [
+      {
+        "rect": {
+          "x": 4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 78.8,
+          "bottom": 838
+        },
+        "text": "ภาพรวมการเป็นผู้นำภา"
+      },
+      {
+        "rect": {
+          "x": 80.8,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 155.6,
+          "bottom": 838
+        },
+        "text": "กลุ่มของฉันกลุ่ม"
+      },
+      {
+        "rect": {
+          "x": 157.6,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 232.4,
+          "bottom": 838
+        },
+        "text": "สถานะใบสมัครสถานะ"
+      },
+      {
+        "rect": {
+          "x": 234.4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 309.2,
+          "bottom": 838
+        },
+        "text": "ข้อความถึงทีมงานข้อค"
+      },
+      {
+        "rect": {
+          "x": 311.2,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 386,
+          "bottom": 838
+        },
+        "text": "เพิ่มเติมเพิ่มเติม"
+      }
+    ],
+    "account": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "0px rgb(34, 32, 33)",
+      "radius": "0px",
+      "padding": "0px 12px",
+      "display": "flex",
+      "rect": {
+        "x": 274,
+        "y": 0,
+        "w": 116,
+        "h": 58,
+        "right": 390,
+        "bottom": 58
+      },
+      "borderColor": "rgb(34, 32, 33)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 334,
+        "y": 1.5,
+        "w": 44,
+        "h": 54,
+        "right": 378,
+        "bottom": 55.5
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "54px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "เพิ่มเติมเพิ่มเติม",
+        "tag": "BUTTON",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 44,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับไปดูกลุ่ม",
+        "tag": "A",
+        "w": 100,
+        "h": 44,
+        "fs": "14px"
+      },
+      {
+        "text": "โหลดข้อมูลล่าสุด",
+        "tag": "BUTTON",
+        "w": 354,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "ดาวน์โหลดแบบฟอร์มรับรอง (PDF)",
+        "tag": "A",
+        "w": 320,
+        "h": 54,
+        "fs": "16px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 16,
+      "y": 5.2,
+      "w": 72,
+      "h": 46.6,
+      "right": 88,
+      "bottom": 51.8
+    },
+    "brandRect": {
+      "x": 0,
+      "y": 0,
+      "w": 274,
+      "h": 58,
+      "right": 274,
+      "bottom": 58
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-workshops",
+    "viewport": "1440x900",
+    "path": "/yl/groups/00000000-0000-4000-8000-000000002841/members/00000000-0000-4000-8000-000000001841/workshops",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "flex",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 900,
+        "right": 252,
+        "bottom": 900
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderBottom": "0px solid rgb(34, 32, 33)",
+      "rect": {
+        "x": 18,
+        "y": 28,
+        "w": 215,
+        "h": 57,
+        "right": 233,
+        "bottom": 85
+      },
+      "padding": "0px 8px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 26,
+        "y": 28,
+        "w": 88,
+        "h": 57,
+        "right": 114,
+        "bottom": 85
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "block",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 18,
+        "y": 107,
+        "w": 215,
+        "h": 19.6,
+        "right": 233,
+        "bottom": 126.6
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderTop": "0px solid rgb(34, 32, 33)",
+      "shadow": "none",
+      "rect": {
+        "x": 18,
+        "y": 148.6,
+        "w": 215,
+        "h": 250,
+        "right": 233,
+        "bottom": 398.6
+      },
+      "minHeight": "auto",
+      "position": "static"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "14px",
+        "border": "1px rgb(34, 32, 33)",
+        "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": true,
+        "h": 46,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "14px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgb(34, 32, 33)",
+      "radius": "14px",
+      "shadow": "rgb(34, 32, 33) 2px 2px 0px 0px",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": false,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [],
+    "account": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "border": "1px rgb(239, 228, 212)",
+      "radius": "0px",
+      "padding": "18px 10px 0px",
+      "display": "grid",
+      "rect": {
+        "x": 18,
+        "y": 755.3,
+        "w": 215,
+        "h": 124.7,
+        "right": 233,
+        "bottom": 880
+      },
+      "borderColor": "rgb(239, 228, 212)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 28,
+        "y": 833.6,
+        "w": 150.6,
+        "h": 46.4,
+        "right": 178.6,
+        "bottom": 880
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "44px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "tag": "A",
+        "w": 215,
+        "h": 46,
+        "fs": "14px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 151,
+        "h": 46,
+        "fs": "16px"
+      },
+      {
+        "text": "โหลดข้อมูลล่าสุด",
+        "tag": "BUTTON",
+        "w": 153,
+        "h": 50,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับไปดูรายละเอียด",
+        "tag": "A",
+        "w": 140,
+        "h": 44,
+        "fs": "16px"
+      },
+      {
+        "text": "ไม่เลือกรอบนี้",
+        "tag": "BUTTON",
+        "w": 1042,
+        "h": 46,
+        "fs": "16px"
+      },
+      {
+        "text": "ตรวจสอบรายการเปลี่ยนแปลง",
+        "tag": "BUTTON",
+        "w": 248,
+        "h": 52,
+        "fs": "16px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 26,
+      "y": 28,
+      "w": 88,
+      "h": 57,
+      "right": 114,
+      "bottom": 85
+    },
+    "brandRect": {
+      "x": 18,
+      "y": 28,
+      "w": 215,
+      "h": 57,
+      "right": 233,
+      "bottom": 85
+    }
+  },
+  {
+    "area": "yl",
+    "route": "yl-workshops",
+    "viewport": "390x844",
+    "path": "/yl/groups/00000000-0000-4000-8000-000000002841/members/00000000-0000-4000-8000-000000001841/workshops",
+    "overflow": 0,
+    "tone": "paper",
+    "htmlBg": "rgb(250, 249, 246)",
+    "sidebar": {
+      "display": "contents",
+      "bg": "rgb(250, 249, 246)",
+      "borderRight": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "padding": "28px 18px 20px"
+    },
+    "brand": {
+      "bg": "rgb(250, 249, 246)",
+      "borderBottom": "1px solid rgb(230, 217, 198)",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 274,
+        "h": 58,
+        "right": 274,
+        "bottom": 58
+      },
+      "padding": "0px 16px",
+      "gap": "normal"
+    },
+    "logo": {
+      "rect": {
+        "x": 16,
+        "y": 5.2,
+        "w": 72,
+        "h": 46.6,
+        "right": 88,
+        "bottom": 51.8
+      }
+    },
+    "brandCopy": null,
+    "topbarArea": null,
+    "topbarDot": null,
+    "workspace": {
+      "display": "none",
+      "text": "Youth Challenge 2027",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    "workspaceLabel": null,
+    "navSection": null,
+    "nav": {
+      "label": "เมนูผู้นำกลุ่ม",
+      "bg": "rgb(255, 255, 255)",
+      "borderTop": "1px solid rgb(230, 217, 198)",
+      "shadow": "none",
+      "rect": {
+        "x": 0,
+        "y": 777,
+        "w": 390,
+        "h": 67,
+        "right": 390,
+        "bottom": 844
+      },
+      "minHeight": "0px",
+      "position": "fixed"
+    },
+    "links": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "href": "/yl",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "href": "/yl/groups",
+        "current": "page",
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "700",
+        "bg": "rgb(236, 117, 46)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "href": "/status",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "href": "/messages",
+        "current": null,
+        "visible": true,
+        "h": 54,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      },
+      {
+        "text": "คู่มือการสมัคร",
+        "href": "/help",
+        "current": null,
+        "visible": false,
+        "h": 0,
+        "color": "rgb(34, 32, 33)",
+        "weight": "500",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "12px",
+        "border": "1px rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "markBg": null,
+        "markColor": null,
+        "markRect": null
+      }
+    ],
+    "active": {
+      "text": "กลุ่มของฉัน",
+      "bg": "rgb(236, 117, 46)",
+      "color": "rgb(34, 32, 33)",
+      "weight": "700",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "12px",
+      "shadow": "none",
+      "markBg": null,
+      "markColor": null,
+      "markRect": null,
+      "indicator": {
+        "w": "auto",
+        "h": "auto",
+        "bg": "rgba(0, 0, 0, 0)",
+        "top": "auto",
+        "opacity": "1",
+        "transform": "none",
+        "radius": "0px"
+      }
+    },
+    "inactive": {
+      "text": "ภาพรวมการเป็นผู้นำ",
+      "color": "rgb(34, 32, 33)",
+      "weight": "500",
+      "bg": "rgba(0, 0, 0, 0)",
+      "markBg": null,
+      "markColor": null
+    },
+    "more": {
+      "display": "flex",
+      "visible": true,
+      "text": "เพิ่มเติมเพิ่มเติม",
+      "dataActive": null,
+      "ariaExpanded": "false",
+      "ariaHaspopup": "dialog",
+      "rect": {
+        "x": 311.2,
+        "y": 784,
+        "w": 74.8,
+        "h": 54,
+        "right": 386,
+        "bottom": 838
+      },
+      "markBg": null,
+      "markColor": null,
+      "color": "rgb(34, 32, 33)",
+      "weight": "500"
+    },
+    "visibleTabs": [
+      {
+        "rect": {
+          "x": 4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 78.8,
+          "bottom": 838
+        },
+        "text": "ภาพรวมการเป็นผู้นำภา"
+      },
+      {
+        "rect": {
+          "x": 80.8,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 155.6,
+          "bottom": 838
+        },
+        "text": "กลุ่มของฉันกลุ่ม"
+      },
+      {
+        "rect": {
+          "x": 157.6,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 232.4,
+          "bottom": 838
+        },
+        "text": "สถานะใบสมัครสถานะ"
+      },
+      {
+        "rect": {
+          "x": 234.4,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 309.2,
+          "bottom": 838
+        },
+        "text": "ข้อความถึงทีมงานข้อค"
+      },
+      {
+        "rect": {
+          "x": 311.2,
+          "y": 784,
+          "w": 74.8,
+          "h": 54,
+          "right": 386,
+          "bottom": 838
+        },
+        "text": "เพิ่มเติมเพิ่มเติม"
+      }
+    ],
+    "account": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "0px rgb(34, 32, 33)",
+      "radius": "0px",
+      "padding": "0px 12px",
+      "display": "flex",
+      "rect": {
+        "x": 274,
+        "y": 0,
+        "w": 116,
+        "h": 58,
+        "right": 390,
+        "bottom": 58
+      },
+      "borderColor": "rgb(34, 32, 33)"
+    },
+    "accountRow": null,
+    "avatar": null,
+    "signout": {
+      "aria": "ออกจากระบบ",
+      "rect": {
+        "x": 334,
+        "y": 1.5,
+        "w": 44,
+        "h": 54,
+        "right": 378,
+        "bottom": 55.5
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(168, 68, 0)",
+      "border": "2px rgba(0, 0, 0, 0)",
+      "minHeight": "54px"
+    },
+    "activeLinkLabel": "กลุ่มของฉัน",
+    "focusables": [
+      {
+        "text": "ภาพรวมการเป็นผู้นำ",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "กลุ่มของฉัน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "สถานะใบสมัคร",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ข้อความถึงทีมงาน",
+        "tag": "A",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "เพิ่มเติมเพิ่มเติม",
+        "tag": "BUTTON",
+        "w": 75,
+        "h": 54,
+        "fs": "10.5px"
+      },
+      {
+        "text": "ออกจากระบบ",
+        "tag": "BUTTON",
+        "w": 44,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "โหลดข้อมูลล่าสุด",
+        "tag": "BUTTON",
+        "w": 179,
+        "h": 54,
+        "fs": "16px"
+      },
+      {
+        "text": "กลับไปดูรายละเอียด",
+        "tag": "A",
+        "w": 165,
+        "h": 44,
+        "fs": "16px"
+      },
+      {
+        "text": "ไม่เลือกรอบนี้",
+        "tag": "BUTTON",
+        "w": 320,
+        "h": 54,
+        "fs": "16px"
+      }
+    ],
+    "hasJaoLatte": false,
+    "logoComputedRect": {
+      "x": 16,
+      "y": 5.2,
+      "w": 72,
+      "h": 46.6,
+      "right": 88,
+      "bottom": 51.8
+    },
+    "brandRect": {
+      "x": 0,
+      "y": 0,
+      "w": 274,
+      "h": 58,
+      "right": 274,
+      "bottom": 58
+    }
+  }
+]
