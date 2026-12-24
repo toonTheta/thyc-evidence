@@ -16,7 +16,7 @@
 
 **Evidence** Clean git archive · pnpm ds:check 5/5 · lint 0 errors (1 existing warning) · typecheck PASS · test 101 files / 786 passed · test:visual 37/37 · production build PASS · CI SUCCESS on exact head c8521a45
 
-Local Next production build with synthetic members, mock API and dummy PDF. Both viewports captured from exact head c8521a45 with reduced motion. One authorize, upload and finalize per build. Focus ring `3px solid rgb(31, 88, 176)` offset 3px on link and button; target heights link/button 44/54px mobile and 50/50px desktop; overflow 0px; no page errors. No-eligible state captured with synthetic Approved-only members. Polling to Passed removed preparing notice; status link reaches `#endorsement-scans`; explicit restart clears both selections and file. Reconciliation and no-eligible cases covered by unit tests. No live upload, screen reader audio test, or production verification.
+Local Next production build with synthetic members, mock API and dummy PDF. Both viewports captured from exact head c8521a45 with reduced motion. One authorize, upload and finalize per build. Focus ring `3px solid rgb(31, 88, 176)` offset 3px on link and button; target heights link/button 44/54px mobile and 50/50px desktop; overflow 0px; no page errors. No-eligible state captured with synthetic Approved-only members. Polling to Passed removed preparing notice; status link reaches `#endorsement-scans`; explicit restart clears both selections and file. Reconcile after aborted finalize also verified in real browser at both viewports: aborted POST /finalize, GET status recovered the upload, receipt shown, H2 focused at top 88px/185px, then reset to blank form. No-eligible cases covered by unit tests and captures. No live upload, screen reader audio test, or production verification.
 
 **Unblock** Independent review and owner approval via Gordon before merge or deployment.
 
@@ -67,3 +67,12 @@ Local Next production build with synthetic members, mock API and dummy PDF. Both
 **YL /yl/groups/demo/endorsement · หลังแก้ focus ring ปุ่มอัปโหลดไฟล์ใหม่ 3px #1F58B0 · c8521a45 · 1440×900**
 
 ![YL /yl/groups/demo/endorsement · หลังแก้ focus ring ปุ่มอัปโหลดไฟล์ใหม่ 3px #1F58B0 · c8521a45 · 1440×900](https://raw.githubusercontent.com/toonTheta/thyc-evidence/6a53132cff7496925e1ca1a655e94b9c04b3d79c/docs/thyc188/web-evidence/focus-button-1440.png)
+
+
+**YL /yl/groups/demo/endorsement · หลังแก้ finalize ถูกตัดกลางทางแล้วกู้สถานะจาก GET สำเร็จ แสดง receipt Pending · c8521a45 · 390×844**
+
+![YL /yl/groups/demo/endorsement · หลังแก้ finalize ถูกตัดกลางทางแล้วกู้สถานะจาก GET สำเร็จ แสดง receipt Pending · c8521a45 · 390×844](https://raw.githubusercontent.com/toonTheta/thyc-evidence/c4518307087fa1ead8979a86679519d81c234aaa/docs/thyc188/web-evidence/reconcile-receipt-390.png)
+
+**YL /yl/groups/demo/endorsement · หลังแก้ finalize ถูกตัดกลางทางแล้วกู้สถานะจาก GET สำเร็จ แสดง receipt Pending · c8521a45 · 1440×900**
+
+![YL /yl/groups/demo/endorsement · หลังแก้ finalize ถูกตัดกลางทางแล้วกู้สถานะจาก GET สำเร็จ แสดง receipt Pending · c8521a45 · 1440×900](https://raw.githubusercontent.com/toonTheta/thyc-evidence/c4518307087fa1ead8979a86679519d81c234aaa/docs/thyc188/web-evidence/reconcile-receipt-1440.png)
