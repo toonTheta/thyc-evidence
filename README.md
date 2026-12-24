@@ -14,3 +14,4 @@ Unmodified real-app screenshots captured by Ivy for THYC PR Dev Results. All cap
 - `docs/thyc163` — THYC-163 / registration-web PR #95 (head `dc3c78a4`) — applicant guide `/help`
 - `docs/thyc161` — THYC-161 / registration-web PR #96 (head `322d3bb3`) — application status `/status`
 - `docs/thyc166` — THYC-166 / registration-web PR #97 (head `7a11b7d1`) — YL group endorsement page
+- `docs/thyc194/web-evidence` — THYC-194 / registration-web PR #121 (head `4ea0244719f1da4680bf6d10992688132dd543a9`) + registration-api PR #75 (head `e269b8b914ebe7a81b3f2b3688c5ca1abf205175`) — Finance Passed stops the 14-day deadline UI (22 screenshots, 1440×900 and 390×844)
