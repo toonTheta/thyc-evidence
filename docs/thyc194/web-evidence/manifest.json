@@ -4,9 +4,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Pending / active deadline",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:13.495Z",
+    "dateUtc": "2026-12-24T18:36:40.332Z",
     "caption": "หน้า /status · Finance ยังไม่ผ่าน (Submitted, finance Pending, deadline 2027-01-05) · แสดงการ์ดเส้นตายของรอบนี้และข้อความยังนับเวลาเดิม"
   },
   {
@@ -14,9 +14,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Pending / active deadline",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:13.798Z",
+    "dateUtc": "2026-12-24T18:36:40.646Z",
     "caption": "หน้า /status · Finance ยังไม่ผ่าน · ภาพเต็มหน้า"
   },
   {
@@ -24,9 +24,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Pending / active deadline",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:15.034Z",
+    "dateUtc": "2026-12-24T18:36:41.868Z",
     "caption": "หน้า /status · Finance ยังไม่ผ่าน (Submitted, finance Pending, deadline 2027-01-05) · แสดงการ์ดเส้นตายของรอบนี้และข้อความยังนับเวลาเดิม"
   },
   {
@@ -34,9 +34,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Pending / active deadline",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:15.316Z",
+    "dateUtc": "2026-12-24T18:36:42.153Z",
     "caption": "หน้า /status · Finance ยังไม่ผ่าน · ภาพเต็มหน้า"
   },
   {
@@ -44,9 +44,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:18.577Z",
+    "dateUtc": "2026-12-24T18:36:45.374Z",
     "caption": "หน้า /status · Finance ผ่านแล้ว รอ Admissions (Submitted, deadline=null) · การ์ดได้รับการชำระเงินแล้วแทนเส้นตายเดิม และไม่มี countdown/คำเตือนหมดอายุ"
   },
   {
@@ -54,9 +54,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:18.883Z",
+    "dateUtc": "2026-12-24T18:36:45.684Z",
     "caption": "หน้า /status · Finance ผ่านแล้ว รอ Admissions · ภาพเต็มหน้า"
   },
   {
@@ -64,9 +64,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:20.118Z",
+    "dateUtc": "2026-12-24T18:36:46.904Z",
     "caption": "หน้า /status · Finance ผ่านแล้ว รอ Admissions (Submitted, deadline=null) · การ์ดได้รับการชำระเงินแล้วแทนเส้นตายเดิม และไม่มี countdown/คำเตือนหมดอายุ"
   },
   {
@@ -74,9 +74,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:20.400Z",
+    "dateUtc": "2026-12-24T18:36:47.182Z",
     "caption": "หน้า /status · Finance ผ่านแล้ว รอ Admissions · ภาพเต็มหน้า"
   },
   {
@@ -84,9 +84,9 @@
     "page": "/status",
     "state": "status: Changes requested / finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:21.620Z",
+    "dateUtc": "2026-12-24T18:36:48.439Z",
     "caption": "หน้า /status · Changes requested หลัง Finance ผ่าน (deadline=null) · แสดงว่าแก้ไขและส่งใหม่ได้ ไม่มีเส้นตายเดิมหรือคำเตือนหมดอายุ"
   },
   {
@@ -94,9 +94,9 @@
     "page": "/status",
     "state": "status: Changes requested / finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:21.924Z",
+    "dateUtc": "2026-12-24T18:36:48.746Z",
     "caption": "หน้า /status · Changes requested หลัง Finance ผ่าน · ภาพเต็มหน้า"
   },
   {
@@ -104,9 +104,9 @@
     "page": "/status",
     "state": "status: Changes requested / finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:23.151Z",
+    "dateUtc": "2026-12-24T18:36:49.974Z",
     "caption": "หน้า /status · Changes requested หลัง Finance ผ่าน (deadline=null) · แสดงว่าแก้ไขและส่งใหม่ได้ ไม่มีเส้นตายเดิมหรือคำเตือนหมดอายุ"
   },
   {
@@ -114,9 +114,9 @@
     "page": "/status",
     "state": "status: Changes requested / finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:23.451Z",
+    "dateUtc": "2026-12-24T18:36:50.257Z",
     "caption": "หน้า /status · Changes requested หลัง Finance ผ่าน · ภาพเต็มหน้า"
   },
   {
@@ -124,9 +124,9 @@
     "page": "/",
     "state": "registration step 3 Workshop / Changes requested + finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:24.780Z",
+    "dateUtc": "2026-12-24T18:36:51.586Z",
     "caption": "หน้า / (ขั้นตอนที่ 3 เลือก Workshop) · Changes requested หลัง Finance ผ่าน · ไม่ถือว่าหมดเวลา ปุ่มบันทึก Workshop ใช้งานได้ และไม่แสดงข้อความเส้นตายเดิม"
   },
   {
@@ -134,9 +134,9 @@
     "page": "/",
     "state": "registration step 3 Workshop / Changes requested + finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:26.081Z",
+    "dateUtc": "2026-12-24T18:36:52.903Z",
     "caption": "หน้า / (ขั้นตอนที่ 3 เลือก Workshop) · Changes requested หลัง Finance ผ่าน · ไม่ถือว่าหมดเวลา ปุ่มบันทึก Workshop ใช้งานได้ และไม่แสดงข้อความเส้นตายเดิม"
   },
   {
@@ -144,9 +144,9 @@
     "page": "/",
     "state": "registration step 4 Receipt / Changes requested + finance Passed / canSubmit true",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:27.379Z",
+    "dateUtc": "2026-12-24T18:36:54.251Z",
     "caption": "หน้า / (ขั้นตอนที่ 4 ใบเสร็จ) · Changes requested หลัง Finance ผ่าน · ปุ่มส่งใบสมัครใหม่เปิดใช้งานได้ (canSubmit=true) โดยไม่มีข้อความหมดเวลาหรือเส้นตายเดิม"
   },
   {
@@ -154,9 +154,9 @@
     "page": "/",
     "state": "registration step 4 Receipt / Changes requested + finance Passed / canSubmit true",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:28.670Z",
+    "dateUtc": "2026-12-24T18:36:55.556Z",
     "caption": "หน้า / (ขั้นตอนที่ 4 ใบเสร็จ) · Changes requested หลัง Finance ผ่าน · ปุ่มส่งใบสมัครใหม่เปิดใช้งานได้ (canSubmit=true) โดยไม่มีข้อความหมดเวลาหรือเส้นตายเดิม"
   },
   {
@@ -164,9 +164,9 @@
     "page": "/",
     "state": "registration step 4 Receipt / Submitted + finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:29.990Z",
+    "dateUtc": "2026-12-24T18:36:56.925Z",
     "caption": "หน้า / (ขั้นตอนที่ 4 ใบเสร็จ) · Submitted หลัง Finance ผ่าน · แสดงข้อความฝ่ายการเงินผ่านแล้ว รอ Admissions ตรวจ แทนการรอฝ่ายการเงิน/เส้นตายเดิม"
   },
   {
@@ -174,9 +174,9 @@
     "page": "/",
     "state": "registration step 4 Receipt / Submitted + finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:31.275Z",
+    "dateUtc": "2026-12-24T18:36:58.213Z",
     "caption": "หน้า / (ขั้นตอนที่ 4 ใบเสร็จ) · Submitted หลัง Finance ผ่าน · แสดงข้อความฝ่ายการเงินผ่านแล้ว รอ Admissions ตรวจ แทนการรอฝ่ายการเงิน/เส้นตายเดิม"
   },
   {
@@ -184,9 +184,9 @@
     "page": "/staff/applicants/00000000-0000-4000-8000-000000000102/manage",
     "state": "staff detail / Submitted + finance Passed / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:31.831Z",
+    "dateUtc": "2026-12-24T18:36:58.774Z",
     "caption": "หน้า /staff/applicants/{id}/manage · Staff ดูผู้สมัคร Finance ผ่านแล้ว/รอบหยุดเวลา · แสดงว่าหยุดนับเวลาและรอ Admissions ตรวจ ไม่แสดงเส้นตายที่นับอยู่"
   },
   {
@@ -194,9 +194,9 @@
     "page": "/staff/applicants/00000000-0000-4000-8000-000000000102/manage",
     "state": "staff detail / Submitted + finance Passed / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:32.331Z",
+    "dateUtc": "2026-12-24T18:36:59.288Z",
     "caption": "หน้า /staff/applicants/{id}/manage · Staff ดูผู้สมัคร Finance ผ่านแล้ว/รอบหยุดเวลา · แสดงว่าหยุดนับเวลาและรอ Admissions ตรวจ ไม่แสดงเส้นตายที่นับอยู่"
   },
   {
@@ -204,9 +204,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Pending after reset / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:33.580Z",
+    "dateUtc": "2026-12-24T18:37:00.535Z",
     "caption": "หน้า /status · Finance ถูก reset เป็น Pending หลังเคยผ่าน/หยุดเวลาแล้ว (AC7) · แสดงข้อความหยุดนับเวลาแบบกลาง ๆ ไม่กล่าวว่ารับเงินแล้ว และไม่มีเส้นตายเดิม"
   },
   {
@@ -214,9 +214,9 @@
     "page": "/status",
     "state": "status: Submitted / finance Pending after reset / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:34.788Z",
+    "dateUtc": "2026-12-24T18:37:01.766Z",
     "caption": "หน้า /status · Finance ถูก reset เป็น Pending หลังเคยผ่าน/หยุดเวลาแล้ว (AC7) · แสดงข้อความหยุดนับเวลาแบบกลาง ๆ ไม่กล่าวว่ารับเงินแล้ว และไม่มีเส้นตายเดิม"
   },
   {
@@ -224,9 +224,9 @@
     "page": "/",
     "state": "registration step 4 Receipt / finance Pending after reset / stopped clock",
     "viewport": "1440×900",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:36.123Z",
+    "dateUtc": "2026-12-24T18:37:03.102Z",
     "caption": "หน้า / (ขั้นตอนที่ 4 ใบเสร็จ) · Finance ถูก reset เป็น Pending หลังหยุดเวลา (AC7) · caption ไฟล์ใช้ข้อความหยุดนับเวลาแบบกลาง ๆ ไม่กล่าวว่ารับเงินแล้วหรือผ่านแล้ว"
   },
   {
@@ -234,9 +234,9 @@
     "page": "/",
     "state": "registration step 4 Receipt / finance Pending after reset / stopped clock",
     "viewport": "390×844",
-    "testedWeb": "6b4568fbce27343b46f6d3c2398c376764dadf67",
+    "testedWeb": "1b162a8be7c9b2899d1cde7aef68993de964bc42",
     "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-    "dateUtc": "2026-12-24T18:15:37.441Z",
+    "dateUtc": "2026-12-24T18:37:04.396Z",
     "caption": "หน้า / (ขั้นตอนที่ 4 ใบเสร็จ) · Finance ถูก reset เป็น Pending หลังหยุดเวลา (AC7) · caption ไฟล์ใช้ข้อความหยุดนับเวลาแบบกลาง ๆ ไม่กล่าวว่ารับเงินแล้วหรือผ่านแล้ว"
   }
 ]
