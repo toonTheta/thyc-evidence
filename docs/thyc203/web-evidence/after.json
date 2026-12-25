@@ -1,0 +1,615 @@
+{
+  "card": "THYC-203",
+  "phase": "after",
+  "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+  "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+  "env": "local Next production build + isolated PostgreSQL 17 (port 55796) + real registration-api e2a8aa2 (port 18196); synthetic fixtures only",
+  "checks": [
+    {
+      "name": "after yl 1440x900: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false}"
+    },
+    {
+      "name": "after yl 1440x900: YL card rendered",
+      "ok": true,
+      "detail": "{\"top\":645.2,\"bottom\":758.6,\"left\":300,\"right\":1392,\"width\":1092,\"height\":113.4}"
+    },
+    {
+      "name": "after yl 1440x900: ready copy + link to /yl/groups",
+      "ok": true,
+      "detail": "{\"text\":\"พื้นที่ผู้นำกลุ่ม (YL)\\n\\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\\n\\nเข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\"}"
+    },
+    {
+      "name": "after yl 1440x900: link touch target >=44",
+      "ok": true,
+      "detail": "63.4"
+    },
+    {
+      "name": "after yl 1440x900: YL card own surface + radius",
+      "ok": true,
+      "detail": "{\"backgroundColor\":\"rgb(255, 255, 255)\",\"borderTopWidth\":\"1px\",\"borderTopColor\":\"rgb(230, 217, 198)\",\"borderRadius\":\"24px\",\"boxShadow\":\"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px\"}"
+    },
+    {
+      "name": "after yl 1440x900: YL card does not overlap footer",
+      "ok": true,
+      "detail": "{\"yl\":758.6,\"footer\":840.6}"
+    },
+    {
+      "name": "after yl 1440x900: YL card radius matches receipt card (24px)",
+      "ok": true,
+      "detail": "{\"backgroundColor\":\"rgb(255, 255, 255)\",\"borderTopWidth\":\"1px\",\"borderTopColor\":\"rgb(230, 217, 198)\",\"borderRadius\":\"24px\",\"boxShadow\":\"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px\"}"
+    },
+    {
+      "name": "after yl 1440x900: YL card is sibling outside receipt card",
+      "ok": true,
+      "detail": "{\"inside\":false,\"sibling\":true,\"kids\":2}"
+    },
+    {
+      "name": "after yl 1440x900: clear gap 24px between cards",
+      "ok": true,
+      "detail": "{\"gap\":24,\"stackGap\":\"24px\",\"cardBottom\":621.2,\"ylTop\":645.2}"
+    },
+    {
+      "name": "after yl 1440x900: stack column gap",
+      "ok": true,
+      "detail": "{\"display\":\"flex\",\"gap\":\"24px\"}"
+    },
+    {
+      "name": "after yl 1440x900: YL link keyboard-focusable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 1440x900: Enter navigates to /yl/groups",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nผู้สมัคร YC Camp 2027\n\nผู้สมัคร YC Camp 2027\n\nเมนูหลัก\nใบสมัครของฉัน\nสถานะใบสมัคร\n"
+    },
+    {
+      "name": "after yl 1440x900: /yl/groups no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 390x844: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false}"
+    },
+    {
+      "name": "after yl 390x844: YL card rendered",
+      "ok": true,
+      "detail": "{\"top\":295.8,\"bottom\":484.1,\"left\":16,\"right\":374,\"width\":358,\"height\":188.3}"
+    },
+    {
+      "name": "after yl 390x844: ready copy + link to /yl/groups",
+      "ok": true,
+      "detail": "{\"text\":\"พื้นที่ผู้นำกลุ่ม (YL)\\n\\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\\n\\nเข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\"}"
+    },
+    {
+      "name": "after yl 390x844: link touch target >=44",
+      "ok": true,
+      "detail": "63.4"
+    },
+    {
+      "name": "after yl 390x844: YL card own surface + radius",
+      "ok": true,
+      "detail": "{\"backgroundColor\":\"rgb(255, 255, 255)\",\"borderTopWidth\":\"1px\",\"borderTopColor\":\"rgb(230, 217, 198)\",\"borderRadius\":\"20px\",\"boxShadow\":\"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px\"}"
+    },
+    {
+      "name": "after yl 390x844: YL card does not overlap footer",
+      "ok": true,
+      "detail": "{\"yl\":484.1,\"footer\":532.1}"
+    },
+    {
+      "name": "after yl 390x844: YL card radius matches receipt card (20px)",
+      "ok": true,
+      "detail": "{\"backgroundColor\":\"rgb(255, 255, 255)\",\"borderTopWidth\":\"1px\",\"borderTopColor\":\"rgb(230, 217, 198)\",\"borderRadius\":\"20px\",\"boxShadow\":\"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px\"}"
+    },
+    {
+      "name": "after yl 390x844: YL card is sibling outside receipt card",
+      "ok": true,
+      "detail": "{\"inside\":false,\"sibling\":true,\"kids\":2}"
+    },
+    {
+      "name": "after yl 390x844: clear gap 20px between cards",
+      "ok": true,
+      "detail": "{\"gap\":20,\"stackGap\":\"20px\",\"cardBottom\":275.8,\"ylTop\":295.8}"
+    },
+    {
+      "name": "after yl 390x844: stack column gap",
+      "ok": true,
+      "detail": "{\"display\":\"flex\",\"gap\":\"20px\"}"
+    },
+    {
+      "name": "after yl 390x844: YL link keyboard-focusable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 390x844: Enter navigates to /yl/groups",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nผู้สมัคร YC Camp 2027\nใบสมัคร\nสถานะ\nข้อความ\nคู่มือ\nจัดการกลุ่ม\n\nพื้นที่ YL · กลุ่ม"
+    },
+    {
+      "name": "after yl 390x844: /yl/groups no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after member 1440x900: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after member 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false}"
+    },
+    {
+      "name": "after member 1440x900: no YL card/heading/link",
+      "ok": true,
+      "detail": "{\"yl\":null,\"heading\":false,\"link\":false}"
+    },
+    {
+      "name": "after member 1440x900: receipt card rendered and no empty YL card",
+      "ok": true,
+      "detail": "{\"kids\":1,\"card\":{\"top\":51.4,\"bottom\":759,\"left\":300,\"right\":1392,\"width\":1092,\"height\":707.6},\"stack\":\"stepStack\"}"
+    },
+    {
+      "name": "after member 390x844: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after member 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false}"
+    },
+    {
+      "name": "after member 390x844: no YL card/heading/link",
+      "ok": true,
+      "detail": "{\"yl\":null,\"heading\":false,\"link\":false}"
+    },
+    {
+      "name": "after member 390x844: receipt card rendered and no empty YL card",
+      "ok": true,
+      "detail": "{\"kids\":1,\"card\":{\"top\":-435,\"bottom\":483.6,\"left\":16,\"right\":374,\"width\":358,\"height\":918.6},\"stack\":\"stepStack\"}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: YL card rendered with warning copy",
+      "ok": true,
+      "detail": "\"พื้นที่ผู้นำกลุ่ม (YL)\\n\\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร\""
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no link/button inside YL card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 1440x900: separate card with clear gap 24px",
+      "ok": true,
+      "detail": "{\"gap\":24,\"inside\":false}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: YL card rendered with warning copy",
+      "ok": true,
+      "detail": "\"พื้นที่ผู้นำกลุ่ม (YL)\\n\\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร\""
+    },
+    {
+      "name": "after yl-unavailable 390x844: no link/button inside YL card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 390x844: separate card with clear gap 20px",
+      "ok": true,
+      "detail": "{\"gap\":20,\"inside\":false}"
+    }
+  ],
+  "manifest": [
+    {
+      "file": "thyc203-after-yl-1440x900.png",
+      "card": "THYC-203",
+      "phase": "after",
+      "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T09:08:12.604Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "1440×900",
+      "state": "yl",
+      "metrics": {
+        "card": {
+          "top": -63.6,
+          "bottom": 621.2,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 684.8
+        },
+        "yl": {
+          "top": 645.2,
+          "bottom": 758.6,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 113.4
+        },
+        "footer": {
+          "top": 840.6,
+          "bottom": 899.8,
+          "left": 252,
+          "right": 1440,
+          "width": 1188,
+          "height": 59.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "24px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 24,
+        "ylBottomMinusCardBottom": 137.4,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "24px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": "/yl/groups",
+        "linkHeight": 63.4,
+        "linkWidth": 129.8,
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\n\nเข้าสู่พื้นที่ YL",
+        "hasYlLink": true,
+        "hasYlHeading": true,
+        "overflow": false
+      },
+      "caption": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ YL (role YL active + manageGroups) การ์ด YL แยกเป็นใบที่สอง gap 24px · 1440×900",
+      "captionFull": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ YL (role YL active + manageGroups) การ์ด YL แยกเป็นใบที่สอง gap 24px · 1440×900 · Web 9001207 / API e2a8aa2"
+    },
+    {
+      "file": "thyc203-after-yl-390x844.png",
+      "card": "THYC-203",
+      "phase": "after",
+      "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T09:08:15.681Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "390×844",
+      "state": "yl",
+      "metrics": {
+        "card": {
+          "top": -620,
+          "bottom": 275.8,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 895.8
+        },
+        "yl": {
+          "top": 295.8,
+          "bottom": 484.1,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 188.3
+        },
+        "footer": {
+          "top": 532.1,
+          "bottom": 744.3,
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "height": 212.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "20px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 20,
+        "ylBottomMinusCardBottom": 208.3,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "20px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": "/yl/groups",
+        "linkHeight": 63.4,
+        "linkWidth": 324,
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\n\nเข้าสู่พื้นที่ YL",
+        "hasYlLink": true,
+        "hasYlHeading": true,
+        "overflow": false
+      },
+      "caption": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ YL (role YL active + manageGroups) การ์ด YL แยกเป็นใบที่สอง gap 20px · 390×844",
+      "captionFull": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ YL (role YL active + manageGroups) การ์ด YL แยกเป็นใบที่สอง gap 20px · 390×844 · Web 9001207 / API e2a8aa2"
+    },
+    {
+      "file": "thyc203-after-member-1440x900.png",
+      "card": "THYC-203",
+      "phase": "after",
+      "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T09:08:18.783Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "1440×900",
+      "state": "member",
+      "metrics": {
+        "card": {
+          "top": 51.4,
+          "bottom": 759,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 707.6
+        },
+        "yl": null,
+        "footer": {
+          "top": 841,
+          "bottom": 900.2,
+          "left": 252,
+          "right": 1440,
+          "width": 1188,
+          "height": 59.2
+        },
+        "stackChildren": 1,
+        "stackDisplay": "flex",
+        "stackGap": "24px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": false,
+        "gap": null,
+        "ylBottomMinusCardBottom": null,
+        "ylStyle": null,
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "ylText": "",
+        "hasYlLink": false,
+        "hasYlHeading": false,
+        "overflow": false
+      },
+      "caption": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ member ไม่มีพื้นที่ YL/ช่องว่างว่าง · 1440×900",
+      "captionFull": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ member ไม่มีพื้นที่ YL/ช่องว่างว่าง · 1440×900 · Web 9001207 / API e2a8aa2"
+    },
+    {
+      "file": "thyc203-after-member-390x844.png",
+      "card": "THYC-203",
+      "phase": "after",
+      "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T09:08:21.136Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "390×844",
+      "state": "member",
+      "metrics": {
+        "card": {
+          "top": -435,
+          "bottom": 483.6,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 918.6
+        },
+        "yl": null,
+        "footer": {
+          "top": 531.6,
+          "bottom": 743.8,
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "height": 212.2
+        },
+        "stackChildren": 1,
+        "stackDisplay": "flex",
+        "stackGap": "20px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": false,
+        "gap": null,
+        "ylBottomMinusCardBottom": null,
+        "ylStyle": null,
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "ylText": "",
+        "hasYlLink": false,
+        "hasYlHeading": false,
+        "overflow": false
+      },
+      "caption": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ member ไม่มีพื้นที่ YL/ช่องว่างว่าง · 390×844",
+      "captionFull": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · ผู้ใช้ member ไม่มีพื้นที่ YL/ช่องว่างว่าง · 390×844 · Web 9001207 / API e2a8aa2"
+    },
+    {
+      "file": "thyc203-after-yl-unavailable-1440x900.png",
+      "card": "THYC-203",
+      "phase": "after",
+      "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T09:08:23.542Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "1440×900",
+      "state": "yl-unavailable",
+      "metrics": {
+        "card": {
+          "top": -75.6,
+          "bottom": 632,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 707.6
+        },
+        "yl": {
+          "top": 656,
+          "bottom": 758.5,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 102.5
+        },
+        "footer": {
+          "top": 840.5,
+          "bottom": 899.6,
+          "left": 252,
+          "right": 1440,
+          "width": 1188,
+          "height": 59.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "24px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 24,
+        "ylBottomMinusCardBottom": 126.5,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "24px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร",
+        "hasYlLink": false,
+        "hasYlHeading": true,
+        "overflow": false
+      },
+      "caption": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL แต่ยังไม่มีสิทธิ์ manageGroups แสดงคำเตือนไม่มีลิงก์ · 1440×900",
+      "captionFull": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL แต่ยังไม่มีสิทธิ์ manageGroups แสดงคำเตือนไม่มีลิงก์ · 1440×900 · Web 9001207 / API e2a8aa2"
+    },
+    {
+      "file": "thyc203-after-yl-unavailable-390x844.png",
+      "card": "THYC-203",
+      "phase": "after",
+      "testedWeb": "9001207ebd2d5aaceaf839afae5fc00044902087",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T09:08:25.925Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "390×844",
+      "state": "yl-unavailable",
+      "metrics": {
+        "card": {
+          "top": -564,
+          "bottom": 354.6,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 918.6
+        },
+        "yl": {
+          "top": 374.6,
+          "bottom": 483.5,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 108.9
+        },
+        "footer": {
+          "top": 531.5,
+          "bottom": 743.7,
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "height": 212.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "20px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 20,
+        "ylBottomMinusCardBottom": 128.9,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "20px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร",
+        "hasYlLink": false,
+        "hasYlHeading": true,
+        "overflow": false
+      },
+      "caption": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL แต่ยังไม่มีสิทธิ์ manageGroups แสดงคำเตือนไม่มีลิงก์ · 390×844",
+      "captionFull": "THYC-203 after · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL แต่ยังไม่มีสิทธิ์ manageGroups แสดงคำเตือนไม่มีลิงก์ · 390×844 · Web 9001207 / API e2a8aa2"
+    }
+  ],
+  "networkLog": [
+    {
+      "flow": "yl 1440x900",
+      "phase": "after",
+      "requests": [
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        }
+      ]
+    },
+    {
+      "flow": "yl 390x844",
+      "phase": "after",
+      "requests": [
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        }
+      ]
+    }
+  ]
+}
