@@ -1,13 +1,13 @@
 {
   "ticket": "THYC-213",
   "scope": "W5-W7 Staff dialog",
-  "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+  "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
   "baseSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
   "apiSha": "13b6fc5c559ade6dcd238dd1d6882b6e1b312d66",
   "beforeUrl": "http://127.0.0.1:4213",
   "afterUrl": "http://127.0.0.1:4212",
   "env": "local production builds + API 13b6fc5c on 18214 + local synthetic Postgres 55692",
-  "startedAt": "2026-12-25T19:29:08.681Z",
+  "startedAt": "2026-12-25T20:05:28.043Z",
   "checks": [
     {
       "name": "before panel no group context (1440x900)",
@@ -122,7 +122,7 @@
     {
       "name": "dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (chromium-1440x900)",
       "ok": true,
-      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:752-804\",\"ยืนยันยุบกลุ่มถาวร:true:751-803\"]}"
+      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:756-808\",\"ยืนยันยุบกลุ่มถาวร:true:755-807\"]}"
     },
     {
       "name": "dissolve confirm no overflow (chromium-1440x900)",
@@ -422,7 +422,7 @@
     {
       "name": "dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (webkit-1440x900)",
       "ok": true,
-      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:752-804\",\"ยืนยันยุบกลุ่มถาวร:true:751-803\"]}"
+      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:756-808\",\"ยืนยันยุบกลุ่มถาวร:true:755-807\"]}"
     },
     {
       "name": "dissolve confirm no overflow (webkit-1440x900)",
@@ -590,7 +590,7 @@
     {
       "file": "after-staff-finance-no-role-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "Finance: no role control",
       "viewport": "1440x900",
@@ -599,7 +599,7 @@
     {
       "file": "after-staff-panel-context-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "Admissions role panel with activeGroup context",
       "viewport": "1440x900",
@@ -608,7 +608,7 @@
     {
       "file": "after-staff-dialog-disposition-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "group disposition dialog: replace / dissolve, no default",
       "viewport": "1440x900",
@@ -617,7 +617,7 @@
     {
       "file": "after-staff-cancel-no-change-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "after cancel: dialog closed, role/group unchanged, reason kept",
       "viewport": "1440x900",
@@ -626,7 +626,7 @@
     {
       "file": "after-staff-replace-picker-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
       "viewport": "1440x900",
@@ -635,7 +635,7 @@
     {
       "file": "after-staff-replace-success-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "after replace success: notice + role member",
       "viewport": "1440x900",
@@ -644,7 +644,7 @@
     {
       "file": "after-staff-dissolve-confirm-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
       "viewport": "1440x900",
@@ -653,7 +653,7 @@
     {
       "file": "after-staff-dissolve-success-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "after dissolve success: notice + role member + group no longer active",
       "viewport": "1440x900",
@@ -662,7 +662,7 @@
     {
       "file": "after-staff-approved-only-replace-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader: dissolve absent, replace only + note",
       "viewport": "1440x900",
@@ -671,7 +671,7 @@
     {
       "file": "after-staff-approved-blocked-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
       "viewport": "1440x900",
@@ -680,7 +680,7 @@
     {
       "file": "after-staff-conflict-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "real conflict: second stale tab shows reload-latest alert (no auto retry)",
       "viewport": "1440x900",
@@ -689,7 +689,7 @@
     {
       "file": "after-staff-nonleader-inline-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{nonLeaderYl}",
       "state": "non-leading YL → member keeps normal inline confirmation without group fields",
       "viewport": "1440x900",
@@ -698,7 +698,7 @@
     {
       "file": "after-staff-finance-no-role-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "Finance: no role control",
       "viewport": "390x844",
@@ -707,7 +707,7 @@
     {
       "file": "after-staff-panel-context-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "Admissions role panel with activeGroup context",
       "viewport": "390x844",
@@ -716,7 +716,7 @@
     {
       "file": "after-staff-dialog-disposition-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "group disposition dialog: replace / dissolve, no default",
       "viewport": "390x844",
@@ -725,7 +725,7 @@
     {
       "file": "after-staff-cancel-no-change-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "after cancel: dialog closed, role/group unchanged, reason kept",
       "viewport": "390x844",
@@ -734,7 +734,7 @@
     {
       "file": "after-staff-replace-picker-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
       "viewport": "390x844",
@@ -743,7 +743,7 @@
     {
       "file": "after-staff-replace-success-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "after replace success: notice + role member",
       "viewport": "390x844",
@@ -752,7 +752,7 @@
     {
       "file": "after-staff-dissolve-confirm-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
       "viewport": "390x844",
@@ -761,7 +761,7 @@
     {
       "file": "after-staff-dissolve-success-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "after dissolve success: notice + role member + group no longer active",
       "viewport": "390x844",
@@ -770,7 +770,7 @@
     {
       "file": "after-staff-approved-only-replace-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader: dissolve absent, replace only + note",
       "viewport": "390x844",
@@ -779,7 +779,7 @@
     {
       "file": "after-staff-approved-blocked-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
       "viewport": "390x844",
@@ -788,7 +788,7 @@
     {
       "file": "after-staff-conflict-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "real conflict: second stale tab shows reload-latest alert (no auto retry)",
       "viewport": "390x844",
@@ -797,7 +797,7 @@
     {
       "file": "after-staff-nonleader-inline-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{nonLeaderYl}",
       "state": "non-leading YL → member keeps normal inline confirmation without group fields",
       "viewport": "390x844",
@@ -806,7 +806,7 @@
     {
       "file": "after-staff-dialog-disposition-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "group disposition dialog: replace / dissolve, no default",
       "viewport": "1440x900",
@@ -815,7 +815,7 @@
     {
       "file": "after-staff-replace-picker-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
       "viewport": "1440x900",
@@ -824,7 +824,7 @@
     {
       "file": "after-staff-dissolve-confirm-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
       "viewport": "1440x900",
@@ -833,7 +833,7 @@
     {
       "file": "after-staff-approved-only-replace-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader: dissolve absent, replace only + note",
       "viewport": "1440x900",
@@ -842,7 +842,7 @@
     {
       "file": "after-staff-approved-blocked-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
       "viewport": "1440x900",
@@ -851,7 +851,7 @@
     {
       "file": "after-staff-dialog-disposition-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "group disposition dialog: replace / dissolve, no default",
       "viewport": "390x844",
@@ -860,7 +860,7 @@
     {
       "file": "after-staff-replace-picker-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
       "viewport": "390x844",
@@ -869,7 +869,7 @@
     {
       "file": "after-staff-dissolve-confirm-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{leader}",
       "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
       "viewport": "390x844",
@@ -878,7 +878,7 @@
     {
       "file": "after-staff-approved-only-replace-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader: dissolve absent, replace only + note",
       "viewport": "390x844",
@@ -887,7 +887,7 @@
     {
       "file": "after-staff-approved-blocked-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/staff/applicants/{id}/manage",
       "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
       "viewport": "390x844",
@@ -1004,7 +1004,7 @@
       }
     }
   ],
-  "finishedAt": "2026-12-25T19:30:19.966Z",
+  "finishedAt": "2026-12-25T20:06:38.295Z",
   "passed": 108,
   "failed": 0
 }

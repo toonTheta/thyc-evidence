@@ -1,12 +1,12 @@
 {
   "ticket": "THYC-213",
   "scope": "W1-W3 UI",
-  "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+  "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
   "baseSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
   "afterUrl": "http://127.0.0.1:4212",
   "beforeUrl": "http://127.0.0.1:4213",
   "env": "local production builds + local API 18210 + local synthetic Postgres 55692; synthetic @example.test accounts only",
-  "startedAt": "2026-12-25T19:27:24.062Z",
+  "startedAt": "2026-12-25T20:06:38.639Z",
   "checks": [
     {
       "name": "before / no Card05 (1440x900)",
@@ -86,7 +86,7 @@
     {
       "name": "after D7 saved active + CTA (chromium-1440x900)",
       "ok": true,
-      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":113.8}]"
+      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":137.8}]"
     },
     {
       "name": "after D7 one POST with expectedVersion 0 (chromium-1440x900)",
@@ -196,7 +196,7 @@
     {
       "name": "after D7 saved active + CTA (webkit-1440x900)",
       "ok": true,
-      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":113.6}]"
+      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":137.6}]"
     },
     {
       "name": "after D7 one POST with expectedVersion 0 (webkit-1440x900)",
@@ -601,7 +601,7 @@
     {
       "name": "after create one draft via POST (1440x900)",
       "ok": true,
-      "detail": "{\"row\":\"24840b86-f74e-416d-bf44-a7cdc354d842|00000000-0000-4000-8000-000000000007|draft|9902|1\",\"posts\":[{\"requestId\":\"d6e16f21-305c-4e6d-8e66-10bdc387db3f\"}]}"
+      "detail": "{\"row\":\"f0013914-50bb-425e-9803-8bd42bf940bb|00000000-0000-4000-8000-000000000007|draft|9902|1\",\"posts\":[{\"requestId\":\"fe540257-f28c-4cc3-b24e-f7c5fcea4a76\"}]}"
     },
     {
       "name": "after create draft page no console errors (1440x900)",
@@ -611,7 +611,7 @@
     {
       "name": "after create one draft via POST (390x844)",
       "ok": true,
-      "detail": "{\"row\":\"c70e92c7-4f58-4535-ad5e-fcb2eb9da194|00000000-0000-4000-8000-000000000007|draft|9902|1\",\"posts\":[{\"requestId\":\"c01d39ae-f3b2-4d49-87b4-34b8915b6048\"}]}"
+      "detail": "{\"row\":\"2cd1e1df-83de-4f8e-aae1-e261c884e01a|00000000-0000-4000-8000-000000000007|draft|9902|1\",\"posts\":[{\"requestId\":\"5876a50f-48fc-410f-a82b-a82ca9ad4c54\"}]}"
     },
     {
       "name": "after create draft page no console errors (390x844)",
@@ -687,7 +687,7 @@
     {
       "file": "after-d1-unselected-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D1 selected=false unselected",
       "viewport": "1440x900",
@@ -696,7 +696,7 @@
     {
       "file": "after-d2-yl-selected-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D2 YL selected, not saved",
       "viewport": "1440x900",
@@ -705,7 +705,7 @@
     {
       "file": "after-d7-saved-yl-active-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D7 saved YL active + เข้าสู่พื้นที่ YL",
       "viewport": "1440x900",
@@ -714,7 +714,7 @@
     {
       "file": "after-d1-unselected-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D1 selected=false unselected",
       "viewport": "390x844",
@@ -723,7 +723,7 @@
     {
       "file": "after-d2-yl-selected-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D2 YL selected, not saved",
       "viewport": "390x844",
@@ -732,7 +732,7 @@
     {
       "file": "after-d7-saved-yl-active-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D7 saved YL active + เข้าสู่พื้นที่ YL",
       "viewport": "390x844",
@@ -741,7 +741,7 @@
     {
       "file": "after-d8-saved-yl-inactive-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D8 saved YL inactive (no church) + checklist",
       "viewport": "1440x900",
@@ -750,7 +750,7 @@
     {
       "file": "after-d8-saved-yl-inactive-both-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D8 saved YL inactive (profile + church missing)",
       "viewport": "1440x900",
@@ -759,7 +759,7 @@
     {
       "file": "after-d8-saved-yl-inactive-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D8 saved YL inactive (no church) + checklist",
       "viewport": "390x844",
@@ -768,7 +768,7 @@
     {
       "file": "after-d8-saved-yl-inactive-both-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/",
       "state": "D8 saved YL inactive (profile + church missing)",
       "viewport": "390x844",
@@ -777,7 +777,7 @@
     {
       "file": "after-groups-ready-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "active YL no group: read? create card",
       "viewport": "1440x900",
@@ -786,7 +786,7 @@
     {
       "file": "after-groups-checklist-one-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "inactive YL (no canonical church): disabled create + 1-item checklist",
       "viewport": "1440x900",
@@ -795,7 +795,7 @@
     {
       "file": "after-groups-checklist-two-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "inactive YL (profile + canonical church missing): disabled create + 2-item checklist",
       "viewport": "1440x900",
@@ -804,7 +804,7 @@
     {
       "file": "after-groups-checklist-profile-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "inactive YL (profile incomplete): disabled create + 1-item profile checklist",
       "viewport": "1440x900",
@@ -813,7 +813,7 @@
     {
       "file": "after-groups-approved-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "Approved YL no group: blocked, no create action",
       "viewport": "1440x900",
@@ -822,7 +822,7 @@
     {
       "file": "after-groups-ready-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "active YL no group: read? create card",
       "viewport": "390x844",
@@ -831,7 +831,7 @@
     {
       "file": "after-groups-checklist-one-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "inactive YL (no canonical church): disabled create + 1-item checklist",
       "viewport": "390x844",
@@ -840,7 +840,7 @@
     {
       "file": "after-groups-checklist-two-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "inactive YL (profile + canonical church missing): disabled create + 2-item checklist",
       "viewport": "390x844",
@@ -849,7 +849,7 @@
     {
       "file": "after-groups-checklist-profile-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "inactive YL (profile incomplete): disabled create + 1-item profile checklist",
       "viewport": "390x844",
@@ -858,7 +858,7 @@
     {
       "file": "after-groups-approved-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups",
       "state": "Approved YL no group: blocked, no create action",
       "viewport": "390x844",
@@ -867,7 +867,7 @@
     {
       "file": "after-groups-created-draft-1440x900.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups/{id}",
       "state": "after pressing สร้างกลุ่ม: draft group page (leader=self, member 1/5)",
       "viewport": "1440x900",
@@ -876,14 +876,14 @@
     {
       "file": "after-groups-created-draft-390x844.png",
       "scope": "after",
-      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "webSha": "4f375598580939e70c66bdb44e947025be68bf67",
       "page": "/yl/groups/{id}",
       "state": "after pressing สร้างกลุ่ม: draft group page (leader=self, member 1/5)",
       "viewport": "390x844",
       "engine": "chromium"
     }
   ],
-  "finishedAt": "2026-12-25T19:28:49.093Z",
+  "finishedAt": "2026-12-25T20:08:04.535Z",
   "passed": 122,
   "failed": 0
 }
