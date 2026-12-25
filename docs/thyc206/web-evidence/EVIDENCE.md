@@ -6,6 +6,7 @@
 - Base: `35e999b7` (`origin/main`, includes THYC-205 copy toast; THYC-204 consent rules preserved).
 - Baseline screenshots: `020a8efe` local production build.
 - Design reference: Vera round-2 pass using Framer A `tzrKgL1_Q` and `Shared/THYC-206/after/` 18:04 images. The 17:48 spec document was treated as outdated. Real app shell, menu, tabs, role permissions and logout are kept; the mock ERY/avatar shell and sample code are not copied.
+- Scope note (THYC-179): the old 4-filter bar of 464px inside a 351px slot is tracked as a separate bug. THYC-206 only changes the mobile filter layout to a 2×2 grid inside the content width and does not touch filter logic or permissions.
 - Build/runtime: Next.js 16.3.0 local production builds (`next start`), Chromium + WebKit, 1440×900 and 390×844, `th-TH`, `Asia/Bangkok`.
 - Data: **local seeded Postgres (127.0.0.1:55692) + local synthetic APIs (127.0.0.1:18193/18206)**. Synthetic `@example.test` accounts only; email/date are blurred in screenshots. No Production/real applicant data/API/DB/storage/permission changes.
 
