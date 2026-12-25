@@ -1,0 +1,139 @@
+PASS before root 1440x900: no horizontal page overflow scrollWidth=1440 clientWidth=1440
+PASS before root 1440x900: first-name input within 900 viewport at scrollY=0 input y=769.2 bottom=819.2
+PASS before root 1440x900: old long copy present (baseline) intro=true ref=true church=true
+PASS before root 1440x900: mobile footer links gap 0px (baseline defect) []
+PASS before root 1440x900: Enter on copy button copies exact code 0000000099 clipboard=0000000099
+PASS before root 1440x900: feedback shown once, no failure copied=1 failed=0 helperStill=true
+PASS before root 390x844: no horizontal page overflow scrollWidth=390 clientWidth=390
+PASS before root 390x844: first-name input fully visible at scrollY=0 (bottom <= 844) input y=856 bottom=906
+PASS before root 390x844: old long copy present (baseline) intro=true ref=true church=true
+PASS before root 390x844: first-name input NOT visible in first fold (baseline defect) bottom=906
+PASS before root 390x844: mobile footer links gap 0px (baseline defect) [0,0]
+PASS before root 390x844: Enter on copy button copies exact code 0000000099 clipboard=0000000099
+PASS before root 390x844: feedback shown once, no failure copied=1 failed=0 helperStill=true
+PASS after root 1440x900: no horizontal page overflow scrollWidth=1440 clientWidth=1440
+PASS after root 1440x900: first-name input within 900 viewport at scrollY=0 input y=600.1 bottom=650.1
+PASS after root 1440x900: concise copy in place {"h1":"มารู้จักกันอีกนิดนะ","kicker":"Youth Challenge 2027","stepLine":null,"helper":false,"ref":["ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม"],"church":["คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ"]}
+PASS after root 1440x900: reference code + copy button kept {"code":"0000000099","button":{"x":757.6,"y":350.6,"top":350.6,"bottom":400.6,"w":195.4,"h":50,"left":757.6,"right":953}}
+PASS after root 1440x900: allergy hint + consent text kept {"allergy":true,"consent":true}
+PASS after root 1440x900: mobile footer links gap >= 8px (desktop hidden) {"gaps":[],"links":[]}
+PASS after root 1440x900: field wrapper gaps vertical >= 16px and horizontal >= 16px {"wrappers":12,"vertical":[16,112.5,114.5,162.8,209,305.5,333.3,403.8,429.8,496.1,526.3,620.6,622.8,670.8,691.1,767.3,815.6,863.8,980.4,1104.9,1150.9,1247.4,1275.4,1343.9,1371.9,1440.4,1468.4,1564.9],"horizontal":[20]}
+PASS after root 1440x900: card group gaps 20-24px {"formCards":[20,20,20]}
+PASS after root 1440x900: no interactive/tap target under 44px []
+PASS after root 1440x900: * attached on same line as national ID label {"labelText":"เลขบัตรประชาชน *","text":{"top":2088.5,"bottom":2113.5,"left":333,"right":440.4},"star":{"top":2090.5,"bottom":2113,"left":444.4,"right":452.7,"w":8.3}}
+PASS after root 1440x900: first-name * attached on same line {"labelText":"ชื่อจริง *","text":{"top":567.6,"bottom":592.6,"left":333,"right":375.1},"star":{"top":569.6,"bottom":592.1,"left":379.1,"right":387.4,"w":8.3}}
+PASS after root 1440x900: consent checkbox leads text in one column, aligned, no star {"checkbox":{"left":335,"top":2225,"w":22,"h":22,"centerY":2236},"labelRow":{"x":333,"y":2215,"top":2215,"bottom":2259,"w":620,"h":44,"left":333,"right":953},"text":{"top":2221,"bottom":2246,"left":369},"hasStar":false}
+PASS after root 1440x900: Enter on copy button copies exact code 0000000099 clipboard=0000000099
+PASS after root 1440x900: feedback shown once, no failure copied=1 failed=0 helperStill=false
+PASS after root 390x844: no horizontal page overflow scrollWidth=390 clientWidth=390
+PASS after root 390x844: first-name input fully visible at scrollY=0 (bottom <= 844) input y=642 bottom=692
+PASS after root 390x844: concise copy in place {"h1":"มารู้จักกันอีกนิดนะ","kicker":"Youth Challenge 2027","stepLine":null,"helper":false,"ref":["ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม"],"church":["คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ"]}
+PASS after root 390x844: reference code + copy button kept {"code":"0000000099","button":{"x":35,"y":417.6,"top":417.6,"bottom":471.6,"w":320,"h":54,"left":35,"right":355}}
+PASS after root 390x844: allergy hint + consent text kept {"allergy":true,"consent":true}
+PASS after root 390x844: mobile footer links gap >= 8px (desktop hidden) {"gaps":[8,8],"links":[{"text":"สถานะใบสมัคร","x":152,"y":3269,"w":85.9,"h":44,"bottom":3313,"right":238},{"text":"ข้อความถึงทีมงาน","x":142.7,"y":3321,"w":104.7,"h":44,"bottom":3365,"right":247.3},{"text":"คำถามที่พบบ่อย","x":148.7,"y":3373,"w":92.6,"h":44,"bottom":3417,"right":241.3}]}
+PASS after root 390x844: field wrapper gaps vertical >= 16px and horizontal >= 16px {"wrappers":12,"vertical":[16,112.5,163.7,209,305.5,402,450.7,498.5,514.3,547.2,595,595.7,638.8,643.7,691.5,740.2,836.7,882.7,900.3,933.2,979.2,1024.8,1029.7,1075.7,1172.2,1190.5,1268.7,1315,1365.2,1461.7,1477.5,1574,1602,1670.5,1698.5,1767,1795,1863.5,1891.5,1960,1988,2056.5,2084.5,2181],"horizontal":[]}
+PASS after root 390x844: card group gaps 20-24px {"formCards":[20,20,20]}
+PASS after root 390x844: no interactive/tap target under 44px []
+PASS after root 390x844: * attached on same line as national ID label {"labelText":"เลขบัตรประชาชน *","text":{"top":2746.5,"bottom":2771.5,"left":35,"right":142.4},"star":{"top":2748.5,"bottom":2771,"left":146.4,"right":154.7,"w":8.3}}
+PASS after root 390x844: first-name * attached on same line {"labelText":"ชื่อจริง *","text":{"top":609.5,"bottom":634.5,"left":35,"right":77.1},"star":{"top":611.5,"bottom":634,"left":81.1,"right":89.4,"w":8.3}}
+PASS after root 390x844: consent checkbox leads text in one column, aligned, no star {"checkbox":{"left":37,"top":2883,"w":22,"h":22,"centerY":2894},"labelRow":{"x":35,"y":2873,"top":2873,"bottom":2934,"w":320,"h":61,"left":35,"right":355},"text":{"top":2879,"bottom":2904,"left":71},"hasStar":false}
+PASS after root 390x844: Enter on copy button copies exact code 0000000099 clipboard=0000000099
+PASS after root 390x844: feedback shown once, no failure copied=1 failed=0 helperStill=false
+PASS before status draft 1440x900: baseline duplicates "ยังไม่ส่งใบสมัคร" and shows รอตรวจ {"phrase":2,"pending":2}
+PASS before status draft 1440x900: status page only reads API (no mutation) nonGet=
+PASS before status submitted 1440x900: status page only reads API (no mutation) nonGet=
+PASS before status draft 390x844: baseline duplicates "ยังไม่ส่งใบสมัคร" and shows รอตรวจ {"phrase":2,"pending":2}
+PASS before status draft 390x844: status page only reads API (no mutation) nonGet=
+PASS before status submitted 390x844: status page only reads API (no mutation) nonGet=
+PASS after status draft 1440x900: "ยังไม่ส่งใบสมัคร" exactly once count=1
+PASS after status draft 1440x900: next step heading + instructions + primary continue link, no submit invite {"next":[true,true,true],"back":[{"href":"/","x":328,"y":379,"w":199,"h":52}],"oldInvite":false}
+PASS after status draft 1440x900: does not look under review (no รอตรวจ / no review badges) {"pending":0,"notStarted":0,"afterSubmit":true}
+PASS after status draft 1440x900: can submit without waiting YL explained once + 14-day approval condition {"waitYl":1,"banner":true,"deadline":true}
+PASS after status draft 1440x900: no horizontal overflow sw=1440 cw=1440
+PASS after status draft 1440x900: no tap target under 44px []
+PASS after status draft 1440x900: status page only reads API (no mutation) nonGet=
+PASS after status submitted 1440x900: real Submitted labels unchanged + reviews still shown {"label":true,"reviewPending":2,"banner":false,"after":false}
+PASS after status submitted 1440x900: no horizontal overflow sw=1440 cw=1440
+PASS after status submitted 1440x900: status page only reads API (no mutation) nonGet=
+PASS after status draft 390x844: "ยังไม่ส่งใบสมัคร" exactly once count=1
+PASS after status draft 390x844: next step heading + instructions + primary continue link, no submit invite {"next":[true,true,true],"back":[{"href":"/","x":38,"y":402,"w":314,"h":54}],"oldInvite":false}
+PASS after status draft 390x844: does not look under review (no รอตรวจ / no review badges) {"pending":0,"notStarted":0,"afterSubmit":true}
+PASS after status draft 390x844: can submit without waiting YL explained once + 14-day approval condition {"waitYl":1,"banner":true,"deadline":true}
+PASS after status draft 390x844: no horizontal overflow sw=390 cw=390
+PASS after status draft 390x844: no tap target under 44px []
+PASS after status draft 390x844: status page only reads API (no mutation) nonGet=
+PASS after status submitted 390x844: real Submitted labels unchanged + reviews still shown {"label":true,"reviewPending":2,"banner":false,"after":false}
+PASS after status submitted 390x844: no horizontal overflow sw=390 cw=390
+PASS after status submitted 390x844: status page only reads API (no mutation) nonGet=
+PASS before messages 1440x900: duplicate new-question buttons (baseline defect) [{"text":"＋ เปิดคำถามใหม่","h":52,"w":162},{"text":"＋ เปิดคำถามแรก","h":52,"w":165}]
+PASS before messages 390x844: duplicate new-question buttons (baseline defect) [{"text":"＋ เปิดคำถามใหม่","h":54,"w":354},{"text":"＋ เปิดคำถามแรก","h":54,"w":165}]
+PASS after messages 1440x900: exactly one "เปิดคำถามใหม่" button when empty [{"text":"＋ เปิดคำถามใหม่","h":52,"w":162}]
+PASS after messages 1440x900: empty copy + privacy notice + FAQ link kept {"empty":true,"privacy":true,"faq":true}
+PASS after messages 1440x900: 4 filters visible (one horizontal tab bar) with >=44px targets {"tablist":{"left":300,"right":1392,"w":1092,"clientWidth":1090,"scrollWidth":1090,"overflows":false,"overflowX":"auto"},"rows":1,"tabs":["ทั้งหมด 0","รอทีมงานตอบ 0","รอคุณตอบกลับ 0","ปิดแล้ว 0"]}
+PASS after messages 1440x900: no page-level horizontal overflow page sw=1440 cw=1440
+PASS after messages 1440x900: no tap target under 44px []
+PASS after messages 390x844: exactly one "เปิดคำถามใหม่" button when empty [{"text":"＋ เปิดคำถามใหม่","h":54,"w":162}]
+PASS after messages 390x844: empty copy + privacy notice + FAQ link kept {"empty":true,"privacy":true,"faq":true}
+PASS after messages 390x844: 4 filters visible (2x2 grid, no internal overflow) with >=44px targets {"tablist":{"left":18,"right":372,"w":354,"clientWidth":352,"scrollWidth":352,"overflows":false,"overflowX":"visible"},"rows":2,"tabs":["ทั้งหมด 0","รอทีมงานตอบ 0","รอคุณตอบกลับ 0","ปิดแล้ว 0"]}
+PASS after messages 390x844: no page-level horizontal overflow page sw=390 cw=390
+PASS after messages 390x844: no tap target under 44px []
+PASS before help 1440x900: baseline mixes waiting into 4 steps with duplicate headings (defect) {"steps":4,"kickers":2,"faq":8}
+PASS before help 390x844: baseline mixes waiting into 4 steps with duplicate headings (defect) {"steps":4,"kickers":2,"faq":8}
+PASS after help 1440x900: 3 applicant steps in order [{"title":"ข้อมูลทั่วไป","caption":"กรอกข้อมูลพื้นฐานให้ครบถ้วน","h":183},{"title":"เลือก Workshop 2 อันที่สนใจ","caption":"เลือก Workshop ที่ใช่สำหรับคุณ","h":183},{"title":"ใบเสร็จสมัครค่าย","caption":"อัปโหลดหลักฐานการชำระเงิน","h":183}]
+PASS after help 1440x900: waiting confirmation is a separate band (no step number) {"heading":"หลังส่งแล้ว: รอการยืนยัน","text":"หลังส่งแล้ว: รอการยืนยัน ไม่ต้องส่งอะไรเพิ่ม รอเจ้าหน้าที่ตรวจสอบ ต้องได้รับอนุมัติภายใน 14 วันนับจากวันจองที่นั่งครั้งแรก","marginTop":20}
+PASS after help 1440x900: all 8 FAQs kept (incl. endorsement FAQ) ["กันที่นั่งกับยืนยันที่นั่งต่างกันอย่างไร?","กันที่นั่งได้นานแค่ไหน?","เข้าสู่ระบบอย่างไร ถ้าไม่ได้รับ OTP?","อัปโหลดไฟล์อะไรได้บ้าง?","จดหมายรับรองจากคริสตจักรต้องทำอย่างไร?","ไฟล์พร้อมใช้งาน แปลว่าใบสมัครผ่านแล้วหรือยัง?","แก้ไขใบสมัครได้ไหม?","ดูผลการสมัครและเหตุผลที่ต้องแก้ไขได้ที่ไหน?"]
+PASS after help 1440x900: duplicate kickers/aside/route card removed {"kickers":0,"aside":false,"route":false,"eyebrow":"คู่มือการสมัคร"}
+PASS after help 1440x900: card groups spaced 20-24px {"stepsGap":"20px","faqGap":"20px","afterMargin":20}
+PASS after help 1440x900: footer primary + messages buttons kept, accessible size {"links":[{"text":"กลับไปสมัคร YC Camp →","href":"https://register.thaiyc.com/","w":220,"h":52,"gapBefore":0},{"text":"ข้อความถึงทีมงาน","href":"/messages","w":194,"h":52,"gapBefore":0}],"gaps":[12]}
+PASS after help 1440x900: no horizontal overflow sw=1440 cw=1440
+PASS after help 1440x900: no tap target under 44px []
+PASS after help 390x844: 3 applicant steps in order [{"title":"ข้อมูลทั่วไป","caption":"กรอกข้อมูลพื้นฐานให้ครบถ้วน","h":149},{"title":"เลือก Workshop 2 อันที่สนใจ","caption":"เลือก Workshop ที่ใช่สำหรับคุณ","h":149},{"title":"ใบเสร็จสมัครค่าย","caption":"อัปโหลดหลักฐานการชำระเงิน","h":149}]
+PASS after help 390x844: waiting confirmation is a separate band (no step number) {"heading":"หลังส่งแล้ว: รอการยืนยัน","text":"หลังส่งแล้ว: รอการยืนยัน ไม่ต้องส่งอะไรเพิ่ม รอเจ้าหน้าที่ตรวจสอบ ต้องได้รับอนุมัติภายใน 14 วันนับจากวันจองที่นั่งครั้งแรก","marginTop":20}
+PASS after help 390x844: all 8 FAQs kept (incl. endorsement FAQ) ["กันที่นั่งกับยืนยันที่นั่งต่างกันอย่างไร?","กันที่นั่งได้นานแค่ไหน?","เข้าสู่ระบบอย่างไร ถ้าไม่ได้รับ OTP?","อัปโหลดไฟล์อะไรได้บ้าง?","จดหมายรับรองจากคริสตจักรต้องทำอย่างไร?","ไฟล์พร้อมใช้งาน แปลว่าใบสมัครผ่านแล้วหรือยัง?","แก้ไขใบสมัครได้ไหม?","ดูผลการสมัครและเหตุผลที่ต้องแก้ไขได้ที่ไหน?"]
+PASS after help 390x844: duplicate kickers/aside/route card removed {"kickers":0,"aside":false,"route":false,"eyebrow":"คู่มือการสมัคร"}
+PASS after help 390x844: card groups spaced 20-24px {"stepsGap":"20px","faqGap":"20px","afterMargin":20}
+PASS after help 390x844: footer primary + messages buttons kept, accessible size {"links":[{"text":"กลับไปสมัคร YC Camp →","href":"https://register.thaiyc.com/","w":354,"h":52,"gapBefore":0},{"text":"ข้อความถึงทีมงาน","href":"/messages","w":354,"h":52,"gapBefore":0}],"gaps":[10]}
+PASS after help 390x844: no horizontal overflow sw=390 cw=390
+PASS after help 390x844: no tap target under 44px []
+PASS before groups member 1440x900: baseline labelled member page "พื้นที่ YL" ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ผู้สมัคร YC Camp 2027 | เมนูหลัก | ใบสมัครของฉัน | สถานะใบสมัคร | ข้อความถึงทีมงาน | คู่มือการสมัคร | จัดการกลุ่ม | C | cand-incomplete@example.test | ผู้สมัคร YC Camp 2027 | อ
+PASS before groups member 390x844: baseline labelled member page "พื้นที่ YL" ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ใบสมัคร | สถานะ | ข้อความ | คู่มือ | จัดการกลุ่ม | พื้นที่ YL · กลุ่มของฉัน | กลุ่มของฉัน | กลับพื้นที่หลัก | ยังไม่ได้เข้ากลุ่ม | เมื่อผู้นำกลุ่มหรือฝ่ายรับสมัครเพิ่มคุณเข้าก
+PASS after groups member 1440x900: uses "กลุ่มของฉัน", eyebrow "พื้นที่ผู้สมัคร", never "พื้นที่ YL" {"h1":"กลุ่มของฉัน","eyebrow":"พื้นที่ผู้สมัคร","lead":null,"hasYl":false}
+PASS after groups member 1440x900: ungrouped empty state copy + no create button ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ผู้สมัคร YC Camp 2027 | เมนูหลัก | ใบสมัครของฉัน | สถานะใบสมัคร | ข้อความถึงทีมงาน | คู่มือการสมัคร | จัดการกลุ่ม | C | cand-incomplete@example.test | ผู้สมัคร YC Camp 2027 | ออกจากระบบ | พื้นที่ผู้สมัคร | กลุ่มของฉัน | กลับพื้นที่หลัก | ยังไม่ได้เข้ากลุ่ม | เมื่อผู้นำกลุ่ม (YL) เพิ่มคุณเข้ากลุ่ม กลุ่มของคุณจะแสดงที่นี่
+PASS after groups member 1440x900: menu kept per role + no overflow/small targets {"nav":["ใบสมัครของฉัน","สถานะใบสมัคร","ข้อความถึงทีมงาน","คู่มือการสมัคร","จัดการกลุ่ม"],"small":[]}
+PASS after groups YL 1440x900: YL eyebrow kept and management controls present {"h1":"กลุ่มของฉัน","eyebrow":"พื้นที่ YL · กลุ่มของฉัน","hasYl":true,"readOnly":false,"hasManage":true,"overflow":false,"lead":null,"bodyStart":"ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ผู้สมัคร YC Camp 2027 | เมนูหลัก | ใบสมัครของฉัน
+PASS after groups member-with-group 1440x900: read-only member sees no management, uses พื้นที่ผู้สมัคร {"h1":"กลุ่มของฉัน","eyebrow":"พื้นที่ผู้สมัคร","hasYl":false,"readOnly":true,"hasManage":false,"overflow":false,"lead":null,"bodyStart":"ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ผู้สมัคร YC Camp 2027 | เมนูหลัก | ใบสมัครของฉัน | สถานะ
+PASS after groups member 390x844: uses "กลุ่มของฉัน", eyebrow "พื้นที่ผู้สมัคร", never "พื้นที่ YL" {"h1":"กลุ่มของฉัน","eyebrow":"พื้นที่ผู้สมัคร","lead":null,"hasYl":false}
+PASS after groups member 390x844: ungrouped empty state copy + no create button ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ใบสมัคร | สถานะ | ข้อความ | คู่มือ | จัดการกลุ่ม | พื้นที่ผู้สมัคร | กลุ่มของฉัน | กลับพื้นที่หลัก | ยังไม่ได้เข้ากลุ่ม | เมื่อผู้นำกลุ่ม (YL) เพิ่มคุณเข้ากลุ่ม กลุ่มของคุณจะแสดงที่นี่
+PASS after groups member 390x844: menu kept per role + no overflow/small targets {"nav":["ใบสมัครของฉัน","สถานะใบสมัคร","ข้อความถึงทีมงาน","คู่มือการสมัคร","จัดการกลุ่ม"],"small":[]}
+PASS after groups YL 390x844: YL eyebrow kept and management controls present {"h1":"กลุ่มของฉัน","eyebrow":"พื้นที่ YL · กลุ่มของฉัน","hasYl":true,"readOnly":false,"hasManage":true,"overflow":false,"lead":null,"bodyStart":"ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ใบสมัคร | สถานะ | ข้อความ | คู่มือ | จัดการกลุ่ม
+PASS after groups member-with-group 390x844: read-only member sees no management, uses พื้นที่ผู้สมัคร {"h1":"กลุ่มของฉัน","eyebrow":"พื้นที่ผู้สมัคร","hasYl":false,"readOnly":true,"hasManage":false,"overflow":false,"lead":null,"bodyStart":"ข้ามไปยังเนื้อหา | Youth Challenge 2027 | ผู้สมัคร YC Camp 2027 | ใบสมัคร | สถานะ | ข้อความ | คู่มือ | จัดการกลุ่ม | พื้นท
+PASS focus audit root 1440x900: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit root 390x844: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit status 1440x900: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit status 390x844: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit messages 1440x900: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit messages 390x844: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit help 1440x900: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit help 390x844: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit groups 1440x900: all tabbed controls show focus indicator and are not obscured []
+PASS focus audit groups 390x844: all tabbed controls show focus indicator and are not obscured []
+PASS after help 390: Enter toggles FAQ summary open then closed {"open1":true,"open2":false}
+PASS after messages 1440x900: Enter opens modal, Escape closes, no submit/POST {"dialog":1,"closed":0,"posts":[]}
+PASS after messages 390x844: Enter opens modal, Escape closes, no submit/POST {"dialog":1,"closed":0,"posts":[]}
+PASS V3 chromium 1440x900: all 4 filters reachable/selectable, empty state stays, page has no horizontal overflow [{"f":"ทั้งหมด 0","sel":"ทั้งหมด 0","hit":true,"pageOverflow":false},{"f":"รอทีมงานตอบ 0","sel":"รอทีมงานตอบ 0","hit":true,"pageOverflow":false},{"f":"รอคุณตอบกลับ 0","sel":"รอคุณตอบกลับ 0","hit":true,"pageOverflow":false},{"f":"ปิดแล้ว 0","sel":"ปิดแล้ว 0","hit":true,"pageOverflow":false}]
+PASS V3 chromium 1440x900: single new-question button and no submit/POST while browsing filters {"oneButton":1,"posts":[]}
+PASS V3 chromium 1440x900: all filters stay within tab bar (no internal overflow, no page overflow) {"tablist":{"clientWidth":1090,"scrollWidth":1090,"left":300,"right":1392,"cssRowGap":"4px","cssColumnGap":"4px"},"page":{"sw":1440,"cw":1440}}
+PASS V3 chromium 390x844: all 4 filters reachable/selectable, empty state stays, page has no horizontal overflow [{"f":"ทั้งหมด 0","sel":"ทั้งหมด 0","hit":true,"pageOverflow":false},{"f":"รอทีมงานตอบ 0","sel":"รอทีมงานตอบ 0","hit":true,"pageOverflow":false},{"f":"รอคุณตอบกลับ 0","sel":"รอคุณตอบกลับ 0","hit":true,"pageOverflow":false},{"f":"ปิดแล้ว 0","sel":"ปิดแล้ว 0","hit":true,"pageOverflow":false}]
+PASS V3 chromium 390x844: single new-question button and no submit/POST while browsing filters {"oneButton":1,"posts":[]}
+PASS V3 chromium 390x844: all filters stay within tab bar (no internal overflow, no page overflow) {"tablist":{"clientWidth":352,"scrollWidth":352,"left":18,"right":372,"cssRowGap":"8px","cssColumnGap":"8px"},"page":{"sw":390,"cw":390}}
+PASS V3 chromium 390x844: filter button gaps >= 8px both axes, targets >= 44px, no internal/page overflow {"gaps":{"horizontal":[8,8],"vertical":[8,8]},"minHGap":8,"minVGap":8,"css":{"row":"8px","column":"8px"},"tabs":[{"w":168,"h":44},{"w":168,"h":44},{"w":168,"h":44},{"w":168,"h":44}]}
+PASS V3 chromium 390x844: open modal then close without sending (no POST) {"openDialog":1,"closed":0,"posts":[]}
+PASS V3 webkit 1440x900: all 4 filters reachable/selectable, empty state stays, page has no horizontal overflow [{"f":"ทั้งหมด 0","sel":"ทั้งหมด 0","hit":true,"pageOverflow":false},{"f":"รอทีมงานตอบ 0","sel":"รอทีมงานตอบ 0","hit":true,"pageOverflow":false},{"f":"รอคุณตอบกลับ 0","sel":"รอคุณตอบกลับ 0","hit":true,"pageOverflow":false},{"f":"ปิดแล้ว 0","sel":"ปิดแล้ว 0","hit":true,"pageOverflow":false}]
+PASS V3 webkit 1440x900: single new-question button and no submit/POST while browsing filters {"oneButton":1,"posts":[]}
+PASS V3 webkit 1440x900: all filters stay within tab bar (no internal overflow, no page overflow) {"tablist":{"clientWidth":1090,"scrollWidth":1090,"left":300,"right":1392,"cssRowGap":"4px","cssColumnGap":"4px"},"page":{"sw":1440,"cw":1440}}
+PASS V3 webkit 390x844: all 4 filters reachable/selectable, empty state stays, page has no horizontal overflow [{"f":"ทั้งหมด 0","sel":"ทั้งหมด 0","hit":true,"pageOverflow":false},{"f":"รอทีมงานตอบ 0","sel":"รอทีมงานตอบ 0","hit":true,"pageOverflow":false},{"f":"รอคุณตอบกลับ 0","sel":"รอคุณตอบกลับ 0","hit":true,"pageOverflow":false},{"f":"ปิดแล้ว 0","sel":"ปิดแล้ว 0","hit":true,"pageOverflow":false}]
+PASS V3 webkit 390x844: single new-question button and no submit/POST while browsing filters {"oneButton":1,"posts":[]}
+PASS V3 webkit 390x844: all filters stay within tab bar (no internal overflow, no page overflow) {"tablist":{"clientWidth":352,"scrollWidth":352,"left":18,"right":372,"cssRowGap":"8px","cssColumnGap":"8px"},"page":{"sw":390,"cw":390}}
+PASS V3 webkit 390x844: filter button gaps >= 8px both axes, targets >= 44px, no internal/page overflow {"gaps":{"horizontal":[8,8],"vertical":[8,8]},"minHGap":8,"minVGap":8,"css":{"row":"8px","column":"8px"},"tabs":[{"w":168,"h":44},{"w":168,"h":44},{"w":168,"h":44},{"w":168,"h":44}]}
+PASS V3 webkit 390x844: open modal then close without sending (no POST) {"openDialog":1,"closed":0,"posts":[]}
+SUMMARY pass=138/138 fail=0

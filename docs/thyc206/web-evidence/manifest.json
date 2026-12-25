@@ -1,6 +1,6 @@
 {
   "baseSha": "020a8efe2d4e3050df4fb13bc8dca9da2a1a7f87",
-  "fixedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+  "fixedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
   "env": "local web (next start) + local API 127.0.0.1:18193/18206 + seeded Postgres 127.0.0.1:55692; synthetic data",
   "shots": [
     {
@@ -36,7 +36,7 @@
       "page": "/",
       "viewport": "1440×900",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -56,7 +56,7 @@
       "page": "/",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -124,7 +124,7 @@
       "page": "/messages",
       "viewport": "1440×900",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -136,7 +136,7 @@
       "page": "/messages",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -172,7 +172,7 @@
       "page": "/help",
       "viewport": "1440×900",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -184,7 +184,7 @@
       "page": "/help",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -220,7 +220,7 @@
       "page": "/yl/groups",
       "viewport": "1440×900",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -232,7 +232,7 @@
       "page": "/yl/groups",
       "viewport": "1440×900",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -244,7 +244,7 @@
       "page": "/yl/groups",
       "viewport": "1440×900",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -256,7 +256,7 @@
       "page": "/yl/groups",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -268,7 +268,7 @@
       "page": "/yl/groups",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -280,7 +280,7 @@
       "page": "/yl/groups",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf",
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2",
       "fullPage": false
     },
     {
@@ -288,21 +288,21 @@
       "page": "/help",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf"
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2"
     },
     {
       "name": "after-messages-modal-390x844",
       "page": "/messages",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf"
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2"
     },
     {
       "name": "after-messages-webkit-modal-390x844",
       "page": "/messages",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf"
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2"
     },
     {
       "file": "after-messages-webkit-1440x900.png",
@@ -317,7 +317,7 @@
       "page": "/messages",
       "viewport": "390×844",
       "tag": "after",
-      "testedSha": "10e35b7cf233d12c8dafe79f28d0ba3aa3ef22bf"
+      "testedSha": "5663fc4e8fe5072afc69e53bcedbb966e446dcc2"
     }
   ],
   "pages": {
@@ -1857,22 +1857,22 @@
         {
           "text": "ทั้งหมด 0",
           "h": 44,
-          "w": 170
+          "w": 168
         },
         {
           "text": "รอทีมงานตอบ 0",
           "h": 44,
-          "w": 170
+          "w": 168
         },
         {
           "text": "รอคุณตอบกลับ 0",
           "h": 44,
-          "w": 170
+          "w": 168
         },
         {
           "text": "ปิดแล้ว 0",
           "h": 44,
-          "w": 170
+          "w": 168
         },
         {
           "text": "＋ เปิดคำถามใหม่",
@@ -1896,36 +1896,36 @@
         {
           "text": "ทั้งหมด 0",
           "x": 23,
-          "right": 193,
+          "right": 191,
           "top": 230,
-          "w": 170,
+          "w": 168,
           "h": 44,
           "selected": "true"
         },
         {
           "text": "รอทีมงานตอบ 0",
-          "x": 197,
+          "x": 199,
           "right": 367,
           "top": 230,
-          "w": 170,
+          "w": 168,
           "h": 44,
           "selected": "false"
         },
         {
           "text": "รอคุณตอบกลับ 0",
           "x": 23,
-          "right": 193,
-          "top": 278,
-          "w": 170,
+          "right": 191,
+          "top": 282,
+          "w": 168,
           "h": 44,
           "selected": "false"
         },
         {
           "text": "ปิดแล้ว 0",
-          "x": 197,
+          "x": 199,
           "right": 367,
-          "top": 278,
-          "w": 170,
+          "top": 282,
+          "w": 168,
           "h": 44,
           "selected": "false"
         }
@@ -2331,13 +2331,17 @@
         "clientWidth": 1090,
         "scrollWidth": 1090,
         "left": 300,
-        "right": 1392
+        "right": 1392,
+        "cssRowGap": "4px",
+        "cssColumnGap": "4px"
       },
       "tabs": [
         {
           "label": "ทั้งหมด 0",
           "left": 305,
           "right": 393,
+          "top": 170,
+          "bottom": 214,
           "width": 88,
           "height": 44,
           "selected": "true",
@@ -2347,6 +2351,8 @@
           "label": "รอทีมงานตอบ 0",
           "left": 397,
           "right": 528,
+          "top": 170,
+          "bottom": 214,
           "width": 130,
           "height": 44,
           "selected": "false",
@@ -2356,6 +2362,8 @@
           "label": "รอคุณตอบกลับ 0",
           "left": 532,
           "right": 670,
+          "top": 170,
+          "bottom": 214,
           "width": 138,
           "height": 44,
           "selected": "false",
@@ -2365,12 +2373,25 @@
           "label": "ปิดแล้ว 0",
           "left": 674,
           "right": 761,
+          "top": 170,
+          "bottom": 214,
           "width": 87,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
         }
       ],
+      "gaps": {
+        "horizontal": [
+          4,
+          138.2,
+          280.4,
+          4,
+          146.2,
+          4
+        ],
+        "vertical": []
+      },
       "results": [
         {
           "filter": "ทั้งหมด 0",
@@ -2477,23 +2498,29 @@
         "clientWidth": 352,
         "scrollWidth": 352,
         "left": 18,
-        "right": 372
+        "right": 372,
+        "cssRowGap": "8px",
+        "cssColumnGap": "8px"
       },
       "tabs": [
         {
           "label": "ทั้งหมด 0",
           "left": 23,
-          "right": 193,
-          "width": 170,
+          "right": 191,
+          "top": 230,
+          "bottom": 274,
+          "width": 168,
           "height": 44,
           "selected": "true",
           "selectedNow": "ปิดแล้ว 0"
         },
         {
           "label": "รอทีมงานตอบ 0",
-          "left": 197,
+          "left": 199,
           "right": 367,
-          "width": 170,
+          "top": 230,
+          "bottom": 274,
+          "width": 168,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
@@ -2501,22 +2528,36 @@
         {
           "label": "รอคุณตอบกลับ 0",
           "left": 23,
-          "right": 193,
-          "width": 170,
+          "right": 191,
+          "top": 282,
+          "bottom": 326,
+          "width": 168,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
         },
         {
           "label": "ปิดแล้ว 0",
-          "left": 197,
+          "left": 199,
           "right": 367,
-          "width": 170,
+          "top": 282,
+          "bottom": 326,
+          "width": 168,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
         }
       ],
+      "gaps": {
+        "horizontal": [
+          8,
+          8
+        ],
+        "vertical": [
+          8,
+          8
+        ]
+      },
       "results": [
         {
           "filter": "ทั้งหมด 0",
@@ -2524,7 +2565,7 @@
           "ariaSelected": "true",
           "tabRect": {
             "left": 23,
-            "right": 193,
+            "right": 191,
             "top": 230,
             "bottom": 274
           },
@@ -2532,7 +2573,7 @@
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2547,7 +2588,7 @@
           "selected": "รอทีมงานตอบ 0",
           "ariaSelected": "true",
           "tabRect": {
-            "left": 197,
+            "left": 199,
             "right": 367,
             "top": 230,
             "bottom": 274
@@ -2556,7 +2597,7 @@
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2572,15 +2613,15 @@
           "ariaSelected": "true",
           "tabRect": {
             "left": 23,
-            "right": 193,
-            "top": 278,
-            "bottom": 322
+            "right": 191,
+            "top": 282,
+            "bottom": 326
           },
           "tablistRect": {
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2595,16 +2636,16 @@
           "selected": "ปิดแล้ว 0",
           "ariaSelected": "true",
           "tabRect": {
-            "left": 197,
+            "left": 199,
             "right": 367,
-            "top": 278,
-            "bottom": 322
+            "top": 282,
+            "bottom": 326
           },
           "tablistRect": {
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2623,13 +2664,17 @@
         "clientWidth": 1090,
         "scrollWidth": 1090,
         "left": 300,
-        "right": 1392
+        "right": 1392,
+        "cssRowGap": "4px",
+        "cssColumnGap": "4px"
       },
       "tabs": [
         {
           "label": "ทั้งหมด 0",
           "left": 305,
           "right": 393,
+          "top": 170,
+          "bottom": 214,
           "width": 88,
           "height": 44,
           "selected": "true",
@@ -2639,6 +2684,8 @@
           "label": "รอทีมงานตอบ 0",
           "left": 397,
           "right": 528,
+          "top": 170,
+          "bottom": 214,
           "width": 130,
           "height": 44,
           "selected": "false",
@@ -2648,6 +2695,8 @@
           "label": "รอคุณตอบกลับ 0",
           "left": 532,
           "right": 670,
+          "top": 170,
+          "bottom": 214,
           "width": 138,
           "height": 44,
           "selected": "false",
@@ -2657,12 +2706,25 @@
           "label": "ปิดแล้ว 0",
           "left": 674,
           "right": 761,
+          "top": 170,
+          "bottom": 214,
           "width": 87,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
         }
       ],
+      "gaps": {
+        "horizontal": [
+          4,
+          138.2,
+          280.4,
+          4,
+          146.2,
+          4
+        ],
+        "vertical": []
+      },
       "results": [
         {
           "filter": "ทั้งหมด 0",
@@ -2769,23 +2831,29 @@
         "clientWidth": 352,
         "scrollWidth": 352,
         "left": 18,
-        "right": 372
+        "right": 372,
+        "cssRowGap": "8px",
+        "cssColumnGap": "8px"
       },
       "tabs": [
         {
           "label": "ทั้งหมด 0",
           "left": 23,
-          "right": 193,
-          "width": 170,
+          "right": 191,
+          "top": 230,
+          "bottom": 274,
+          "width": 168,
           "height": 44,
           "selected": "true",
           "selectedNow": "ปิดแล้ว 0"
         },
         {
           "label": "รอทีมงานตอบ 0",
-          "left": 197,
+          "left": 199,
           "right": 367,
-          "width": 170,
+          "top": 230,
+          "bottom": 274,
+          "width": 168,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
@@ -2793,22 +2861,36 @@
         {
           "label": "รอคุณตอบกลับ 0",
           "left": 23,
-          "right": 193,
-          "width": 170,
+          "right": 191,
+          "top": 282,
+          "bottom": 326,
+          "width": 168,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
         },
         {
           "label": "ปิดแล้ว 0",
-          "left": 197,
+          "left": 199,
           "right": 367,
-          "width": 170,
+          "top": 282,
+          "bottom": 326,
+          "width": 168,
           "height": 44,
           "selected": "false",
           "selectedNow": "ปิดแล้ว 0"
         }
       ],
+      "gaps": {
+        "horizontal": [
+          8,
+          8
+        ],
+        "vertical": [
+          8,
+          8
+        ]
+      },
       "results": [
         {
           "filter": "ทั้งหมด 0",
@@ -2816,7 +2898,7 @@
           "ariaSelected": "true",
           "tabRect": {
             "left": 23,
-            "right": 193,
+            "right": 191,
             "top": 230,
             "bottom": 274
           },
@@ -2824,7 +2906,7 @@
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2839,7 +2921,7 @@
           "selected": "รอทีมงานตอบ 0",
           "ariaSelected": "true",
           "tabRect": {
-            "left": 197,
+            "left": 199,
             "right": 367,
             "top": 230,
             "bottom": 274
@@ -2848,7 +2930,7 @@
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2864,15 +2946,15 @@
           "ariaSelected": "true",
           "tabRect": {
             "left": 23,
-            "right": 193,
-            "top": 278,
-            "bottom": 322
+            "right": 191,
+            "top": 282,
+            "bottom": 326
           },
           "tablistRect": {
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -2887,16 +2969,16 @@
           "selected": "ปิดแล้ว 0",
           "ariaSelected": "true",
           "tabRect": {
-            "left": 197,
+            "left": 199,
             "right": 367,
-            "top": 278,
-            "bottom": 322
+            "top": 282,
+            "bottom": 326
           },
           "tablistRect": {
             "left": 18,
             "right": 372,
             "top": 225,
-            "bottom": 326
+            "bottom": 330
           },
           "hitInsideTab": true,
           "pageOverflow": false,
@@ -3535,7 +3617,7 @@
     {
       "name": "V3 chromium 1440x900: all filters stay within tab bar (no internal overflow, no page overflow)",
       "ok": true,
-      "detail": "{\"tablist\":{\"clientWidth\":1090,\"scrollWidth\":1090,\"left\":300,\"right\":1392},\"page\":{\"sw\":1440,\"cw\":1440}}"
+      "detail": "{\"tablist\":{\"clientWidth\":1090,\"scrollWidth\":1090,\"left\":300,\"right\":1392,\"cssRowGap\":\"4px\",\"cssColumnGap\":\"4px\"},\"page\":{\"sw\":1440,\"cw\":1440}}"
     },
     {
       "name": "V3 chromium 390x844: all 4 filters reachable/selectable, empty state stays, page has no horizontal overflow",
@@ -3550,7 +3632,12 @@
     {
       "name": "V3 chromium 390x844: all filters stay within tab bar (no internal overflow, no page overflow)",
       "ok": true,
-      "detail": "{\"tablist\":{\"clientWidth\":352,\"scrollWidth\":352,\"left\":18,\"right\":372},\"page\":{\"sw\":390,\"cw\":390}}"
+      "detail": "{\"tablist\":{\"clientWidth\":352,\"scrollWidth\":352,\"left\":18,\"right\":372,\"cssRowGap\":\"8px\",\"cssColumnGap\":\"8px\"},\"page\":{\"sw\":390,\"cw\":390}}"
+    },
+    {
+      "name": "V3 chromium 390x844: filter button gaps >= 8px both axes, targets >= 44px, no internal/page overflow",
+      "ok": true,
+      "detail": "{\"gaps\":{\"horizontal\":[8,8],\"vertical\":[8,8]},\"minHGap\":8,\"minVGap\":8,\"css\":{\"row\":\"8px\",\"column\":\"8px\"},\"tabs\":[{\"w\":168,\"h\":44},{\"w\":168,\"h\":44},{\"w\":168,\"h\":44},{\"w\":168,\"h\":44}]}"
     },
     {
       "name": "V3 chromium 390x844: open modal then close without sending (no POST)",
@@ -3570,7 +3657,7 @@
     {
       "name": "V3 webkit 1440x900: all filters stay within tab bar (no internal overflow, no page overflow)",
       "ok": true,
-      "detail": "{\"tablist\":{\"clientWidth\":1090,\"scrollWidth\":1090,\"left\":300,\"right\":1392},\"page\":{\"sw\":1440,\"cw\":1440}}"
+      "detail": "{\"tablist\":{\"clientWidth\":1090,\"scrollWidth\":1090,\"left\":300,\"right\":1392,\"cssRowGap\":\"4px\",\"cssColumnGap\":\"4px\"},\"page\":{\"sw\":1440,\"cw\":1440}}"
     },
     {
       "name": "V3 webkit 390x844: all 4 filters reachable/selectable, empty state stays, page has no horizontal overflow",
@@ -3585,7 +3672,12 @@
     {
       "name": "V3 webkit 390x844: all filters stay within tab bar (no internal overflow, no page overflow)",
       "ok": true,
-      "detail": "{\"tablist\":{\"clientWidth\":352,\"scrollWidth\":352,\"left\":18,\"right\":372},\"page\":{\"sw\":390,\"cw\":390}}"
+      "detail": "{\"tablist\":{\"clientWidth\":352,\"scrollWidth\":352,\"left\":18,\"right\":372,\"cssRowGap\":\"8px\",\"cssColumnGap\":\"8px\"},\"page\":{\"sw\":390,\"cw\":390}}"
+    },
+    {
+      "name": "V3 webkit 390x844: filter button gaps >= 8px both axes, targets >= 44px, no internal/page overflow",
+      "ok": true,
+      "detail": "{\"gaps\":{\"horizontal\":[8,8],\"vertical\":[8,8]},\"minHGap\":8,\"minVGap\":8,\"css\":{\"row\":\"8px\",\"column\":\"8px\"},\"tabs\":[{\"w\":168,\"h\":44},{\"w\":168,\"h\":44},{\"w\":168,\"h\":44},{\"w\":168,\"h\":44}]}"
     },
     {
       "name": "V3 webkit 390x844: open modal then close without sending (no POST)",
@@ -3594,8 +3686,8 @@
     }
   ],
   "summary": {
-    "total": 136,
-    "pass": 136,
+    "total": 138,
+    "pass": 138,
     "fail": 0,
     "failed": []
   }
