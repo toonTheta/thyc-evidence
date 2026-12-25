@@ -1,0 +1,343 @@
+{
+  "card": "THYC-198",
+  "phases": {
+    "before": {
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc198-before-group-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:58:48.495Z",
+          "card": "THYC-198",
+          "phase": "before",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+          "step": "YL group detail",
+          "viewport": "1440×900",
+          "state": "active YL group leader (synthetic user F)",
+          "caption": "THYC-198 before · /yl/groups/[id] · active YL leader · text link «จดหมายรับรองของกลุ่ม» ตัวเล็กใน .meta · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc198-before-group-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:58:51.084Z",
+          "card": "THYC-198",
+          "phase": "before",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+          "step": "YL group detail",
+          "viewport": "390×844",
+          "state": "active YL group leader (synthetic user F)",
+          "caption": "THYC-198 before · /yl/groups/[id] · active YL leader · text link «จดหมายรับรองของกลุ่ม» ตัวเล็กใน .meta · 390×844 · Web 76a702d / API e2a8aa2"
+        }
+      ]
+    },
+    "after": {
+      "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc198-after-group-1440x900.png",
+          "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:59:33.101Z",
+          "card": "THYC-198",
+          "phase": "after",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+          "step": "YL group detail",
+          "viewport": "1440×900",
+          "state": "active YL group leader (synthetic user F)",
+          "caption": "THYC-198 after · /yl/groups/[id] · active YL leader · action card «ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม» มีไอคอน+chevron · 1440×900 · Web e65b899 / API e2a8aa2"
+        },
+        {
+          "file": "thyc198-after-group-390x844.png",
+          "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:59:35.702Z",
+          "card": "THYC-198",
+          "phase": "after",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+          "step": "YL group detail",
+          "viewport": "390×844",
+          "state": "active YL group leader (synthetic user F)",
+          "caption": "THYC-198 after · /yl/groups/[id] · active YL leader · action card «ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม» มีไอคอน+chevron · 390×844 · Web e65b899 / API e2a8aa2"
+        },
+        {
+          "file": "thyc198-after-focus-1440x900.png",
+          "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:59:37.090Z",
+          "card": "THYC-198",
+          "phase": "after",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+          "step": "YL group detail focus state",
+          "viewport": "1440×900",
+          "state": "keyboard Tab focus on next-step action (synthetic user F)",
+          "caption": "THYC-198 after · /yl/groups/[id] · keyboard Tab focus on «ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม» มี focus ring ชัด · 1440×900 · Web e65b899 / API e2a8aa2"
+        },
+        {
+          "file": "thyc198-after-endorsement-1440x900.png",
+          "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:59:38.157Z",
+          "card": "THYC-198",
+          "phase": "after",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194/endorsement",
+          "step": "Group endorsement route after Enter",
+          "viewport": "1440×900",
+          "state": "keyboard Enter navigation (synthetic user F)",
+          "caption": "THYC-198 after · /yl/groups/[id]/endorsement · หลังกด Enter ที่ action สำเร็จ · 1440×900 · Web e65b899 / API e2a8aa2"
+        },
+        {
+          "file": "thyc198-after-readonly-member-1440x900.png",
+          "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:59:40.220Z",
+          "card": "THYC-198",
+          "phase": "after",
+          "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+          "step": "YL group detail read-only member",
+          "viewport": "1440×900",
+          "state": "non-leader member (synthetic user A)",
+          "caption": "THYC-198 after · /yl/groups/[id] · read-only member ไม่เห็น action จดหมายรับรอง · 1440×900 · Web e65b899 / API e2a8aa2"
+        }
+      ],
+      "checks": [
+        {
+          "name": "after leader 1440x900: privacy note and group status copy remain",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 1440x900: next-step action present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 1440x900: href unchanged",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 1440x900: visible next-step and title text",
+          "ok": true,
+          "detail": "ขั้นตอนถัดไป\nจดหมายรับรองของกลุ่ม"
+        },
+        {
+          "name": "after leader 1440x900: icon and chevron aria-hidden",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 1440x900: touch target >=44px",
+          "ok": true,
+          "detail": "{\"x\":302,\"y\":948.984375,\"width\":1088,\"height\":66}"
+        },
+        {
+          "name": "after leader 1440x900: no old plain link name",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 1440x900: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc198-after-group-1440x900.png",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 390x844: privacy note and group status copy remain",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 390x844: next-step action present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 390x844: href unchanged",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 390x844: visible next-step and title text",
+          "ok": true,
+          "detail": "ขั้นตอนถัดไป\nจดหมายรับรองของกลุ่ม"
+        },
+        {
+          "name": "after leader 390x844: icon and chevron aria-hidden",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 390x844: touch target >=44px",
+          "ok": true,
+          "detail": "{\"x\":16,\"y\":1150.515625,\"width\":358,\"height\":66}"
+        },
+        {
+          "name": "after leader 390x844: no old plain link name",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after leader 390x844: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc198-after-group-390x844.png",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after V4 Tab reaches endorsement action",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after V4 focused action has visible focus ring",
+          "ok": true,
+          "detail": "{\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(31, 88, 176)\",\"outlineOffset\":\"3px\"}"
+        },
+        {
+          "name": "after V4 focused action no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc198-after-focus-1440x900.png",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after V4 Enter navigates to endorsement route",
+          "ok": true,
+          "detail": "http://127.0.0.1:3060/yl/groups/10000000-0000-4000-8000-000000000194/endorsement"
+        },
+        {
+          "name": "after V4 endorsement route no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc198-after-endorsement-1440x900.png",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after V3 read-only member sees no endorsement action",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after V3 read-only member no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc198-after-readonly-member-1440x900.png",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "thyc198-before-group-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:58:48.495Z",
+      "card": "THYC-198",
+      "phase": "before",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+      "step": "YL group detail",
+      "viewport": "1440×900",
+      "state": "active YL group leader (synthetic user F)",
+      "caption": "THYC-198 before · /yl/groups/[id] · active YL leader · text link «จดหมายรับรองของกลุ่ม» ตัวเล็กใน .meta · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc198-before-group-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:58:51.084Z",
+      "card": "THYC-198",
+      "phase": "before",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+      "step": "YL group detail",
+      "viewport": "390×844",
+      "state": "active YL group leader (synthetic user F)",
+      "caption": "THYC-198 before · /yl/groups/[id] · active YL leader · text link «จดหมายรับรองของกลุ่ม» ตัวเล็กใน .meta · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc198-after-group-1440x900.png",
+      "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:59:33.101Z",
+      "card": "THYC-198",
+      "phase": "after",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+      "step": "YL group detail",
+      "viewport": "1440×900",
+      "state": "active YL group leader (synthetic user F)",
+      "caption": "THYC-198 after · /yl/groups/[id] · active YL leader · action card «ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม» มีไอคอน+chevron · 1440×900 · Web e65b899 / API e2a8aa2"
+    },
+    {
+      "file": "thyc198-after-group-390x844.png",
+      "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:59:35.702Z",
+      "card": "THYC-198",
+      "phase": "after",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+      "step": "YL group detail",
+      "viewport": "390×844",
+      "state": "active YL group leader (synthetic user F)",
+      "caption": "THYC-198 after · /yl/groups/[id] · active YL leader · action card «ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม» มีไอคอน+chevron · 390×844 · Web e65b899 / API e2a8aa2"
+    },
+    {
+      "file": "thyc198-after-focus-1440x900.png",
+      "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:59:37.090Z",
+      "card": "THYC-198",
+      "phase": "after",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+      "step": "YL group detail focus state",
+      "viewport": "1440×900",
+      "state": "keyboard Tab focus on next-step action (synthetic user F)",
+      "caption": "THYC-198 after · /yl/groups/[id] · keyboard Tab focus on «ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม» มี focus ring ชัด · 1440×900 · Web e65b899 / API e2a8aa2"
+    },
+    {
+      "file": "thyc198-after-endorsement-1440x900.png",
+      "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:59:38.157Z",
+      "card": "THYC-198",
+      "phase": "after",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194/endorsement",
+      "step": "Group endorsement route after Enter",
+      "viewport": "1440×900",
+      "state": "keyboard Enter navigation (synthetic user F)",
+      "caption": "THYC-198 after · /yl/groups/[id]/endorsement · หลังกด Enter ที่ action สำเร็จ · 1440×900 · Web e65b899 / API e2a8aa2"
+    },
+    {
+      "file": "thyc198-after-readonly-member-1440x900.png",
+      "testedWeb": "e65b8994c2e82d1d8d9171e58c62c15e5250e2e7",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:59:40.220Z",
+      "card": "THYC-198",
+      "phase": "after",
+      "route": "/yl/groups/10000000-0000-4000-8000-000000000194",
+      "step": "YL group detail read-only member",
+      "viewport": "1440×900",
+      "state": "non-leader member (synthetic user A)",
+      "caption": "THYC-198 after · /yl/groups/[id] · read-only member ไม่เห็น action จดหมายรับรอง · 1440×900 · Web e65b899 / API e2a8aa2"
+    }
+  ]
+}
