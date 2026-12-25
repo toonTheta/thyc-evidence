@@ -1,0 +1,55 @@
+?   	github.com/Thai-YC/registration-api/cmd/api	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/endorsement-pdf	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/expiry	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/file-scan	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/mcp-admin	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/reference-codes	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/staff	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/workshop	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/admissionsreview	0.481s
+ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	0.479s
+ok  	github.com/Thai-YC/registration-api/internal/applicantrole	0.482s
+ok  	github.com/Thai-YC/registration-api/internal/applicantview	0.480s
+ok  	github.com/Thai-YC/registration-api/internal/application	0.402s
+?   	github.com/Thai-YC/registration-api/internal/approval	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/approvalemail	0.378s
+ok  	github.com/Thai-YC/registration-api/internal/audit	0.400s
+ok  	github.com/Thai-YC/registration-api/internal/auth	0.391s
+ok  	github.com/Thai-YC/registration-api/internal/botcheck	0.357s
+ok  	github.com/Thai-YC/registration-api/internal/config	0.355s
+ok  	github.com/Thai-YC/registration-api/internal/dashboard	0.393s
+?   	github.com/Thai-YC/registration-api/internal/database	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/email	0.392s
+ok  	github.com/Thai-YC/registration-api/internal/endorsement	0.465s
+ok  	github.com/Thai-YC/registration-api/internal/endorsementpdf	0.636s
+?   	github.com/Thai-YC/registration-api/internal/endorsementpdf/processor	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/expiry	0.402s
+ok  	github.com/Thai-YC/registration-api/internal/files	0.505s
+?   	github.com/Thai-YC/registration-api/internal/files/readiness	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/groups	0.382s
+?   	github.com/Thai-YC/registration-api/internal/groups/readiness	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/httplog	2.583s
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	0.579s
+ok  	github.com/Thai-YC/registration-api/internal/operations	0.383s
+?   	github.com/Thai-YC/registration-api/internal/operatorauth	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/paymentreview	0.394s
+?   	github.com/Thai-YC/registration-api/internal/policylock	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/referencecode	0.401s
+ok  	github.com/Thai-YC/registration-api/internal/registration	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/reservation	0.400s
+ok  	github.com/Thai-YC/registration-api/internal/scanfailureemail	0.401s
+ok  	github.com/Thai-YC/registration-api/internal/scanqueue	0.410s
+ok  	github.com/Thai-YC/registration-api/internal/staff	1.798s
+ok  	github.com/Thai-YC/registration-api/internal/staffcli	0.340s
+ok  	github.com/Thai-YC/registration-api/internal/staffprofile	0.413s
+ok  	github.com/Thai-YC/registration-api/internal/submission	0.474s
+ok  	github.com/Thai-YC/registration-api/internal/support	0.404s
+?   	github.com/Thai-YC/registration-api/internal/testsupport	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/workshop	0.389s
+ok  	github.com/Thai-YC/registration-api/internal/workshopcli	0.354s
+?   	github.com/Thai-YC/registration-api/tools/mcp-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc11-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc1257-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc51-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc5355-evidence	[no test files]

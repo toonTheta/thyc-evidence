@@ -1,0 +1,719 @@
+
+> registration-web@0.1.0 test /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc208-web
+> vitest run && node --test tooling/eslint/*.spec.mjs && node --test tooling/ux/*.spec.mjs
+
+
+ RUN  v5.0.2 /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc208-web
+
+ ❯ src/modules/groups/components/Workspace/index.spec.tsx (45 tests | 1 failed) 17207ms
+   × handles reference conflict generically, reloads the group and rate limit shows retry time 1325ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/modules/groups/components/Workspace/index.spec.tsx > handles reference conflict generically, reloads the group and rate limit shows retry time
+TestingLibraryElementError: Unable to find role="button" and name "ยืนยันเพิ่มเข้ากลุ่ม"
+
+Ignored nodes: comments, script, style
+[36m<body[39m
+  [33mstyle[39m=[32m""[39m
+[36m>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"_page_4fee51"[39m
+      [33mlang[39m=[32m"th"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"_hero_4fee51"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_heroText_4fee51"[39m
+        [36m>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"_eyebrow_4fee51"[39m
+          [36m>[39m
+            [0mพื้นที่ YL · กลุ่มของฉัน[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"_title_4fee51"[39m
+          [36m>[39m
+            [0mกลุ่มของฉัน[0m
+          [36m</h1>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"_link_6a876a _link_subtle_6a876a _backLink_4fee51"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [0mกลับพื้นที่หลัก[0m
+        [36m</a>[39m
+      [36m</header>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"สมาชิกในกลุ่ม"[39m
+        [33mclass[39m=[32m"_groupCard_4fee51"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_cardHead_4fee51"[39m
+        [36m>[39m
+          [36m<div>[39m
+            [36m<h2[39m
+              [33mclass[39m=[32m"_cardTitle_4fee51"[39m
+            [36m>[39m
+              [0mสมาชิก[0m
+            [36m</h2>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_helper_4fee51 _helperReady_4fee51"[39m
+            [36m>[39m
+              [0mครบจำนวนแล้ว[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"_badge_339145 _badge_success_339145 _countBadge_4fee51"[39m
+          [36m>[39m
+            [0m3 / 5 คน[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<ul[39m
+          [33mclass[39m=[32m"_memberList_4fee51"[39m
+        [36m>[39m
+          [36m<li[39m
+            [33mclass[39m=[32m"_memberRow_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"_avatar_4fee51"[39m
+            [36m>[39m
+              [0mค[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_rowMain_4fee51"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_name_4fee51"[39m
+              [36m>[39m
+                [0mคุณ[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_badge_339145 _badge_neutral_339145 _leaderBadge_4fee51"[39m
+            [36m>[39m
+              [0mผู้นำกลุ่ม[0m
+            [36m</span>[39m
+          [36m</li>[39m
+          [36m<li[39m
+            [33mclass[39m=[32m"_memberRow_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"_avatar_4fee51"[39m
+            [36m>[39m
+              [0mM[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_rowMain_4fee51"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33maria-label[39m=[32m"M1 Synthetic · เลือก Workshop ให้สมาชิก"[39m
+                [33mclass[39m=[32m"_link_6a876a _link_inline_6a876a _nameLink_4fee51"[39m
+                [33mhref[39m=[32m"/yl/groups/g1/members/M1/workshops"[39m
+                [33mtitle[39m=[32m"เลือก Workshop ให้สมาชิก"[39m
+              [36m>[39m
+                [0mM1 Synthetic[0m
+              [36m</a>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ถอนออกจากกลุ่ม"[39m
+              [33mclass[39m=[32m"_button_339145 _button_ghost_339145 _textAction_4fee51"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [0mนำออก[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</li>[39m
+          [36m<li[39m
+            [33mclass[39m=[32m"_memberRow_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"_avatar_4fee51"[39m
+            [36m>[39m
+              [0mM[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_rowMain_4fee51"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33maria-label[39m=[32m"M2 Synthetic · เลือก Workshop ให้สมาชิก"[39m
+                [33mclass[39m=[32m"_link_6a876a _link_inline_6a876a _nameLink_4fee51"[39m
+                [33mhref[39m=[32m"/yl/groups/g1/members/M2/workshops"[39m
+                [33mtitle[39m=[32m"เลือก Workshop ให้สมาชิก"[39m
+              [36m>[39m
+                [0mM2 Synthetic[0m
+              [36m</a>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ถอนออกจากกลุ่ม"[39m
+              [33mclass[39m=[32m"_button_339145 _button_ghost_339145 _textAction_4fee51"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [0mนำออก[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</li>[39m
+        [36m</ul>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"ค้นหาผู้สมัคร"[39m
+          [33mclass[39m=[32m"_candidates_4fee51"[39m
+        [36m>[39m
+          [36m<hr[39m
+            [33mclass[39m=[32m"_divider_4fee51"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_candidatesHead_4fee51"[39m
+          [36m>[39m
+            [36m<h3[39m
+              [33mclass[39m=[32m"_subheading_4fee51"[39m
+            [36m>[39m
+              [0mค้นหาผู้สมัคร[0m
+            [36m</h3>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_candidateHint_4fee51"[39m
+            [36m>[39m
+              [0mค้นด้วยชื่อ เฉพาะคริสตจักรเดียวกัน หรือรหัสอ้างอิง 10 หลัก ต้องตรงทั้งหมายเลขเท่านั้น[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"_searchForm_4fee51"[39m
+            [33mnovalidate[39m=[32m""[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_searchField_4fee51"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"_field_339145"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"_fieldLabel_339145"[39m
+                  [33mfor[39m=[32m"yl-candidate-search"[39m
+                [36m>[39m
+                  [0mค้นหาด้วยชื่อหรือรหัสอ้างอิง 10 หลัก[0m
+                [36m</label>[39m
+                [36m<input[39m
+                  [33mclass[39m=[32m"_control_339145"[39m
+                  [33mid[39m=[32m"yl-candidate-search"[39m
+                  [33mmaxlength[39m=[32m"200"[39m
+                  [33mplaceholder[39m=[32m"ชื่อหรือรหัสอ้างอิง 10 หลัก"[39m
+                  [33mvalue[39m=[32m"4100000022"[39m
+                [36m/>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ค้นหา"[39m
+              [33mclass[39m=[32m"_button_339145 _button_secondary_339145 _searchButton_4fee51"[39m
+              [33mtype[39m=[32m"submit"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.34-4.34"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [0mค้นหา[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_state_6a876a"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_emptyState_339145"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<strong[39m
+                [33mclass[39m=[32m"_emptyStateTitle_339145"[39m
+              [36m>[39m
+                [0mไม่พบผู้สมัครจากรหัสอ้างอิงนี้ในกลุ่มของคุณ[0m
+              [36m</strong>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"_button_339145 _button_primary_339145 _buttonBlock_339145 _confirmButton_4fee51"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"_buttonLabel_339145"[39m
+          [36m>[39m
+            [0mยืนยันกลุ่ม[0m
+          [36m</span>[39m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"_meta_4fee51"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม"[39m
+          [33mclass[39m=[32m"_link_6a876a _link_inline_6a876a _endorsementAction_4fee51"[39m
+          [33mhref[39m=[32m"/yl/groups/g1/endorsement"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"_endorsementIcon_4fee51"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-file-text"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M14 2v5a1 1 0 0 0 1 1h5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M10 9H8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 13H8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 17H8"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"_endorsementText_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_endorsementNext_4fee51"[39m
+            [36m>[39m
+              [0mขั้นตอนถัดไป[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_endorsementTitle_4fee51"[39m
+            [36m>[39m
+              [0mจดหมายรับรองของกลุ่ม[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-chevron-right _endorsementChevron_4fee51"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"22"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"22"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 18 6-6-6-6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</a>[39m
+        [36m<p>[39m
+          [0mหน้านี้แสดงเฉพาะข้อมูลที่ใช้จัดกลุ่ม ไม่แสดงข้อมูลติดต่อ ใบเสร็จ หรือไฟล์ส่วนตัว[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body[39m
+  [33mstyle[39m=[32m""[39m
+[36m>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"_page_4fee51"[39m
+      [33mlang[39m=[32m"th"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"_hero_4fee51"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_heroText_4fee51"[39m
+        [36m>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"_eyebrow_4fee51"[39m
+          [36m>[39m
+            [0mพื้นที่ YL · กลุ่มของฉัน[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"_title_4fee51"[39m
+          [36m>[39m
+            [0mกลุ่มของฉัน[0m
+          [36m</h1>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"_link_6a876a _link_subtle_6a876a _backLink_4fee51"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [0mกลับพื้นที่หลัก[0m
+        [36m</a>[39m
+      [36m</header>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"สมาชิกในกลุ่ม"[39m
+        [33mclass[39m=[32m"_groupCard_4fee51"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"_cardHead_4fee51"[39m
+        [36m>[39m
+          [36m<div>[39m
+            [36m<h2[39m
+              [33mclass[39m=[32m"_cardTitle_4fee51"[39m
+            [36m>[39m
+              [0mสมาชิก[0m
+            [36m</h2>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_helper_4fee51 _helperReady_4fee51"[39m
+            [36m>[39m
+              [0mครบจำนวนแล้ว[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"_badge_339145 _badge_success_339145 _countBadge_4fee51"[39m
+          [36m>[39m
+            [0m3 / 5 คน[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<ul[39m
+          [33mclass[39m=[32m"_memberList_4fee51"[39m
+        [36m>[39m
+          [36m<li[39m
+            [33mclass[39m=[32m"_memberRow_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"_avatar_4fee51"[39m
+            [36m>[39m
+              [0mค[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_rowMain_4fee51"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_name_4fee51"[39m
+              [36m>[39m
+                [0mคุณ[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_badge_339145 _badge_neutral_339145 _leaderBadge_4fee51"[39m
+            [36m>[39m
+              [0mผู้นำกลุ่ม[0m
+            [36m</span>[39m
+          [36m</li>[39m
+          [36m<li[39m
+            [33mclass[39m=[32m"_memberRow_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"_avatar_4fee51"[39m
+            [36m>[39m
+              [0mM[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_rowMain_4fee51"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33maria-label[39m=[32m"M1 Synthetic · เลือก Workshop ให้สมาชิก"[39m
+                [33mclass[39m=[32m"_link_6a876a _link_inline_6a876a _nameLink_4fee51"[39m
+                [33mhref[39m=[32m"/yl/groups/g1/members/M1/workshops"[39m
+                [33mtitle[39m=[32m"เลือก Workshop ให้สมาชิก"[39m
+              [36m>[39m
+                [0mM1 Synthetic[0m
+              [36m</a>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ถอนออกจากกลุ่ม"[39m
+              [33mclass[39m=[32m"_button_339145 _button_ghost_339145 _textAction_4fee51"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [0mนำออก[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</li>[39m
+          [36m<li[39m
+            [33mclass[39m=[32m"_memberRow_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"_avatar_4fee51"[39m
+            [36m>[39m
+              [0mM[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_rowMain_4fee51"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33maria-label[39m=[32m"M2 Synthetic · เลือก Workshop ให้สมาชิก"[39m
+                [33mclass[39m=[32m"_link_6a876a _link_inline_6a876a _nameLink_4fee51"[39m
+                [33mhref[39m=[32m"/yl/groups/g1/members/M2/workshops"[39m
+                [33mtitle[39m=[32m"เลือก Workshop ให้สมาชิก"[39m
+              [36m>[39m
+                [0mM2 Synthetic[0m
+              [36m</a>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ถอนออกจากกลุ่ม"[39m
+              [33mclass[39m=[32m"_button_339145 _button_ghost_339145 _textAction_4fee51"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [0mนำออก[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</li>[39m
+        [36m</ul>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"ค้นหาผู้สมัคร"[39m
+          [33mclass[39m=[32m"_candidates_4fee51"[39m
+        [36m>[39m
+          [36m<hr[39m
+            [33mclass[39m=[32m"_divider_4fee51"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_candidatesHead_4fee51"[39m
+          [36m>[39m
+            [36m<h3[39m
+              [33mclass[39m=[32m"_subheading_4fee51"[39m
+            [36m>[39m
+              [0mค้นหาผู้สมัคร[0m
+            [36m</h3>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_candidateHint_4fee51"[39m
+            [36m>[39m
+              [0mค้นด้วยชื่อ เฉพาะคริสตจักรเดียวกัน หรือรหัสอ้างอิง 10 หลัก ต้องตรงทั้งหมายเลขเท่านั้น[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"_searchForm_4fee51"[39m
+            [33mnovalidate[39m=[32m""[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_searchField_4fee51"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"_field_339145"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"_fieldLabel_339145"[39m
+                  [33mfor[39m=[32m"yl-candidate-search"[39m
+                [36m>[39m
+                  [0mค้นหาด้วยชื่อหรือรหัสอ้างอิง 10 หลัก[0m
+                [36m</label>[39m
+                [36m<input[39m
+                  [33mclass[39m=[32m"_control_339145"[39m
+                  [33mid[39m=[32m"yl-candidate-search"[39m
+                  [33mmaxlength[39m=[32m"200"[39m
+                  [33mplaceholder[39m=[32m"ชื่อหรือรหัสอ้างอิง 10 หลัก"[39m
+                  [33mvalue[39m=[32m"4100000022"[39m
+                [36m/>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ค้นหา"[39m
+              [33mclass[39m=[32m"_button_339145 _button_secondary_339145 _searchButton_4fee51"[39m
+              [33mtype[39m=[32m"submit"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.34-4.34"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [0mค้นหา[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_state_6a876a"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_emptyState_339145"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<strong[39m
+                [33mclass[39m=[32m"_emptyStateTitle_339145"[39m
+              [36m>[39m
+                [0mไม่พบผู้สมัครจากรหัสอ้างอิงนี้ในกลุ่มของคุณ[0m
+              [36m</strong>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"_button_339145 _button_primary_339145 _buttonBlock_339145 _confirmButton_4fee51"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"_buttonLabel_339145"[39m
+          [36m>[39m
+            [0mยืนยันกลุ่ม[0m
+          [36m</span>[39m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"_meta_4fee51"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"ขั้นตอนถัดไป: จดหมายรับรองของกลุ่ม"[39m
+          [33mclass[39m=[32m"_link_6a876a _link_inline_6a876a _endorsementAction_4fee51"[39m
+          [33mhref[39m=[32m"/yl/groups/g1/endorsement"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"_endorsementIcon_4fee51"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-file-text"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M14 2v5a1 1 0 0 0 1 1h5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M10 9H8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 13H8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 17H8"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"_endorsementText_4fee51"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_endorsementNext_4fee51"[39m
+            [36m>[39m
+              [0mขั้นตอนถัดไป[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_endorsementTitle_4fee51"[39m
+            [36m>[39m
+              [0mจดหมายรับรองของกลุ่ม[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-chevron-right _endorsementChevron_4fee51"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"22"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"22"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 18 6-6-6-6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</a>[39m
+        [36m<p>[39m
+          [0mหน้านี้แสดงเฉพาะข้อมูลที่ใช้จัดกลุ่ม ไม่แสดงข้อมูลติดต่อ ใบเสร็จ หรือไฟล์ส่วนตัว[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/modules/groups/components/Workspace/index.spec.tsx:701:32
+    699|   fireEvent.change(await screen.findByLabelText("ค้นหาด้วยชื่อหรือรหัส…
+    700|   fireEvent.click(screen.getByRole("button", { name: "ค้นหา" }));
+    701|   fireEvent.click(await screen.findByRole("button", { name: "ยืนยันเพิ…
+       |                                ^
+    702|   expect(await screen.findByText("ไม่สามารถยืนยันรายการนี้ได้ ข้อมูลอา…
+    703|   await vi.waitFor(() => expect(vi.mocked(service.get).mock.calls.leng…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 104 passed (105)
+      Tests  1 failed | 881 passed (882)
+   Start at  21:19:19
+   Duration  28.37s (tests 47%, environment 36%, import 10%, transform 5%, worker 1%, setup 1%)
+
+Environment  jsdom was created 105 times · 84.20s total, 36% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+ ELIFECYCLE  Test failed. See above for more details.

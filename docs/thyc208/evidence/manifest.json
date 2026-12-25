@@ -1,0 +1,988 @@
+{
+  "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+  "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+  "env": "Next.js production build (127.0.0.1:4208) + local API 18208 + local seeded Postgres 55692 (registration_feature_test); synthetic @example.test accounts only",
+  "startedAt": "2026-12-25T14:21:35.432Z",
+  "checks": [
+    {
+      "name": "API initial owner GET has lineId empty string",
+      "ok": true,
+      "detail": "{\"status\":200,\"lineId\":\"\"}"
+    },
+    {
+      "name": "API other applicant initial GET has own empty lineId",
+      "ok": true,
+      "detail": "{\"status\":200,\"lineId\":\"\"}"
+    },
+    {
+      "name": "staff detail API without token is 401",
+      "ok": true,
+      "detail": "{\"status\":401}"
+    },
+    {
+      "name": "applicant profile API without session is 401",
+      "ok": true,
+      "detail": "{\"status\":401}"
+    },
+    {
+      "name": "chromium:1440x900: before fill geometry matches right column and inside card",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":889.6,\"bottom\":939.6,\"height\":50},\"ref\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359},\"overflow\":false}"
+    },
+    {
+      "name": "chromium:1440x900: LINE ID height/radius/padding match phone input",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":889.6,\"bottom\":939.6,\"height\":50},\"phone\":{\"left\":333,\"right\":836,\"width\":503,\"top\":889.6,\"bottom\":939.6,\"height\":50},\"style\":{\"boxSizing\":\"border-box\",\"width\":\"503px\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"},\"phoneStyle\":{\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"}}"
+    },
+    {
+      "name": "chromium:1440x900: label LINE ID, no star, no helper text, type text maxlength 100",
+      "ok": true,
+      "detail": "{\"innerWidth\":1440,\"scrollWidth\":1440,\"clientWidth\":1440,\"overflow\":false,\"value\":\"\",\"maxLength\":\"100\",\"type\":\"text\",\"labelText\":\"LINE ID\",\"requiredMark\":false,\"hint\":null,\"describedBy\":null,\"ariaInvalid\":null,\"fieldText\":\"LINE ID\",\"lineId\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":889.6,\"bottom\":939.6,\"height\":50},\"phone\":{\"left\":333,\"right\":836,\"width\":503,\"top\":889.6,\"bottom\":939.6,\"height\":50},\"firstName\":{\"left\":333,\"right\":836,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50},\"lastName\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50},\"card\":{\"left\":300,\"right\":1392,\"width\":1092,\"top\":459.8,\"bottom\":1239.6,\"height\":779.8},\"cardContent\":{\"left\":333,\"right\":1359},\"style\":{\"boxSizing\":\"border-box\",\"width\":\"503px\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"},\"phoneStyle\":{\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"bor"
+    },
+    {
+      "name": "chromium:1440x900: blank LINE ID draft save POST 200 with lineId \"\" and no field error",
+      "ok": true,
+      "detail": "{\"status\":200,\"sentLineId\":\"\",\"db\":\"\"}"
+    },
+    {
+      "name": "chromium:1440x900: required star absent with typed value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium:1440x900: typed LINE ID trimmed before POST + 200",
+      "ok": true,
+      "detail": "{\"status\":200,\"sentLineId\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:1440x900: DB stores trimmed LINE ID",
+      "ok": true,
+      "detail": "@synthetic_line"
+    },
+    {
+      "name": "chromium:1440x900: reload shows saved LINE ID",
+      "ok": true,
+      "detail": "{\"value\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:1440x900: saved layout matches right column and stays inside card",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":889.6,\"bottom\":939.6,\"height\":50},\"ref\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359},\"overflow\":false}"
+    },
+    {
+      "name": "chromium:390x844: before fill geometry matches single column and inside card",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1317.5,\"bottom\":1367.5,\"height\":50},\"ref\":{\"left\":35,\"right\":355,\"width\":320,\"top\":642,\"bottom\":692,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355},\"overflow\":false}"
+    },
+    {
+      "name": "chromium:390x844: LINE ID height/radius/padding match phone input",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1317.5,\"bottom\":1367.5,\"height\":50},\"phone\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1221,\"bottom\":1271,\"height\":50},\"style\":{\"boxSizing\":\"border-box\",\"width\":\"320px\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"},\"phoneStyle\":{\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"}}"
+    },
+    {
+      "name": "chromium:390x844: label LINE ID, no star, no helper text, type text maxlength 100",
+      "ok": true,
+      "detail": "{\"innerWidth\":390,\"scrollWidth\":390,\"clientWidth\":390,\"overflow\":false,\"value\":\"\",\"maxLength\":\"100\",\"type\":\"text\",\"labelText\":\"LINE ID\",\"requiredMark\":false,\"hint\":null,\"describedBy\":null,\"ariaInvalid\":null,\"fieldText\":\"LINE ID\",\"lineId\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1317.5,\"bottom\":1367.5,\"height\":50},\"phone\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1221,\"bottom\":1271,\"height\":50},\"firstName\":{\"left\":35,\"right\":355,\"width\":320,\"top\":642,\"bottom\":692,\"height\":50},\"lastName\":{\"left\":35,\"right\":355,\"width\":320,\"top\":738.5,\"bottom\":788.5,\"height\":50},\"card\":{\"left\":16,\"right\":374,\"width\":358,\"top\":516.6,\"bottom\":1679.5,\"height\":1162.9},\"cardContent\":{\"left\":35,\"right\":355},\"style\":{\"boxSizing\":\"border-box\",\"width\":\"320px\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"},\"phoneStyle\":{\"padding\":\"10px 14px\",\"borderRadius\":\"14px\",\"borderWidth\":\"1px\"}}"
+    },
+    {
+      "name": "chromium:390x844: blank LINE ID draft save POST 200 with lineId \"\" and no field error",
+      "ok": true,
+      "detail": "{\"status\":200,\"sentLineId\":\"\",\"db\":\"\"}"
+    },
+    {
+      "name": "chromium:390x844: required star absent with typed value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium:390x844: typed LINE ID trimmed before POST + 200",
+      "ok": true,
+      "detail": "{\"status\":200,\"sentLineId\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:390x844: DB stores trimmed LINE ID",
+      "ok": true,
+      "detail": "@synthetic_line"
+    },
+    {
+      "name": "chromium:390x844: reload shows saved LINE ID",
+      "ok": true,
+      "detail": "{\"value\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:390x844: saved layout matches single column and stays inside card",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1317.5,\"bottom\":1367.5,\"height\":50},\"ref\":{\"left\":35,\"right\":355,\"width\":320,\"top\":642,\"bottom\":692,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355},\"overflow\":false}"
+    },
+    {
+      "name": "chromium:1440×900: staff overview sees LINE ID read-only",
+      "ok": true,
+      "detail": "{\"tag\":\"DT\",\"next\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:1440×900: staff manage detail sees LINE ID read-only",
+      "ok": true,
+      "detail": "{\"tag\":\"DT\",\"next\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:1440×900: staff blank LINE ID shows fallback —",
+      "ok": true,
+      "detail": "{\"tag\":\"DT\",\"next\":\"—\"}"
+    },
+    {
+      "name": "chromium:390×844: staff overview sees LINE ID read-only",
+      "ok": true,
+      "detail": "{\"tag\":\"DT\",\"next\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:390×844: staff manage detail sees LINE ID read-only",
+      "ok": true,
+      "detail": "{\"tag\":\"DT\",\"next\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "chromium:390×844: staff blank LINE ID shows fallback —",
+      "ok": true,
+      "detail": "{\"tag\":\"DT\",\"next\":\"—\"}"
+    },
+    {
+      "name": "chromium:1440x900: prefilled saved value before clear",
+      "ok": true,
+      "detail": "@synthetic_line"
+    },
+    {
+      "name": "chromium:1440x900: clearing LINE ID sends explicit \"\" and returns 200",
+      "ok": true,
+      "detail": "{\"status\":200,\"sent\":\"\"}"
+    },
+    {
+      "name": "chromium:1440x900: DB cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium:1440x900: reload after clear shows empty value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium:390x844: prefilled saved value before clear",
+      "ok": true,
+      "detail": "@synthetic_line"
+    },
+    {
+      "name": "chromium:390x844: clearing LINE ID sends explicit \"\" and returns 200",
+      "ok": true,
+      "detail": "{\"status\":200,\"sent\":\"\"}"
+    },
+    {
+      "name": "chromium:390x844: DB cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chromium:390x844: reload after clear shows empty value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "webkit:1440x900: before fill geometry/inside-card/no-overflow",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":890,\"bottom\":940,\"height\":50},\"ref\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.5,\"bottom\":650.5,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359},\"overflow\":false}"
+    },
+    {
+      "name": "webkit:1440x900: label/optional/no-helper",
+      "ok": true,
+      "detail": "{\"labelText\":\"LINE ID\",\"requiredMark\":false,\"hint\":null}"
+    },
+    {
+      "name": "webkit:1440x900: save trims + 200",
+      "ok": true,
+      "detail": "{\"status\":200,\"sent\":\"@webkit_line\"}"
+    },
+    {
+      "name": "webkit:1440x900: reload shows value and stays inside card",
+      "ok": true,
+      "detail": "{\"value\":\"@webkit_line\",\"lineId\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":890,\"bottom\":940,\"height\":50},\"ref\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.5,\"bottom\":650.5,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359},\"overflow\":false}"
+    },
+    {
+      "name": "webkit:390x844: before fill geometry/inside-card/no-overflow",
+      "ok": true,
+      "detail": "{\"lineId\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1317.9,\"bottom\":1367.9,\"height\":50},\"ref\":{\"left\":35,\"right\":355,\"width\":320,\"top\":642.4,\"bottom\":692.4,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355},\"overflow\":false}"
+    },
+    {
+      "name": "webkit:390x844: label/optional/no-helper",
+      "ok": true,
+      "detail": "{\"labelText\":\"LINE ID\",\"requiredMark\":false,\"hint\":null}"
+    },
+    {
+      "name": "webkit:390x844: save trims + 200",
+      "ok": true,
+      "detail": "{\"status\":200,\"sent\":\"@webkit_line\"}"
+    },
+    {
+      "name": "webkit:390x844: reload shows value and stays inside card",
+      "ok": true,
+      "detail": "{\"value\":\"@webkit_line\",\"lineId\":{\"left\":35,\"right\":355,\"width\":320,\"top\":1317.9,\"bottom\":1367.9,\"height\":50},\"ref\":{\"left\":35,\"right\":355,\"width\":320,\"top\":642.4,\"bottom\":692.4,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355},\"overflow\":false}"
+    },
+    {
+      "name": "API owner GET returns saved lineId",
+      "ok": true,
+      "detail": "{\"status\":200,\"lineId\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "API other applicant GET returns own empty lineId (no leak)",
+      "ok": true,
+      "detail": "{\"status\":200,\"lineId\":\"\"}"
+    },
+    {
+      "name": "API staff detail returns lineId read-only",
+      "ok": true,
+      "detail": "{\"status\":200,\"lineId\":\"@synthetic_line\"}"
+    },
+    {
+      "name": "API staff detail blank returns empty lineId",
+      "ok": true,
+      "detail": "{\"status\":200,\"lineId\":\"\"}"
+    }
+  ],
+  "shots": [
+    {
+      "file": "applicant-before-blank-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 ฟอร์มก่อนกรอก LINE ID (เว้นว่าง)",
+      "viewport": "1440×900",
+      "caption": "BEFORE FILL 1440×900 · / Step 1 “ข้อมูลทั่วไป” · LINE ID blank (optional, no star, no helper) · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-after-fill-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 กรอก LINE ID @synthetic_line (ยังไม่บันทึก)",
+      "viewport": "1440×900",
+      "caption": "AFTER FILL 1440×900 · / Step 1 “ข้อมูลทั่วไป” · LINE ID = @synthetic_line (typed with spaces, unsaved) · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-saved-reload-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 บันทึกแล้ว reload แสดง LINE ID @synthetic_line",
+      "viewport": "1440×900",
+      "caption": "SAVED + RELOAD 1440×900 · / Step 1 “ข้อมูลทั่วไป” · LINE ID = @synthetic_line persisted and shown after reload · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-before-blank-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 ฟอร์มก่อนกรอก LINE ID (เว้นว่าง)",
+      "viewport": "390×844",
+      "caption": "BEFORE FILL 390×844 · / Step 1 “ข้อมูลทั่วไป” · LINE ID blank (optional, no star, no helper) · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-after-fill-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 กรอก LINE ID @synthetic_line (ยังไม่บันทึก)",
+      "viewport": "390×844",
+      "caption": "AFTER FILL 390×844 · / Step 1 “ข้อมูลทั่วไป” · LINE ID = @synthetic_line (typed with spaces, unsaved) · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-saved-reload-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 บันทึกแล้ว reload แสดง LINE ID @synthetic_line",
+      "viewport": "390×844",
+      "caption": "SAVED + RELOAD 390×844 · / Step 1 “ข้อมูลทั่วไป” · LINE ID = @synthetic_line persisted and shown after reload · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "staff-overview-sees-lineid-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/staff/applicants/00000000-0000-4000-8000-000000000007",
+      "browser": "Chromium",
+      "state": "Staff ApplicantDetail (overview) แสดง LINE ID @synthetic_line read-only",
+      "viewport": "1440×900",
+      "caption": "STAFF OVERVIEW 1440×900 · /staff/applicants/00000000-0000-4000-8000-000000000007 · LINE ID = @synthetic_line read-only · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "staff-manage-sees-lineid-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/staff/applicants/00000000-0000-4000-8000-000000000007/manage",
+      "browser": "Chromium",
+      "state": "Staff ApplicantDetail (manage) แสดง LINE ID @synthetic_line read-only",
+      "viewport": "1440×900",
+      "caption": "STAFF MANAGE DETAIL 1440×900 · /staff/applicants/00000000-0000-4000-8000-000000000007/manage · LINE ID = @synthetic_line read-only · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "staff-lineid-blank-fallback-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/staff/applicants/00000000-0000-4000-8000-000000000010",
+      "browser": "Chromium",
+      "state": "Staff ApplicantDetail LINE ID ว่าง แสดง fallback —",
+      "viewport": "1440×900",
+      "caption": "STAFF BLANK FALLBACK 1440×900 · /staff/applicants/00000000-0000-4000-8000-000000000010 · LINE ID blank shows — · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "staff-overview-sees-lineid-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/staff/applicants/00000000-0000-4000-8000-000000000007",
+      "browser": "Chromium",
+      "state": "Staff ApplicantDetail (overview) แสดง LINE ID @synthetic_line read-only",
+      "viewport": "390×844",
+      "caption": "STAFF OVERVIEW 390×844 · /staff/applicants/00000000-0000-4000-8000-000000000007 · LINE ID = @synthetic_line read-only · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "staff-manage-sees-lineid-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/staff/applicants/00000000-0000-4000-8000-000000000007/manage",
+      "browser": "Chromium",
+      "state": "Staff ApplicantDetail (manage) แสดง LINE ID @synthetic_line read-only",
+      "viewport": "390×844",
+      "caption": "STAFF MANAGE DETAIL 390×844 · /staff/applicants/00000000-0000-4000-8000-000000000007/manage · LINE ID = @synthetic_line read-only · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "staff-lineid-blank-fallback-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/staff/applicants/00000000-0000-4000-8000-000000000010",
+      "browser": "Chromium",
+      "state": "Staff ApplicantDetail LINE ID ว่าง แสดง fallback —",
+      "viewport": "390×844",
+      "caption": "STAFF BLANK FALLBACK 390×844 · /staff/applicants/00000000-0000-4000-8000-000000000010 · LINE ID blank shows — · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-cleared-blank-chromium-1440x900.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 ล้าง LINE ID บันทึกแล้ว reload (เว้นว่าง)",
+      "viewport": "1440×900",
+      "caption": "CLEARED + RELOAD 1440×900 · / Step 1 “ข้อมูลทั่วไป” · LINE ID cleared to blank, save passes, reload shows blank · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    },
+    {
+      "file": "applicant-cleared-blank-chromium-390x844.png",
+      "webSha": "9f8d895b66f61dde865a9bccf9207b9bc45bc3da",
+      "apiSha": "9b7d26bbfcb121ccccd5132fa00780d164fcfab8",
+      "scrollText": "LINE ID",
+      "page": "/",
+      "browser": "Chromium",
+      "state": "Step 1 ล้าง LINE ID บันทึกแล้ว reload (เว้นว่าง)",
+      "viewport": "390×844",
+      "caption": "CLEARED + RELOAD 390×844 · / Step 1 “ข้อมูลทั่วไป” · LINE ID cleared to blank, save passes, reload shows blank · Web 9f8d895b66f61dde865a9bccf9207b9bc45bc3da / API 9b7d26bbfcb121ccccd5132fa00780d164fcfab8"
+    }
+  ],
+  "measurements": {
+    "chromium:1440x900:before": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "value": "",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 889.6,
+        "bottom": 939.6,
+        "height": 50
+      },
+      "phone": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 889.6,
+        "bottom": 939.6,
+        "height": 50
+      },
+      "firstName": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 600.1,
+        "bottom": 650.1,
+        "height": 50
+      },
+      "lastName": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 600.1,
+        "bottom": 650.1,
+        "height": 50
+      },
+      "card": {
+        "left": 300,
+        "right": 1392,
+        "width": 1092,
+        "top": 459.8,
+        "bottom": 1239.6,
+        "height": 779.8
+      },
+      "cardContent": {
+        "left": 333,
+        "right": 1359
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "503px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "chromium:1440x900:saved": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "value": "@synthetic_line",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 889.6,
+        "bottom": 939.6,
+        "height": 50
+      },
+      "phone": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 889.6,
+        "bottom": 939.6,
+        "height": 50
+      },
+      "firstName": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 600.1,
+        "bottom": 650.1,
+        "height": 50
+      },
+      "lastName": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 600.1,
+        "bottom": 650.1,
+        "height": 50
+      },
+      "card": {
+        "left": 300,
+        "right": 1392,
+        "width": 1092,
+        "top": 459.8,
+        "bottom": 1239.6,
+        "height": 779.8
+      },
+      "cardContent": {
+        "left": 333,
+        "right": 1359
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "503px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "chromium:390x844:before": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "value": "",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1317.5,
+        "bottom": 1367.5,
+        "height": 50
+      },
+      "phone": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1221,
+        "bottom": 1271,
+        "height": 50
+      },
+      "firstName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 642,
+        "bottom": 692,
+        "height": 50
+      },
+      "lastName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 738.5,
+        "bottom": 788.5,
+        "height": 50
+      },
+      "card": {
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "top": 516.6,
+        "bottom": 1679.5,
+        "height": 1162.9
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 355
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "320px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "chromium:390x844:saved": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "value": "@synthetic_line",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1317.5,
+        "bottom": 1367.5,
+        "height": 50
+      },
+      "phone": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1221,
+        "bottom": 1271,
+        "height": 50
+      },
+      "firstName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 642,
+        "bottom": 692,
+        "height": 50
+      },
+      "lastName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 738.5,
+        "bottom": 788.5,
+        "height": 50
+      },
+      "card": {
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "top": 516.6,
+        "bottom": 1679.5,
+        "height": 1162.9
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 355
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "320px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "webkit:1440x900:before": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "value": "",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 890,
+        "bottom": 940,
+        "height": 50
+      },
+      "phone": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 890,
+        "bottom": 940,
+        "height": 50
+      },
+      "firstName": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 600.5,
+        "bottom": 650.5,
+        "height": 50
+      },
+      "lastName": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 600.5,
+        "bottom": 650.5,
+        "height": 50
+      },
+      "card": {
+        "left": 300,
+        "right": 1392,
+        "width": 1092,
+        "top": 460.2,
+        "bottom": 1240,
+        "height": 779.8
+      },
+      "cardContent": {
+        "left": 333,
+        "right": 1359
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "503px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "webkit:1440x900:saved": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "value": "@webkit_line",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 890,
+        "bottom": 940,
+        "height": 50
+      },
+      "phone": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 890,
+        "bottom": 940,
+        "height": 50
+      },
+      "firstName": {
+        "left": 333,
+        "right": 836,
+        "width": 503,
+        "top": 600.5,
+        "bottom": 650.5,
+        "height": 50
+      },
+      "lastName": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 600.5,
+        "bottom": 650.5,
+        "height": 50
+      },
+      "card": {
+        "left": 300,
+        "right": 1392,
+        "width": 1092,
+        "top": 460.2,
+        "bottom": 1240,
+        "height": 779.8
+      },
+      "cardContent": {
+        "left": 333,
+        "right": 1359
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "503px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "webkit:390x844:before": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "value": "",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1317.9,
+        "bottom": 1367.9,
+        "height": 50
+      },
+      "phone": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1221.4,
+        "bottom": 1271.4,
+        "height": 50
+      },
+      "firstName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 642.4,
+        "bottom": 692.4,
+        "height": 50
+      },
+      "lastName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 738.9,
+        "bottom": 788.9,
+        "height": 50
+      },
+      "card": {
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "top": 517,
+        "bottom": 1679.9,
+        "height": 1162.9
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 355
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "320px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    },
+    "webkit:390x844:saved": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "value": "@webkit_line",
+      "maxLength": "100",
+      "type": "text",
+      "labelText": "LINE ID",
+      "requiredMark": false,
+      "hint": null,
+      "describedBy": null,
+      "ariaInvalid": null,
+      "fieldText": "LINE ID",
+      "lineId": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1317.9,
+        "bottom": 1367.9,
+        "height": 50
+      },
+      "phone": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 1221.4,
+        "bottom": 1271.4,
+        "height": 50
+      },
+      "firstName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 642.4,
+        "bottom": 692.4,
+        "height": 50
+      },
+      "lastName": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 738.9,
+        "bottom": 788.9,
+        "height": 50
+      },
+      "card": {
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "top": 517,
+        "bottom": 1679.9,
+        "height": 1162.9
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 355
+      },
+      "style": {
+        "boxSizing": "border-box",
+        "width": "320px",
+        "height": "50px",
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      },
+      "phoneStyle": {
+        "padding": "10px 14px",
+        "borderRadius": "14px",
+        "borderWidth": "1px"
+      }
+    }
+  },
+  "finishedAt": "2026-12-25T14:22:24.405Z",
+  "summary": {
+    "total": 48,
+    "passed": 48,
+    "failed": 0
+  }
+}
