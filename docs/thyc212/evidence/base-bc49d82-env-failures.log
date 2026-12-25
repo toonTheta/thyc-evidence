@@ -1,0 +1,14 @@
+--- FAIL: TestConsistentViewsDatabase (0.01s)
+    store_integration_test.go:29: disposable separate schema required <nil>
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/applicantview	0.419s
+--- FAIL: TestOperationsDatabase (0.00s)
+    store_integration_test.go:29: isolated operations_api_test required
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/operations	0.403s
+--- FAIL: TestDurableFailureEmailRetryIdempotencyAndVisibility (0.02s)
+    store_integration_test.go:92: first attempt res={Sent:0 Failed:0} err=<nil> calls=0
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/scanfailureemail	0.425s
+ok  	github.com/Thai-YC/registration-api/internal/staffprofile	1.944s
+FAIL

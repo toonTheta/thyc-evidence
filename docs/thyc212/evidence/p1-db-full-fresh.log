@@ -1,0 +1,86 @@
+?   	github.com/Thai-YC/registration-api/cmd/api	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/endorsement-pdf	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/expiry	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/file-scan	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/mcp-admin	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/reference-codes	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/staff	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/workshop	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/admissionsreview	2.209s
+ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	3.041s
+ok  	github.com/Thai-YC/registration-api/internal/applicantrole	1.605s
+--- FAIL: TestConsistentViewsDatabase (0.01s)
+    store_integration_test.go:29: disposable separate schema required <nil>
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/applicantview	0.550s
+ok  	github.com/Thai-YC/registration-api/internal/application	1.569s
+?   	github.com/Thai-YC/registration-api/internal/approval	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/approvalemail	1.661s
+ok  	github.com/Thai-YC/registration-api/internal/audit	7.144s
+ok  	github.com/Thai-YC/registration-api/internal/auth	1.506s
+ok  	github.com/Thai-YC/registration-api/internal/botcheck	1.451s
+ok  	github.com/Thai-YC/registration-api/internal/config	1.426s
+ok  	github.com/Thai-YC/registration-api/internal/dashboard	1.475s
+?   	github.com/Thai-YC/registration-api/internal/database	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/email	1.514s
+ok  	github.com/Thai-YC/registration-api/internal/endorsement	2.099s
+ok  	github.com/Thai-YC/registration-api/internal/endorsementpdf	2.296s
+?   	github.com/Thai-YC/registration-api/internal/endorsementpdf/processor	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/expiry	1.848s
+ok  	github.com/Thai-YC/registration-api/internal/files	2.135s
+?   	github.com/Thai-YC/registration-api/internal/files/readiness	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/groups	2.222s
+?   	github.com/Thai-YC/registration-api/internal/groups/readiness	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/httplog	3.668s
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	22.203s
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	34.816s
+--- FAIL: TestOperationsDatabase (0.00s)
+    store_integration_test.go:29: isolated operations_api_test required
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/operations	0.415s
+?   	github.com/Thai-YC/registration-api/internal/operatorauth	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/paymentreview	3.272s
+?   	github.com/Thai-YC/registration-api/internal/policylock	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/referencecode	1.457s
+ok  	github.com/Thai-YC/registration-api/internal/registration	1.661s
+ok  	github.com/Thai-YC/registration-api/internal/reservation	4.695s
+--- FAIL: TestDurableFailureEmailRetryIdempotencyAndVisibility (0.03s)
+    store_integration_test.go:92: first attempt res={Sent:0 Failed:0} err=<nil> calls=0
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/scanfailureemail	0.547s
+ok  	github.com/Thai-YC/registration-api/internal/scanqueue	1.416s
+ok  	github.com/Thai-YC/registration-api/internal/staff	195.110s
+ok  	github.com/Thai-YC/registration-api/internal/staffcli	1.533s
+--- FAIL: TestRoleMatrix (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "provinces_pkey" (SQLSTATE 23505)
+--- FAIL: TestEditAllFieldsAuditAndReadback (0.00s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "provinces_pkey" (SQLSTATE 23505)
+--- FAIL: TestEditWorksInEveryStatusKeepingState (0.00s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "amphures_pkey" (SQLSTATE 23505)
+--- FAIL: TestClearingRequiredFieldsRejectedAndNeverChangesCompletion (0.00s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "amphures_pkey" (SQLSTATE 23505)
+--- FAIL: TestValidationReasonConflictLeaveStateUnchanged (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "districts_pkey" (SQLSTATE 23505)
+--- FAIL: TestGroupedAndUngroupedChurchRules (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "districts_pkey" (SQLSTATE 23505)
+--- FAIL: TestConcurrentGroupAddCannotBypassGroupedChurchGuard (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "work_dept_pkey" (SQLSTATE 23505)
+--- FAIL: TestAuditFailureRollsBackWholeEdit (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "work_dept_pkey" (SQLSTATE 23505)
+--- FAIL: TestLineIDPreservedByStaffEdit (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "work_dept_pkey" (SQLSTATE 23505)
+--- FAIL: TestFoodAllergiesPreservedByStaffEdit (0.01s)
+    store_integration_test.go:69: ERROR: duplicate key value violates unique constraint "work_dept_pkey" (SQLSTATE 23505)
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/staffprofile	0.473s
+ok  	github.com/Thai-YC/registration-api/internal/submission	3.355s
+ok  	github.com/Thai-YC/registration-api/internal/support	3.320s
+?   	github.com/Thai-YC/registration-api/internal/testsupport	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/workshop	1.493s
+ok  	github.com/Thai-YC/registration-api/internal/workshopcli	1.382s
+?   	github.com/Thai-YC/registration-api/tools/mcp-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc11-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc1257-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc51-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc5355-evidence	[no test files]
+FAIL
