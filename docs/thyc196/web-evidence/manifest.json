@@ -1,0 +1,736 @@
+{
+  "card": "THYC-196",
+  "phases": {
+    "before": {
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc196-before-no-seats-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:03:44.013Z",
+          "card": "THYC-196",
+          "phase": "before",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "1440×900",
+          "state": "no saved seats (synthetic user F)",
+          "caption": "THYC-196 before · / step 2 · ยังไม่มีที่นั่ง (save disabled) · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-before-no-seats-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:03:46.575Z",
+          "card": "THYC-196",
+          "phase": "before",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "390×844",
+          "state": "no saved seats (synthetic user F)",
+          "caption": "THYC-196 before · / step 2 · ยังไม่มีที่นั่ง (save disabled) · 390×844 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-before-saved-seats-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:03:48.981Z",
+          "card": "THYC-196",
+          "phase": "before",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "1440×900",
+          "state": "saved seats (synthetic user A)",
+          "caption": "THYC-196 before · / step 2 · มีที่นั่งบันทึกไว้ (cancel + save visible) · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-before-saved-seats-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:03:51.291Z",
+          "card": "THYC-196",
+          "phase": "before",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "390×844",
+          "state": "saved seats (synthetic user A)",
+          "caption": "THYC-196 before · / step 2 · มีที่นั่งบันทึกไว้ (cancel + save visible) · 390×844 · Web 76a702d / API e2a8aa2"
+        }
+      ]
+    },
+    "after": {
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc196-after-no-seats-1440x900.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:02.813Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "1440×900",
+          "state": "no saved seats (synthetic user G)",
+          "caption": "THYC-196 after · / step 2 · ยังไม่มีที่นั่ง: ปุ่ม «บันทึก Workshop และถัดไป» disabled ไม่มีปุ่มยกเลิก · 1440×900 · Web 20c9b19 / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-after-no-seats-390x844.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:04.890Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "390×844",
+          "state": "no saved seats (synthetic user G)",
+          "caption": "THYC-196 after · / step 2 · ยังไม่มีที่นั่ง: ปุ่ม «บันทึก Workshop และถัดไป» disabled ไม่มีปุ่มยกเลิก · 390×844 · Web 20c9b19 / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-after-saved-seats-1440x900.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:06.943Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "1440×900",
+          "state": "saved seats (synthetic user A)",
+          "caption": "THYC-196 after · / step 2 · มีที่นั่งบันทึกไว้: ปุ่ม «บันทึก Workshop และถัดไป» ไม่มีปุ่มยกเลิก · 1440×900 · Web 20c9b19 / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-after-saved-seats-390x844.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:09.005Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "390×844",
+          "state": "saved seats (synthetic user A)",
+          "caption": "THYC-196 after · / step 2 · มีที่นั่งบันทึกไว้: ปุ่ม «บันทึก Workshop และถัดไป» ไม่มีปุ่มยกเลิก · 390×844 · Web 20c9b19 / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-after-save-before-click-1440x900.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:14.019Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "1440×900",
+          "state": "complete saved seats, before clicking save (synthetic user F)",
+          "caption": "THYC-196 after · / step 2 · เลือกครบก่อนกด «บันทึก Workshop และถัดไป» · 1440×900 · Web 20c9b19 / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-after-save-success-step3-1440x900.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:14.447Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt after successful save",
+          "viewport": "1440×900",
+          "state": "POST reservations 200 then receipt step (synthetic user F)",
+          "caption": "THYC-196 after · / step 3 หลังกด «บันทึก Workshop และถัดไป» สำเร็จ (POST 200) · 1440×900 · Web 20c9b19 / API e2a8aa2"
+        },
+        {
+          "file": "thyc196-after-save-conflict-stays-step2-1440x900.png",
+          "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:32:17.357Z",
+          "card": "THYC-196",
+          "phase": "after",
+          "route": "/",
+          "step": "2 Workshop",
+          "viewport": "1440×900",
+          "state": "save fails 409 version_conflict, stays Workshop with error (synthetic user H)",
+          "caption": "THYC-196 after · / step 2 · บันทึกไม่สำเร็จ 409 version_conflict แสดง error และอยู่ขั้น Workshop · 1440×900 · Web 20c9b19 / API e2a8aa2"
+        }
+      ],
+      "checks": [
+        {
+          "name": "after 196 no-seats 1440x900: new primary label present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 no-seats 1440x900: no cancel button or copy",
+          "ok": true,
+          "detail": "cancelText=0"
+        },
+        {
+          "name": "after 196 no-seats 1440x900: no alertdialog",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 no-seats 1440x900: disabled until complete",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 no-seats 1440x900: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-no-seats-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after 196 no-seats 390x844: new primary label present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 no-seats 390x844: no cancel button or copy",
+          "ok": true,
+          "detail": "cancelText=0"
+        },
+        {
+          "name": "after 196 no-seats 390x844: no alertdialog",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 no-seats 390x844: disabled until complete",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 no-seats 390x844: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-no-seats-390x844.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after 196 saved-seats 1440x900: new primary label present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 saved-seats 1440x900: no cancel button or copy",
+          "ok": true,
+          "detail": "cancelText=0"
+        },
+        {
+          "name": "after 196 saved-seats 1440x900: no alertdialog",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 saved-seats 1440x900: enabled with complete saved seats",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 saved-seats 1440x900: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-saved-seats-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after 196 saved-seats 390x844: new primary label present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 saved-seats 390x844: no cancel button or copy",
+          "ok": true,
+          "detail": "cancelText=0"
+        },
+        {
+          "name": "after 196 saved-seats 390x844: no alertdialog",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 saved-seats 390x844: enabled with complete saved seats",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 saved-seats 390x844: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-saved-seats-390x844.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after 196 V4 back returns to general information step",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V4 refresh reloads catalog and reservation",
+          "ok": true,
+          "detail": "4 -> 6"
+        },
+        {
+          "name": "after 196 V4 refresh stays on Workshop step",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V3 incomplete keeps save disabled",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V3 incomplete stays on Workshop step without POST",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V2 complete saved seats enable save",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V2 no cancel button before save",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-save-before-click-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after 196 V2 save POST returns 200",
+          "ok": true,
+          "detail": "200"
+        },
+        {
+          "name": "after 196 V2 selections sent for both open rounds",
+          "ok": true,
+          "detail": "{\"expectedVersion\":7,\"selections\":[{\"roundId\":\"r1\",\"workshopId\":\"w01\"},{\"roundId\":\"r2\",\"workshopId\":\"w03\"}]}"
+        },
+        {
+          "name": "after 196 V2 success navigates to step 3 receipt",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V2 no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-save-success-step3-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after 196 V3 external update succeeds for stale-version setup",
+          "ok": true,
+          "detail": "200"
+        },
+        {
+          "name": "after 196 V3 stale UI save returns 409",
+          "ok": true,
+          "detail": "409"
+        },
+        {
+          "name": "after 196 V3 conflict stays on Workshop step",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V3 conflict does not show receipt step",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after 196 V3 no unexpected console errors (expected 409 resource error)",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc196-after-save-conflict-stays-step2-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        }
+      ],
+      "networkLog": [
+        {
+          "flow": "V2 success",
+          "requests": [
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/auth/refresh",
+              "body": "{}"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/profile"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/work-dept"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/provinces"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/yl-access"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/districts"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/amphures"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/registration/reservations",
+              "body": "{\"expectedVersion\":7,\"selections\":[{\"roundId\":\"r1\",\"workshopId\":\"w01\"},{\"roundId\":\"r2\",\"workshopId\":\"w03\"}]}"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            }
+          ]
+        },
+        {
+          "flow": "V3 stale conflict",
+          "expectedConsoleErrors": [
+            "Failed to load resource: the server responded with a status of 409 (Conflict)"
+          ],
+          "requests": [
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/auth/refresh",
+              "body": "{}"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/profile"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/yl-access"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/provinces"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/work-dept"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/districts"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/amphures"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 409,
+              "method": "POST",
+              "path": "/v1/registration/reservations",
+              "body": "{\"expectedVersion\":1,\"selections\":[{\"roundId\":\"r1\",\"workshopId\":\"w01\"},{\"roundId\":\"r2\",\"workshopId\":\"w03\"}]}"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "thyc196-before-no-seats-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:03:44.013Z",
+      "card": "THYC-196",
+      "phase": "before",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "1440×900",
+      "state": "no saved seats (synthetic user F)",
+      "caption": "THYC-196 before · / step 2 · ยังไม่มีที่นั่ง (save disabled) · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-before-no-seats-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:03:46.575Z",
+      "card": "THYC-196",
+      "phase": "before",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "390×844",
+      "state": "no saved seats (synthetic user F)",
+      "caption": "THYC-196 before · / step 2 · ยังไม่มีที่นั่ง (save disabled) · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-before-saved-seats-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:03:48.981Z",
+      "card": "THYC-196",
+      "phase": "before",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "1440×900",
+      "state": "saved seats (synthetic user A)",
+      "caption": "THYC-196 before · / step 2 · มีที่นั่งบันทึกไว้ (cancel + save visible) · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-before-saved-seats-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:03:51.291Z",
+      "card": "THYC-196",
+      "phase": "before",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "390×844",
+      "state": "saved seats (synthetic user A)",
+      "caption": "THYC-196 before · / step 2 · มีที่นั่งบันทึกไว้ (cancel + save visible) · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-no-seats-1440x900.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:02.813Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "1440×900",
+      "state": "no saved seats (synthetic user G)",
+      "caption": "THYC-196 after · / step 2 · ยังไม่มีที่นั่ง: ปุ่ม «บันทึก Workshop และถัดไป» disabled ไม่มีปุ่มยกเลิก · 1440×900 · Web 20c9b19 / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-no-seats-390x844.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:04.890Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "390×844",
+      "state": "no saved seats (synthetic user G)",
+      "caption": "THYC-196 after · / step 2 · ยังไม่มีที่นั่ง: ปุ่ม «บันทึก Workshop และถัดไป» disabled ไม่มีปุ่มยกเลิก · 390×844 · Web 20c9b19 / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-saved-seats-1440x900.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:06.943Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "1440×900",
+      "state": "saved seats (synthetic user A)",
+      "caption": "THYC-196 after · / step 2 · มีที่นั่งบันทึกไว้: ปุ่ม «บันทึก Workshop และถัดไป» ไม่มีปุ่มยกเลิก · 1440×900 · Web 20c9b19 / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-saved-seats-390x844.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:09.005Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "390×844",
+      "state": "saved seats (synthetic user A)",
+      "caption": "THYC-196 after · / step 2 · มีที่นั่งบันทึกไว้: ปุ่ม «บันทึก Workshop และถัดไป» ไม่มีปุ่มยกเลิก · 390×844 · Web 20c9b19 / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-save-before-click-1440x900.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:14.019Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "1440×900",
+      "state": "complete saved seats, before clicking save (synthetic user F)",
+      "caption": "THYC-196 after · / step 2 · เลือกครบก่อนกด «บันทึก Workshop และถัดไป» · 1440×900 · Web 20c9b19 / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-save-success-step3-1440x900.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:14.447Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt after successful save",
+      "viewport": "1440×900",
+      "state": "POST reservations 200 then receipt step (synthetic user F)",
+      "caption": "THYC-196 after · / step 3 หลังกด «บันทึก Workshop และถัดไป» สำเร็จ (POST 200) · 1440×900 · Web 20c9b19 / API e2a8aa2"
+    },
+    {
+      "file": "thyc196-after-save-conflict-stays-step2-1440x900.png",
+      "testedWeb": "20c9b1962c97921499740cbfa92ddc9facdec87c",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:32:17.357Z",
+      "card": "THYC-196",
+      "phase": "after",
+      "route": "/",
+      "step": "2 Workshop",
+      "viewport": "1440×900",
+      "state": "save fails 409 version_conflict, stays Workshop with error (synthetic user H)",
+      "caption": "THYC-196 after · / step 2 · บันทึกไม่สำเร็จ 409 version_conflict แสดง error และอยู่ขั้น Workshop · 1440×900 · Web 20c9b19 / API e2a8aa2"
+    }
+  ]
+}
