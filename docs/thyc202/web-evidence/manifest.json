@@ -1,0 +1,495 @@
+{
+  "card": "THYC-202",
+  "phases": {
+    "before": {
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc202-before-approved-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:49:48.029Z",
+          "card": "THYC-202",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "1440×900",
+          "state": "Approved application with locked receipt callout (synthetic user D)",
+          "metrics": {
+            "paddingBottom": "0px",
+            "paddingTop": "22px",
+            "paddingLeft": "40px",
+            "paddingRight": "40px",
+            "calloutCount": 1,
+            "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+            "gap": 0,
+            "blockBottom": 512,
+            "overflow": false
+          },
+          "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 0px · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc202-before-approved-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:49:50.497Z",
+          "card": "THYC-202",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "390×844",
+          "state": "Approved application with locked receipt callout (synthetic user D)",
+          "metrics": {
+            "paddingBottom": "0px",
+            "paddingTop": "18px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "calloutCount": 1,
+            "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+            "gap": 0,
+            "blockBottom": 484,
+            "overflow": false
+          },
+          "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 0px · 390×844 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc202-before-normal-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:49:52.979Z",
+          "card": "THYC-202",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "1440×900",
+          "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+          "metrics": {
+            "paddingBottom": "0px",
+            "paddingTop": "22px",
+            "paddingLeft": "40px",
+            "paddingRight": "40px",
+            "calloutCount": 0,
+            "calloutText": "",
+            "gap": null,
+            "blockBottom": 392,
+            "overflow": false
+          },
+          "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 0px · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc202-before-normal-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:49:55.461Z",
+          "card": "THYC-202",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "390×844",
+          "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+          "metrics": {
+            "paddingBottom": "0px",
+            "paddingTop": "18px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "calloutCount": 0,
+            "calloutText": "",
+            "gap": null,
+            "blockBottom": 355,
+            "overflow": false
+          },
+          "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 0px · 390×844 · Web 76a702d / API e2a8aa2"
+        }
+      ]
+    },
+    "after": {
+      "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc202-after-approved-1440x900.png",
+          "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:50:09.385Z",
+          "card": "THYC-202",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "1440×900",
+          "state": "Approved application with locked receipt callout (synthetic user D)",
+          "metrics": {
+            "paddingBottom": "22px",
+            "paddingTop": "22px",
+            "paddingLeft": "40px",
+            "paddingRight": "40px",
+            "calloutCount": 1,
+            "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+            "gap": 22,
+            "blockBottom": 534,
+            "overflow": false
+          },
+          "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 22px · 1440×900 · Web 0b63ed6 / API e2a8aa2"
+        },
+        {
+          "file": "thyc202-after-approved-390x844.png",
+          "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:50:11.853Z",
+          "card": "THYC-202",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "390×844",
+          "state": "Approved application with locked receipt callout (synthetic user D)",
+          "metrics": {
+            "paddingBottom": "18px",
+            "paddingTop": "18px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "calloutCount": 1,
+            "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+            "gap": 18,
+            "blockBottom": 484,
+            "overflow": false
+          },
+          "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 18px · 390×844 · Web 0b63ed6 / API e2a8aa2"
+        },
+        {
+          "file": "thyc202-after-normal-1440x900.png",
+          "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:50:14.357Z",
+          "card": "THYC-202",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "1440×900",
+          "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+          "metrics": {
+            "paddingBottom": "22px",
+            "paddingTop": "22px",
+            "paddingLeft": "40px",
+            "paddingRight": "40px",
+            "calloutCount": 0,
+            "calloutText": "",
+            "gap": null,
+            "blockBottom": 414,
+            "overflow": false
+          },
+          "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 22px · 1440×900 · Web 0b63ed6 / API e2a8aa2"
+        },
+        {
+          "file": "thyc202-after-normal-390x844.png",
+          "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:50:16.830Z",
+          "card": "THYC-202",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt",
+          "viewport": "390×844",
+          "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+          "metrics": {
+            "paddingBottom": "18px",
+            "paddingTop": "18px",
+            "paddingLeft": "24px",
+            "paddingRight": "24px",
+            "calloutCount": 0,
+            "calloutText": "",
+            "gap": null,
+            "blockBottom": 355,
+            "overflow": false
+          },
+          "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 18px · 390×844 · Web 0b63ed6 / API e2a8aa2"
+        }
+      ],
+      "checks": [
+        {
+          "name": "after approved 1440x900: locked callout present",
+          "ok": true,
+          "detail": "{\"paddingBottom\":\"22px\",\"paddingTop\":\"22px\",\"paddingLeft\":\"40px\",\"paddingRight\":\"40px\",\"calloutCount\":1,\"calloutText\":\"ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้\",\"gap\":22,\"blockBottom\":534,\"overflow\":false}"
+        },
+        {
+          "name": "after approved 1440x900: paddingBottom is 22px",
+          "ok": true,
+          "detail": "22px"
+        },
+        {
+          "name": "after approved 1440x900: callout inset from card bottom",
+          "ok": true,
+          "detail": "{\"paddingBottom\":\"22px\",\"paddingTop\":\"22px\",\"paddingLeft\":\"40px\",\"paddingRight\":\"40px\",\"calloutCount\":1,\"calloutText\":\"ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้\",\"gap\":22,\"blockBottom\":534,\"overflow\":false}"
+        },
+        {
+          "name": "after approved 1440x900: no horizontal overflow",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after approved 1440x900: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after approved 390x844: locked callout present",
+          "ok": true,
+          "detail": "{\"paddingBottom\":\"18px\",\"paddingTop\":\"18px\",\"paddingLeft\":\"24px\",\"paddingRight\":\"24px\",\"calloutCount\":1,\"calloutText\":\"ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้\",\"gap\":18,\"blockBottom\":484,\"overflow\":false}"
+        },
+        {
+          "name": "after approved 390x844: paddingBottom is 18px",
+          "ok": true,
+          "detail": "18px"
+        },
+        {
+          "name": "after approved 390x844: callout inset from card bottom",
+          "ok": true,
+          "detail": "{\"paddingBottom\":\"18px\",\"paddingTop\":\"18px\",\"paddingLeft\":\"24px\",\"paddingRight\":\"24px\",\"calloutCount\":1,\"calloutText\":\"ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้\",\"gap\":18,\"blockBottom\":484,\"overflow\":false}"
+        },
+        {
+          "name": "after approved 390x844: no horizontal overflow",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after approved 390x844: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after normal 1440x900: no locked callout",
+          "ok": true,
+          "detail": "{\"paddingBottom\":\"22px\",\"paddingTop\":\"22px\",\"paddingLeft\":\"40px\",\"paddingRight\":\"40px\",\"calloutCount\":0,\"calloutText\":\"\",\"gap\":null,\"blockBottom\":414,\"overflow\":false}"
+        },
+        {
+          "name": "after normal 1440x900: paddingBottom remains 22px without extra gap issues",
+          "ok": true,
+          "detail": "22px"
+        },
+        {
+          "name": "after normal 1440x900: no horizontal overflow",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after normal 1440x900: no console errors",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after normal 390x844: no locked callout",
+          "ok": true,
+          "detail": "{\"paddingBottom\":\"18px\",\"paddingTop\":\"18px\",\"paddingLeft\":\"24px\",\"paddingRight\":\"24px\",\"calloutCount\":0,\"calloutText\":\"\",\"gap\":null,\"blockBottom\":355,\"overflow\":false}"
+        },
+        {
+          "name": "after normal 390x844: paddingBottom remains 18px without extra gap issues",
+          "ok": true,
+          "detail": "18px"
+        },
+        {
+          "name": "after normal 390x844: no horizontal overflow",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after normal 390x844: no console errors",
+          "ok": true,
+          "detail": ""
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "thyc202-before-approved-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:49:48.029Z",
+      "card": "THYC-202",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "1440×900",
+      "state": "Approved application with locked receipt callout (synthetic user D)",
+      "metrics": {
+        "paddingBottom": "0px",
+        "paddingTop": "22px",
+        "paddingLeft": "40px",
+        "paddingRight": "40px",
+        "calloutCount": 1,
+        "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+        "gap": 0,
+        "blockBottom": 512,
+        "overflow": false
+      },
+      "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 0px · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-before-approved-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:49:50.497Z",
+      "card": "THYC-202",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "390×844",
+      "state": "Approved application with locked receipt callout (synthetic user D)",
+      "metrics": {
+        "paddingBottom": "0px",
+        "paddingTop": "18px",
+        "paddingLeft": "24px",
+        "paddingRight": "24px",
+        "calloutCount": 1,
+        "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+        "gap": 0,
+        "blockBottom": 484,
+        "overflow": false
+      },
+      "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 0px · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-before-normal-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:49:52.979Z",
+      "card": "THYC-202",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "1440×900",
+      "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+      "metrics": {
+        "paddingBottom": "0px",
+        "paddingTop": "22px",
+        "paddingLeft": "40px",
+        "paddingRight": "40px",
+        "calloutCount": 0,
+        "calloutText": "",
+        "gap": null,
+        "blockBottom": 392,
+        "overflow": false
+      },
+      "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 0px · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-before-normal-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:49:55.461Z",
+      "card": "THYC-202",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "390×844",
+      "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+      "metrics": {
+        "paddingBottom": "0px",
+        "paddingTop": "18px",
+        "paddingLeft": "24px",
+        "paddingRight": "24px",
+        "calloutCount": 0,
+        "calloutText": "",
+        "gap": null,
+        "blockBottom": 355,
+        "overflow": false
+      },
+      "caption": "THYC-202 before · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 0px · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-after-approved-1440x900.png",
+      "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:50:09.385Z",
+      "card": "THYC-202",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "1440×900",
+      "state": "Approved application with locked receipt callout (synthetic user D)",
+      "metrics": {
+        "paddingBottom": "22px",
+        "paddingTop": "22px",
+        "paddingLeft": "40px",
+        "paddingRight": "40px",
+        "calloutCount": 1,
+        "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+        "gap": 22,
+        "blockBottom": 534,
+        "overflow": false
+      },
+      "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 22px · 1440×900 · Web 0b63ed6 / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-after-approved-390x844.png",
+      "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:50:11.853Z",
+      "card": "THYC-202",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "390×844",
+      "state": "Approved application with locked receipt callout (synthetic user D)",
+      "metrics": {
+        "paddingBottom": "18px",
+        "paddingTop": "18px",
+        "paddingLeft": "24px",
+        "paddingRight": "24px",
+        "calloutCount": 1,
+        "calloutText": "ไฟล์ถูกล็อก · ยังเปิดดูและดาวน์โหลดได้ แต่ไม่สามารถเปลี่ยนไฟล์ได้",
+        "gap": 18,
+        "blockBottom": 484,
+        "overflow": false
+      },
+      "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Approved + กล่อง «ไฟล์ถูกล็อก…» · padding-bottom 18px · 390×844 · Web 0b63ed6 / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-after-normal-1440x900.png",
+      "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:50:14.357Z",
+      "card": "THYC-202",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "1440×900",
+      "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+      "metrics": {
+        "paddingBottom": "22px",
+        "paddingTop": "22px",
+        "paddingLeft": "40px",
+        "paddingRight": "40px",
+        "calloutCount": 0,
+        "calloutText": "",
+        "gap": null,
+        "blockBottom": 414,
+        "overflow": false
+      },
+      "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 22px · 1440×900 · Web 0b63ed6 / API e2a8aa2"
+    },
+    {
+      "file": "thyc202-after-normal-390x844.png",
+      "testedWeb": "0b63ed650204d5ec0b538b54709489ff76715d5b",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:50:16.830Z",
+      "card": "THYC-202",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt",
+      "viewport": "390×844",
+      "state": "Submitted application with readable receipt, no locked callout (synthetic user B)",
+      "metrics": {
+        "paddingBottom": "18px",
+        "paddingTop": "18px",
+        "paddingLeft": "24px",
+        "paddingRight": "24px",
+        "calloutCount": 0,
+        "calloutText": "",
+        "gap": null,
+        "blockBottom": 355,
+        "overflow": false
+      },
+      "caption": "THYC-202 after · / step 3 ใบเสร็จสมัครค่าย · Submitted/ปกติ ไม่มีกล่อง locked · padding-bottom 18px · 390×844 · Web 0b63ed6 / API e2a8aa2"
+    }
+  ]
+}
