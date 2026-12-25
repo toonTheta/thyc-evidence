@@ -1,0 +1,889 @@
+{
+  "ticket": "THYC-213",
+  "scope": "W1-W3 UI",
+  "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+  "baseSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+  "afterUrl": "http://127.0.0.1:4212",
+  "beforeUrl": "http://127.0.0.1:4213",
+  "env": "local production builds + local API 18210 + local synthetic Postgres 55692; synthetic @example.test accounts only",
+  "startedAt": "2026-12-25T19:27:24.062Z",
+  "checks": [
+    {
+      "name": "before / no Card05 (1440x900)",
+      "ok": true,
+      "detail": "[\"มารู้จักกันอีกนิดนะ\",\"รหัสอ้างอิงผู้สมัคร\",\"ข้อมูลส่วนตัว\",\"ที่อยู่\",\"คริสตจักร *\",\"เลขบัตรประชาชน *\"]"
+    },
+    {
+      "name": "before / no overflow (1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "before /groups active old card (1440x900)",
+      "ok": true,
+      "detail": "[\"กลุ่มของฉัน\",\"สร้างกลุ่ม\"]"
+    },
+    {
+      "name": "before /groups inactive old empty (1440x900)",
+      "ok": true,
+      "detail": "[\"กลุ่มของฉัน\"]"
+    },
+    {
+      "name": "before /groups approved old bug (1440x900)",
+      "ok": true,
+      "detail": "[\"กลุ่มของฉัน\",\"สร้างกลุ่ม\"]"
+    },
+    {
+      "name": "before / no Card05 (390x844)",
+      "ok": true,
+      "detail": "[\"มารู้จักกันอีกนิดนะ\",\"รหัสอ้างอิงผู้สมัคร\",\"ข้อมูลส่วนตัว\",\"ที่อยู่\",\"คริสตจักร *\",\"เลขบัตรประชาชน *\"]"
+    },
+    {
+      "name": "before / no overflow (390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "before /groups active old card (390x844)",
+      "ok": true,
+      "detail": "[\"กลุ่มของฉัน\",\"สร้างกลุ่ม\"]"
+    },
+    {
+      "name": "before /groups inactive old empty (390x844)",
+      "ok": true,
+      "detail": "[\"กลุ่มของฉัน\"]"
+    },
+    {
+      "name": "before /groups approved old bug (390x844)",
+      "ok": true,
+      "detail": "[\"กลุ่มของฉัน\",\"สร้างกลุ่ม\"]"
+    },
+    {
+      "name": "after D1 choice visible (chromium-1440x900)",
+      "ok": true,
+      "detail": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ"
+    },
+    {
+      "name": "after D1 save disabled (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\"บันทึกตัวเลือกบทบาท:true:48\",\"บันทึกร่าง:false:52\",\"บันทึกและถัดไป:true:52\",\"บันทึก Workshop และถัดไป:true:0\"]"
+    },
+    {
+      "name": "after D1 no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after Card05 between identity and save actions (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"identityBefore\":true,\"cardBeforeSave\":true}"
+    },
+    {
+      "name": "after D2 YL selected enables save (chromium-1440x900)",
+      "ok": true,
+      "detail": "D2"
+    },
+    {
+      "name": "after D7 saved active + CTA (chromium-1440x900)",
+      "ok": true,
+      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":113.8}]"
+    },
+    {
+      "name": "after D7 one POST with expectedVersion 0 (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"kind\":\"role\",\"method\":\"POST\",\"url\":\"http://127.0.0.1:18214/v1/registration/role\",\"body\":{\"role\":\"YL\",\"expectedVersion\":0}}"
+    },
+    {
+      "name": "after D7 no radio/buttons in card (chromium-1440x900)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "after D7 db role YL selected (chromium-1440x900)",
+      "ok": true,
+      "detail": "YL|true|1"
+    },
+    {
+      "name": "after D7 reload stays locked, no POST (chromium-1440x900)",
+      "ok": true,
+      "detail": "1->1"
+    },
+    {
+      "name": "after D7 no console/page errors (chromium-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after D1 choice visible (chromium-390x844)",
+      "ok": true,
+      "detail": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ"
+    },
+    {
+      "name": "after D1 save disabled (chromium-390x844)",
+      "ok": true,
+      "detail": "[\"บันทึกตัวเลือกบทบาท:true:48\",\"บันทึกร่าง:false:52\",\"บันทึกและถัดไป:true:52\",\"บันทึก Workshop และถัดไป:true:0\"]"
+    },
+    {
+      "name": "after D1 no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after Card05 between identity and save actions (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"identityBefore\":true,\"cardBeforeSave\":true}"
+    },
+    {
+      "name": "after D2 YL selected enables save (chromium-390x844)",
+      "ok": true,
+      "detail": "D2"
+    },
+    {
+      "name": "after D7 saved active + CTA (chromium-390x844)",
+      "ok": true,
+      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":298}]"
+    },
+    {
+      "name": "after D7 one POST with expectedVersion 0 (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"kind\":\"role\",\"method\":\"POST\",\"url\":\"http://127.0.0.1:18214/v1/registration/role\",\"body\":{\"role\":\"YL\",\"expectedVersion\":0}}"
+    },
+    {
+      "name": "after D7 no radio/buttons in card (chromium-390x844)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "after D7 db role YL selected (chromium-390x844)",
+      "ok": true,
+      "detail": "YL|true|1"
+    },
+    {
+      "name": "after D7 reload stays locked, no POST (chromium-390x844)",
+      "ok": true,
+      "detail": "1->1"
+    },
+    {
+      "name": "after D7 no console/page errors (chromium-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after D1 choice visible (webkit-1440x900)",
+      "ok": true,
+      "detail": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ"
+    },
+    {
+      "name": "after D1 save disabled (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\"บันทึกตัวเลือกบทบาท:true:48\",\"บันทึกร่าง:false:52\",\"บันทึกและถัดไป:true:52\",\"บันทึก Workshop และถัดไป:true:0\"]"
+    },
+    {
+      "name": "after D1 no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after Card05 between identity and save actions (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"identityBefore\":true,\"cardBeforeSave\":true}"
+    },
+    {
+      "name": "after D2 YL selected enables save (webkit-1440x900)",
+      "ok": true,
+      "detail": "D2"
+    },
+    {
+      "name": "after D7 saved active + CTA (webkit-1440x900)",
+      "ok": true,
+      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":113.6}]"
+    },
+    {
+      "name": "after D7 one POST with expectedVersion 0 (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"kind\":\"role\",\"method\":\"POST\",\"url\":\"http://127.0.0.1:18214/v1/registration/role\",\"body\":{\"role\":\"YL\",\"expectedVersion\":0}}"
+    },
+    {
+      "name": "after D7 no radio/buttons in card (webkit-1440x900)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "after D7 db role YL selected (webkit-1440x900)",
+      "ok": true,
+      "detail": "YL|true|1"
+    },
+    {
+      "name": "after D7 reload stays locked, no POST (webkit-1440x900)",
+      "ok": true,
+      "detail": "1->1"
+    },
+    {
+      "name": "after D7 no console/page errors (webkit-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after D1 choice visible (webkit-390x844)",
+      "ok": true,
+      "detail": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ"
+    },
+    {
+      "name": "after D1 save disabled (webkit-390x844)",
+      "ok": true,
+      "detail": "[\"บันทึกตัวเลือกบทบาท:true:48\",\"บันทึกร่าง:false:52\",\"บันทึกและถัดไป:true:52\",\"บันทึก Workshop และถัดไป:true:0\"]"
+    },
+    {
+      "name": "after D1 no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after Card05 between identity and save actions (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"identityBefore\":true,\"cardBeforeSave\":true}"
+    },
+    {
+      "name": "after D2 YL selected enables save (webkit-390x844)",
+      "ok": true,
+      "detail": "D2"
+    },
+    {
+      "name": "after D7 saved active + CTA (webkit-390x844)",
+      "ok": true,
+      "detail": "[{\"text\":\"เข้าสู่พื้นที่ YL\",\"href\":\"/yl/groups\",\"h\":48,\"w\":298}]"
+    },
+    {
+      "name": "after D7 one POST with expectedVersion 0 (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"kind\":\"role\",\"method\":\"POST\",\"url\":\"http://127.0.0.1:18214/v1/registration/role\",\"body\":{\"role\":\"YL\",\"expectedVersion\":0}}"
+    },
+    {
+      "name": "after D7 no radio/buttons in card (webkit-390x844)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "after D7 db role YL selected (webkit-390x844)",
+      "ok": true,
+      "detail": "YL|true|1"
+    },
+    {
+      "name": "after D7 reload stays locked, no POST (webkit-390x844)",
+      "ok": true,
+      "detail": "1->1"
+    },
+    {
+      "name": "after D7 no console/page errors (webkit-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after D8 no-church checklist (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\"1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no create action in Card05 (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้\",\"2 เลือก Workshop ยังไม่เริ่ม\",\"3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม\",\"คัดลอกรหัสอ้างอิง\",\"บันทึกร่าง\",\"บันทึกและถัดไป\",\"กลับไปข้อมูลทั่วไป\",\"บันทึก Workshop และถัดไป\",\"เลือกไฟล์\"]"
+    },
+    {
+      "name": "after D8 no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after D8 both-missing checklist (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\"1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no-church checklist (chromium-390x844)",
+      "ok": true,
+      "detail": "[\"1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no create action in Card05 (chromium-390x844)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไป\",\"2 เลือก Workshop\",\"3 ใบเสร็จสมัครค่าย\",\"คัดลอกรหัสอ้างอิง\",\"บันทึกร่าง\",\"บันทึกและถัดไป\",\"กลับไปข้อมูลทั่วไป\",\"บันทึก Workshop และถัดไป\",\"เลือกไฟล์\"]"
+    },
+    {
+      "name": "after D8 no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after D8 both-missing checklist (chromium-390x844)",
+      "ok": true,
+      "detail": "[\"1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no-church checklist (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\"1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no create action in Card05 (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้\",\"2 เลือก Workshop ยังไม่เริ่ม\",\"3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม\",\"คัดลอกรหัสอ้างอิง\",\"บันทึกร่าง\",\"บันทึกและถัดไป\",\"กลับไปข้อมูลทั่วไป\",\"บันทึก Workshop และถัดไป\",\"เลือกไฟล์\"]"
+    },
+    {
+      "name": "after D8 no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after D8 both-missing checklist (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\"1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no-church checklist (webkit-390x844)",
+      "ok": true,
+      "detail": "[\"1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after D8 no create action in Card05 (webkit-390x844)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไป\",\"2 เลือก Workshop\",\"3 ใบเสร็จสมัครค่าย\",\"คัดลอกรหัสอ้างอิง\",\"บันทึกร่าง\",\"บันทึกและถัดไป\",\"กลับไปข้อมูลทั่วไป\",\"บันทึก Workshop และถัดไป\",\"เลือกไฟล์\"]"
+    },
+    {
+      "name": "after D8 no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after D8 both-missing checklist (webkit-390x844)",
+      "ok": true,
+      "detail": "[\"1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after /groups ready card (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"state\":\"ready\",\"heads\":[\"กลุ่มของฉัน\",\"สร้างกลุ่มของคุณ\",\"หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ\"]}"
+    },
+    {
+      "name": "after /groups ready create enabled + no auto-create (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"groups\":0,\"createPosts\":0,\"buttons\":[\"สร้างกลุ่ม:false:48\"]}"
+    },
+    {
+      "name": "after /groups ready no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after /groups ready no console/page errors (chromium-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after /groups inactive checklist 1 item (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"items\":[\"1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"],\"buttons\":[\"สร้างกลุ่ม:true\"]}"
+    },
+    {
+      "name": "after /groups inactive link to / (chromium-1440x900)",
+      "ok": true,
+      "detail": "[{\"text\":\"ไปกรอกข้อมูลที่หน้าใบสมัคร\",\"href\":\"/\",\"h\":44.4,\"w\":227}]"
+    },
+    {
+      "name": "after /groups inactive no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after /groups inactive checklist 2 items (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after /groups inactive checklist profile only (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\"]"
+    },
+    {
+      "name": "after /groups Approved blocked (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"state\":\"approved\",\"buttons\":[]}"
+    },
+    {
+      "name": "after /groups Approved no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after CTA card05 -> /yl/groups (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"url\":\"http://127.0.0.1:4212/yl/groups\",\"groups\":0}"
+    },
+    {
+      "name": "after /groups ready card (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"state\":\"ready\",\"heads\":[\"กลุ่มของฉัน\",\"สร้างกลุ่มของคุณ\",\"หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ\"]}"
+    },
+    {
+      "name": "after /groups ready create enabled + no auto-create (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"groups\":0,\"createPosts\":0,\"buttons\":[\"สร้างกลุ่ม:false:48\"]}"
+    },
+    {
+      "name": "after /groups ready no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after /groups ready no console/page errors (chromium-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after /groups inactive checklist 1 item (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"items\":[\"1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"],\"buttons\":[\"สร้างกลุ่ม:true\"]}"
+    },
+    {
+      "name": "after /groups inactive link to / (chromium-390x844)",
+      "ok": true,
+      "detail": "[{\"text\":\"ไปกรอกข้อมูลที่หน้าใบสมัคร\",\"href\":\"/\",\"h\":44.4,\"w\":294}]"
+    },
+    {
+      "name": "after /groups inactive no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after /groups inactive checklist 2 items (chromium-390x844)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after /groups inactive checklist profile only (chromium-390x844)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\"]"
+    },
+    {
+      "name": "after /groups Approved blocked (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"state\":\"approved\",\"buttons\":[]}"
+    },
+    {
+      "name": "after /groups Approved no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after CTA card05 -> /yl/groups (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"url\":\"http://127.0.0.1:4212/yl/groups\",\"groups\":0}"
+    },
+    {
+      "name": "after /groups ready card (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"state\":\"ready\",\"heads\":[\"กลุ่มของฉัน\",\"สร้างกลุ่มของคุณ\",\"หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ\"]}"
+    },
+    {
+      "name": "after /groups ready create enabled + no auto-create (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"groups\":0,\"createPosts\":0,\"buttons\":[\"สร้างกลุ่ม:false:48\"]}"
+    },
+    {
+      "name": "after /groups ready no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after /groups ready no console/page errors (webkit-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after /groups inactive checklist 1 item (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"items\":[\"1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"],\"buttons\":[\"สร้างกลุ่ม:true\"]}"
+    },
+    {
+      "name": "after /groups inactive link to / (webkit-1440x900)",
+      "ok": true,
+      "detail": "[{\"text\":\"ไปกรอกข้อมูลที่หน้าใบสมัคร\",\"href\":\"/\",\"h\":44.4,\"w\":227}]"
+    },
+    {
+      "name": "after /groups inactive no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after /groups inactive checklist 2 items (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after /groups inactive checklist profile only (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\"]"
+    },
+    {
+      "name": "after /groups Approved blocked (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"state\":\"approved\",\"buttons\":[]}"
+    },
+    {
+      "name": "after /groups Approved no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "after CTA card05 -> /yl/groups (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"url\":\"http://127.0.0.1:4212/yl/groups\",\"groups\":0}"
+    },
+    {
+      "name": "after /groups ready card (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"state\":\"ready\",\"heads\":[\"กลุ่มของฉัน\",\"สร้างกลุ่มของคุณ\",\"หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ\"]}"
+    },
+    {
+      "name": "after /groups ready create enabled + no auto-create (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"groups\":0,\"createPosts\":0,\"buttons\":[\"สร้างกลุ่ม:false:48\"]}"
+    },
+    {
+      "name": "after /groups ready no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after /groups ready no console/page errors (webkit-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after /groups inactive checklist 1 item (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"items\":[\"1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"],\"buttons\":[\"สร้างกลุ่ม:true\"]}"
+    },
+    {
+      "name": "after /groups inactive link to / (webkit-390x844)",
+      "ok": true,
+      "detail": "[{\"text\":\"ไปกรอกข้อมูลที่หน้าใบสมัคร\",\"href\":\"/\",\"h\":44.4,\"w\":294}]"
+    },
+    {
+      "name": "after /groups inactive no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after /groups inactive checklist 2 items (webkit-390x844)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\",\"2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”\"]"
+    },
+    {
+      "name": "after /groups inactive checklist profile only (webkit-390x844)",
+      "ok": true,
+      "detail": "[\"1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก\"]"
+    },
+    {
+      "name": "after /groups Approved blocked (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"state\":\"approved\",\"buttons\":[]}"
+    },
+    {
+      "name": "after /groups Approved no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "after CTA card05 -> /yl/groups (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"url\":\"http://127.0.0.1:4212/yl/groups\",\"groups\":0}"
+    },
+    {
+      "name": "after create one draft via POST (1440x900)",
+      "ok": true,
+      "detail": "{\"row\":\"24840b86-f74e-416d-bf44-a7cdc354d842|00000000-0000-4000-8000-000000000007|draft|9902|1\",\"posts\":[{\"requestId\":\"d6e16f21-305c-4e6d-8e66-10bdc387db3f\"}]}"
+    },
+    {
+      "name": "after create draft page no console errors (1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after create one draft via POST (390x844)",
+      "ok": true,
+      "detail": "{\"row\":\"c70e92c7-4f58-4535-ad5e-fcb2eb9da194|00000000-0000-4000-8000-000000000007|draft|9902|1\",\"posts\":[{\"requestId\":\"c01d39ae-f3b2-4d49-87b4-34b8915b6048\"}]}"
+    },
+    {
+      "name": "after create draft page no console errors (390x844)",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "shots": [
+    {
+      "file": "before-registration-no-choice-1440x900.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/",
+      "state": "selected=false (baseline no Card 05)",
+      "viewport": "1440x900"
+    },
+    {
+      "file": "before-groups-active-1440x900.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/yl/groups",
+      "state": "active YL, no group (old create card)",
+      "viewport": "1440x900"
+    },
+    {
+      "file": "before-groups-inactive-1440x900.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/yl/groups",
+      "state": "inactive YL no church (old empty state)",
+      "viewport": "1440x900"
+    },
+    {
+      "file": "before-groups-approved-1440x900.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/yl/groups",
+      "state": "Approved YL no group (old create card shown)",
+      "viewport": "1440x900"
+    },
+    {
+      "file": "before-registration-no-choice-390x844.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/",
+      "state": "selected=false (baseline no Card 05)",
+      "viewport": "390x844"
+    },
+    {
+      "file": "before-groups-active-390x844.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/yl/groups",
+      "state": "active YL, no group (old create card)",
+      "viewport": "390x844"
+    },
+    {
+      "file": "before-groups-inactive-390x844.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/yl/groups",
+      "state": "inactive YL no church (old empty state)",
+      "viewport": "390x844"
+    },
+    {
+      "file": "before-groups-approved-390x844.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/yl/groups",
+      "state": "Approved YL no group (old create card shown)",
+      "viewport": "390x844"
+    },
+    {
+      "file": "after-d1-unselected-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D1 selected=false unselected",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d2-yl-selected-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D2 YL selected, not saved",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d7-saved-yl-active-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D7 saved YL active + เข้าสู่พื้นที่ YL",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d1-unselected-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D1 selected=false unselected",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d2-yl-selected-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D2 YL selected, not saved",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d7-saved-yl-active-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D7 saved YL active + เข้าสู่พื้นที่ YL",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d8-saved-yl-inactive-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D8 saved YL inactive (no church) + checklist",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d8-saved-yl-inactive-both-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D8 saved YL inactive (profile + church missing)",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d8-saved-yl-inactive-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D8 saved YL inactive (no church) + checklist",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-d8-saved-yl-inactive-both-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/",
+      "state": "D8 saved YL inactive (profile + church missing)",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-ready-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "active YL no group: read? create card",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-checklist-one-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "inactive YL (no canonical church): disabled create + 1-item checklist",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-checklist-two-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "inactive YL (profile + canonical church missing): disabled create + 2-item checklist",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-checklist-profile-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "inactive YL (profile incomplete): disabled create + 1-item profile checklist",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-approved-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "Approved YL no group: blocked, no create action",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-ready-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "active YL no group: read? create card",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-checklist-one-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "inactive YL (no canonical church): disabled create + 1-item checklist",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-checklist-two-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "inactive YL (profile + canonical church missing): disabled create + 2-item checklist",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-checklist-profile-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "inactive YL (profile incomplete): disabled create + 1-item profile checklist",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-approved-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups",
+      "state": "Approved YL no group: blocked, no create action",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-created-draft-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups/{id}",
+      "state": "after pressing สร้างกลุ่ม: draft group page (leader=self, member 1/5)",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-groups-created-draft-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/yl/groups/{id}",
+      "state": "after pressing สร้างกลุ่ม: draft group page (leader=self, member 1/5)",
+      "viewport": "390x844",
+      "engine": "chromium"
+    }
+  ],
+  "finishedAt": "2026-12-25T19:28:49.093Z",
+  "passed": 122,
+  "failed": 0
+}

@@ -1,0 +1,1010 @@
+{
+  "ticket": "THYC-213",
+  "scope": "W5-W7 Staff dialog",
+  "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+  "baseSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+  "apiSha": "13b6fc5c559ade6dcd238dd1d6882b6e1b312d66",
+  "beforeUrl": "http://127.0.0.1:4213",
+  "afterUrl": "http://127.0.0.1:4212",
+  "env": "local production builds + API 13b6fc5c on 18214 + local synthetic Postgres 55692",
+  "startedAt": "2026-12-25T19:29:08.681Z",
+  "checks": [
+    {
+      "name": "before panel no group context (1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL เปลี่ยนบทบาท"
+    },
+    {
+      "name": "before old inline confirmation instead of dialog (1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ปิดการเปลี่ยนบทบาท เปลี่ยน YL → member เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร ยืนยันการเปลี่ยนบทบาท กลับ"
+    },
+    {
+      "name": "before no PUT sent (1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before panel no group context (390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL เปลี่ยนบทบาท"
+    },
+    {
+      "name": "before old inline confirmation instead of dialog (390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ปิดการเปลี่ยนบทบาท เปลี่ยน YL → member เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร ยืนยันการเปลี่ยนบทบาท กลับ"
+    },
+    {
+      "name": "before no PUT sent (390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "finance sees no role panel (chromium-1440x900)",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "name": "finance makes no role read/change (chromium-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "admissions panel shows active leader context (chromium-1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท"
+    },
+    {
+      "name": "dialog opens only after fresh GET, no PUT yet (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"title\":\"เปลี่ยน YL เป็นสมาชิกทั่วไป\",\"put\":0}"
+    },
+    {
+      "name": "dialog shows group identity + both options, next disabled (chromium-1440x900)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false},{\"name\":\"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้\",\"value\":\"dissolve\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "dialog no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":640,\"h\":760,\"overflow\":false},\"doc\":\"1440/1440\"}"
+    },
+    {
+      "name": "cancel closes dialog with zero PUT and unchanged group state (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0,\"group\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "cancel keeps role selection and reason in form (chromium-1440x900)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ESC closes dialog with zero PUT (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0}"
+    },
+    {
+      "name": "no console/page errors (panel+dialog) (chromium-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "replace picker only eligible members (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"radios\":[\"00000000-0000-4000-8000-000000000009\",\"00000000-0000-4000-8000-000000000021\"]}"
+    },
+    {
+      "name": "replace picker no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":640,\"h\":760,\"overflow\":false},\"doc\":\"1440/1440\"}"
+    },
+    {
+      "name": "replace selection enables confirm + previews outcome (chromium-1440x900)",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "name": "replace sends one PUT with exact group payload (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"expectedVersion\":1,\"reason\":\"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร\",\"groupDisposition\":\"replace_leader\",\"expectedGroupVersion\":7,\"replacementLeaderId\":\"00000000-0000-4000-8000-000000000009\"}"
+    },
+    {
+      "name": "replace DB: leader=new YL, outgoing member stays in group, 4 members, Approved kept (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"row\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000009|draft|8|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\",\"leader\":\"member|2|true|true\",\"newLeader\":\"YL|2|true|true\"}"
+    },
+    {
+      "name": "replace success notice refreshed panel to member (chromium-1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย เปลี่ยน YL และหัวหน้ากลุ่มแล้ว สมบูรณ์ อนุมัติแล้ว เป็นหัวหน้ากลุ่มและได้บทบาท Y"
+    },
+    {
+      "name": "dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:752-804\",\"ยืนยันยุบกลุ่มถาวร:true:751-803\"]}"
+    },
+    {
+      "name": "dissolve confirm no overflow (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":640,\"h\":760,\"overflow\":false},\"doc\":\"1440/1440\"}"
+    },
+    {
+      "name": "dissolve sends one PUT with dissolve + no replacementLeaderId (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"expectedVersion\":1,\"reason\":\"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร\",\"groupDisposition\":\"dissolve\",\"expectedGroupVersion\":7}"
+    },
+    {
+      "name": "dissolve DB: group soft-dissolved v8, 0 members, outgoing member, Approved kept, no auto-create/move (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"row\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|\",\"leader\":\"member|2|true|true\",\"approvedStill\":\"Approved\",\"newGroups\":\"0\"}"
+    },
+    {
+      "name": "dissolve success notice + panel member (chromium-1440x900)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved leader dialog offers only replace + approved note (chromium-1440x900)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "Approved only-replace cancel sends no PUT (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0,\"row\":\"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "Approved solo leader blocked state without option/dissolve/confirm (chromium-1440x900)",
+      "ok": true,
+      "detail": "[\":\",\"แก้ไข:\",\"ปิด:\",\"เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003\"]"
+    },
+    {
+      "name": "Approved blocked sends no PUT and leaves state unchanged (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0,\"user\":\"YL|1|true|false\",\"group\":\"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009\"}"
+    },
+    {
+      "name": "blocked close returns to unchanged panel (chromium-1440x900)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stale second tab gets conflict alert with reload-latest only, no auto retry (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"stateAfterA\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|\",\"after\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|\"}"
+    },
+    {
+      "name": "conflict reload refetches and shows authoritative member role (chromium-1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย สมาชิกทั่วไป บทบาทปัจจุบัน: สมาชิก เปลี่ยนบทบาท"
+    },
+    {
+      "name": "non-leader YL panel shows not-leading context (chromium-1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ไม่ได้เป็นหัวหน้ากลุ่ม เปลี่ยนบทบาท"
+    },
+    {
+      "name": "non-leader YL uses inline confirmation, no group dialog/PUT (chromium-1440x900)",
+      "ok": true,
+      "detail": "บทบาท เปลี่ยน ผู้นำกลุ่ม (YL) → สมาชิกทั่วไป เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไป การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข"
+    },
+    {
+      "name": "member→YL inline confirmation without group dialog (chromium-1440x900)",
+      "ok": true,
+      "detail": "ชิกทั่วไป → ผู้นำกลุ่ม (YL) เหตุผล: แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข"
+    },
+    {
+      "name": "member→YL PUT has only role/expectedVersion/reason (no group fields) (chromium-1440x900)",
+      "ok": true,
+      "detail": "{\"role\":\"YL\",\"expectedVersion\":1,\"reason\":\"แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร\"}"
+    },
+    {
+      "name": "finance sees no role panel (chromium-390x844)",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "name": "finance makes no role read/change (chromium-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "admissions panel shows active leader context (chromium-390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท"
+    },
+    {
+      "name": "dialog opens only after fresh GET, no PUT yet (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"title\":\"เปลี่ยน YL เป็นสมาชิกทั่วไป\",\"put\":0}"
+    },
+    {
+      "name": "dialog shows group identity + both options, next disabled (chromium-390x844)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false},{\"name\":\"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้\",\"value\":\"dissolve\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "dialog no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":390,\"h\":776.5,\"overflow\":false},\"doc\":\"390/390\"}"
+    },
+    {
+      "name": "cancel closes dialog with zero PUT and unchanged group state (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0,\"group\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "cancel keeps role selection and reason in form (chromium-390x844)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ESC closes dialog with zero PUT (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0}"
+    },
+    {
+      "name": "no console/page errors (panel+dialog) (chromium-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "replace picker only eligible members (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"radios\":[\"00000000-0000-4000-8000-000000000009\",\"00000000-0000-4000-8000-000000000021\"]}"
+    },
+    {
+      "name": "replace picker no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":390,\"h\":776.5,\"overflow\":false},\"doc\":\"390/390\"}"
+    },
+    {
+      "name": "replace selection enables confirm + previews outcome (chromium-390x844)",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "name": "replace sends one PUT with exact group payload (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"expectedVersion\":1,\"reason\":\"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร\",\"groupDisposition\":\"replace_leader\",\"expectedGroupVersion\":7,\"replacementLeaderId\":\"00000000-0000-4000-8000-000000000009\"}"
+    },
+    {
+      "name": "replace DB: leader=new YL, outgoing member stays in group, 4 members, Approved kept (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"row\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000009|draft|8|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\",\"leader\":\"member|2|true|true\",\"newLeader\":\"YL|2|true|true\"}"
+    },
+    {
+      "name": "replace success notice refreshed panel to member (chromium-390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย เปลี่ยน YL และหัวหน้ากลุ่มแล้ว สมบูรณ์ อนุมัติแล้ว เป็นหัวหน้ากลุ่มและได้บทบาท Y"
+    },
+    {
+      "name": "dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:706-760\",\"ยืนยันยุบกลุ่มถาวร:true:771-825\"]}"
+    },
+    {
+      "name": "dissolve confirm no overflow (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":390,\"h\":776.5,\"overflow\":false},\"doc\":\"390/390\"}"
+    },
+    {
+      "name": "dissolve sends one PUT with dissolve + no replacementLeaderId (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"expectedVersion\":1,\"reason\":\"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร\",\"groupDisposition\":\"dissolve\",\"expectedGroupVersion\":7}"
+    },
+    {
+      "name": "dissolve DB: group soft-dissolved v8, 0 members, outgoing member, Approved kept, no auto-create/move (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"row\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|\",\"leader\":\"member|2|true|true\",\"approvedStill\":\"Approved\",\"newGroups\":\"0\"}"
+    },
+    {
+      "name": "dissolve success notice + panel member (chromium-390x844)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved leader dialog offers only replace + approved note (chromium-390x844)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "Approved only-replace cancel sends no PUT (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0,\"row\":\"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "Approved solo leader blocked state without option/dissolve/confirm (chromium-390x844)",
+      "ok": true,
+      "detail": "[\":\",\"แก้ไข:\",\"ปิด:\",\"เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003\"]"
+    },
+    {
+      "name": "Approved blocked sends no PUT and leaves state unchanged (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0,\"user\":\"YL|1|true|false\",\"group\":\"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009\"}"
+    },
+    {
+      "name": "blocked close returns to unchanged panel (chromium-390x844)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stale second tab gets conflict alert with reload-latest only, no auto retry (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"stateAfterA\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|\",\"after\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|\"}"
+    },
+    {
+      "name": "conflict reload refetches and shows authoritative member role (chromium-390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย สมาชิกทั่วไป บทบาทปัจจุบัน: สมาชิก เปลี่ยนบทบาท"
+    },
+    {
+      "name": "non-leader YL panel shows not-leading context (chromium-390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ไม่ได้เป็นหัวหน้ากลุ่ม เปลี่ยนบทบาท"
+    },
+    {
+      "name": "non-leader YL uses inline confirmation, no group dialog/PUT (chromium-390x844)",
+      "ok": true,
+      "detail": "บทบาท เปลี่ยน ผู้นำกลุ่ม (YL) → สมาชิกทั่วไป เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไป การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข"
+    },
+    {
+      "name": "member→YL inline confirmation without group dialog (chromium-390x844)",
+      "ok": true,
+      "detail": "ชิกทั่วไป → ผู้นำกลุ่ม (YL) เหตุผล: แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข"
+    },
+    {
+      "name": "member→YL PUT has only role/expectedVersion/reason (no group fields) (chromium-390x844)",
+      "ok": true,
+      "detail": "{\"role\":\"YL\",\"expectedVersion\":1,\"reason\":\"แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร\"}"
+    },
+    {
+      "name": "finance sees no role panel (webkit-1440x900)",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "name": "finance makes no role read/change (webkit-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "admissions panel shows active leader context (webkit-1440x900)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท"
+    },
+    {
+      "name": "dialog opens only after fresh GET, no PUT yet (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"title\":\"เปลี่ยน YL เป็นสมาชิกทั่วไป\",\"put\":0}"
+    },
+    {
+      "name": "dialog shows group identity + both options, next disabled (webkit-1440x900)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false},{\"name\":\"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้\",\"value\":\"dissolve\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "dialog no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":640,\"h\":760,\"overflow\":false},\"doc\":\"1440/1440\"}"
+    },
+    {
+      "name": "cancel closes dialog with zero PUT and unchanged group state (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0,\"group\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "cancel keeps role selection and reason in form (webkit-1440x900)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ESC closes dialog with zero PUT (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0}"
+    },
+    {
+      "name": "no console/page errors (panel+dialog) (webkit-1440x900)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "replace picker only eligible members (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"radios\":[\"00000000-0000-4000-8000-000000000009\",\"00000000-0000-4000-8000-000000000021\"]}"
+    },
+    {
+      "name": "replace picker no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":640,\"h\":760,\"overflow\":false},\"doc\":\"1440/1440\"}"
+    },
+    {
+      "name": "dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:752-804\",\"ยืนยันยุบกลุ่มถาวร:true:751-803\"]}"
+    },
+    {
+      "name": "dissolve confirm no overflow (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":640,\"h\":760,\"overflow\":false},\"doc\":\"1440/1440\"}"
+    },
+    {
+      "name": "Approved leader dialog offers only replace + approved note (webkit-1440x900)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "Approved only-replace cancel sends no PUT (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0,\"row\":\"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "Approved solo leader blocked state without option/dissolve/confirm (webkit-1440x900)",
+      "ok": true,
+      "detail": "[\":\",\"แก้ไข:\",\"ปิด:\",\"เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003\"]"
+    },
+    {
+      "name": "Approved blocked sends no PUT and leaves state unchanged (webkit-1440x900)",
+      "ok": true,
+      "detail": "{\"put\":0,\"user\":\"YL|1|true|false\",\"group\":\"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009\"}"
+    },
+    {
+      "name": "blocked close returns to unchanged panel (webkit-1440x900)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "finance sees no role panel (webkit-390x844)",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "name": "finance makes no role read/change (webkit-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "admissions panel shows active leader context (webkit-390x844)",
+      "ok": true,
+      "detail": "บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท"
+    },
+    {
+      "name": "dialog opens only after fresh GET, no PUT yet (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"title\":\"เปลี่ยน YL เป็นสมาชิกทั่วไป\",\"put\":0}"
+    },
+    {
+      "name": "dialog shows group identity + both options, next disabled (webkit-390x844)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false},{\"name\":\"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้\",\"value\":\"dissolve\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "dialog no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":390,\"h\":776.5,\"overflow\":false},\"doc\":\"390/390\"}"
+    },
+    {
+      "name": "cancel closes dialog with zero PUT and unchanged group state (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0,\"group\":\"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "cancel keeps role selection and reason in form (webkit-390x844)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ESC closes dialog with zero PUT (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0}"
+    },
+    {
+      "name": "no console/page errors (panel+dialog) (webkit-390x844)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "replace picker only eligible members (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"radios\":[\"00000000-0000-4000-8000-000000000009\",\"00000000-0000-4000-8000-000000000021\"]}"
+    },
+    {
+      "name": "replace picker no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":390,\"h\":776.5,\"overflow\":false},\"doc\":\"390/390\"}"
+    },
+    {
+      "name": "dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"title\":\"ยืนยันยุบกลุ่มถาวร\",\"footer\":[\"ยกเลิก:true:706-760\",\"ยืนยันยุบกลุ่มถาวร:true:771-825\"]}"
+    },
+    {
+      "name": "dissolve confirm no overflow (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"dialog\":{\"w\":390,\"h\":776.5,\"overflow\":false},\"doc\":\"390/390\"}"
+    },
+    {
+      "name": "Approved leader dialog offers only replace + approved note (webkit-390x844)",
+      "ok": true,
+      "detail": "[{\"name\":\"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน\",\"value\":\"replace\",\"disabled\":false,\"checked\":false}]"
+    },
+    {
+      "name": "Approved only-replace cancel sends no PUT (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0,\"row\":\"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021\"}"
+    },
+    {
+      "name": "Approved solo leader blocked state without option/dissolve/confirm (webkit-390x844)",
+      "ok": true,
+      "detail": "[\":\",\"แก้ไข:\",\"ปิด:\",\"เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003\"]"
+    },
+    {
+      "name": "Approved blocked sends no PUT and leaves state unchanged (webkit-390x844)",
+      "ok": true,
+      "detail": "{\"put\":0,\"user\":\"YL|1|true|false\",\"group\":\"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009\"}"
+    },
+    {
+      "name": "blocked close returns to unchanged panel (webkit-390x844)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "shots": [
+    {
+      "file": "before-staff-panel-1440x900.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/staff/applicants/{leader}",
+      "state": "old ApplicantRole panel without activeGroup context",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "before-staff-inline-confirm-1440x900.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/staff/applicants/{leader}",
+      "state": "old inline confirm for leader YL→member (no group dialog)",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "before-staff-panel-390x844.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/staff/applicants/{leader}",
+      "state": "old ApplicantRole panel without activeGroup context",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "before-staff-inline-confirm-390x844.png",
+      "scope": "before",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "page": "/staff/applicants/{leader}",
+      "state": "old inline confirm for leader YL→member (no group dialog)",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-finance-no-role-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "Finance: no role control",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-panel-context-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "Admissions role panel with activeGroup context",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dialog-disposition-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "group disposition dialog: replace / dissolve, no default",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-cancel-no-change-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "after cancel: dialog closed, role/group unchanged, reason kept",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-replace-picker-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-replace-success-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "after replace success: notice + role member",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dissolve-confirm-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dissolve-success-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "after dissolve success: notice + role member + group no longer active",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-approved-only-replace-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader: dissolve absent, replace only + note",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-approved-blocked-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-conflict-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "real conflict: second stale tab shows reload-latest alert (no auto retry)",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-nonleader-inline-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{nonLeaderYl}",
+      "state": "non-leading YL → member keeps normal inline confirmation without group fields",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-finance-no-role-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "Finance: no role control",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-panel-context-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "Admissions role panel with activeGroup context",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dialog-disposition-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "group disposition dialog: replace / dissolve, no default",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-cancel-no-change-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "after cancel: dialog closed, role/group unchanged, reason kept",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-replace-picker-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-replace-success-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "after replace success: notice + role member",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dissolve-confirm-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dissolve-success-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "after dissolve success: notice + role member + group no longer active",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-approved-only-replace-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader: dissolve absent, replace only + note",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-approved-blocked-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-conflict-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "real conflict: second stale tab shows reload-latest alert (no auto retry)",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-nonleader-inline-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{nonLeaderYl}",
+      "state": "non-leading YL → member keeps normal inline confirmation without group fields",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-dialog-disposition-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "group disposition dialog: replace / dissolve, no default",
+      "viewport": "1440x900",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-replace-picker-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
+      "viewport": "1440x900",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-dissolve-confirm-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
+      "viewport": "1440x900",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-approved-only-replace-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader: dissolve absent, replace only + note",
+      "viewport": "1440x900",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-approved-blocked-1440x900.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
+      "viewport": "1440x900",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-dialog-disposition-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "group disposition dialog: replace / dissolve, no default",
+      "viewport": "390x844",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-replace-picker-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "replace picker: eligible radio list + ineligible note + confirm disabled",
+      "viewport": "390x844",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-dissolve-confirm-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{leader}",
+      "state": "dissolve confirm: group label, members incl leader, Approved warning, danger button",
+      "viewport": "390x844",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-approved-only-replace-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader: dissolve absent, replace only + note",
+      "viewport": "390x844",
+      "engine": "webkit"
+    },
+    {
+      "file": "after-staff-approved-blocked-390x844.png",
+      "scope": "after",
+      "webSha": "a9604fd3f288aeef118a885aff9d9e7d2304e320",
+      "page": "/staff/applicants/{id}/manage",
+      "state": "Approved leader, no eligible replacement: blocked dialog, no dissolve/confirm",
+      "viewport": "390x844",
+      "engine": "webkit"
+    }
+  ],
+  "payloads": [
+    {
+      "name": "replace_1440x900",
+      "payload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "replace_leader",
+        "expectedGroupVersion": 7,
+        "replacementLeaderId": "00000000-0000-4000-8000-000000000009"
+      },
+      "row": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000009|draft|8|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021",
+      "leader": "member|2|true|true",
+      "newLeader": "YL|2|true|true"
+    },
+    {
+      "name": "dissolve_1440x900",
+      "payload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "dissolve",
+        "expectedGroupVersion": 7
+      },
+      "row": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|",
+      "leader": "member|2|true|true",
+      "approvedStill": "Approved"
+    },
+    {
+      "name": "conflict_1440x900",
+      "firstTabPayload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "dissolve",
+        "expectedGroupVersion": 7
+      },
+      "secondTabPayload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "dissolve",
+        "expectedGroupVersion": 7
+      },
+      "stateAfterA": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|",
+      "stateAfterSecond": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|"
+    },
+    {
+      "name": "normal_member_to_yl_1440x900",
+      "payload": {
+        "role": "YL",
+        "expectedVersion": 1,
+        "reason": "แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร"
+      }
+    },
+    {
+      "name": "replace_390x844",
+      "payload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "replace_leader",
+        "expectedGroupVersion": 7,
+        "replacementLeaderId": "00000000-0000-4000-8000-000000000009"
+      },
+      "row": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000009|draft|8|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021",
+      "leader": "member|2|true|true",
+      "newLeader": "YL|2|true|true"
+    },
+    {
+      "name": "dissolve_390x844",
+      "payload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "dissolve",
+        "expectedGroupVersion": 7
+      },
+      "row": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|",
+      "leader": "member|2|true|true",
+      "approvedStill": "Approved"
+    },
+    {
+      "name": "conflict_390x844",
+      "firstTabPayload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "dissolve",
+        "expectedGroupVersion": 7
+      },
+      "secondTabPayload": {
+        "role": "member",
+        "expectedVersion": 1,
+        "reason": "ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร",
+        "groupDisposition": "dissolve",
+        "expectedGroupVersion": 7
+      },
+      "stateAfterA": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|",
+      "stateAfterSecond": "21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|"
+    },
+    {
+      "name": "normal_member_to_yl_390x844",
+      "payload": {
+        "role": "YL",
+        "expectedVersion": 1,
+        "reason": "แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-25T19:30:19.966Z",
+  "passed": 108,
+  "failed": 0
+}

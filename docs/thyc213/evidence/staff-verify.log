@@ -1,0 +1,152 @@
+== BEFORE Staff ==
+PASS before panel no group context (1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL เปลี่ยนบทบาท
+SHOT before-staff-panel-1440x900
+PASS before old inline confirmation instead of dialog (1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ปิดการเปลี่ยนบทบาท เปลี่ยน YL → member เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร ยืนยันการเปลี่ยนบทบาท กลับ
+SHOT before-staff-inline-confirm-1440x900
+PASS before no PUT sent (1440x900) []
+PASS before panel no group context (390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL เปลี่ยนบทบาท
+SHOT before-staff-panel-390x844
+PASS before old inline confirmation instead of dialog (390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ปิดการเปลี่ยนบทบาท เปลี่ยน YL → member เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร ยืนยันการเปลี่ยนบทบาท กลับ
+SHOT before-staff-inline-confirm-390x844
+PASS before no PUT sent (390x844) []
+== AFTER Staff chromium-1440x900 ==
+PASS finance sees no role panel (chromium-1440x900) false
+PASS finance makes no role read/change (chromium-1440x900) []
+SHOT after-staff-finance-no-role-1440x900
+PASS admissions panel shows active leader context (chromium-1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท
+SHOT after-staff-panel-context-1440x900
+PASS dialog opens only after fresh GET, no PUT yet (chromium-1440x900) {"title":"เปลี่ยน YL เป็นสมาชิกทั่วไป","put":0}
+PASS dialog shows group identity + both options, next disabled (chromium-1440x900) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน","value":"replace","disabled":false,"checked":false},{"name":"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้","value":"dissolve","disabled":false,"checked":false}]
+PASS dialog no overflow (chromium-1440x900) {"dialog":{"w":640,"h":760,"overflow":false},"doc":"1440/1440"}
+SHOT after-staff-dialog-disposition-1440x900
+PASS cancel closes dialog with zero PUT and unchanged group state (chromium-1440x900) {"put":0,"group":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS cancel keeps role selection and reason in form (chromium-1440x900) 
+SHOT after-staff-cancel-no-change-1440x900
+PASS ESC closes dialog with zero PUT (chromium-1440x900) {"put":0}
+PASS no console/page errors (panel+dialog) (chromium-1440x900) []
+PASS replace picker only eligible members (chromium-1440x900) {"radios":["00000000-0000-4000-8000-000000000009","00000000-0000-4000-8000-000000000021"]}
+PASS replace picker no overflow (chromium-1440x900) {"dialog":{"w":640,"h":760,"overflow":false},"doc":"1440/1440"}
+SHOT after-staff-replace-picker-1440x900
+PASS replace selection enables confirm + previews outcome (chromium-1440x900) true
+PASS replace sends one PUT with exact group payload (chromium-1440x900) {"role":"member","expectedVersion":1,"reason":"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร","groupDisposition":"replace_leader","expectedGroupVersion":7,"replacementLeaderId":"00000000-0000-4000-8000-000000000009"}
+PASS replace DB: leader=new YL, outgoing member stays in group, 4 members, Approved kept (chromium-1440x900) {"row":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000009|draft|8|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021","leader":"member|2|true|true","newLeader":"YL|2|true|true"}
+PASS replace success notice refreshed panel to member (chromium-1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย เปลี่ยน YL และหัวหน้ากลุ่มแล้ว สมบูรณ์ อนุมัติแล้ว เป็นหัวหน้ากลุ่มและได้บทบาท Y
+SHOT after-staff-replace-success-1440x900
+PASS dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (chromium-1440x900) {"title":"ยืนยันยุบกลุ่มถาวร","footer":["ยกเลิก:true:752-804","ยืนยันยุบกลุ่มถาวร:true:751-803"]}
+PASS dissolve confirm no overflow (chromium-1440x900) {"dialog":{"w":640,"h":760,"overflow":false},"doc":"1440/1440"}
+SHOT after-staff-dissolve-confirm-1440x900
+PASS dissolve sends one PUT with dissolve + no replacementLeaderId (chromium-1440x900) {"role":"member","expectedVersion":1,"reason":"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร","groupDisposition":"dissolve","expectedGroupVersion":7}
+PASS dissolve DB: group soft-dissolved v8, 0 members, outgoing member, Approved kept, no auto-create/move (chromium-1440x900) {"row":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|","leader":"member|2|true|true","approvedStill":"Approved","newGroups":"0"}
+PASS dissolve success notice + panel member (chromium-1440x900) 
+SHOT after-staff-dissolve-success-1440x900
+PASS Approved leader dialog offers only replace + approved note (chromium-1440x900) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน","value":"replace","disabled":false,"checked":false}]
+SHOT after-staff-approved-only-replace-1440x900
+PASS Approved only-replace cancel sends no PUT (chromium-1440x900) {"put":0,"row":"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS Approved solo leader blocked state without option/dissolve/confirm (chromium-1440x900) [":","แก้ไข:","ปิด:","เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003"]
+PASS Approved blocked sends no PUT and leaves state unchanged (chromium-1440x900) {"put":0,"user":"YL|1|true|false","group":"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009"}
+SHOT after-staff-approved-blocked-1440x900
+PASS blocked close returns to unchanged panel (chromium-1440x900) 
+PASS stale second tab gets conflict alert with reload-latest only, no auto retry (chromium-1440x900) {"stateAfterA":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|","after":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|"}
+SHOT after-staff-conflict-1440x900
+PASS conflict reload refetches and shows authoritative member role (chromium-1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย สมาชิกทั่วไป บทบาทปัจจุบัน: สมาชิก เปลี่ยนบทบาท
+PASS non-leader YL panel shows not-leading context (chromium-1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ไม่ได้เป็นหัวหน้ากลุ่ม เปลี่ยนบทบาท
+PASS non-leader YL uses inline confirmation, no group dialog/PUT (chromium-1440x900) บทบาท เปลี่ยน ผู้นำกลุ่ม (YL) → สมาชิกทั่วไป เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไป การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข
+SHOT after-staff-nonleader-inline-1440x900
+PASS member→YL inline confirmation without group dialog (chromium-1440x900) ชิกทั่วไป → ผู้นำกลุ่ม (YL) เหตุผล: แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข
+PASS member→YL PUT has only role/expectedVersion/reason (no group fields) (chromium-1440x900) {"role":"YL","expectedVersion":1,"reason":"แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร"}
+== AFTER Staff chromium-390x844 ==
+PASS finance sees no role panel (chromium-390x844) false
+PASS finance makes no role read/change (chromium-390x844) []
+SHOT after-staff-finance-no-role-390x844
+PASS admissions panel shows active leader context (chromium-390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท
+SHOT after-staff-panel-context-390x844
+PASS dialog opens only after fresh GET, no PUT yet (chromium-390x844) {"title":"เปลี่ยน YL เป็นสมาชิกทั่วไป","put":0}
+PASS dialog shows group identity + both options, next disabled (chromium-390x844) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน","value":"replace","disabled":false,"checked":false},{"name":"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้","value":"dissolve","disabled":false,"checked":false}]
+PASS dialog no overflow (chromium-390x844) {"dialog":{"w":390,"h":776.5,"overflow":false},"doc":"390/390"}
+SHOT after-staff-dialog-disposition-390x844
+PASS cancel closes dialog with zero PUT and unchanged group state (chromium-390x844) {"put":0,"group":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS cancel keeps role selection and reason in form (chromium-390x844) 
+SHOT after-staff-cancel-no-change-390x844
+PASS ESC closes dialog with zero PUT (chromium-390x844) {"put":0}
+PASS no console/page errors (panel+dialog) (chromium-390x844) []
+PASS replace picker only eligible members (chromium-390x844) {"radios":["00000000-0000-4000-8000-000000000009","00000000-0000-4000-8000-000000000021"]}
+PASS replace picker no overflow (chromium-390x844) {"dialog":{"w":390,"h":776.5,"overflow":false},"doc":"390/390"}
+SHOT after-staff-replace-picker-390x844
+PASS replace selection enables confirm + previews outcome (chromium-390x844) true
+PASS replace sends one PUT with exact group payload (chromium-390x844) {"role":"member","expectedVersion":1,"reason":"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร","groupDisposition":"replace_leader","expectedGroupVersion":7,"replacementLeaderId":"00000000-0000-4000-8000-000000000009"}
+PASS replace DB: leader=new YL, outgoing member stays in group, 4 members, Approved kept (chromium-390x844) {"row":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000009|draft|8|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021","leader":"member|2|true|true","newLeader":"YL|2|true|true"}
+PASS replace success notice refreshed panel to member (chromium-390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย เปลี่ยน YL และหัวหน้ากลุ่มแล้ว สมบูรณ์ อนุมัติแล้ว เป็นหัวหน้ากลุ่มและได้บทบาท Y
+SHOT after-staff-replace-success-390x844
+PASS dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (chromium-390x844) {"title":"ยืนยันยุบกลุ่มถาวร","footer":["ยกเลิก:true:706-760","ยืนยันยุบกลุ่มถาวร:true:771-825"]}
+PASS dissolve confirm no overflow (chromium-390x844) {"dialog":{"w":390,"h":776.5,"overflow":false},"doc":"390/390"}
+SHOT after-staff-dissolve-confirm-390x844
+PASS dissolve sends one PUT with dissolve + no replacementLeaderId (chromium-390x844) {"role":"member","expectedVersion":1,"reason":"ขอปรับบทบาทเป็นสมาชิกทั่วไปตามคำขอของผู้สมัคร","groupDisposition":"dissolve","expectedGroupVersion":7}
+PASS dissolve DB: group soft-dissolved v8, 0 members, outgoing member, Approved kept, no auto-create/move (chromium-390x844) {"row":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|","leader":"member|2|true|true","approvedStill":"Approved","newGroups":"0"}
+PASS dissolve success notice + panel member (chromium-390x844) 
+SHOT after-staff-dissolve-success-390x844
+PASS Approved leader dialog offers only replace + approved note (chromium-390x844) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน","value":"replace","disabled":false,"checked":false}]
+SHOT after-staff-approved-only-replace-390x844
+PASS Approved only-replace cancel sends no PUT (chromium-390x844) {"put":0,"row":"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS Approved solo leader blocked state without option/dissolve/confirm (chromium-390x844) [":","แก้ไข:","ปิด:","เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003"]
+PASS Approved blocked sends no PUT and leaves state unchanged (chromium-390x844) {"put":0,"user":"YL|1|true|false","group":"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009"}
+SHOT after-staff-approved-blocked-390x844
+PASS blocked close returns to unchanged panel (chromium-390x844) 
+PASS stale second tab gets conflict alert with reload-latest only, no auto retry (chromium-390x844) {"stateAfterA":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|","after":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|8|true|0|"}
+SHOT after-staff-conflict-390x844
+PASS conflict reload refetches and shows authoritative member role (chromium-390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย สมาชิกทั่วไป บทบาทปัจจุบัน: สมาชิก เปลี่ยนบทบาท
+PASS non-leader YL panel shows not-leading context (chromium-390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL ไม่ได้เป็นหัวหน้ากลุ่ม เปลี่ยนบทบาท
+PASS non-leader YL uses inline confirmation, no group dialog/PUT (chromium-390x844) บทบาท เปลี่ยน ผู้นำกลุ่ม (YL) → สมาชิกทั่วไป เหตุผล: ขอปรับบทบาทเป็นสมาชิกทั่วไป การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข
+SHOT after-staff-nonleader-inline-390x844
+PASS member→YL inline confirmation without group dialog (chromium-390x844) ชิกทั่วไป → ผู้นำกลุ่ม (YL) เหตุผล: แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย ยืนยันการเปลี่ยนบทบาท กลับไปแก้ไข
+PASS member→YL PUT has only role/expectedVersion/reason (no group fields) (chromium-390x844) {"role":"YL","expectedVersion":1,"reason":"แต่งตั้งเป็นผู้นำกลุ่มตามคำขอของฝ่ายรับสมัคร"}
+== AFTER Staff webkit-1440x900 ==
+PASS finance sees no role panel (webkit-1440x900) false
+PASS finance makes no role read/change (webkit-1440x900) []
+PASS admissions panel shows active leader context (webkit-1440x900) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท
+PASS dialog opens only after fresh GET, no PUT yet (webkit-1440x900) {"title":"เปลี่ยน YL เป็นสมาชิกทั่วไป","put":0}
+PASS dialog shows group identity + both options, next disabled (webkit-1440x900) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน","value":"replace","disabled":false,"checked":false},{"name":"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้","value":"dissolve","disabled":false,"checked":false}]
+PASS dialog no overflow (webkit-1440x900) {"dialog":{"w":640,"h":760,"overflow":false},"doc":"1440/1440"}
+SHOT after-staff-dialog-disposition-1440x900
+PASS cancel closes dialog with zero PUT and unchanged group state (webkit-1440x900) {"put":0,"group":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS cancel keeps role selection and reason in form (webkit-1440x900) 
+PASS ESC closes dialog with zero PUT (webkit-1440x900) {"put":0}
+PASS no console/page errors (panel+dialog) (webkit-1440x900) []
+PASS replace picker only eligible members (webkit-1440x900) {"radios":["00000000-0000-4000-8000-000000000009","00000000-0000-4000-8000-000000000021"]}
+PASS replace picker no overflow (webkit-1440x900) {"dialog":{"w":640,"h":760,"overflow":false},"doc":"1440/1440"}
+SHOT after-staff-replace-picker-1440x900
+PASS dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (webkit-1440x900) {"title":"ยืนยันยุบกลุ่มถาวร","footer":["ยกเลิก:true:752-804","ยืนยันยุบกลุ่มถาวร:true:751-803"]}
+PASS dissolve confirm no overflow (webkit-1440x900) {"dialog":{"w":640,"h":760,"overflow":false},"doc":"1440/1440"}
+SHOT after-staff-dissolve-confirm-1440x900
+PASS Approved leader dialog offers only replace + approved note (webkit-1440x900) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน","value":"replace","disabled":false,"checked":false}]
+SHOT after-staff-approved-only-replace-1440x900
+PASS Approved only-replace cancel sends no PUT (webkit-1440x900) {"put":0,"row":"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS Approved solo leader blocked state without option/dissolve/confirm (webkit-1440x900) [":","แก้ไข:","ปิด:","เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003"]
+PASS Approved blocked sends no PUT and leaves state unchanged (webkit-1440x900) {"put":0,"user":"YL|1|true|false","group":"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009"}
+SHOT after-staff-approved-blocked-1440x900
+PASS blocked close returns to unchanged panel (webkit-1440x900) 
+== AFTER Staff webkit-390x844 ==
+PASS finance sees no role panel (webkit-390x844) false
+PASS finance makes no role read/change (webkit-390x844) []
+PASS admissions panel shows active leader context (webkit-390x844) บทบาทผู้สมัคร การเปลี่ยนบทบาทไม่เปลี่ยนผลอนุมัติใบสมัครค่าย YL บทบาทปัจจุบัน: YL กำลังเป็นหัวหน้ากลุ่มที่ยังใช้งานอยู่ คริสตจักรทดสอบ B · สมปอง โบสถ์บี สมาชิก 4 คน · ยังไม่อนุมัติ เปลี่ยนบทบาท
+PASS dialog opens only after fresh GET, no PUT yet (webkit-390x844) {"title":"เปลี่ยน YL เป็นสมาชิกทั่วไป","put":0}
+PASS dialog shows group identity + both options, next disabled (webkit-390x844) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 2 คน","value":"replace","disabled":false,"checked":false},{"name":"ยุบกลุ่ม ปิดถาวร ปิดกลุ่มถาวรและนำสมาชิกทุกคนออกจากกลุ่ม · เก็บประวัติไว้ แต่กู้คืนกลุ่มไม่ได้ ใช้ได้เพราะ YL ยังไม่อนุมัติ · ถ้า YL อนุมัติแล้วจะไม่มีตัวเลือกนี้","value":"dissolve","disabled":false,"checked":false}]
+PASS dialog no overflow (webkit-390x844) {"dialog":{"w":390,"h":776.5,"overflow":false},"doc":"390/390"}
+SHOT after-staff-dialog-disposition-390x844
+PASS cancel closes dialog with zero PUT and unchanged group state (webkit-390x844) {"put":0,"group":"21300000-0000-4000-8000-000000000001|00000000-0000-4000-8000-000000000007|draft|7|false|4|00000000-0000-4000-8000-000000000007,00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS cancel keeps role selection and reason in form (webkit-390x844) 
+PASS ESC closes dialog with zero PUT (webkit-390x844) {"put":0}
+PASS no console/page errors (panel+dialog) (webkit-390x844) []
+PASS replace picker only eligible members (webkit-390x844) {"radios":["00000000-0000-4000-8000-000000000009","00000000-0000-4000-8000-000000000021"]}
+PASS replace picker no overflow (webkit-390x844) {"dialog":{"w":390,"h":776.5,"overflow":false},"doc":"390/390"}
+SHOT after-staff-replace-picker-390x844
+PASS dissolve confirm shows group label, all 4 members, Approved warning, no PUT yet (webkit-390x844) {"title":"ยืนยันยุบกลุ่มถาวร","footer":["ยกเลิก:true:706-760","ยืนยันยุบกลุ่มถาวร:true:771-825"]}
+PASS dissolve confirm no overflow (webkit-390x844) {"dialog":{"w":390,"h":776.5,"overflow":false},"doc":"390/390"}
+SHOT after-staff-dissolve-confirm-390x844
+PASS Approved leader dialog offers only replace + approved note (webkit-390x844) [{"name":"เลือก YL แทน กลุ่มอยู่ต่อ ตั้งสมาชิกในกลุ่มคนอื่นเป็นหัวหน้าและเป็น YL แทน · กลุ่ม สมาชิก ผลอนุมัติ ที่นั่ง และจดหมายเดิมอยู่ต่อ มีสมาชิกพร้อมเป็น YL แทน 1 คน","value":"replace","disabled":false,"checked":false}]
+SHOT after-staff-approved-only-replace-390x844
+PASS Approved only-replace cancel sends no PUT (webkit-390x844) {"put":0,"row":"21300000-0000-4000-8000-000000000002|00000000-0000-4000-8000-000000000009|confirmed|4|false|3|00000000-0000-4000-8000-000000000009,00000000-0000-4000-8000-000000000010,00000000-0000-4000-8000-000000000021"}
+PASS Approved solo leader blocked state without option/dissolve/confirm (webkit-390x844) [":","แก้ไข:","ปิด:","เพิ่มสมาชิกเข้ากลุ่มก่อน:/staff/groups/21300000-0000-4000-8000-000000000003"]
+PASS Approved blocked sends no PUT and leaves state unchanged (webkit-390x844) {"put":0,"user":"YL|1|true|false","group":"21300000-0000-4000-8000-000000000003|00000000-0000-4000-8000-000000000009|draft|1|false|1|00000000-0000-4000-8000-000000000009"}
+SHOT after-staff-approved-blocked-390x844
+PASS blocked close returns to unchanged panel (webkit-390x844) 
+DONE passed=108 failed=0 shots=38

@@ -1,0 +1,157 @@
+== BEFORE ==
+PASS before / no Card05 (1440x900) ["มารู้จักกันอีกนิดนะ","รหัสอ้างอิงผู้สมัคร","ข้อมูลส่วนตัว","ที่อยู่","คริสตจักร *","เลขบัตรประชาชน *"]
+SHOT before-registration-no-choice-1440x900
+PASS before / no overflow (1440x900) 1440/1440
+SHOT before-groups-active-1440x900
+PASS before /groups active old card (1440x900) ["กลุ่มของฉัน","สร้างกลุ่ม"]
+SHOT before-groups-inactive-1440x900
+PASS before /groups inactive old empty (1440x900) ["กลุ่มของฉัน"]
+SHOT before-groups-approved-1440x900
+PASS before /groups approved old bug (1440x900) ["กลุ่มของฉัน","สร้างกลุ่ม"]
+PASS before / no Card05 (390x844) ["มารู้จักกันอีกนิดนะ","รหัสอ้างอิงผู้สมัคร","ข้อมูลส่วนตัว","ที่อยู่","คริสตจักร *","เลขบัตรประชาชน *"]
+SHOT before-registration-no-choice-390x844
+PASS before / no overflow (390x844) 390/390
+SHOT before-groups-active-390x844
+PASS before /groups active old card (390x844) ["กลุ่มของฉัน","สร้างกลุ่ม"]
+SHOT before-groups-inactive-390x844
+PASS before /groups inactive old empty (390x844) ["กลุ่มของฉัน"]
+SHOT before-groups-approved-390x844
+PASS before /groups approved old bug (390x844) ["กลุ่มของฉัน","สร้างกลุ่ม"]
+== AFTER registration ==
+PASS after D1 choice visible (chromium-1440x900) 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ
+PASS after D1 save disabled (chromium-1440x900) ["บันทึกตัวเลือกบทบาท:true:48","บันทึกร่าง:false:52","บันทึกและถัดไป:true:52","บันทึก Workshop และถัดไป:true:0"]
+PASS after D1 no overflow (chromium-1440x900) 1440/1440
+PASS after Card05 between identity and save actions (chromium-1440x900) {"identityBefore":true,"cardBeforeSave":true}
+SHOT after-d1-unselected-1440x900
+PASS after D2 YL selected enables save (chromium-1440x900) D2
+SHOT after-d2-yl-selected-1440x900
+PASS after D7 saved active + CTA (chromium-1440x900) [{"text":"เข้าสู่พื้นที่ YL","href":"/yl/groups","h":48,"w":113.8}]
+PASS after D7 one POST with expectedVersion 0 (chromium-1440x900) {"kind":"role","method":"POST","url":"http://127.0.0.1:18214/v1/registration/role","body":{"role":"YL","expectedVersion":0}}
+PASS after D7 no radio/buttons in card (chromium-1440x900) 0
+PASS after D7 db role YL selected (chromium-1440x900) YL|true|1
+SHOT after-d7-saved-yl-active-1440x900
+PASS after D7 reload stays locked, no POST (chromium-1440x900) 1->1
+PASS after D7 no console/page errors (chromium-1440x900) []
+PASS after D1 choice visible (chromium-390x844) 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ
+PASS after D1 save disabled (chromium-390x844) ["บันทึกตัวเลือกบทบาท:true:48","บันทึกร่าง:false:52","บันทึกและถัดไป:true:52","บันทึก Workshop และถัดไป:true:0"]
+PASS after D1 no overflow (chromium-390x844) 390/390
+PASS after Card05 between identity and save actions (chromium-390x844) {"identityBefore":true,"cardBeforeSave":true}
+SHOT after-d1-unselected-390x844
+PASS after D2 YL selected enables save (chromium-390x844) D2
+SHOT after-d2-yl-selected-390x844
+PASS after D7 saved active + CTA (chromium-390x844) [{"text":"เข้าสู่พื้นที่ YL","href":"/yl/groups","h":48,"w":298}]
+PASS after D7 one POST with expectedVersion 0 (chromium-390x844) {"kind":"role","method":"POST","url":"http://127.0.0.1:18214/v1/registration/role","body":{"role":"YL","expectedVersion":0}}
+PASS after D7 no radio/buttons in card (chromium-390x844) 0
+PASS after D7 db role YL selected (chromium-390x844) YL|true|1
+SHOT after-d7-saved-yl-active-390x844
+PASS after D7 reload stays locked, no POST (chromium-390x844) 1->1
+PASS after D7 no console/page errors (chromium-390x844) []
+PASS after D1 choice visible (webkit-1440x900) 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ
+PASS after D1 save disabled (webkit-1440x900) ["บันทึกตัวเลือกบทบาท:true:48","บันทึกร่าง:false:52","บันทึกและถัดไป:true:52","บันทึก Workshop และถัดไป:true:0"]
+PASS after D1 no overflow (webkit-1440x900) 1440/1440
+PASS after Card05 between identity and save actions (webkit-1440x900) {"identityBefore":true,"cardBeforeSave":true}
+PASS after D2 YL selected enables save (webkit-1440x900) D2
+PASS after D7 saved active + CTA (webkit-1440x900) [{"text":"เข้าสู่พื้นที่ YL","href":"/yl/groups","h":48,"w":113.6}]
+PASS after D7 one POST with expectedVersion 0 (webkit-1440x900) {"kind":"role","method":"POST","url":"http://127.0.0.1:18214/v1/registration/role","body":{"role":"YL","expectedVersion":0}}
+PASS after D7 no radio/buttons in card (webkit-1440x900) 0
+PASS after D7 db role YL selected (webkit-1440x900) YL|true|1
+PASS after D7 reload stays locked, no POST (webkit-1440x900) 1->1
+PASS after D7 no console/page errors (webkit-1440x900) []
+PASS after D1 choice visible (webkit-390x844) 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ
+PASS after D1 save disabled (webkit-390x844) ["บันทึกตัวเลือกบทบาท:true:48","บันทึกร่าง:false:52","บันทึกและถัดไป:true:52","บันทึก Workshop และถัดไป:true:0"]
+PASS after D1 no overflow (webkit-390x844) 390/390
+PASS after Card05 between identity and save actions (webkit-390x844) {"identityBefore":true,"cardBeforeSave":true}
+PASS after D2 YL selected enables save (webkit-390x844) D2
+PASS after D7 saved active + CTA (webkit-390x844) [{"text":"เข้าสู่พื้นที่ YL","href":"/yl/groups","h":48,"w":298}]
+PASS after D7 one POST with expectedVersion 0 (webkit-390x844) {"kind":"role","method":"POST","url":"http://127.0.0.1:18214/v1/registration/role","body":{"role":"YL","expectedVersion":0}}
+PASS after D7 no radio/buttons in card (webkit-390x844) 0
+PASS after D7 db role YL selected (webkit-390x844) YL|true|1
+PASS after D7 reload stays locked, no POST (webkit-390x844) 1->1
+PASS after D7 no console/page errors (webkit-390x844) []
+PASS after D8 no-church checklist (chromium-1440x900) ["1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after D8 no create action in Card05 (chromium-1440x900) ["1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้","2 เลือก Workshop ยังไม่เริ่ม","3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม","คัดลอกรหัสอ้างอิง","บันทึกร่าง","บันทึกและถัดไป","กลับไปข้อมูลทั่วไป","บันทึก Workshop และถัดไป","เลือกไฟล์"]
+PASS after D8 no overflow (chromium-1440x900) 1440/1440
+SHOT after-d8-saved-yl-inactive-1440x900
+PASS after D8 both-missing checklist (chromium-1440x900) ["1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+SHOT after-d8-saved-yl-inactive-both-1440x900
+PASS after D8 no-church checklist (chromium-390x844) ["1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after D8 no create action in Card05 (chromium-390x844) ["1 ข้อมูลทั่วไป","2 เลือก Workshop","3 ใบเสร็จสมัครค่าย","คัดลอกรหัสอ้างอิง","บันทึกร่าง","บันทึกและถัดไป","กลับไปข้อมูลทั่วไป","บันทึก Workshop และถัดไป","เลือกไฟล์"]
+PASS after D8 no overflow (chromium-390x844) 390/390
+SHOT after-d8-saved-yl-inactive-390x844
+PASS after D8 both-missing checklist (chromium-390x844) ["1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+SHOT after-d8-saved-yl-inactive-both-390x844
+PASS after D8 no-church checklist (webkit-1440x900) ["1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after D8 no create action in Card05 (webkit-1440x900) ["1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้","2 เลือก Workshop ยังไม่เริ่ม","3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม","คัดลอกรหัสอ้างอิง","บันทึกร่าง","บันทึกและถัดไป","กลับไปข้อมูลทั่วไป","บันทึก Workshop และถัดไป","เลือกไฟล์"]
+PASS after D8 no overflow (webkit-1440x900) 1440/1440
+PASS after D8 both-missing checklist (webkit-1440x900) ["1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after D8 no-church checklist (webkit-390x844) ["1 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after D8 no create action in Card05 (webkit-390x844) ["1 ข้อมูลทั่วไป","2 เลือก Workshop","3 ใบเสร็จสมัครค่าย","คัดลอกรหัสอ้างอิง","บันทึกร่าง","บันทึกและถัดไป","กลับไปข้อมูลทั่วไป","บันทึก Workshop และถัดไป","เลือกไฟล์"]
+PASS after D8 no overflow (webkit-390x844) 390/390
+PASS after D8 both-missing checklist (webkit-390x844) ["1 กรอกข้อมูลทั่วไปให้ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 เลือกคริสตจักรอ้างอิงในโปรไฟล์ (ข้อ 03) เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+== AFTER /yl/groups ==
+PASS after /groups ready card (chromium-1440x900) {"state":"ready","heads":["กลุ่มของฉัน","สร้างกลุ่มของคุณ","หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ"]}
+PASS after /groups ready create enabled + no auto-create (chromium-1440x900) {"groups":0,"createPosts":0,"buttons":["สร้างกลุ่ม:false:48"]}
+PASS after /groups ready no overflow (chromium-1440x900) 1440/1440
+SHOT after-groups-ready-1440x900
+PASS after /groups ready no console/page errors (chromium-1440x900) []
+PASS after /groups inactive checklist 1 item (chromium-1440x900) {"items":["1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"],"buttons":["สร้างกลุ่ม:true"]}
+PASS after /groups inactive link to / (chromium-1440x900) [{"text":"ไปกรอกข้อมูลที่หน้าใบสมัคร","href":"/","h":44.4,"w":227}]
+PASS after /groups inactive no overflow (chromium-1440x900) 1440/1440
+SHOT after-groups-checklist-one-1440x900
+PASS after /groups inactive checklist 2 items (chromium-1440x900) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+SHOT after-groups-checklist-two-1440x900
+PASS after /groups inactive checklist profile only (chromium-1440x900) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก"]
+SHOT after-groups-checklist-profile-1440x900
+PASS after /groups Approved blocked (chromium-1440x900) {"state":"approved","buttons":[]}
+PASS after /groups Approved no overflow (chromium-1440x900) 1440/1440
+SHOT after-groups-approved-1440x900
+PASS after CTA card05 -> /yl/groups (chromium-1440x900) {"url":"http://127.0.0.1:4212/yl/groups","groups":0}
+PASS after /groups ready card (chromium-390x844) {"state":"ready","heads":["กลุ่มของฉัน","สร้างกลุ่มของคุณ","หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ"]}
+PASS after /groups ready create enabled + no auto-create (chromium-390x844) {"groups":0,"createPosts":0,"buttons":["สร้างกลุ่ม:false:48"]}
+PASS after /groups ready no overflow (chromium-390x844) 390/390
+SHOT after-groups-ready-390x844
+PASS after /groups ready no console/page errors (chromium-390x844) []
+PASS after /groups inactive checklist 1 item (chromium-390x844) {"items":["1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"],"buttons":["สร้างกลุ่ม:true"]}
+PASS after /groups inactive link to / (chromium-390x844) [{"text":"ไปกรอกข้อมูลที่หน้าใบสมัคร","href":"/","h":44.4,"w":294}]
+PASS after /groups inactive no overflow (chromium-390x844) 390/390
+SHOT after-groups-checklist-one-390x844
+PASS after /groups inactive checklist 2 items (chromium-390x844) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+SHOT after-groups-checklist-two-390x844
+PASS after /groups inactive checklist profile only (chromium-390x844) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก"]
+SHOT after-groups-checklist-profile-390x844
+PASS after /groups Approved blocked (chromium-390x844) {"state":"approved","buttons":[]}
+PASS after /groups Approved no overflow (chromium-390x844) 390/390
+SHOT after-groups-approved-390x844
+PASS after CTA card05 -> /yl/groups (chromium-390x844) {"url":"http://127.0.0.1:4212/yl/groups","groups":0}
+PASS after /groups ready card (webkit-1440x900) {"state":"ready","heads":["กลุ่มของฉัน","สร้างกลุ่มของคุณ","หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ"]}
+PASS after /groups ready create enabled + no auto-create (webkit-1440x900) {"groups":0,"createPosts":0,"buttons":["สร้างกลุ่ม:false:48"]}
+PASS after /groups ready no overflow (webkit-1440x900) 1440/1440
+PASS after /groups ready no console/page errors (webkit-1440x900) []
+PASS after /groups inactive checklist 1 item (webkit-1440x900) {"items":["1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"],"buttons":["สร้างกลุ่ม:true"]}
+PASS after /groups inactive link to / (webkit-1440x900) [{"text":"ไปกรอกข้อมูลที่หน้าใบสมัคร","href":"/","h":44.4,"w":227}]
+PASS after /groups inactive no overflow (webkit-1440x900) 1440/1440
+PASS after /groups inactive checklist 2 items (webkit-1440x900) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after /groups inactive checklist profile only (webkit-1440x900) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก"]
+PASS after /groups Approved blocked (webkit-1440x900) {"state":"approved","buttons":[]}
+PASS after /groups Approved no overflow (webkit-1440x900) 1440/1440
+PASS after CTA card05 -> /yl/groups (webkit-1440x900) {"url":"http://127.0.0.1:4212/yl/groups","groups":0}
+PASS after /groups ready card (webkit-390x844) {"state":"ready","heads":["กลุ่มของฉัน","สร้างกลุ่มของคุณ","หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ"]}
+PASS after /groups ready create enabled + no auto-create (webkit-390x844) {"groups":0,"createPosts":0,"buttons":["สร้างกลุ่ม:false:48"]}
+PASS after /groups ready no overflow (webkit-390x844) 390/390
+PASS after /groups ready no console/page errors (webkit-390x844) []
+PASS after /groups inactive checklist 1 item (webkit-390x844) {"items":["1 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"],"buttons":["สร้างกลุ่ม:true"]}
+PASS after /groups inactive link to / (webkit-390x844) [{"text":"ไปกรอกข้อมูลที่หน้าใบสมัคร","href":"/","h":44.4,"w":294}]
+PASS after /groups inactive no overflow (webkit-390x844) 390/390
+PASS after /groups inactive checklist 2 items (webkit-390x844) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก","2 ยังไม่มีคริสตจักรอ้างอิง เลือกคริสตจักรจากรายการในข้อ 03 ไม่ใช่ชื่อที่พิมพ์เอง เช่น “อื่นๆ”"]
+PASS after /groups inactive checklist profile only (webkit-390x844) ["1 ข้อมูลทั่วไปยังไม่ครบ กลับไปกรอกข้อมูลส่วนตัวให้ครบในหน้าใบสมัคร แล้วกดบันทึก"]
+PASS after /groups Approved blocked (webkit-390x844) {"state":"approved","buttons":[]}
+PASS after /groups Approved no overflow (webkit-390x844) 390/390
+PASS after CTA card05 -> /yl/groups (webkit-390x844) {"url":"http://127.0.0.1:4212/yl/groups","groups":0}
+== CREATE draft ==
+PASS after create one draft via POST (1440x900) {"row":"24840b86-f74e-416d-bf44-a7cdc354d842|00000000-0000-4000-8000-000000000007|draft|9902|1","posts":[{"requestId":"d6e16f21-305c-4e6d-8e66-10bdc387db3f"}]}
+SHOT after-groups-created-draft-1440x900
+PASS after create draft page no console errors (1440x900) []
+PASS after create one draft via POST (390x844) {"row":"c70e92c7-4f58-4535-ad5e-fcb2eb9da194|00000000-0000-4000-8000-000000000007|draft|9902|1","posts":[{"requestId":"c01d39ae-f3b2-4d49-87b4-34b8915b6048"}]}
+SHOT after-groups-created-draft-390x844
+PASS after create draft page no console errors (390x844) []
+DONE passed=122 failed=0 shots=30

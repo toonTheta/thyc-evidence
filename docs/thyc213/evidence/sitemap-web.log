@@ -1,0 +1,5 @@
+
+> registration-web@0.1.0 sitemap:check /Users/siradanaisutin/OpenBot/Agents/agent-4e6c6492-d1a3-4287-8594-9c8a4609229f/worktrees/thyc213-web
+> node tooling/docs/check-app-sitemap.mjs
+
+App sitemap OK: 31 routes, 85 local links
