@@ -1,0 +1,402 @@
+{
+  "testedSha": "bdc74884914c4bc5b4bd4f450640e064d81cf164",
+  "baselineSha": "76a702db2784cebd610c02f765b662084b792b40",
+  "apiMode": "local synthetic mocked HTTP API at 127.0.0.1:8469 (no real API/DB/storage/production data)",
+  "capturedAt": "2026-12-25T07:08:49.493Z",
+  "screenshots": [
+    {
+      "file": "before-desktop-1440-detail.png",
+      "caption": "BEFORE baseline 76a702db · /staff/applicants/[id] · 1440×900 · finance staff detail has only status badge; no review shortcut"
+    },
+    {
+      "file": "before-desktop-1440-actions.png",
+      "caption": "BEFORE baseline 76a702db · /staff/applicants/[id] · 1440×900 · bottom actions only กลับไปหน้าผู้สมัคร and จัดการใบสมัคร"
+    },
+    {
+      "file": "before-mobile-390-detail.png",
+      "caption": "BEFORE baseline 76a702db · /staff/applicants/[id] · 390×844 · finance shortcut absent"
+    },
+    {
+      "file": "after-desktop-1440-shortcut-card.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · finance-only card ตรวจการเงิน with ดูใบเสร็จและตรวจการเงิน button; existing detail and manage entry preserved"
+    },
+    {
+      "file": "after-desktop-1440-preview-ready.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · opened inline: latest receipt preview visible (synthetic PNG), review form enabled only after visible render"
+    },
+    {
+      "file": "after-desktop-1440-confirm.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · confirmation step before saving Finance Passed"
+    },
+    {
+      "file": "after-desktop-1440-approved.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · after confirm Passed: inline success result visible, detail refreshed to Finance Passed (version 8), no duplicate form"
+    },
+    {
+      "file": "after-desktop-1440-already-reviewed.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · reopen after save: server says Finance Passed; shows already-reviewed notice and no duplicate approve form"
+    },
+    {
+      "file": "after-desktop-1440-changes-requested.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · ขอให้แก้ไข enforces reason, sends exact version/receipt payload and shows saved changes-requested result"
+    },
+    {
+      "file": "after-desktop-1440-admissions-only.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 1440×900 · admissions-only Staff sees no finance shortcut button (permissions.finance=false)"
+    },
+    {
+      "file": "after-mobile-390-shortcut-card.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 390×844 · finance shortcut card visible without overflow"
+    },
+    {
+      "file": "after-mobile-390-preview-ready.png",
+      "caption": "AFTER fixed · /staff/applicants/[id] · 390×844 · opened inline on mobile: preview visible + finance form, no horizontal overflow"
+    }
+  ],
+  "checks": {
+    "beforeDesktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "shortcutExists": false,
+      "triggerVisible": false,
+      "bodyHasFinanceButton": false,
+      "financeSubtitle": null,
+      "viewer": null,
+      "image": null,
+      "imgNatural": null,
+      "review": null,
+      "overlap": false,
+      "fieldsetDisabled": null,
+      "submitDisabled": null,
+      "hasPreview": false,
+      "textStatus": [],
+      "horizontalOverflow": false,
+      "consoleErrors": []
+    },
+    "beforeMobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "shortcutExists": false,
+      "triggerVisible": false,
+      "bodyHasFinanceButton": false,
+      "financeSubtitle": null,
+      "viewer": null,
+      "image": null,
+      "imgNatural": null,
+      "review": null,
+      "overlap": false,
+      "fieldsetDisabled": null,
+      "submitDisabled": null,
+      "hasPreview": false,
+      "textStatus": [],
+      "horizontalOverflow": false
+    },
+    "afterDesktopClosed": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "shortcutExists": true,
+      "triggerVisible": true,
+      "bodyHasFinanceButton": true,
+      "financeSubtitle": "ฝ่ายการเงินดูใบเสร็จและบันทึกผลได้จากหน้านี้โดยตรง · ผลการเงินล่าสุด: รอตรวจ",
+      "viewer": null,
+      "image": null,
+      "imgNatural": null,
+      "review": null,
+      "overlap": false,
+      "fieldsetDisabled": null,
+      "submitDisabled": null,
+      "hasPreview": false,
+      "textStatus": [],
+      "horizontalOverflow": false,
+      "consoleErrors": []
+    },
+    "afterDesktopOpen": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "shortcutExists": true,
+      "triggerVisible": false,
+      "bodyHasFinanceButton": false,
+      "financeSubtitle": "ฝ่ายการเงินดูใบเสร็จและบันทึกผลได้จากหน้านี้โดยตรง · ผลการเงินล่าสุด: รอตรวจ",
+      "viewer": {
+        "width": 564,
+        "height": 700,
+        "top": 118,
+        "bottom": 818,
+        "left": 333,
+        "right": 897
+      },
+      "image": {
+        "width": 536,
+        "height": 953,
+        "top": 142,
+        "bottom": 1094,
+        "left": 347,
+        "right": 883
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "review": {
+        "width": 442,
+        "height": 676,
+        "top": 118,
+        "bottom": 794,
+        "left": 917,
+        "right": 1359
+      },
+      "overlap": false,
+      "fieldsetDisabled": false,
+      "submitDisabled": false,
+      "hasPreview": true,
+      "textStatus": [],
+      "horizontalOverflow": false
+    },
+    "approveFlow": {
+      "posts": [
+        {
+          "method": "POST",
+          "url": "/v1/staff/applicants/59000000-0000-4000-8000-000000000001/payment-review",
+          "body": {
+            "expectedVersion": 7,
+            "receiptId": "59000000-0000-4000-8000-000000000010",
+            "receiptVersion": 3,
+            "decision": "Passed",
+            "reason": ""
+          }
+        }
+      ],
+      "apiState": {
+        "version": 8,
+        "status": "Submitted",
+        "finance": {
+          "status": "Passed",
+          "version": 2,
+          "actor": "59000000-0000-4000-8000-000000000003",
+          "at": "2026-12-25T05:30:00.000Z",
+          "fileId": "59000000-0000-4000-8000-000000000010",
+          "fileVersion": 3
+        },
+        "roles": [
+          "admissions",
+          "finance"
+        ]
+      },
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "shortcutExists": true,
+        "triggerVisible": false,
+        "bodyHasFinanceButton": false,
+        "financeSubtitle": "ฝ่ายการเงินดูใบเสร็จและบันทึกผลได้จากหน้านี้โดยตรง · ผลการเงินล่าสุด: ผ่านแล้ว",
+        "viewer": {
+          "width": 564,
+          "height": 700,
+          "top": 118,
+          "bottom": 818,
+          "left": 333,
+          "right": 897
+        },
+        "image": {
+          "width": 536,
+          "height": 953,
+          "top": 142,
+          "bottom": 1094,
+          "left": 347,
+          "right": 883
+        },
+        "imgNatural": {
+          "width": 900,
+          "height": 1600
+        },
+        "review": {
+          "width": 442,
+          "height": 411,
+          "top": 118,
+          "bottom": 528,
+          "left": 917,
+          "right": 1359
+        },
+        "overlap": false,
+        "fieldsetDisabled": null,
+        "submitDisabled": null,
+        "hasPreview": true,
+        "textStatus": [
+          "บันทึกผลการเงินผ่านแล้ว · ผู้ตรวจ: ทีมงาน · 25/12/2569 12:30:00 (กรุงเทพฯ)"
+        ],
+        "horizontalOverflow": false
+      },
+      "errors": []
+    },
+    "alreadyReviewed": {
+      "submitCount": 0,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "shortcutExists": true,
+        "triggerVisible": false,
+        "bodyHasFinanceButton": false,
+        "financeSubtitle": "ฝ่ายการเงินดูใบเสร็จและบันทึกผลได้จากหน้านี้โดยตรง · ผลการเงินล่าสุด: ผ่านแล้ว",
+        "viewer": {
+          "width": 564,
+          "height": 700,
+          "top": 118,
+          "bottom": 818,
+          "left": 333,
+          "right": 897
+        },
+        "image": {
+          "width": 536,
+          "height": 953,
+          "top": 142,
+          "bottom": 1094,
+          "left": 347,
+          "right": 883
+        },
+        "imgNatural": {
+          "width": 900,
+          "height": 1600
+        },
+        "review": null,
+        "overlap": false,
+        "fieldsetDisabled": null,
+        "submitDisabled": null,
+        "hasPreview": true,
+        "textStatus": [
+          "ผลการเงิน: ผ่านแล้วผลการเงินของใบสมัครนี้ถูกบันทึกแล้ว ไม่สามารถกดผ่านหรือขอให้แก้ไขซ้ำจากหน้านี้ได้ กรุณากดโหลดข้อมูลล่าสุดเพื่อตรวจสถานะ"
+        ],
+        "horizontalOverflow": false
+      }
+    },
+    "changesRequested": {
+      "disabledBeforeReason": true,
+      "posts": [
+        {
+          "method": "POST",
+          "url": "/v1/staff/applicants/59000000-0000-4000-8000-000000000001/payment-review",
+          "body": {
+            "expectedVersion": 7,
+            "receiptId": "59000000-0000-4000-8000-000000000010",
+            "receiptVersion": 3,
+            "decision": "Changes requested",
+            "reason": "ยอดเงินไม่ตรงกับหลักฐาน (ข้อมูลสังเคราะห์)"
+          }
+        }
+      ],
+      "apiState": {
+        "version": 8,
+        "status": "Changes requested",
+        "finance": {
+          "status": "Changes requested",
+          "version": 2,
+          "actor": "59000000-0000-4000-8000-000000000003",
+          "at": "2026-12-25T05:30:00.000Z",
+          "fileId": "59000000-0000-4000-8000-000000000010",
+          "fileVersion": 3,
+          "reason": "ยอดเงินไม่ตรงกับหลักฐาน (ข้อมูลสังเคราะห์)"
+        },
+        "roles": [
+          "admissions",
+          "finance"
+        ]
+      }
+    },
+    "admissionsOnly": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "shortcutExists": false,
+      "triggerVisible": false,
+      "bodyHasFinanceButton": false,
+      "financeSubtitle": null,
+      "viewer": null,
+      "image": null,
+      "imgNatural": null,
+      "review": null,
+      "overlap": false,
+      "fieldsetDisabled": null,
+      "submitDisabled": null,
+      "hasPreview": false,
+      "textStatus": [],
+      "horizontalOverflow": false,
+      "consoleErrors": []
+    },
+    "afterMobileClosed": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "shortcutExists": true,
+      "triggerVisible": true,
+      "bodyHasFinanceButton": true,
+      "financeSubtitle": "ฝ่ายการเงินดูใบเสร็จและบันทึกผลได้จากหน้านี้โดยตรง · ผลการเงินล่าสุด: รอตรวจ",
+      "viewer": null,
+      "image": null,
+      "imgNatural": null,
+      "review": null,
+      "overlap": false,
+      "fieldsetDisabled": null,
+      "submitDisabled": null,
+      "hasPreview": false,
+      "textStatus": [],
+      "horizontalOverflow": false
+    },
+    "afterMobileOpen": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "shortcutExists": true,
+      "triggerVisible": false,
+      "bodyHasFinanceButton": false,
+      "financeSubtitle": "ฝ่ายการเงินดูใบเสร็จและบันทึกผลได้จากหน้านี้โดยตรง · ผลการเงินล่าสุด: รอตรวจ",
+      "viewer": {
+        "width": 320,
+        "height": 572,
+        "top": 183,
+        "bottom": 755,
+        "left": 35,
+        "right": 355
+      },
+      "image": {
+        "width": 304,
+        "height": 540,
+        "top": 199,
+        "bottom": 739,
+        "left": 43,
+        "right": 347
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "review": {
+        "width": 320,
+        "height": 681,
+        "top": 775,
+        "bottom": 1456,
+        "left": 35,
+        "right": 355
+      },
+      "overlap": false,
+      "fieldsetDisabled": false,
+      "submitDisabled": false,
+      "hasPreview": true,
+      "textStatus": [],
+      "horizontalOverflow": false
+    }
+  }
+}
