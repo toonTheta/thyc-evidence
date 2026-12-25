@@ -1,10 +1,17 @@
 # THYC-210 — Staff Finance flow UI evidence
 
-**Tested commit:** Web `fffac82adf5ca5ede36193f2ceae158ae8dcc06d` (`fix/thyc-210-finance-review-copy`)
+**Tested commit:** Web `b5b7af2a1aa1112190698ea2a9c38f7f331660be` (`fix/thyc-210-finance-review-copy`; review-fix on original `fffac82adf5ca5ede36193f2ceae158ae8dcc06d`)
 **Base:** `main` `a10f8d455d2cdb7a5271ceee1ca56f65a71d0dcb` (includes THYC-208 LINE ID merge; rebased clean)
 **Scope:** UI only — 19 files in `src/modules/staff/components/...` and partner specs/snapshots. No API, DB, permissions, approval rules, CSV content or password changes.
 
 **Environment:** local production builds (`after` `http://127.0.0.1:4208` at `fffac82a`; `before` `http://127.0.0.1:4210` at base `a10f8d45`), local API `http://127.0.0.1:18210`, local Postgres `127.0.0.1:55692`, local synthetic S3 `127.0.0.1:18300`. Synthetic accounts `thyc210.finance` (finance-only), `thyc210.admissions` (admissions-only), applicant `00000000-0000-4000-8000-000000000021` (`ivy-submitted@example.test`), synthetic receipt PNG `receipt-synthetic-masked.png`; emails blurred. No Production/real applicant data; no payment result saved and no CSV downloaded. Browser: Playwright 1.65.1 Chromium + WebKit, 1440×900 and 390×844.
+
+## Review-fix addendum — `b5b7af2a1aa1112190698ea2a9c38f7f331660be` (fixes Vera Design QA blockers)
+
+- **P1 mobile finance confirm vs fixed tabbar:** `PaymentReview/index.tsx` now scrolls the confirmation panel into view (`scrollIntoView({ block: "center", inline: "nearest" })`) and focuses the primary CTA (`ยืนยันบันทึกผลการเงิน`, `preventScroll: true`) when confirmation appears; `PaymentReview/styles.css` adds `scroll-margin-bottom: 96px` to `.staff-payment-confirm` and its embedded variant. At Chromium 390×844 after clicking `ตรวจสอบก่อนบันทึก` without manual scrolling: panel **y 255.1–492.5**, primary **y 362.5–412.5**, secondary `กลับไปแก้ไขผลตรวจ` **y 422.5–476.5**; fixed mobile tabbar is y 776–844. Both buttons are fully above the tabbar and `elementFromPoint` at center/top/bottom of each button hits that button's own label. Regression test added in `PaymentReview/index.spec.tsx` (asserts `scrollIntoView` + primary focus).
+- **P2 mobile queue heads:** `staff-pages.css` keeps the section title and its right-side action on one row (`flex-wrap: nowrap` + title block `min-width: 0`): finance overview `เปิดคิว ›` at x 296.8–372 / y 752–796 beside title; finance applicants `รอตรวจ 1 คน` badge at x 260.3–355 / y 769–795 beside title (title right 252.3). No overflow; controls ≥44px.
+- **Checks at b5b7af2a:** `pnpm typecheck` passed; `pnpm lint` 0 errors / 1 pre-existing warning; targeted Vitest `PaymentReview` + `StaffPages` **67/67 passed**; browser re-check (Chromium 390×844/1440×900) `check-fixed-b5b7af2a.json`; fixed screenshot `after-detail-finance-confirm-fixed-390x844.png` (35th screenshot).
+- **AC5 `/staff/messages`:** remains THYC-209-owned; unchanged in this PR. `pending209` (13 measurements) remains in `manifest.json` until THYC-209 lands and V5 is re-run on the combined branch.
 
 ## Verification summary
 
@@ -25,7 +32,7 @@
 - `pnpm lint`: 0 errors / 1 pre-existing warning (`src/modules/staff/services/operations/index.ts`) (`lint-web.log`)
 - `pnpm ds:check`: 5 passed (`ds-web.log`)
 - `pnpm build`: passed (`build-web.log`)
-- Browser verification: **122/122 passed**, 13 pending THYC-209 shared `/staff/messages` measurements (`verify.log`, `manifest.json`, 34 screenshots)
+- Browser verification: **122/122 passed**, 13 pending THYC-209 shared `/staff/messages` measurements (`verify.log`, `manifest.json`, 34 screenshots at `fffac82a` + 1 review-fix screenshot at `b5b7af2a` = 35 screenshots)
 - `PaymentReview/index.spec.tsx` and new `PaymentReview/styles.spec.ts` cover label visibility, new placeholder, counter, confirm text, CTA contrast tokens; `StaffPages/index.spec.tsx` covers finance/admissions role conditionals, queue/filters/reports options and detail order; snapshot updates include THYC-208 LINE ID row.
 
 ## Limitations

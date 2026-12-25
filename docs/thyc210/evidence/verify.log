@@ -226,3 +226,10 @@ PASS webkit:390x844: WebKit review form enabled after preview
 PASS webkit:390x844: WebKit label visible after typing 
 PASS webkit:390x844: WebKit CTA contrast >=4.5 {"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false,"ratio":16.2}
 SUMMARY {"total":122,"passed":122,"failed":0,"pending209":13}
+
+
+===== REVIEW-FIX ADDENDUM b5b7af2a1aa1112190698ea2a9c38f7f331660be =====
+P1 mobile confirm 390x844 after click: panel top 255.1 bottom 492.5; primary top 362.5 bottom 412.5; secondary top 422.5 bottom 476.5; tabbar top 776 bottom 844; elementFromPoint centerHit = own button label for both; primary focused = true.
+P2 mobile overview 390x844: open queue top 752 bottom 796 left 296.8 right 372; applicants badge top 769 bottom 795 left 260.3 right 355; no horizontal overflow.
+Checks: typecheck passed; lint 0 errors / 1 pre-existing warning; PaymentReview + StaffPages 67/67 passed.
+AC5 /staff/messages shared spacing remains THYC-209-owned (pending209=13) and is rechecked after THYC-209 lands.

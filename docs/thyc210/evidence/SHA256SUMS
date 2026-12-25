@@ -1,4 +1,4 @@
-146c2eba60c0ea4a74ea8fe639646b4e1096117877409a4a95f9c09ebb7331f1  ./EVIDENCE.md
+09c0b058b11aabcc4541f026c76ed2d3848ab3a8a1c677072e149abaf52bb638  ./EVIDENCE.md
 47110cefebb0ebb98a7d8b483bb8e04de9b3e332b933487d88a79b7c3ee6361d  ./after-applicants-admission-1440x900.png
 2290d4eabe66ae1c35ef21a1a19cc80dfdbccddfba27c7ca560774b3174f4121  ./after-applicants-admission-390x844.png
 67b2a97f8fb66a09b21ab6400053a3a69f897fd7451c82ac516cd62d6da8fef6  ./after-applicants-finance-1440x900.png
@@ -8,6 +8,7 @@ bfae45de451b22500490fb8aea6cf0ec7f0a166d3240608d2042500174c63e04  ./after-applic
 6719910fa9e1103b4c2ecced483396073d235b6e13bff65bffc9ce0c1ba918c1  ./after-detail-admission-390x844.png
 daa67830d3fbe49222586b8359869e212c1f474031b17d330b96ac7cb7aca0b0  ./after-detail-finance-confirm-1440x900.png
 21a314d2502a3cb544520dedae6e7abeb2535a81c59a9b8f96d4e8ffb6700412  ./after-detail-finance-confirm-390x844.png
+b42a7a5ffa12f1ff78d09669381828e40256d200154d57406e75140107102e73  ./after-detail-finance-confirm-fixed-390x844.png
 337297886bf84d8b5cfef1b135f05ecc69cbf6919edd05a89c54281c7370da59  ./after-detail-finance-entry-1440x900.png
 811ca80dd546a69bbf9f1481d7e3c384e3aeee1fa1dee1bacd629705a995437a  ./after-detail-finance-entry-390x844.png
 8ffa92b3a67303bc596583619d1d8fc750d609c9ef604e7b4d00e0f886976043  ./after-detail-finance-open-1440x900.png
@@ -34,9 +35,10 @@ a7b160d63b05c07c6dc6aa265ef9cfbd9157bbbd78a9fa478711f3ee3288ec7c  ./before-detai
 3b140932ee1cec3487afdadf325a99ef3bb1176b968bacd220352a9de04cec48  ./before-reports-finance-1440x900.png
 ae64ec328ec7a8a7e2afadd75bf0e782bf60a6c3fc30f49215bdb87de5da4855  ./before-reports-finance-390x844.png
 d1b43754e99ac1745324c24f9bcc20814547079783db1239a398c238d366444d  ./build-web.log
+93199fc035886a6f31d6453ecb5a14be21b7f0380656732020b42ca592dbdfcc  ./check-fixed-b5b7af2a.json
 9a1f1dc108b87d1d6e50899e14fe63e3f400d642e3c59e359a5f487b2bfb77b5  ./ds-web.log
 d168866ad53c7c7fb0a25a2cf01c6ab6975820a6b36f07355c19c6ef85b46d48  ./lint-web.log
-c7072ab4252b31c76bb4f76ed346b3628ed1d0777d04c5357a4fba8278c39e9e  ./manifest.json
+4b08a5c02b5c6b8ccd0f3c0d7e2a68592e40bd71e00b138453470e0a0ea31201  ./manifest.json
 d8c278c9312ef7163d1a7b53357c3ad4e8c272067b28a3606b2d834f7bec639c  ./tests-web.log
 6ce0c0721499ed3b3e3f55e167cdca40b06ba3ec2a759f05ce8cb3aaebc10bdc  ./typecheck-web.log
-4172cb33c8ae8a01dec3fccb8762cbd0565abd783cf8f491d45f027734aa9f84  ./verify.log
+a5bc878a751e5fc11dc611a584ca2d6be658e39465f40e795a6842a6cbdee2d6  ./verify.log

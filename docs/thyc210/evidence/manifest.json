@@ -1,5 +1,5 @@
 {
-  "webSha": "fffac82adf5ca5ede36193f2ceae158ae8dcc06d",
+  "webSha": "b5b7af2a1aa1112190698ea2a9c38f7f331660be",
   "baseSha": "a10f8d455d2cdb7a5271ceee1ca56f65a71d0dcb",
   "afterUrl": "http://127.0.0.1:4208",
   "beforeUrl": "http://127.0.0.1:4210",
@@ -2050,6 +2050,64 @@
     "total": 122,
     "passed": 122,
     "failed": 0,
+    "pending209": 13,
+    "screenshots": 35,
+    "reviewFixChecksPassed": true
+  },
+  "reviewFix": {
+    "headSha": "b5b7af2a1aa1112190698ea2a9c38f7f331660be",
+    "parentSha": "fffac82adf5ca5ede36193f2ceae158ae8dcc06d",
+    "summary": "P1 mobile confirm above fixed tabbar scroll/focus + scroll-margin-bottom 96px; P2 mobile overview/applicants queue heads single-row",
+    "files": [
+      "src/modules/staff/components/PaymentReview/index.tsx",
+      "src/modules/staff/components/PaymentReview/styles.css",
+      "src/modules/staff/components/PaymentReview/index.spec.tsx",
+      "src/modules/staff/components/StaffPages/staff-pages.css"
+    ],
+    "diffStat": "4 files changed, 35 insertions(+), 4 deletions(-)",
+    "screenshots": [
+      "after-detail-finance-confirm-fixed-390x844.png"
+    ],
+    "checksJson": "check-fixed-b5b7af2a.json",
+    "confirm390x844": {
+      "panel": {
+        "top": 255.1,
+        "bottom": 492.5
+      },
+      "primary": {
+        "top": 362.5,
+        "bottom": 412.5
+      },
+      "secondary": {
+        "top": 422.5,
+        "bottom": 476.5
+      },
+      "tabbar": {
+        "top": 776,
+        "bottom": 844
+      },
+      "hitTestBothButtons": true,
+      "primaryFocused": true
+    },
+    "mobileHeads390x844": {
+      "overviewOpenQueue": {
+        "top": 752,
+        "bottom": 796,
+        "left": 296.8,
+        "right": 372
+      },
+      "applicantsBadge": {
+        "top": 769,
+        "bottom": 795,
+        "left": 260.3,
+        "right": 355
+      }
+    },
+    "tests": {
+      "targeted": "67/67 passed (PaymentReview + StaffPages)",
+      "typecheck": "passed",
+      "lint": "0 errors / 1 pre-existing warning"
+    },
     "pending209": 13
   }
 }
