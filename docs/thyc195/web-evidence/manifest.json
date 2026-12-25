@@ -1,91 +1,10 @@
 {
   "card": "THYC-195",
+  "scope": "move YL role shortcut to receipt step (YL only)",
   "phases": {
     "before": {
       "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "checks": [
-        {
-          "name": "before 195 unselected-role 1440x900: role section present",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 unselected radios present 1440x900",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 unselected-role 1440x900: no console errors",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "no horizontal overflow thyc195-before-unselected-role-1440x900.png",
-          "ok": true,
-          "detail": "false"
-        },
-        {
-          "name": "before 195 unselected-role 390x844: role section present",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 unselected radios present 390x844",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 unselected-role 390x844: no console errors",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "no horizontal overflow thyc195-before-unselected-role-390x844.png",
-          "ok": true,
-          "detail": "false"
-        },
-        {
-          "name": "before 195 selected-yl 1440x900: role section present",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 selected YL link present 1440x900",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 selected-yl 1440x900: no console errors",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "no horizontal overflow thyc195-before-selected-yl-1440x900.png",
-          "ok": true,
-          "detail": "false"
-        },
-        {
-          "name": "before 195 selected-yl 390x844: role section present",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 selected YL link present 390x844",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "before 195 selected-yl 390x844: no console errors",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "no horizontal overflow thyc195-before-selected-yl-390x844.png",
-          "ok": true,
-          "detail": "false"
-        }
-      ],
       "manifest": [
         {
           "file": "thyc195-before-unselected-role-1440x900.png",
@@ -141,42 +60,95 @@
         }
       ]
     },
+    "beforeReceipt": {
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "manifest": [
+        {
+          "file": "thyc195-before-receipt-yl-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:38:43.123Z",
+          "card": "THYC-195",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt (bottom)",
+          "viewport": "1440×900",
+          "state": "selected YL (synthetic user F), before shortcut existed",
+          "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · YL ก่อนมี shortcut · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc195-before-receipt-yl-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:38:45.763Z",
+          "card": "THYC-195",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt (bottom)",
+          "viewport": "390×844",
+          "state": "selected YL (synthetic user F), before shortcut existed",
+          "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · YL ก่อนมี shortcut · 390×844 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc195-before-receipt-member-1440x900.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:38:48.385Z",
+          "card": "THYC-195",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt (bottom)",
+          "viewport": "1440×900",
+          "state": "member (synthetic user A)",
+          "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่มี shortcut · 1440×900 · Web 76a702d / API e2a8aa2"
+        },
+        {
+          "file": "thyc195-before-receipt-member-390x844.png",
+          "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:38:51.026Z",
+          "card": "THYC-195",
+          "phase": "before",
+          "route": "/",
+          "step": "3 Receipt (bottom)",
+          "viewport": "390×844",
+          "state": "member (synthetic user A)",
+          "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่มี shortcut · 390×844 · Web 76a702d / API e2a8aa2"
+        }
+      ]
+    },
     "after": {
-      "testedWeb": "dirty-working-tree",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
       "checks": [
         {
-          "name": "after 195 unselected-role 1440x900: no role title/copy",
+          "name": "after195-v2 unselected-role 1440x900: no role title/copy",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 1440x900: no role radios",
+          "name": "after195-v2 unselected-role 1440x900: no role radios",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 1440x900: no YL workspace link",
+          "name": "after195-v2 unselected-role 1440x900: no YL workspace link/status in step 1",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 1440x900: removed section DOM count 0",
+          "name": "after195-v2 unselected-role 1440x900: removed role DOM is 0",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 1440x900: no role API requests",
+          "name": "after195-v2 unselected-role 1440x900: no role API calls in step 1",
           "ok": true,
-          "detail": "[{\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"postData\":\"{}\"},{\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"method\":\"GET\",\"path\":\"/v1/reference/distr"
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/districts\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservat"
         },
         {
-          "name": "after 195 unselected-role 1440x900: no console errors",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "after 195 1440x900: manage-groups navigation remains",
+          "name": "after195-v2 unselected-role 1440x900: no console errors",
           "ok": true,
           "detail": ""
         },
@@ -186,37 +158,32 @@
           "detail": "false"
         },
         {
-          "name": "after 195 unselected-role 390x844: no role title/copy",
+          "name": "after195-v2 unselected-role 390x844: no role title/copy",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 390x844: no role radios",
+          "name": "after195-v2 unselected-role 390x844: no role radios",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 390x844: no YL workspace link",
+          "name": "after195-v2 unselected-role 390x844: no YL workspace link/status in step 1",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 390x844: removed section DOM count 0",
+          "name": "after195-v2 unselected-role 390x844: removed role DOM is 0",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 unselected-role 390x844: no role API requests",
+          "name": "after195-v2 unselected-role 390x844: no role API calls in step 1",
           "ok": true,
-          "detail": "[{\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"postData\":\"{}\"},{\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"method\":\"GET\",\"path\":\"/v1/reference/distr"
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/distr"
         },
         {
-          "name": "after 195 unselected-role 390x844: no console errors",
-          "ok": true,
-          "detail": ""
-        },
-        {
-          "name": "after 195 390x844: manage-groups navigation remains",
+          "name": "after195-v2 unselected-role 390x844: no console errors",
           "ok": true,
           "detail": ""
         },
@@ -226,32 +193,32 @@
           "detail": "false"
         },
         {
-          "name": "after 195 selected-yl 1440x900: no role title/copy",
+          "name": "after195-v2 selected-yl 1440x900: no role title/copy",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 1440x900: no role radios",
+          "name": "after195-v2 selected-yl 1440x900: no role radios",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 1440x900: no YL workspace link",
+          "name": "after195-v2 selected-yl 1440x900: no YL workspace link/status in step 1",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 1440x900: removed section DOM count 0",
+          "name": "after195-v2 selected-yl 1440x900: removed role DOM is 0",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 1440x900: no role API requests",
+          "name": "after195-v2 selected-yl 1440x900: no role API calls in step 1",
           "ok": true,
-          "detail": "[{\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"postData\":\"{}\"},{\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"method\":\"GET\",\"path\":\"/v1/reference/distr"
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/distr"
         },
         {
-          "name": "after 195 selected-yl 1440x900: no console errors",
+          "name": "after195-v2 selected-yl 1440x900: no console errors",
           "ok": true,
           "detail": ""
         },
@@ -261,32 +228,32 @@
           "detail": "false"
         },
         {
-          "name": "after 195 selected-yl 390x844: no role title/copy",
+          "name": "after195-v2 selected-yl 390x844: no role title/copy",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 390x844: no role radios",
+          "name": "after195-v2 selected-yl 390x844: no role radios",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 390x844: no YL workspace link",
+          "name": "after195-v2 selected-yl 390x844: no YL workspace link/status in step 1",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 390x844: removed section DOM count 0",
+          "name": "after195-v2 selected-yl 390x844: removed role DOM is 0",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 selected-yl 390x844: no role API requests",
+          "name": "after195-v2 selected-yl 390x844: no role API calls in step 1",
           "ok": true,
-          "detail": "[{\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"postData\":\"{}\"},{\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"method\":\"GET\",\"path\":\"/v1/reference/distr"
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/distr"
         },
         {
-          "name": "after 195 selected-yl 390x844: no console errors",
+          "name": "after195-v2 selected-yl 390x844: no console errors",
           "ok": true,
           "detail": ""
         },
@@ -296,37 +263,37 @@
           "detail": "false"
         },
         {
-          "name": "after 195 V2 draft save returns 200",
+          "name": "after195-v2 V4 draft save 200",
           "ok": true,
           "detail": "200"
         },
         {
-          "name": "after 195 V2 draft intent sent",
+          "name": "after195-v2 V4 draft intent",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 V2 save-complete returns 200",
+          "name": "after195-v2 V4 complete save 200",
           "ok": true,
           "detail": "200"
         },
         {
-          "name": "after 195 V2 save-complete intent sent",
+          "name": "after195-v2 V4 complete intent",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 V2 save-complete advances to step 2",
+          "name": "after195-v2 V4 completes to step 2",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "after 195 V2 no yl-access/role requests",
+          "name": "after195-v2 V4 no role requests",
           "ok": true,
-          "detail": "[{\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"postData\":\"{}\"},{\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"method\":\"GET\",\"path\":\"/v1/reference/distr"
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/distr"
         },
         {
-          "name": "after 195 V2 no console errors",
+          "name": "after195-v2 V4 no console errors",
           "ok": true,
           "detail": ""
         },
@@ -336,12 +303,57 @@
           "detail": "false"
         },
         {
-          "name": "after 195 V3 YL groups route renders usable group page",
+          "name": "after195-v2 V2 YL shortcut visible 1440x900",
           "ok": true,
-          "detail": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nผู้สมัคร YC Camp 2027\n\nผู้สมัคร YC Camp 2027\n\nเมนูหลัก\nใบสมัครของฉัน\nสถานะใบสมัคร\nข้อความถึงทีมงาน\nคู่มือการสมัคร\nจัดการกลุ่ม\nF\nf-group-leader@example.test\n\nผู้สม"
+          "detail": ""
         },
         {
-          "name": "after 195 V3 YL groups no console errors",
+          "name": "after195-v2 V2 YL link present/href 1440x900",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V2 role access fetched 1440x900",
+          "ok": true,
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/distr"
+        },
+        {
+          "name": "after195-v2 V5 shortcut after submission summary 1440x900",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V5 link touch >=44 1440x900",
+          "ok": true,
+          "detail": "{\"linkHeight\":63.390625,\"shortcutBottom\":758.375,\"footerTop\":840.375,\"overlap\":false}"
+        },
+        {
+          "name": "after195-v2 V5 shortcut not overlap footer 1440x900",
+          "ok": true,
+          "detail": "{\"linkHeight\":63.390625,\"shortcutBottom\":758.375,\"footerTop\":840.375,\"overlap\":false}"
+        },
+        {
+          "name": "after195-v2 V2/V5 no console errors 1440x900",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc195-after-receipt-yl-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after195-v2 V5 link focusable 1440x900",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V2 keyboard Enter opens /yl/groups 1440x900",
+          "ok": true,
+          "detail": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nผู้สมัคร YC Camp 2027\n\nผู้สมัคร YC Camp 2027\n\nเมนูหลัก\nใบสมัครของฉัน\nสถานะใบสมัคร\nข้อความถึงทีมงาน\nคู่มือการสมัคร\nจัดการกล"
+        },
+        {
+          "name": "after195-v2 V2 /yl/groups no console errors 1440x900",
           "ok": true,
           "detail": ""
         },
@@ -351,17 +363,97 @@
           "detail": "false"
         },
         {
-          "name": "after 195 V3 Staff groups route renders usable group page",
-          "ok": true,
-          "detail": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\n\nพื้นที่ทีมงาน\n\nเมนูหลัก\nภาพรวม\nผู้สมัคร\nWorkshop และห้องเรียน\nเช็คอิน\nรายงาน\nกลุ่มและ YL\nT\nthyc194.staff\n\nทีมรับสมัคร · ฝ่ายรับสมัครและการเงิน\n\nออก"
-        },
-        {
-          "name": "after 195 V3 Staff groups no console errors",
+          "name": "after195-v2 V2 YL shortcut visible 390x844",
           "ok": true,
           "detail": ""
         },
         {
-          "name": "no horizontal overflow thyc195-after-staff-groups-1440x900.png",
+          "name": "after195-v2 V2 YL link present/href 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V2 role access fetched 390x844",
+          "ok": true,
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/districts\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservat"
+        },
+        {
+          "name": "after195-v2 V5 shortcut after submission summary 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V5 link touch >=44 390x844",
+          "ok": true,
+          "detail": "{\"linkHeight\":63.390625,\"shortcutBottom\":483.71875,\"footerTop\":531.71875,\"overlap\":false}"
+        },
+        {
+          "name": "after195-v2 V5 shortcut not overlap footer 390x844",
+          "ok": true,
+          "detail": "{\"linkHeight\":63.390625,\"shortcutBottom\":483.71875,\"footerTop\":531.71875,\"overlap\":false}"
+        },
+        {
+          "name": "after195-v2 V2/V5 no console errors 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc195-after-receipt-yl-390x844.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after195-v2 V5 link focusable 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V2 keyboard Enter opens /yl/groups 390x844",
+          "ok": true,
+          "detail": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nผู้สมัคร YC Camp 2027\nใบสมัคร\nสถานะ\nข้อความ\nคู่มือ\nจัดการกลุ่ม\n\nพื้นที่ YL · กลุ่มของฉัน\n\nกลุ่มของฉัน\nกลับพื้นที่หลัก\nสมาช"
+        },
+        {
+          "name": "after195-v2 V2 /yl/groups no console errors 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V3 member no shortcut 1440x900",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V3 member role fetch only GET 1440x900",
+          "ok": true,
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/districts\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amphures\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/regis"
+        },
+        {
+          "name": "after195-v2 V3 member no console errors 1440x900",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc195-after-receipt-member-1440x900.png",
+          "ok": true,
+          "detail": "false"
+        },
+        {
+          "name": "after195-v2 V3 member no shortcut 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "after195-v2 V3 member role fetch only GET 390x844",
+          "ok": true,
+          "detail": "[{\"status\":200,\"method\":\"POST\",\"path\":\"/v1/auth/refresh\",\"body\":\"{}\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/profile\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/workshops\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/provinces\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/registration/reservations\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/work-dept\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/districts\"},{\"status\":200,\"method\":\"GET\",\"path\":\"/v1/reference/amph"
+        },
+        {
+          "name": "after195-v2 V3 member no console errors 390x844",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no horizontal overflow thyc195-after-receipt-member-390x844.png",
           "ok": true,
           "detail": "false"
         }
@@ -369,224 +461,477 @@
       "manifest": [
         {
           "file": "thyc195-after-unselected-role-1440x900.png",
-          "testedWeb": "dirty-working-tree",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:10:59.472Z",
+          "dateUtc": "2026-12-25T06:41:42.037Z",
           "card": "THYC-195",
           "phase": "after",
           "route": "/",
           "step": "1 General information",
           "viewport": "1440×900",
-          "state": "applicant role unselected (synthetic user A)",
-          "caption": "THYC-195 after · / step 1 · ยังไม่เลือกบทบาท (ไม่มี role section/radios แล้ว) · 1440×900 · Web dirty-w / API e2a8aa2"
+          "state": "applicant member / role unselected (synthetic user A)",
+          "caption": "THYC-195 after · / step 1 · member ไม่มี role section/ตัวเลือกแล้ว · 1440×900 · Web 8c7d775 / API e2a8aa2"
         },
         {
           "file": "thyc195-after-unselected-role-390x844.png",
-          "testedWeb": "dirty-working-tree",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:11:01.438Z",
+          "dateUtc": "2026-12-25T06:41:43.917Z",
           "card": "THYC-195",
           "phase": "after",
           "route": "/",
           "step": "1 General information",
           "viewport": "390×844",
-          "state": "applicant role unselected (synthetic user A)",
-          "caption": "THYC-195 after · / step 1 · ยังไม่เลือกบทบาท (ไม่มี role section/radios แล้ว) · 390×844 · Web dirty-w / API e2a8aa2"
+          "state": "applicant member / role unselected (synthetic user A)",
+          "caption": "THYC-195 after · / step 1 · member ไม่มี role section/ตัวเลือกแล้ว · 390×844 · Web 8c7d775 / API e2a8aa2"
         },
         {
           "file": "thyc195-after-selected-yl-1440x900.png",
-          "testedWeb": "dirty-working-tree",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:11:03.395Z",
+          "dateUtc": "2026-12-25T06:41:45.853Z",
           "card": "THYC-195",
           "phase": "after",
           "route": "/",
           "step": "1 General information",
           "viewport": "1440×900",
           "state": "applicant selected YL (synthetic user F)",
-          "caption": "THYC-195 after · / step 1 · เลือกผู้นำกลุ่มแล้ว (ไม่มี section/ปุ่ม YL แล้ว) · 1440×900 · Web dirty-w / API e2a8aa2"
+          "caption": "THYC-195 after · / step 1 · YL ไม่มี role section/ปุ่ม YL แล้ว (shortcut ย้ายไปขั้น 3) · 1440×900 · Web 8c7d775 / API e2a8aa2"
         },
         {
           "file": "thyc195-after-selected-yl-390x844.png",
-          "testedWeb": "dirty-working-tree",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:11:05.331Z",
+          "dateUtc": "2026-12-25T06:41:47.742Z",
           "card": "THYC-195",
           "phase": "after",
           "route": "/",
           "step": "1 General information",
           "viewport": "390×844",
           "state": "applicant selected YL (synthetic user F)",
-          "caption": "THYC-195 after · / step 1 · เลือกผู้นำกลุ่มแล้ว (ไม่มี section/ปุ่ม YL แล้ว) · 390×844 · Web dirty-w / API e2a8aa2"
+          "caption": "THYC-195 after · / step 1 · YL ไม่มี role section/ปุ่ม YL แล้ว (shortcut ย้ายไปขั้น 3) · 390×844 · Web 8c7d775 / API e2a8aa2"
         },
         {
           "file": "thyc195-after-save-complete-step2-1440x900.png",
-          "testedWeb": "dirty-working-tree",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:11:06.946Z",
+          "dateUtc": "2026-12-25T06:41:49.275Z",
           "card": "THYC-195",
           "phase": "after",
           "route": "/",
-          "step": "2 Workshop after save-complete",
+          "step": "2 Workshop after step1 complete",
           "viewport": "1440×900",
-          "state": "profile saved as complete; no role request",
-          "caption": "THYC-195 after · / step 2 · หลังบันทึกข้อมูลทั่วไปสำเร็จไปขั้น Workshop โดยไม่มี role API · 1440×900 · Web dirty-w / API e2a8aa2"
+          "state": "draft + complete saved without role request (synthetic user G)",
+          "caption": "THYC-195 after · / step 2 หลังบันทึกข้อมูลทั่วไป complete สำเร็จ (POST 200) โดยไม่มี role save · 1440×900 · Web 8c7d775 / API e2a8aa2"
+        },
+        {
+          "file": "thyc195-after-receipt-yl-1440x900.png",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:41:51.742Z",
+          "card": "THYC-195",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt bottom shortcut (YL)",
+          "viewport": "1440×900",
+          "state": "active YL with manageGroups (synthetic user F)",
+          "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · shortcut «พื้นที่ผู้นำกลุ่ม (YL)» + «เข้าสู่พื้นที่ YL» เฉพาะ YL · 1440×900 · Web 8c7d775 / API e2a8aa2"
         },
         {
           "file": "thyc195-after-yl-groups-1440x900.png",
-          "testedWeb": "dirty-working-tree",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:11:09.130Z",
+          "dateUtc": "2026-12-25T06:41:52.829Z",
           "card": "THYC-195",
           "phase": "after",
           "route": "/yl/groups",
-          "step": "YL / Staff group management",
+          "step": "YL group workspace after shortcut",
           "viewport": "1440×900",
-          "state": "YL groups",
-          "caption": "THYC-195 after · /yl/groups · YL groups ยังใช้งานได้ตามเดิม · 1440×900 · Web dirty-w / API e2a8aa2"
+          "state": "keyboard Enter from receipt shortcut (synthetic user F)",
+          "caption": "THYC-195 after · /yl/groups · หลังกด «เข้าสู่พื้นที่ YL» ด้วยคีย์บอร์ด Enter · 1440×900 · Web 8c7d775 / API e2a8aa2"
         },
         {
-          "file": "thyc195-after-staff-groups-1440x900.png",
-          "testedWeb": "dirty-working-tree",
+          "file": "thyc195-after-receipt-yl-390x844.png",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
           "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-          "dateUtc": "2026-12-25T06:11:11.071Z",
+          "dateUtc": "2026-12-25T06:41:55.259Z",
           "card": "THYC-195",
           "phase": "after",
-          "route": "/staff/groups",
-          "step": "YL / Staff group management",
+          "route": "/",
+          "step": "3 Receipt bottom shortcut (YL)",
+          "viewport": "390×844",
+          "state": "active YL with manageGroups (synthetic user F)",
+          "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · shortcut «พื้นที่ผู้นำกลุ่ม (YL)» + «เข้าสู่พื้นที่ YL» เฉพาะ YL · 390×844 · Web 8c7d775 / API e2a8aa2"
+        },
+        {
+          "file": "thyc195-after-receipt-member-1440x900.png",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:41:59.357Z",
+          "card": "THYC-195",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt bottom (member)",
           "viewport": "1440×900",
-          "state": "Staff groups",
-          "caption": "THYC-195 after · /staff/groups · Staff groups ยังใช้งานได้ตามเดิม · 1440×900 · Web dirty-w / API e2a8aa2"
+          "state": "member account (synthetic user A)",
+          "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่เห็น shortcut YL · 1440×900 · Web 8c7d775 / API e2a8aa2"
+        },
+        {
+          "file": "thyc195-after-receipt-member-390x844.png",
+          "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+          "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+          "dateUtc": "2026-12-25T06:42:02.708Z",
+          "card": "THYC-195",
+          "phase": "after",
+          "route": "/",
+          "step": "3 Receipt bottom (member)",
+          "viewport": "390×844",
+          "state": "member account (synthetic user A)",
+          "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่เห็น shortcut YL · 390×844 · Web 8c7d775 / API e2a8aa2"
         }
       ],
       "networkLog": [
         {
-          "flow": "V2 profile draft + complete",
+          "flow": "V4 profile save",
           "requests": [
             {
+              "status": 200,
               "method": "POST",
-              "path": "/v1/auth/refresh"
+              "path": "/v1/auth/refresh",
+              "body": "{}"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/profile"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/workshops"
             },
             {
-              "method": "GET",
-              "path": "/v1/registration/reservations"
-            },
-            {
-              "method": "GET",
-              "path": "/v1/reference/provinces"
-            },
-            {
+              "status": 200,
               "method": "GET",
               "path": "/v1/reference/work-dept"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/reference/amphures"
             },
             {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/provinces"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
               "method": "GET",
               "path": "/v1/reference/districts"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/documents"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/status"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/status"
             },
             {
-              "method": "GET",
-              "path": "/v1/registration/status"
-            },
-            {
+              "status": 200,
               "method": "GET",
               "path": "/v1/workshops"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/reservations"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/documents"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/status"
             },
             {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
               "method": "POST",
               "path": "/v1/registration/profile",
-              "intent": "draft"
+              "body": "{\"profile\":{\"firstName\":\"เอฟ\",\"lastName\":\"หัวหน้ากลุ่ม\",\"nickname\":\"ทดสอบ\",\"birthDate\":\"1990-01-01\",\"maritalStatus\":\"single\",\"gender\":\"male\",\"phone\":\"0800000000\",\"workDeptId\":1,\"occupationOther\":\"\",\"addressLine\":\"ที่อยู่สังเคราะห์\",\"provinceId\":100,\"amphureId\":1001,\"districtId\":100101,\"postalCode\":\"10110\",\"country\":\"\",\"churchId\":9901,\"churchOther\":\"\",\"foodAllergies\":\"ไม่มี\"},\"intent\":\"draft\",\"nationalIdConsent\":true}"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/status"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/workshops"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/reservations"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/documents"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/status"
             },
             {
-              "method": "GET",
-              "path": "/v1/registration/status"
-            },
-            {
+              "status": 200,
               "method": "POST",
               "path": "/v1/registration/profile",
-              "intent": "complete"
+              "body": "{\"profile\":{\"firstName\":\"เอฟ\",\"lastName\":\"หัวหน้ากลุ่ม\",\"nickname\":\"ทดสอบ\",\"birthDate\":\"1990-01-01\",\"maritalStatus\":\"single\",\"gender\":\"male\",\"phone\":\"0800000000\",\"workDeptId\":1,\"occupationOther\":\"\",\"addressLine\":\"ที่อยู่สังเคราะห์\",\"provinceId\":100,\"amphureId\":1001,\"districtId\":100101,\"postalCode\":\"10110\",\"country\":\"\",\"churchId\":9901,\"churchOther\":\"\",\"foodAllergies\":\"ไม่มี\"},\"intent\":\"complete\",\"nationalIdConsent\":true}"
             },
             {
+              "status": 200,
               "method": "GET",
               "path": "/v1/registration/status"
             }
-          ],
-          "draftStatus": 200,
-          "completeStatus": 200
-        },
-        {
-          "flow": "V3 YL groups",
-          "path": "/yl/groups",
-          "status": "200",
-          "requests": [
-            "POST /v1/auth/refresh",
-            "GET /v1/yl/groups",
-            "GET /v1/yl/groups/10000000-0000-4000-8000-000000000194",
-            "POST /v1/yl/groups/10000000-0000-4000-8000-000000000194/candidate-search"
           ]
         },
         {
-          "flow": "V3 Staff groups",
-          "path": "/staff/groups",
-          "status": "200",
+          "flow": "V2 YL shortcut 1440x900",
           "requests": [
-            "POST /v1/staff/auth/refresh",
-            "GET /v1/staff/groups"
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/auth/refresh"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/profile"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/provinces"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/work-dept"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/amphures"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/districts"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/yl-access"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/auth/refresh"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/yl/groups"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/yl/groups/10000000-0000-4000-8000-000000000194"
+            },
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/yl/groups/10000000-0000-4000-8000-000000000194/candidate-search"
+            }
+          ]
+        },
+        {
+          "flow": "V2 YL shortcut 390x844",
+          "requests": [
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/auth/refresh"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/profile"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/provinces"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/amphures"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/work-dept"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/reference/districts"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/workshops"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/reservations"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/documents"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/yl-access"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/registration/status"
+            },
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/auth/refresh"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/yl/groups"
+            },
+            {
+              "status": 200,
+              "method": "GET",
+              "path": "/v1/yl/groups/10000000-0000-4000-8000-000000000194"
+            },
+            {
+              "status": 200,
+              "method": "POST",
+              "path": "/v1/yl/groups/10000000-0000-4000-8000-000000000194/candidate-search"
+            }
           ]
         }
       ]
@@ -646,95 +991,186 @@
       "caption": "THYC-195 before · / step 1 · เลือกผู้นำกลุ่มแล้ว (Yl workspace link visible) · 390×844 · Web 76a702d / API e2a8aa2"
     },
     {
-      "file": "thyc195-after-unselected-role-1440x900.png",
-      "testedWeb": "dirty-working-tree",
+      "file": "thyc195-before-receipt-yl-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:10:59.472Z",
+      "dateUtc": "2026-12-25T06:38:43.123Z",
+      "card": "THYC-195",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt (bottom)",
+      "viewport": "1440×900",
+      "state": "selected YL (synthetic user F), before shortcut existed",
+      "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · YL ก่อนมี shortcut · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-before-receipt-yl-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:38:45.763Z",
+      "card": "THYC-195",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt (bottom)",
+      "viewport": "390×844",
+      "state": "selected YL (synthetic user F), before shortcut existed",
+      "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · YL ก่อนมี shortcut · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-before-receipt-member-1440x900.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:38:48.385Z",
+      "card": "THYC-195",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt (bottom)",
+      "viewport": "1440×900",
+      "state": "member (synthetic user A)",
+      "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่มี shortcut · 1440×900 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-before-receipt-member-390x844.png",
+      "testedWeb": "76a702db2784cebd610c02f765b662084b792b40",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:38:51.026Z",
+      "card": "THYC-195",
+      "phase": "before",
+      "route": "/",
+      "step": "3 Receipt (bottom)",
+      "viewport": "390×844",
+      "state": "member (synthetic user A)",
+      "caption": "THYC-195 before · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่มี shortcut · 390×844 · Web 76a702d / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-after-unselected-role-1440x900.png",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:41:42.037Z",
       "card": "THYC-195",
       "phase": "after",
       "route": "/",
       "step": "1 General information",
       "viewport": "1440×900",
-      "state": "applicant role unselected (synthetic user A)",
-      "caption": "THYC-195 after · / step 1 · ยังไม่เลือกบทบาท (ไม่มี role section/radios แล้ว) · 1440×900 · Web dirty-w / API e2a8aa2"
+      "state": "applicant member / role unselected (synthetic user A)",
+      "caption": "THYC-195 after · / step 1 · member ไม่มี role section/ตัวเลือกแล้ว · 1440×900 · Web 8c7d775 / API e2a8aa2"
     },
     {
       "file": "thyc195-after-unselected-role-390x844.png",
-      "testedWeb": "dirty-working-tree",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:11:01.438Z",
+      "dateUtc": "2026-12-25T06:41:43.917Z",
       "card": "THYC-195",
       "phase": "after",
       "route": "/",
       "step": "1 General information",
       "viewport": "390×844",
-      "state": "applicant role unselected (synthetic user A)",
-      "caption": "THYC-195 after · / step 1 · ยังไม่เลือกบทบาท (ไม่มี role section/radios แล้ว) · 390×844 · Web dirty-w / API e2a8aa2"
+      "state": "applicant member / role unselected (synthetic user A)",
+      "caption": "THYC-195 after · / step 1 · member ไม่มี role section/ตัวเลือกแล้ว · 390×844 · Web 8c7d775 / API e2a8aa2"
     },
     {
       "file": "thyc195-after-selected-yl-1440x900.png",
-      "testedWeb": "dirty-working-tree",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:11:03.395Z",
+      "dateUtc": "2026-12-25T06:41:45.853Z",
       "card": "THYC-195",
       "phase": "after",
       "route": "/",
       "step": "1 General information",
       "viewport": "1440×900",
       "state": "applicant selected YL (synthetic user F)",
-      "caption": "THYC-195 after · / step 1 · เลือกผู้นำกลุ่มแล้ว (ไม่มี section/ปุ่ม YL แล้ว) · 1440×900 · Web dirty-w / API e2a8aa2"
+      "caption": "THYC-195 after · / step 1 · YL ไม่มี role section/ปุ่ม YL แล้ว (shortcut ย้ายไปขั้น 3) · 1440×900 · Web 8c7d775 / API e2a8aa2"
     },
     {
       "file": "thyc195-after-selected-yl-390x844.png",
-      "testedWeb": "dirty-working-tree",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:11:05.331Z",
+      "dateUtc": "2026-12-25T06:41:47.742Z",
       "card": "THYC-195",
       "phase": "after",
       "route": "/",
       "step": "1 General information",
       "viewport": "390×844",
       "state": "applicant selected YL (synthetic user F)",
-      "caption": "THYC-195 after · / step 1 · เลือกผู้นำกลุ่มแล้ว (ไม่มี section/ปุ่ม YL แล้ว) · 390×844 · Web dirty-w / API e2a8aa2"
+      "caption": "THYC-195 after · / step 1 · YL ไม่มี role section/ปุ่ม YL แล้ว (shortcut ย้ายไปขั้น 3) · 390×844 · Web 8c7d775 / API e2a8aa2"
     },
     {
       "file": "thyc195-after-save-complete-step2-1440x900.png",
-      "testedWeb": "dirty-working-tree",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:11:06.946Z",
+      "dateUtc": "2026-12-25T06:41:49.275Z",
       "card": "THYC-195",
       "phase": "after",
       "route": "/",
-      "step": "2 Workshop after save-complete",
+      "step": "2 Workshop after step1 complete",
       "viewport": "1440×900",
-      "state": "profile saved as complete; no role request",
-      "caption": "THYC-195 after · / step 2 · หลังบันทึกข้อมูลทั่วไปสำเร็จไปขั้น Workshop โดยไม่มี role API · 1440×900 · Web dirty-w / API e2a8aa2"
+      "state": "draft + complete saved without role request (synthetic user G)",
+      "caption": "THYC-195 after · / step 2 หลังบันทึกข้อมูลทั่วไป complete สำเร็จ (POST 200) โดยไม่มี role save · 1440×900 · Web 8c7d775 / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-after-receipt-yl-1440x900.png",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:41:51.742Z",
+      "card": "THYC-195",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt bottom shortcut (YL)",
+      "viewport": "1440×900",
+      "state": "active YL with manageGroups (synthetic user F)",
+      "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · shortcut «พื้นที่ผู้นำกลุ่ม (YL)» + «เข้าสู่พื้นที่ YL» เฉพาะ YL · 1440×900 · Web 8c7d775 / API e2a8aa2"
     },
     {
       "file": "thyc195-after-yl-groups-1440x900.png",
-      "testedWeb": "dirty-working-tree",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:11:09.130Z",
+      "dateUtc": "2026-12-25T06:41:52.829Z",
       "card": "THYC-195",
       "phase": "after",
       "route": "/yl/groups",
-      "step": "YL / Staff group management",
+      "step": "YL group workspace after shortcut",
       "viewport": "1440×900",
-      "state": "YL groups",
-      "caption": "THYC-195 after · /yl/groups · YL groups ยังใช้งานได้ตามเดิม · 1440×900 · Web dirty-w / API e2a8aa2"
+      "state": "keyboard Enter from receipt shortcut (synthetic user F)",
+      "caption": "THYC-195 after · /yl/groups · หลังกด «เข้าสู่พื้นที่ YL» ด้วยคีย์บอร์ด Enter · 1440×900 · Web 8c7d775 / API e2a8aa2"
     },
     {
-      "file": "thyc195-after-staff-groups-1440x900.png",
-      "testedWeb": "dirty-working-tree",
+      "file": "thyc195-after-receipt-yl-390x844.png",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
       "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
-      "dateUtc": "2026-12-25T06:11:11.071Z",
+      "dateUtc": "2026-12-25T06:41:55.259Z",
       "card": "THYC-195",
       "phase": "after",
-      "route": "/staff/groups",
-      "step": "YL / Staff group management",
+      "route": "/",
+      "step": "3 Receipt bottom shortcut (YL)",
+      "viewport": "390×844",
+      "state": "active YL with manageGroups (synthetic user F)",
+      "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · shortcut «พื้นที่ผู้นำกลุ่ม (YL)» + «เข้าสู่พื้นที่ YL» เฉพาะ YL · 390×844 · Web 8c7d775 / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-after-receipt-member-1440x900.png",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:41:59.357Z",
+      "card": "THYC-195",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt bottom (member)",
       "viewport": "1440×900",
-      "state": "Staff groups",
-      "caption": "THYC-195 after · /staff/groups · Staff groups ยังใช้งานได้ตามเดิม · 1440×900 · Web dirty-w / API e2a8aa2"
+      "state": "member account (synthetic user A)",
+      "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่เห็น shortcut YL · 1440×900 · Web 8c7d775 / API e2a8aa2"
+    },
+    {
+      "file": "thyc195-after-receipt-member-390x844.png",
+      "testedWeb": "8c7d77570313abe175155f1e94962fbbd42bbfe5",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-25T06:42:02.708Z",
+      "card": "THYC-195",
+      "phase": "after",
+      "route": "/",
+      "step": "3 Receipt bottom (member)",
+      "viewport": "390×844",
+      "state": "member account (synthetic user A)",
+      "caption": "THYC-195 after · / step 3 ใบเสร็จสมัครค่าย (ท้ายหน้า) · member ไม่เห็น shortcut YL · 390×844 · Web 8c7d775 / API e2a8aa2"
     }
   ]
 }
