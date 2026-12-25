@@ -1,0 +1,648 @@
+{
+  "testedSha": "d62ad991efee5989de7119c8c33cd7f86bc6c025",
+  "baselineSha": "76a702db2784cebd610c02f765b662084b792b40",
+  "apiMode": "synthetic mocked HTTP API at 127.0.0.1:8467 (no real API/DB/storage)",
+  "capturedAt": "2026-12-25T06:11:33.062Z",
+  "screenshots": [
+    {
+      "file": "before-desktop-1440-manage.png",
+      "caption": "BEFORE (76a702db) · /staff/applicants/[id]/manage · 1440×900 · synthetic receipt · preview squeezed beside review card and form enabled before visible image"
+    },
+    {
+      "file": "before-mobile-390-manage.png",
+      "caption": "BEFORE (76a702db) · /staff/applicants/[id]/manage · 390×844 · synthetic receipt"
+    },
+    {
+      "file": "after-desktop-1440-manage.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · synthetic receipt · preview full-width in 392px aside, review card stacked below, form enabled only after visible load"
+    },
+    {
+      "file": "after-desktop-1440-manage-review.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · review card positioned below preview (not overlapping), controls enabled after receipt visible"
+    },
+    {
+      "file": "after-mobile-390-manage.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 390×844 · preview full-width, review card below, no overlap"
+    },
+    {
+      "file": "after-desktop-1440-standalone-documents.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/documents · 1440×900 · standalone read-only preview remains full-width without overlap; base .with-review keeps 650px + 442px two columns at desktop container width"
+    },
+    {
+      "file": "after-desktop-1440-error-state.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · simulated receipt image load failure: safe error alert shown, preview and Finance review form are not available"
+    },
+    {
+      "file": "after-desktop-1440-zero-size-gating.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · simulated squeezed/zero-size preview: status explains hidden preview and fieldset/submit are disabled"
+    },
+    {
+      "file": "after-desktop-1440-zoom150.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · zoom 150%: receipt zooms inside its own viewer; Finance review card does not overlap it"
+    },
+    {
+      "file": "after-desktop-1440-confirm.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · confirmation step for ขอให้แก้ไข with synthetic reason before saving"
+    },
+    {
+      "file": "after-desktop-1440-saved.png",
+      "caption": "AFTER (fixed) · /staff/applicants/[id]/manage · 1440×900 · saved Changes requested result (synthetic mocked API) with reviewer and reason intact"
+    }
+  ],
+  "checks": {
+    "beforeDesktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "layoutClass": "staff-document-layout with-review",
+      "gridTemplateColumns": "0px 320px",
+      "previewWidth": 342,
+      "viewer": {
+        "x": 1034,
+        "y": 353,
+        "width": 28,
+        "height": 480,
+        "top": 353,
+        "bottom": 833,
+        "left": 1034,
+        "right": 1062
+      },
+      "media": {
+        "x": 1048,
+        "y": 381,
+        "width": 0,
+        "height": 0,
+        "top": 381,
+        "bottom": 381,
+        "left": 1048,
+        "right": 1048
+      },
+      "image": {
+        "x": 1048,
+        "y": 381,
+        "width": 0,
+        "height": 0,
+        "top": 381,
+        "bottom": 381,
+        "left": 1048,
+        "right": 1048
+      },
+      "review": {
+        "x": 1054,
+        "y": 353,
+        "width": 320,
+        "height": 621,
+        "top": 353,
+        "bottom": 974,
+        "left": 1054,
+        "right": 1374
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "overlap": true,
+      "fieldsetDisabled": false,
+      "submitDisabled": false,
+      "statusTexts": [
+        "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+      ],
+      "consoleErrors": []
+    },
+    "beforeMobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "layoutClass": "staff-document-layout with-review",
+      "gridTemplateColumns": "294px",
+      "previewWidth": 320,
+      "viewer": {
+        "x": 48,
+        "y": 353,
+        "width": 294,
+        "height": 526,
+        "top": 353,
+        "bottom": 879,
+        "left": 48,
+        "right": 342
+      },
+      "media": {
+        "x": 56,
+        "y": 369,
+        "width": 278,
+        "height": 494,
+        "top": 369,
+        "bottom": 863,
+        "left": 56,
+        "right": 334
+      },
+      "image": {
+        "x": 56,
+        "y": 369,
+        "width": 278,
+        "height": 494,
+        "top": 369,
+        "bottom": 863,
+        "left": 56,
+        "right": 334
+      },
+      "review": {
+        "x": 48,
+        "y": 899,
+        "width": 294,
+        "height": 640,
+        "top": 899,
+        "bottom": 1539,
+        "left": 48,
+        "right": 342
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "overlap": false,
+      "fieldsetDisabled": false,
+      "submitDisabled": false,
+      "statusTexts": [
+        "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+      ],
+      "consoleErrors": []
+    },
+    "afterDesktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "layoutClass": "staff-document-layout with-review",
+      "gridTemplateColumns": "308px",
+      "previewWidth": 342,
+      "viewer": {
+        "x": 1034,
+        "y": 353,
+        "width": 308,
+        "height": 554,
+        "top": 353,
+        "bottom": 906,
+        "left": 1034,
+        "right": 1342
+      },
+      "media": {
+        "x": 1048,
+        "y": 381,
+        "width": 280,
+        "height": 498,
+        "top": 381,
+        "bottom": 878,
+        "left": 1048,
+        "right": 1328
+      },
+      "image": {
+        "x": 1048,
+        "y": 381,
+        "width": 280,
+        "height": 498,
+        "top": 381,
+        "bottom": 878,
+        "left": 1048,
+        "right": 1328
+      },
+      "review": {
+        "x": 1034,
+        "y": 926,
+        "width": 308,
+        "height": 642,
+        "top": 926,
+        "bottom": 1568,
+        "left": 1034,
+        "right": 1342
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "overlap": false,
+      "fieldsetDisabled": false,
+      "submitDisabled": false,
+      "statusTexts": [
+        "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+      ],
+      "consoleErrors": []
+    },
+    "afterMobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "layoutClass": "staff-document-layout with-review",
+      "gridTemplateColumns": "294px",
+      "previewWidth": 320,
+      "viewer": {
+        "x": 48,
+        "y": 353,
+        "width": 294,
+        "height": 526,
+        "top": 353,
+        "bottom": 879,
+        "left": 48,
+        "right": 342
+      },
+      "media": {
+        "x": 56,
+        "y": 369,
+        "width": 278,
+        "height": 494,
+        "top": 369,
+        "bottom": 863,
+        "left": 56,
+        "right": 334
+      },
+      "image": {
+        "x": 56,
+        "y": 369,
+        "width": 278,
+        "height": 494,
+        "top": 369,
+        "bottom": 863,
+        "left": 56,
+        "right": 334
+      },
+      "review": {
+        "x": 48,
+        "y": 899,
+        "width": 294,
+        "height": 640,
+        "top": 899,
+        "bottom": 1539,
+        "left": 48,
+        "right": 342
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "overlap": false,
+      "fieldsetDisabled": false,
+      "submitDisabled": false,
+      "statusTexts": [
+        "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+      ],
+      "consoleErrors": []
+    },
+    "standaloneDesktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "layoutClass": "staff-document-layout",
+      "gridTemplateColumns": "1044px",
+      "previewWidth": 1076,
+      "viewer": {
+        "x": 324,
+        "y": 124,
+        "width": 1044,
+        "height": 1871,
+        "top": 124,
+        "bottom": 1995,
+        "left": 324,
+        "right": 1368
+      },
+      "media": {
+        "x": 340,
+        "y": 160,
+        "width": 1012,
+        "height": 1799,
+        "top": 160,
+        "bottom": 1959,
+        "left": 340,
+        "right": 1352
+      },
+      "image": {
+        "x": 340,
+        "y": 160,
+        "width": 1012,
+        "height": 1799,
+        "top": 160,
+        "bottom": 1959,
+        "left": 340,
+        "right": 1352
+      },
+      "review": null,
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "overlap": false,
+      "fieldsetDisabled": null,
+      "submitDisabled": null,
+      "statusTexts": [],
+      "withReviewCssCheck": {
+        "containerWidth": 1076,
+        "gridTemplateColumnsWhenReviewCardPresent": "574px 442px"
+      },
+      "consoleErrors": []
+    },
+    "errorState": {
+      "alerts": [
+        "แสดงภาพไม่สำเร็จ ลิงก์อาจหมดอายุ กดดูไฟล์เพื่อโหลดใหม่"
+      ],
+      "financeRegionCount": 0,
+      "submitCount": 0,
+      "previewExists": false
+    },
+    "zeroSizeState": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "layoutClass": "staff-document-layout with-review",
+      "gridTemplateColumns": "308px",
+      "previewWidth": 342,
+      "viewer": {
+        "x": 1034,
+        "y": 353,
+        "width": 308,
+        "height": 480,
+        "top": 353,
+        "bottom": 833,
+        "left": 1034,
+        "right": 1342
+      },
+      "media": {
+        "x": 1188,
+        "y": 381,
+        "width": 0,
+        "height": 0,
+        "top": 381,
+        "bottom": 381,
+        "left": 1188,
+        "right": 1188
+      },
+      "image": {
+        "x": 1188,
+        "y": 381,
+        "width": 0,
+        "height": 0,
+        "top": 381,
+        "bottom": 381,
+        "left": 1188,
+        "right": 1188
+      },
+      "review": {
+        "x": 1034,
+        "y": 853,
+        "width": 308,
+        "height": 736,
+        "top": 853,
+        "bottom": 1589,
+        "left": 1034,
+        "right": 1342
+      },
+      "imgNatural": {
+        "width": 900,
+        "height": 1600
+      },
+      "overlap": false,
+      "fieldsetDisabled": true,
+      "submitDisabled": true,
+      "statusTexts": [
+        "ไม่พบพื้นที่แสดงหลักฐานการชำระเงินที่มองเห็นได้ กรุณาโหลดลิงก์ใหม่หรือขยายพื้นที่ก่อนบันทึกผล",
+        "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+      ]
+    },
+    "zoom": {
+      "z100": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "layoutClass": "staff-document-layout with-review",
+        "gridTemplateColumns": "308px",
+        "previewWidth": 342,
+        "viewer": {
+          "x": 1034,
+          "y": 353,
+          "width": 308,
+          "height": 554,
+          "top": 353,
+          "bottom": 906,
+          "left": 1034,
+          "right": 1342
+        },
+        "media": {
+          "x": 1048,
+          "y": 381,
+          "width": 280,
+          "height": 498,
+          "top": 381,
+          "bottom": 878,
+          "left": 1048,
+          "right": 1328
+        },
+        "image": {
+          "x": 1048,
+          "y": 381,
+          "width": 280,
+          "height": 498,
+          "top": 381,
+          "bottom": 878,
+          "left": 1048,
+          "right": 1328
+        },
+        "review": {
+          "x": 1034,
+          "y": 926,
+          "width": 308,
+          "height": 642,
+          "top": 926,
+          "bottom": 1568,
+          "left": 1034,
+          "right": 1342
+        },
+        "imgNatural": {
+          "width": 900,
+          "height": 1600
+        },
+        "overlap": false,
+        "fieldsetDisabled": false,
+        "submitDisabled": false,
+        "statusTexts": [
+          "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+        ]
+      },
+      "z150": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "layoutClass": "staff-document-layout with-review",
+        "gridTemplateColumns": "308px",
+        "previewWidth": 342,
+        "viewer": {
+          "x": 1034,
+          "y": 353,
+          "width": 308,
+          "height": 700,
+          "top": 353,
+          "bottom": 1053,
+          "left": 1034,
+          "right": 1342
+        },
+        "media": {
+          "x": 1048,
+          "y": 381,
+          "width": 420,
+          "height": 747,
+          "top": 381,
+          "bottom": 1127,
+          "left": 1048,
+          "right": 1468
+        },
+        "image": {
+          "x": 1048,
+          "y": 381,
+          "width": 420,
+          "height": 747,
+          "top": 381,
+          "bottom": 1127,
+          "left": 1048,
+          "right": 1468
+        },
+        "review": {
+          "x": 1034,
+          "y": 1073,
+          "width": 308,
+          "height": 642,
+          "top": 1073,
+          "bottom": 1715,
+          "left": 1034,
+          "right": 1342
+        },
+        "imgNatural": {
+          "width": 900,
+          "height": 1600
+        },
+        "overlap": false,
+        "fieldsetDisabled": false,
+        "submitDisabled": false,
+        "statusTexts": [
+          "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+        ]
+      },
+      "z100Again": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "layoutClass": "staff-document-layout with-review",
+        "gridTemplateColumns": "308px",
+        "previewWidth": 342,
+        "viewer": {
+          "x": 1034,
+          "y": 353,
+          "width": 308,
+          "height": 554,
+          "top": 353,
+          "bottom": 906,
+          "left": 1034,
+          "right": 1342
+        },
+        "media": {
+          "x": 1048,
+          "y": 381,
+          "width": 280,
+          "height": 498,
+          "top": 381,
+          "bottom": 878,
+          "left": 1048,
+          "right": 1328
+        },
+        "image": {
+          "x": 1048,
+          "y": 381,
+          "width": 280,
+          "height": 498,
+          "top": 381,
+          "bottom": 878,
+          "left": 1048,
+          "right": 1328
+        },
+        "review": {
+          "x": 1034,
+          "y": 926,
+          "width": 308,
+          "height": 642,
+          "top": 926,
+          "bottom": 1568,
+          "left": 1034,
+          "right": 1342
+        },
+        "imgNatural": {
+          "width": 900,
+          "height": 1600
+        },
+        "overlap": false,
+        "fieldsetDisabled": false,
+        "submitDisabled": false,
+        "statusTexts": [
+          "รอผลตรวจทั้งสองฝ่ายผ่านครบก่อน ระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ไม่ต้องกดอนุมัติซ้ำ"
+        ]
+      }
+    },
+    "reloadLink": {
+      "readRequestsBefore": 1,
+      "readRequestsAfter": 2,
+      "recoveredReady": true
+    },
+    "saveFlow": {
+      "reviewPosts": [
+        {
+          "method": "POST",
+          "body": {
+            "expectedVersion": 7,
+            "receiptId": "59000000-0000-4000-8000-000000000010",
+            "receiptVersion": 3,
+            "decision": "Changes requested",
+            "reason": "ยอดเงินโอนไม่ตรงกับหลักฐานการชำระเงิน (ข้อมูลสังเคราะห์)"
+          }
+        }
+      ],
+      "readRequests": [
+        {
+          "kind": "read",
+          "method": "POST",
+          "body": {
+            "download": false
+          }
+        },
+        {
+          "kind": "image",
+          "url": "http://127.0.0.1:8467/__files/receipt.png?g=0"
+        },
+        {
+          "kind": "read",
+          "method": "POST",
+          "body": {
+            "download": false
+          }
+        }
+      ],
+      "apiStateAfterSave": {
+        "version": 8,
+        "status": "Changes requested",
+        "finance": {
+          "status": "Changes requested",
+          "version": 2,
+          "actor": "59000000-0000-4000-8000-000000000003",
+          "at": "2026-12-25T05:30:00.000Z",
+          "fileId": "59000000-0000-4000-8000-000000000010",
+          "fileVersion": 3,
+          "reason": "ยอดเงินโอนไม่ตรงกับหลักฐานการชำระเงิน (ข้อมูลสังเคราะห์)"
+        }
+      },
+      "resultTexts": "พร้อมใจ แสงใหม่\n\nตรวจชื่อ ยอดเงิน และวันโอน\n\nกำลังตรวจใบเสร็จปัจจุบัน · payment-slip-synthetic.png\n\nผลนี้เป็นการตรวจใบเสร็จโดยฝ่ายการเงิน แยกจากผลสแกน · เมื่อฝ่ายการเงินและฝ่ายรับสมัครผ่านครบ ระบบจะอนุมัติใบสมัครและยืนยันที่นั่งให้อัตโนมัติ\n\nบันทึกผลการเงินส่งกลับแก้ไขแล้ว · ผู้ตรวจ: ทีมงาน · 25/12/2569 12:30:00 (กรุงเทพฯ) · เหตุผล: ยอดเงินโอนไม่ตรงกับหลักฐานการชำระเงิน (ข้อมูลสังเคราะห์)\nโหลดผลตรวจและประวัติล่าสุด",
+      "consoleErrors": []
+    }
+  }
+}
