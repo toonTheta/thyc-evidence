@@ -1,0 +1,473 @@
+{
+  "testedSha": "0243f2c34348707d859013371ec6bc3bd144fd45",
+  "baselineSha": "76a702db2784cebd610c02f765b662084b792b40",
+  "apiMode": "synthetic mocked HTTP API at 127.0.0.1:8468 (local mock, no real API/DB/storage/production data)",
+  "capturedAt": "2026-12-25T06:47:47.821Z",
+  "screenshots": [
+    {
+      "file": "before-desktop-1440-form.png",
+      "caption": "BEFORE (baseline 76a702db) · /yl/groups/[id]/endorsement · 1440×900 · upload form shows member checkboxes and disabled review until members are ticked"
+    },
+    {
+      "file": "before-desktop-1440-scans.png",
+      "caption": "BEFORE (baseline 76a702db) · /yl/groups/[id]/endorsement · 1440×900 · old \"สถานะไฟล์ที่ส่ง\" list of upload cards without inline preview"
+    },
+    {
+      "file": "before-mobile-390-form.png",
+      "caption": "BEFORE (baseline 76a702db) · /yl/groups/[id]/endorsement · 390×844 · mobile shows checkboxes before upload"
+    },
+    {
+      "file": "before-mobile-390-scans.png",
+      "caption": "BEFORE (baseline 76a702db) · /yl/groups/[id]/endorsement · 390×844 · old status list"
+    },
+    {
+      "file": "after-desktop-1440-form.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · no checkboxes; read-only count \"ต้องกรอกชื่อในแบบฟอร์ม 3 คน\" + 3 names and always-usable dropzone"
+    },
+    {
+      "file": "after-desktop-1440-latest-pdf.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · Submitted/Passed latest file: ผ่าน · ไฟล์พร้อมใช้งาน + inline preview of latest passed PDF; old status list/anchor removed"
+    },
+    {
+      "file": "after-mobile-390-form.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 390×844 · no checkboxes; recipient count/names and dropzone fit mobile without horizontal overflow"
+    },
+    {
+      "file": "after-mobile-390-latest-pdf.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 390×844 · latest passed status + PDF preview, no overflow"
+    },
+    {
+      "file": "after-desktop-1440-dropped-file.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · dashed-drop valid PNG immediately, no member selection needed; invalid type/oversize rejected with existing message"
+    },
+    {
+      "file": "after-desktop-1440-confirm-upload.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · confirmation shows will bind to 3 derived members (3 names) before real upload"
+    },
+    {
+      "file": "after-desktop-1440-pending-upload.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · after finalize: latest upload shows กำลังตรวจไฟล์ and preview placeholder while polling continues"
+    },
+    {
+      "file": "after-desktop-1440-uploaded-passed-image.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · after polling passes: latest uploaded PNG shows ผ่าน · ไฟล์พร้อมใช้งาน and inline image preview from short-lived signed read"
+    },
+    {
+      "file": "after-desktop-1440-rejected.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · Rejected latest upload: ไม่ผ่าน · ใช้งานไม่ได้, asks to send again, no preview request/placeholder"
+    },
+    {
+      "file": "after-desktop-1440-empty.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · no eligible members: explicit empty state + locked explanation, no form/file input and no uploads empty state"
+    },
+    {
+      "file": "after-desktop-1440-forbidden-preview.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · simulated forbidden preview read grant: protected group view and names are cleared"
+    },
+    {
+      "file": "after-desktop-1440-retry-recovered.png",
+      "caption": "AFTER (fixed) · /yl/groups/[id]/endorsement · 1440×900 · after simulated preview fetch error, existing โหลดข้อมูลล่าสุด recovers the PDF preview"
+    }
+  ],
+  "checks": {
+    "beforeDesktopForm": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 3,
+      "recipientCountHeading": null,
+      "recipientNames": null,
+      "oldSection": true,
+      "oldSectionText": true,
+      "oldLink": false,
+      "latestTitle": false,
+      "latestSections": 0,
+      "statusBadges": [],
+      "previewFrame": false,
+      "previewHasCanvas": false,
+      "previewHasImg": false,
+      "previewHeight": 0,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false,
+      "consoleErrors": []
+    },
+    "beforeDesktopScans": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 3,
+      "recipientCountHeading": null,
+      "recipientNames": null,
+      "oldSection": true,
+      "oldSectionText": true,
+      "oldLink": false,
+      "latestTitle": false,
+      "latestSections": 0,
+      "statusBadges": [],
+      "previewFrame": false,
+      "previewHasCanvas": false,
+      "previewHasImg": false,
+      "previewHeight": 0,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false
+    },
+    "beforeMobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checkboxes": 3,
+      "recipientCountHeading": null,
+      "recipientNames": null,
+      "oldSection": true,
+      "oldSectionText": true,
+      "oldLink": false,
+      "latestTitle": false,
+      "latestSections": 0,
+      "statusBadges": [],
+      "previewFrame": false,
+      "previewHasCanvas": false,
+      "previewHasImg": false,
+      "previewHeight": 0,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false
+    },
+    "afterDesktopForm": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": "ต้องกรอกชื่อในแบบฟอร์ม 3 คน",
+      "recipientNames": "อารยา สังเคราะห์บดินทร์ สังเคราะห์มีจดหมายใช้งานได้แล้วจันทร์ สังเคราะห์",
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": true,
+      "latestSections": 1,
+      "statusBadges": [
+        "ผ่าน · ไฟล์พร้อมใช้งาน"
+      ],
+      "previewFrame": true,
+      "previewHasCanvas": true,
+      "previewHasImg": false,
+      "previewHeight": 1509,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false,
+      "consoleErrors": []
+    },
+    "afterDesktopLatest": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": "ต้องกรอกชื่อในแบบฟอร์ม 3 คน",
+      "recipientNames": "อารยา สังเคราะห์บดินทร์ สังเคราะห์มีจดหมายใช้งานได้แล้วจันทร์ สังเคราะห์",
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": true,
+      "latestSections": 1,
+      "statusBadges": [
+        "ผ่าน · ไฟล์พร้อมใช้งาน"
+      ],
+      "previewFrame": true,
+      "previewHasCanvas": true,
+      "previewHasImg": false,
+      "previewHeight": 1509,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false
+    },
+    "afterMobileForm": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": "ต้องกรอกชื่อในแบบฟอร์ม 3 คน",
+      "recipientNames": "อารยา สังเคราะห์บดินทร์ สังเคราะห์มีจดหมายใช้งานได้แล้วจันทร์ สังเคราะห์",
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": true,
+      "latestSections": 1,
+      "statusBadges": [
+        "ผ่าน · ไฟล์พร้อมใช้งาน"
+      ],
+      "previewFrame": true,
+      "previewHasCanvas": true,
+      "previewHasImg": false,
+      "previewHeight": 545,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false
+    },
+    "afterMobileLatest": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": "ต้องกรอกชื่อในแบบฟอร์ม 3 คน",
+      "recipientNames": "อารยา สังเคราะห์บดินทร์ สังเคราะห์มีจดหมายใช้งานได้แล้วจันทร์ สังเคราะห์",
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": true,
+      "latestSections": 1,
+      "statusBadges": [
+        "ผ่าน · ไฟล์พร้อมใช้งาน"
+      ],
+      "previewFrame": true,
+      "previewHasCanvas": true,
+      "previewHasImg": false,
+      "previewHeight": 545,
+      "placeholder": [],
+      "dropzoneExists": true,
+      "horizontalOverflow": false
+    },
+    "uploadFlow": {
+      "invalidVisible": true,
+      "oversizedVisible": true,
+      "droppedVisible": true,
+      "errors": [],
+      "confirmText": "ยืนยันไฟล์และสมาชิกที่แบบฟอร์มนี้รับรอง\n\nsigned-upload.png\n\nจะผูกไฟล์นี้กับสมาชิก 3 คน\n\nอารยา สังเคราะห์\nบดินทร์ สังเคราะห์\nจันทร์ สังเคราะห์\nยืนยันส่งแบบฟอร์มที่เซ็นแล้ว\nกลับไปแก้ไข",
+      "finalState": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "checkboxes": 0,
+        "recipientCountHeading": null,
+        "recipientNames": null,
+        "oldSection": false,
+        "oldSectionText": false,
+        "oldLink": false,
+        "latestTitle": true,
+        "latestSections": 1,
+        "statusBadges": [
+          "ผ่าน · ไฟล์พร้อมใช้งาน"
+        ],
+        "previewFrame": true,
+        "previewHasCanvas": false,
+        "previewHasImg": true,
+        "previewHeight": 1331,
+        "placeholder": [],
+        "dropzoneExists": false,
+        "horizontalOverflow": false
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "url": "/v1/auth/refresh",
+          "body": {}
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199"
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsements"
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199"
+        },
+        {
+          "method": "POST",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsement-uploads",
+          "body": {
+            "recipientIds": [
+              "A",
+              "B",
+              "C"
+            ],
+            "expectedGroupVersion": 3,
+            "requestId": "12cec682-87eb-4837-be08-9a3394361cf6",
+            "expectedRecipients": [
+              {
+                "id": "A",
+                "applicationVersion": 3,
+                "bindingVersion": 1
+              },
+              {
+                "id": "B",
+                "applicationVersion": 4,
+                "bindingVersion": 1
+              },
+              {
+                "id": "C",
+                "applicationVersion": 5,
+                "bindingVersion": 1,
+                "replacementRequirementId": "req-c",
+                "expectedRequirementVersion": 1
+              }
+            ],
+            "name": "signed-upload.png",
+            "contentType": "image/png",
+            "size": 50418
+          }
+        },
+        {
+          "method": "PUT",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsement-uploads/u-upload-1"
+        },
+        {
+          "method": "POST",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsement-uploads/u-upload-1/finalize",
+          "body": {}
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsement-uploads/u-upload-1"
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsement-uploads/u-upload-1"
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/endorsements"
+        },
+        {
+          "method": "GET",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199"
+        },
+        {
+          "method": "POST",
+          "url": "/v1/yl/groups/91000000-0000-4000-8000-000000000199/signed-endorsements/file-u-upload-1/read",
+          "body": {
+            "download": false
+          }
+        }
+      ],
+      "apiState": {
+        "mode": "none",
+        "uploads": [
+          {
+            "uploadId": "u-upload-1",
+            "fileId": "file-u-upload-1",
+            "scanStatus": "Passed",
+            "recipientIds": [
+              "A",
+              "B",
+              "C"
+            ],
+            "createdAt": "2026-12-25T06:48:00.187Z"
+          }
+        ],
+        "restrictRead": false,
+        "grants": 1
+      }
+    },
+    "rejected": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": "ต้องกรอกชื่อในแบบฟอร์ม 3 คน",
+      "recipientNames": "อารยา สังเคราะห์บดินทร์ สังเคราะห์มีจดหมายใช้งานได้แล้วจันทร์ สังเคราะห์",
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": true,
+      "latestSections": 1,
+      "statusBadges": [
+        "ไม่ผ่าน · ใช้งานไม่ได้ กรุณาส่งไฟล์ใหม่"
+      ],
+      "previewFrame": false,
+      "previewHasCanvas": false,
+      "previewHasImg": false,
+      "previewHeight": 0,
+      "placeholder": [
+        "ไฟล์นี้ไม่ผ่านการตรวจ จึงยังใช้งานไม่ได้ กรุณาส่งแบบฟอร์มฉบับที่เซ็นแล้วใหม่"
+      ],
+      "dropzoneExists": true,
+      "horizontalOverflow": false,
+      "readGrantRequests": []
+    },
+    "empty": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": null,
+      "recipientNames": null,
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": true,
+      "latestSections": 1,
+      "statusBadges": [],
+      "previewFrame": false,
+      "previewHasCanvas": false,
+      "previewHasImg": false,
+      "previewHeight": 0,
+      "placeholder": [],
+      "dropzoneExists": false,
+      "horizontalOverflow": false
+    },
+    "forbiddenPreview": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checkboxes": 0,
+      "recipientCountHeading": null,
+      "recipientNames": null,
+      "oldSection": false,
+      "oldSectionText": false,
+      "oldLink": false,
+      "latestTitle": false,
+      "latestSections": 0,
+      "statusBadges": [],
+      "previewFrame": false,
+      "previewHasCanvas": false,
+      "previewHasImg": false,
+      "previewHeight": 0,
+      "placeholder": [],
+      "dropzoneExists": false,
+      "horizontalOverflow": false
+    },
+    "retryPreview": {
+      "failedPlaceholder": [
+        "โหลดตัวอย่างไฟล์ไม่สำเร็จ กดโหลดข้อมูลล่าสุดเพื่อลองอีกครั้ง"
+      ],
+      "recovered": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "checkboxes": 0,
+        "recipientCountHeading": "ต้องกรอกชื่อในแบบฟอร์ม 3 คน",
+        "recipientNames": "อารยา สังเคราะห์บดินทร์ สังเคราะห์มีจดหมายใช้งานได้แล้วจันทร์ สังเคราะห์",
+        "oldSection": false,
+        "oldSectionText": false,
+        "oldLink": false,
+        "latestTitle": true,
+        "latestSections": 1,
+        "statusBadges": [
+          "ผ่าน · ไฟล์พร้อมใช้งาน"
+        ],
+        "previewFrame": true,
+        "previewHasCanvas": true,
+        "previewHasImg": false,
+        "previewHeight": 1509,
+        "placeholder": [],
+        "dropzoneExists": true,
+        "horizontalOverflow": false
+      }
+    }
+  }
+}
