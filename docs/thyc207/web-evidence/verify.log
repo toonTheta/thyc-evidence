@@ -1,0 +1,77 @@
+PASS webkit:390x844: birth date left/right/width match firstName (single column) {"date":{"left":35,"right":355,"width":320,"top":396.9,"bottom":446.9,"height":50},"reference":{"left":35,"right":355,"width":320,"top":107.4,"bottom":157.4,"height":50}}
+PASS webkit:390x844: birth date border box inside card content box {"bd":{"left":35,"right":355,"width":320,"top":396.9,"bottom":446.9,"height":50},"cardContent":{"left":35,"right":355},"card":{"left":16,"right":374,"width":358,"top":-18,"bottom":1048.4,"height":1066.4}}
+PASS webkit:390x844: no horizontal page overflow scrollWidth=390 clientWidth=390
+PASS webkit:390x844: date field height matches other inputs (50px) {"dateH":50,"refH":50}
+PASS webkit:390x844: appearance none + block border-box + shrinkable width {"appearance":"none","webkitAppearance":"none","display":"block","boxSizing":"border-box","minWidth":"0px","maxWidth":"100%","width":"320px","textAlign":"left","height":"50px","padding":"10px 14px","border":"1px solid rgb(230, 217, 198)","outline":"3px none rgb(34, 32, 33)"}
+PASS webkit:390x844: long value 23 Dec BE 2542 kept {"value":"1999-12-23","required":true,"label":"วันเกิด *"}
+PASS webkit:390x844: max is today in Thailand {"max":"2026-12-25","expected":"2026-12-25"}
+PASS webkit:390x844: all field positions/sizes unchanged vs baseline except clamped date edge [{"id":"firstName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"lastName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nickname","dl":0,"dr":0,"dt":0,"dh":0},{"id":"birthDate","dl":0,"dr":0,"dt":0,"dh":0},{"id":"maritalStatus","dl":0,"dr":0,"dt":0,"dh":0},{"id":"gender","dl":0,"dr":0,"dt":0,"dh":0},{"id":"phone","dl":0,"dr":0,"dt":0,"dh":0},{"id":"workDeptId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"provinceId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"amphureId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"districtId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"postalCode","dl":0,"dr":0,"dt":0,"dh":0},{"id":"churchId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nationalId","dl":0,"dr":0,"dt":0,"dh":0}]
+PASS webkit:390x844: future date blocked by max attribute {"overflow":true,"valid":false}
+SHOT after-birthdate-webkit-390x844
+PASS webkit:390x844: keyboard focus reaches birth date with visible 3px focus ring {"id":"birthDate","type":"date","outlineWidth":"3px","outlineStyle":"solid","outlineOffset":"2px","outlineColor":"rgb(31, 88, 176)","focusVisible":false}
+SHOT after-birthdate-focus-webkit-390x844
+PASS webkit:390x844: fixed appearance:none prevents iOS content-box simulation from widening the field {"applied":false,"bd":{"left":35,"right":355,"width":320,"top":396.9,"bottom":446.9,"height":50},"cardContent":{"left":35,"right":355}}
+SHOT after-birthdate-ios-sim-webkit-390x844
+PASS webkit:430x932: birth date left/right/width match firstName (single column) {"date":{"left":35,"right":395,"width":360,"top":440.9,"bottom":490.9,"height":50},"reference":{"left":35,"right":395,"width":360,"top":151.4,"bottom":201.4,"height":50}}
+PASS webkit:430x932: birth date border box inside card content box {"bd":{"left":35,"right":395,"width":360,"top":440.9,"bottom":490.9,"height":50},"cardContent":{"left":35,"right":395},"card":{"left":16,"right":414,"width":398,"top":26,"bottom":1092.4,"height":1066.4}}
+PASS webkit:430x932: no horizontal page overflow scrollWidth=430 clientWidth=430
+PASS webkit:430x932: date field height matches other inputs (50px) {"dateH":50,"refH":50}
+PASS webkit:430x932: appearance none + block border-box + shrinkable width {"appearance":"none","webkitAppearance":"none","display":"block","boxSizing":"border-box","minWidth":"0px","maxWidth":"100%","width":"360px","textAlign":"left","height":"50px","padding":"10px 14px","border":"1px solid rgb(230, 217, 198)","outline":"3px none rgb(34, 32, 33)"}
+PASS webkit:430x932: long value 23 Dec BE 2542 kept {"value":"1999-12-23","required":true,"label":"วันเกิด *"}
+PASS webkit:430x932: max is today in Thailand {"max":"2026-12-25","expected":"2026-12-25"}
+PASS webkit:430x932: all field positions/sizes unchanged vs baseline except clamped date edge [{"id":"firstName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"lastName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nickname","dl":0,"dr":0,"dt":0,"dh":0},{"id":"birthDate","dl":0,"dr":0,"dt":0,"dh":0},{"id":"maritalStatus","dl":0,"dr":0,"dt":0,"dh":0},{"id":"gender","dl":0,"dr":0,"dt":0,"dh":0},{"id":"phone","dl":0,"dr":0,"dt":0,"dh":0},{"id":"workDeptId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"provinceId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"amphureId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"districtId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"postalCode","dl":0,"dr":0,"dt":0,"dh":0},{"id":"churchId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nationalId","dl":0,"dr":0,"dt":0,"dh":0}]
+PASS webkit:430x932: future date blocked by max attribute {"overflow":true,"valid":false}
+SHOT after-birthdate-webkit-430x932
+PASS webkit:430x932: fixed appearance:none prevents iOS content-box simulation from widening the field {"applied":false,"bd":{"left":35,"right":395,"width":360,"top":440.9,"bottom":490.9,"height":50},"cardContent":{"left":35,"right":395}}
+SHOT after-birthdate-ios-sim-webkit-430x932
+PASS webkit:1440x900: birth date left/right/width match lastName (right column) {"date":{"left":856,"right":1359,"width":503,"top":697,"bottom":747,"height":50},"reference":{"left":856,"right":1359,"width":503,"top":600.5,"bottom":650.5,"height":50}}
+PASS webkit:1440x900: birth date border box inside card content box {"bd":{"left":856,"right":1359,"width":503,"top":697,"bottom":747,"height":50},"cardContent":{"left":333,"right":1359},"card":{"left":300,"right":1392,"width":1092,"top":460.2,"bottom":1143.5,"height":683.3}}
+PASS webkit:1440x900: no horizontal page overflow scrollWidth=1440 clientWidth=1440
+PASS webkit:1440x900: date field height matches other inputs (50px) {"dateH":50,"refH":50}
+PASS webkit:1440x900: appearance none + block border-box + shrinkable width {"appearance":"none","webkitAppearance":"none","display":"block","boxSizing":"border-box","minWidth":"0px","maxWidth":"100%","width":"503px","textAlign":"left","height":"50px","padding":"10px 14px","border":"1px solid rgb(230, 217, 198)","outline":"3px none rgb(34, 32, 33)"}
+PASS webkit:1440x900: long value 23 Dec BE 2542 kept {"value":"1999-12-23","required":true,"label":"วันเกิด *"}
+PASS webkit:1440x900: max is today in Thailand {"max":"2026-12-25","expected":"2026-12-25"}
+PASS webkit:1440x900: all field positions/sizes unchanged vs baseline except clamped date edge [{"id":"firstName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"lastName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nickname","dl":0,"dr":0,"dt":0,"dh":0},{"id":"birthDate","dl":0,"dr":0,"dt":0,"dh":0},{"id":"maritalStatus","dl":0,"dr":0,"dt":0,"dh":0},{"id":"gender","dl":0,"dr":0,"dt":0,"dh":0},{"id":"phone","dl":0,"dr":0,"dt":0,"dh":0},{"id":"workDeptId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"provinceId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"amphureId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"districtId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"postalCode","dl":0,"dr":0,"dt":0,"dh":0},{"id":"churchId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nationalId","dl":0,"dr":0,"dt":0,"dh":0}]
+PASS webkit:1440x900: desktop keeps 2-column layout [{"id":"firstName","rect":{"left":333,"right":836,"width":503,"top":600.5,"bottom":650.5,"height":50}},{"id":"lastName","rect":{"left":856,"right":1359,"width":503,"top":600.5,"bottom":650.5,"height":50}}]
+PASS webkit:1440x900: future date blocked by max attribute {"overflow":true,"valid":false}
+SHOT after-birthdate-webkit-1440x900
+PASS webkit:1440x900: keyboard focus reaches birth date with visible 3px focus ring {"id":"birthDate","type":"date","outlineWidth":"3px","outlineStyle":"solid","outlineOffset":"2px","outlineColor":"rgb(31, 88, 176)","focusVisible":false}
+SHOT after-birthdate-focus-webkit-1440x900
+PASS webkit:1440x900: fixed appearance:none prevents iOS content-box simulation from widening the field {"applied":false,"bd":{"left":856,"right":1359,"width":503,"top":697,"bottom":747,"height":50},"cardContent":{"left":333,"right":1359}}
+SHOT after-birthdate-ios-sim-webkit-1440x900
+PASS chromium:390x844: birth date left/right/width match firstName (single column) {"date":{"left":35,"right":355,"width":320,"top":426.5,"bottom":476.5,"height":50},"reference":{"left":35,"right":355,"width":320,"top":137,"bottom":187,"height":50}}
+PASS chromium:390x844: birth date border box inside card content box {"bd":{"left":35,"right":355,"width":320,"top":426.5,"bottom":476.5,"height":50},"cardContent":{"left":35,"right":355},"card":{"left":16,"right":374,"width":358,"top":11.6,"bottom":1078,"height":1066.4}}
+PASS chromium:390x844: no horizontal page overflow scrollWidth=390 clientWidth=390
+PASS chromium:390x844: date field height matches other inputs (50px) {"dateH":50,"refH":50}
+PASS chromium:390x844: appearance none + block border-box + shrinkable width {"appearance":"none","webkitAppearance":"none","display":"block","boxSizing":"border-box","minWidth":"0px","maxWidth":"100%","width":"320px","textAlign":"left","height":"50px","padding":"10px 14px","border":"1px solid rgb(230, 217, 198)","outline":"3px none rgb(34, 32, 33)"}
+PASS chromium:390x844: long value 23 Dec BE 2542 kept {"value":"1999-12-23","required":true,"label":"วันเกิด *"}
+PASS chromium:390x844: max is today in Thailand {"max":"2026-12-25","expected":"2026-12-25"}
+PASS chromium:390x844: all field positions/sizes unchanged vs baseline except clamped date edge [{"id":"firstName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"lastName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nickname","dl":0,"dr":0,"dt":0,"dh":0},{"id":"birthDate","dl":0,"dr":0,"dt":0,"dh":0},{"id":"maritalStatus","dl":0,"dr":0,"dt":0,"dh":0},{"id":"gender","dl":0,"dr":0,"dt":0,"dh":0},{"id":"phone","dl":0,"dr":0,"dt":0,"dh":0},{"id":"workDeptId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"provinceId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"amphureId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"districtId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"postalCode","dl":0,"dr":0,"dt":0,"dh":0},{"id":"churchId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nationalId","dl":0,"dr":0,"dt":0,"dh":0}]
+PASS chromium:390x844: future date blocked by max attribute {"overflow":true,"valid":false}
+SHOT after-birthdate-chromium-390x844
+PASS chromium:430x932: birth date left/right/width match firstName (single column) {"date":{"left":35,"right":395,"width":360,"top":470.5,"bottom":520.5,"height":50},"reference":{"left":35,"right":395,"width":360,"top":181,"bottom":231,"height":50}}
+PASS chromium:430x932: birth date border box inside card content box {"bd":{"left":35,"right":395,"width":360,"top":470.5,"bottom":520.5,"height":50},"cardContent":{"left":35,"right":395},"card":{"left":16,"right":414,"width":398,"top":55.6,"bottom":1122,"height":1066.4}}
+PASS chromium:430x932: no horizontal page overflow scrollWidth=430 clientWidth=430
+PASS chromium:430x932: date field height matches other inputs (50px) {"dateH":50,"refH":50}
+PASS chromium:430x932: appearance none + block border-box + shrinkable width {"appearance":"none","webkitAppearance":"none","display":"block","boxSizing":"border-box","minWidth":"0px","maxWidth":"100%","width":"360px","textAlign":"left","height":"50px","padding":"10px 14px","border":"1px solid rgb(230, 217, 198)","outline":"3px none rgb(34, 32, 33)"}
+PASS chromium:430x932: long value 23 Dec BE 2542 kept {"value":"1999-12-23","required":true,"label":"วันเกิด *"}
+PASS chromium:430x932: max is today in Thailand {"max":"2026-12-25","expected":"2026-12-25"}
+PASS chromium:430x932: all field positions/sizes unchanged vs baseline except clamped date edge [{"id":"firstName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"lastName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nickname","dl":0,"dr":0,"dt":0,"dh":0},{"id":"birthDate","dl":0,"dr":0,"dt":0,"dh":0},{"id":"maritalStatus","dl":0,"dr":0,"dt":0,"dh":0},{"id":"gender","dl":0,"dr":0,"dt":0,"dh":0},{"id":"phone","dl":0,"dr":0,"dt":0,"dh":0},{"id":"workDeptId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"provinceId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"amphureId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"districtId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"postalCode","dl":0,"dr":0,"dt":0,"dh":0},{"id":"churchId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nationalId","dl":0,"dr":0,"dt":0,"dh":0}]
+PASS chromium:430x932: future date blocked by max attribute {"overflow":true,"valid":false}
+SHOT after-birthdate-chromium-430x932
+PASS chromium:1440x900: birth date left/right/width match lastName (right column) {"date":{"left":856,"right":1359,"width":503,"top":696.6,"bottom":746.6,"height":50},"reference":{"left":856,"right":1359,"width":503,"top":600.1,"bottom":650.1,"height":50}}
+PASS chromium:1440x900: birth date border box inside card content box {"bd":{"left":856,"right":1359,"width":503,"top":696.6,"bottom":746.6,"height":50},"cardContent":{"left":333,"right":1359},"card":{"left":300,"right":1392,"width":1092,"top":459.8,"bottom":1143.1,"height":683.3}}
+PASS chromium:1440x900: no horizontal page overflow scrollWidth=1440 clientWidth=1440
+PASS chromium:1440x900: date field height matches other inputs (50px) {"dateH":50,"refH":50}
+PASS chromium:1440x900: appearance none + block border-box + shrinkable width {"appearance":"none","webkitAppearance":"none","display":"block","boxSizing":"border-box","minWidth":"0px","maxWidth":"100%","width":"503px","textAlign":"left","height":"50px","padding":"10px 14px","border":"1px solid rgb(230, 217, 198)","outline":"3px none rgb(34, 32, 33)"}
+PASS chromium:1440x900: long value 23 Dec BE 2542 kept {"value":"1999-12-23","required":true,"label":"วันเกิด *"}
+PASS chromium:1440x900: max is today in Thailand {"max":"2026-12-25","expected":"2026-12-25"}
+PASS chromium:1440x900: all field positions/sizes unchanged vs baseline except clamped date edge [{"id":"firstName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"lastName","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nickname","dl":0,"dr":0,"dt":0,"dh":0},{"id":"birthDate","dl":0,"dr":0,"dt":0,"dh":0},{"id":"maritalStatus","dl":0,"dr":0,"dt":0,"dh":0},{"id":"gender","dl":0,"dr":0,"dt":0,"dh":0},{"id":"phone","dl":0,"dr":0,"dt":0,"dh":0},{"id":"workDeptId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"provinceId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"amphureId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"districtId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"postalCode","dl":0,"dr":0,"dt":0,"dh":0},{"id":"churchId","dl":0,"dr":0,"dt":0,"dh":0},{"id":"nationalId","dl":0,"dr":0,"dt":0,"dh":0}]
+PASS chromium:1440x900: desktop keeps 2-column layout [{"id":"firstName","rect":{"left":333,"right":836,"width":503,"top":600.1,"bottom":650.1,"height":50}},{"id":"lastName","rect":{"left":856,"right":1359,"width":503,"top":600.1,"bottom":650.1,"height":50}}]
+PASS chromium:1440x900: future date blocked by max attribute {"overflow":true,"valid":false}
+SHOT after-birthdate-chromium-1440x900
+PASS chromium:1440x900: keyboard focus reaches birth date with visible 3px focus ring {"id":"birthDate","type":"date","outlineWidth":"3px","outlineStyle":"solid","outlineOffset":"2px","outlineColor":"rgb(31, 88, 176)","focusVisible":true}
+SHOT after-birthdate-focus-chromium-1440x900
+PASS webkit:390x844: birth date edit saves draft and reloads persisted value {"dirty":"1998-12-23","dbSaved":"1998-12-23","reloaded":"1998-12-23"}
+SHOT after-birthdate-saved-webkit-390x844
+SUMMARY {"total":63,"passed":63,"failed":0}

@@ -1,0 +1,1773 @@
+{
+  "baseSha": "21f4c9051f07d1fd208520153a7004ac8ec165dd",
+  "fixedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421",
+  "env": "Next.js production build (next start 4206) + local API 18206 + local seeded Postgres 55692; synthetic @example.test accounts only",
+  "shots": [
+    {
+      "file": "after-birthdate-webkit-390x844.png",
+      "browser": "webkit",
+      "viewport": "390×844",
+      "route": "/",
+      "state": "Step 1 · ข้อมูลทั่วไป · birth date 23 Dec BE 2542 · fixed",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-focus-webkit-390x844.png",
+      "browser": "webkit",
+      "viewport": "390×844",
+      "route": "/",
+      "state": "Step 1 · keyboard focus on birth date · focus ring",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-ios-sim-webkit-390x844.png",
+      "browser": "webkit",
+      "viewport": "390×844",
+      "route": "/",
+      "state": "Step 1 · iOS content-box quirk simulation (applied only if appearance:auto; fixed build stays border-box)",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-webkit-430x932.png",
+      "browser": "webkit",
+      "viewport": "430×932",
+      "route": "/",
+      "state": "Step 1 · ข้อมูลทั่วไป · birth date 23 Dec BE 2542 · fixed",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-ios-sim-webkit-430x932.png",
+      "browser": "webkit",
+      "viewport": "430×932",
+      "route": "/",
+      "state": "Step 1 · iOS content-box quirk simulation (applied only if appearance:auto; fixed build stays border-box)",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-webkit-1440x900.png",
+      "browser": "webkit",
+      "viewport": "1440×900",
+      "route": "/",
+      "state": "Step 1 · ข้อมูลทั่วไป · birth date 23 Dec BE 2542 · fixed",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-focus-webkit-1440x900.png",
+      "browser": "webkit",
+      "viewport": "1440×900",
+      "route": "/",
+      "state": "Step 1 · keyboard focus on birth date · focus ring",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-ios-sim-webkit-1440x900.png",
+      "browser": "webkit",
+      "viewport": "1440×900",
+      "route": "/",
+      "state": "Step 1 · iOS content-box quirk simulation (applied only if appearance:auto; fixed build stays border-box)",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-chromium-390x844.png",
+      "browser": "chromium",
+      "viewport": "390×844",
+      "route": "/",
+      "state": "Step 1 · ข้อมูลทั่วไป · birth date 23 Dec BE 2542 · fixed",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-chromium-430x932.png",
+      "browser": "chromium",
+      "viewport": "430×932",
+      "route": "/",
+      "state": "Step 1 · ข้อมูลทั่วไป · birth date 23 Dec BE 2542 · fixed",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-chromium-1440x900.png",
+      "browser": "chromium",
+      "viewport": "1440×900",
+      "route": "/",
+      "state": "Step 1 · ข้อมูลทั่วไป · birth date 23 Dec BE 2542 · fixed",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-focus-chromium-1440x900.png",
+      "browser": "chromium",
+      "viewport": "1440×900",
+      "route": "/",
+      "state": "Step 1 · keyboard focus on birth date · focus ring",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    },
+    {
+      "file": "after-birthdate-saved-webkit-390x844.png",
+      "browser": "webkit",
+      "viewport": "390×844",
+      "route": "/",
+      "state": "Step 1 · birth date saved 1998-12-23 and reloaded (synthetic account)",
+      "testedSha": "0886f4b7dae03d3d8cfad73c685c70d7fbd35421"
+    }
+  ],
+  "measurements": {
+    "webkit:390x844": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "value": "1999-12-23",
+      "max": "2026-12-25",
+      "expectedMax": "2026-12-25",
+      "required": true,
+      "labelText": "วันเกิด *",
+      "bd": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 396.9,
+        "bottom": 446.9,
+        "height": 50
+      },
+      "field": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 366.4,
+        "bottom": 446.9,
+        "height": 80.5
+      },
+      "card": {
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "top": -18,
+        "bottom": 1048.4,
+        "height": 1066.4
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 355
+      },
+      "style": {
+        "appearance": "none",
+        "webkitAppearance": "none",
+        "display": "block",
+        "boxSizing": "border-box",
+        "minWidth": "0px",
+        "maxWidth": "100%",
+        "width": "320px",
+        "textAlign": "left",
+        "height": "50px",
+        "padding": "10px 14px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "outline": "3px none rgb(34, 32, 33)"
+      },
+      "controls": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 107.4,
+            "bottom": 157.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 203.9,
+            "bottom": 253.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "nickname",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 300.4,
+            "bottom": 350.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "birthDate",
+          "type": "date",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 396.9,
+            "bottom": 446.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "maritalStatus",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 493.4,
+            "bottom": 543.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "gender",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 589.9,
+            "bottom": 639.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "phone",
+          "type": "tel",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 686.4,
+            "bottom": 736.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "workDeptId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 782.9,
+            "bottom": 832.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "provinceId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1360.1,
+            "bottom": 1410.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "amphureId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1456.6,
+            "bottom": 1506.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "districtId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1553.1,
+            "bottom": 1603.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "postalCode",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1649.6,
+            "bottom": 1699.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "churchId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1998,
+            "bottom": 2048,
+            "height": 50
+          }
+        },
+        {
+          "id": "nationalId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 2244.4,
+            "bottom": 2294.4,
+            "height": 50
+          }
+        }
+      ]
+    },
+    "webkit:430x932": {
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "value": "1999-12-23",
+      "max": "2026-12-25",
+      "expectedMax": "2026-12-25",
+      "required": true,
+      "labelText": "วันเกิด *",
+      "bd": {
+        "left": 35,
+        "right": 395,
+        "width": 360,
+        "top": 440.9,
+        "bottom": 490.9,
+        "height": 50
+      },
+      "field": {
+        "left": 35,
+        "right": 395,
+        "width": 360,
+        "top": 410.4,
+        "bottom": 490.9,
+        "height": 80.5
+      },
+      "card": {
+        "left": 16,
+        "right": 414,
+        "width": 398,
+        "top": 26,
+        "bottom": 1092.4,
+        "height": 1066.4
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 395
+      },
+      "style": {
+        "appearance": "none",
+        "webkitAppearance": "none",
+        "display": "block",
+        "boxSizing": "border-box",
+        "minWidth": "0px",
+        "maxWidth": "100%",
+        "width": "360px",
+        "textAlign": "left",
+        "height": "50px",
+        "padding": "10px 14px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "outline": "3px none rgb(34, 32, 33)"
+      },
+      "controls": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 151.4,
+            "bottom": 201.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 247.9,
+            "bottom": 297.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "nickname",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 344.4,
+            "bottom": 394.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "birthDate",
+          "type": "date",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 440.9,
+            "bottom": 490.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "maritalStatus",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 537.4,
+            "bottom": 587.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "gender",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 633.9,
+            "bottom": 683.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "phone",
+          "type": "tel",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 730.4,
+            "bottom": 780.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "workDeptId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 826.9,
+            "bottom": 876.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "provinceId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1380.3,
+            "bottom": 1430.3,
+            "height": 50
+          }
+        },
+        {
+          "id": "amphureId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1476.8,
+            "bottom": 1526.8,
+            "height": 50
+          }
+        },
+        {
+          "id": "districtId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1573.3,
+            "bottom": 1623.3,
+            "height": 50
+          }
+        },
+        {
+          "id": "postalCode",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1669.8,
+            "bottom": 1719.8,
+            "height": 50
+          }
+        },
+        {
+          "id": "churchId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 2018.2,
+            "bottom": 2068.2,
+            "height": 50
+          }
+        },
+        {
+          "id": "nationalId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 2264.6,
+            "bottom": 2314.6,
+            "height": 50
+          }
+        }
+      ]
+    },
+    "webkit:1440x900": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "value": "1999-12-23",
+      "max": "2026-12-25",
+      "expectedMax": "2026-12-25",
+      "required": true,
+      "labelText": "วันเกิด *",
+      "bd": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 697,
+        "bottom": 747,
+        "height": 50
+      },
+      "field": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 666.5,
+        "bottom": 747,
+        "height": 80.5
+      },
+      "card": {
+        "left": 300,
+        "right": 1392,
+        "width": 1092,
+        "top": 460.2,
+        "bottom": 1143.5,
+        "height": 683.3
+      },
+      "cardContent": {
+        "left": 333,
+        "right": 1359
+      },
+      "style": {
+        "appearance": "none",
+        "webkitAppearance": "none",
+        "display": "block",
+        "boxSizing": "border-box",
+        "minWidth": "0px",
+        "maxWidth": "100%",
+        "width": "503px",
+        "textAlign": "left",
+        "height": "50px",
+        "padding": "10px 14px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "outline": "3px none rgb(34, 32, 33)"
+      },
+      "controls": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 600.5,
+            "bottom": 650.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 600.5,
+            "bottom": 650.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "nickname",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 697,
+            "bottom": 747,
+            "height": 50
+          }
+        },
+        {
+          "id": "birthDate",
+          "type": "date",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 697,
+            "bottom": 747,
+            "height": 50
+          }
+        },
+        {
+          "id": "maritalStatus",
+          "type": "select-one",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 793.5,
+            "bottom": 843.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "gender",
+          "type": "select-one",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 793.5,
+            "bottom": 843.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "phone",
+          "type": "tel",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 890,
+            "bottom": 940,
+            "height": 50
+          }
+        },
+        {
+          "id": "workDeptId",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 890,
+            "bottom": 940,
+            "height": 50
+          }
+        },
+        {
+          "id": "provinceId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 1448.3,
+            "bottom": 1498.3,
+            "height": 50
+          }
+        },
+        {
+          "id": "amphureId",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 1448.3,
+            "bottom": 1498.3,
+            "height": 50
+          }
+        },
+        {
+          "id": "districtId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 1544.8,
+            "bottom": 1594.8,
+            "height": 50
+          }
+        },
+        {
+          "id": "postalCode",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 1544.8,
+            "bottom": 1594.8,
+            "height": 50
+          }
+        },
+        {
+          "id": "churchId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 1359,
+            "width": 1026,
+            "top": 1852.1,
+            "bottom": 1902.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "nationalId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 953,
+            "width": 620,
+            "top": 2121.4,
+            "bottom": 2171.4,
+            "height": 50
+          }
+        }
+      ]
+    },
+    "chromium:390x844": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "value": "1999-12-23",
+      "max": "2026-12-25",
+      "expectedMax": "2026-12-25",
+      "required": true,
+      "labelText": "วันเกิด *",
+      "bd": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 426.5,
+        "bottom": 476.5,
+        "height": 50
+      },
+      "field": {
+        "left": 35,
+        "right": 355,
+        "width": 320,
+        "top": 396,
+        "bottom": 476.5,
+        "height": 80.5
+      },
+      "card": {
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "top": 11.6,
+        "bottom": 1078,
+        "height": 1066.4
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 355
+      },
+      "style": {
+        "appearance": "none",
+        "webkitAppearance": "none",
+        "display": "block",
+        "boxSizing": "border-box",
+        "minWidth": "0px",
+        "maxWidth": "100%",
+        "width": "320px",
+        "textAlign": "left",
+        "height": "50px",
+        "padding": "10px 14px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "outline": "3px none rgb(34, 32, 33)"
+      },
+      "controls": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 137,
+            "bottom": 187,
+            "height": 50
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 233.5,
+            "bottom": 283.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "nickname",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 330,
+            "bottom": 380,
+            "height": 50
+          }
+        },
+        {
+          "id": "birthDate",
+          "type": "date",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 426.5,
+            "bottom": 476.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "maritalStatus",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 523,
+            "bottom": 573,
+            "height": 50
+          }
+        },
+        {
+          "id": "gender",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 619.5,
+            "bottom": 669.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "phone",
+          "type": "tel",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 716,
+            "bottom": 766,
+            "height": 50
+          }
+        },
+        {
+          "id": "workDeptId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 812.5,
+            "bottom": 862.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "provinceId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1389.7,
+            "bottom": 1439.7,
+            "height": 50
+          }
+        },
+        {
+          "id": "amphureId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1486.2,
+            "bottom": 1536.2,
+            "height": 50
+          }
+        },
+        {
+          "id": "districtId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1582.7,
+            "bottom": 1632.7,
+            "height": 50
+          }
+        },
+        {
+          "id": "postalCode",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 1679.2,
+            "bottom": 1729.2,
+            "height": 50
+          }
+        },
+        {
+          "id": "churchId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 2027.6,
+            "bottom": 2077.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "nationalId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 355,
+            "width": 320,
+            "top": 2274,
+            "bottom": 2324,
+            "height": 50
+          }
+        }
+      ]
+    },
+    "chromium:430x932": {
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "value": "1999-12-23",
+      "max": "2026-12-25",
+      "expectedMax": "2026-12-25",
+      "required": true,
+      "labelText": "วันเกิด *",
+      "bd": {
+        "left": 35,
+        "right": 395,
+        "width": 360,
+        "top": 470.5,
+        "bottom": 520.5,
+        "height": 50
+      },
+      "field": {
+        "left": 35,
+        "right": 395,
+        "width": 360,
+        "top": 440,
+        "bottom": 520.5,
+        "height": 80.5
+      },
+      "card": {
+        "left": 16,
+        "right": 414,
+        "width": 398,
+        "top": 55.6,
+        "bottom": 1122,
+        "height": 1066.4
+      },
+      "cardContent": {
+        "left": 35,
+        "right": 395
+      },
+      "style": {
+        "appearance": "none",
+        "webkitAppearance": "none",
+        "display": "block",
+        "boxSizing": "border-box",
+        "minWidth": "0px",
+        "maxWidth": "100%",
+        "width": "360px",
+        "textAlign": "left",
+        "height": "50px",
+        "padding": "10px 14px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "outline": "3px none rgb(34, 32, 33)"
+      },
+      "controls": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 181,
+            "bottom": 231,
+            "height": 50
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 277.5,
+            "bottom": 327.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "nickname",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 374,
+            "bottom": 424,
+            "height": 50
+          }
+        },
+        {
+          "id": "birthDate",
+          "type": "date",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 470.5,
+            "bottom": 520.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "maritalStatus",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 567,
+            "bottom": 617,
+            "height": 50
+          }
+        },
+        {
+          "id": "gender",
+          "type": "select-one",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 663.5,
+            "bottom": 713.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "phone",
+          "type": "tel",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 760,
+            "bottom": 810,
+            "height": 50
+          }
+        },
+        {
+          "id": "workDeptId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 856.5,
+            "bottom": 906.5,
+            "height": 50
+          }
+        },
+        {
+          "id": "provinceId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1409.9,
+            "bottom": 1459.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "amphureId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1506.4,
+            "bottom": 1556.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "districtId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1602.9,
+            "bottom": 1652.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "postalCode",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 1699.4,
+            "bottom": 1749.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "churchId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 2047.8,
+            "bottom": 2097.8,
+            "height": 50
+          }
+        },
+        {
+          "id": "nationalId",
+          "type": "text",
+          "rect": {
+            "left": 35,
+            "right": 395,
+            "width": 360,
+            "top": 2294.2,
+            "bottom": 2344.2,
+            "height": 50
+          }
+        }
+      ]
+    },
+    "chromium:1440x900": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": false,
+      "value": "1999-12-23",
+      "max": "2026-12-25",
+      "expectedMax": "2026-12-25",
+      "required": true,
+      "labelText": "วันเกิด *",
+      "bd": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 696.6,
+        "bottom": 746.6,
+        "height": 50
+      },
+      "field": {
+        "left": 856,
+        "right": 1359,
+        "width": 503,
+        "top": 666.1,
+        "bottom": 746.6,
+        "height": 80.5
+      },
+      "card": {
+        "left": 300,
+        "right": 1392,
+        "width": 1092,
+        "top": 459.8,
+        "bottom": 1143.1,
+        "height": 683.3
+      },
+      "cardContent": {
+        "left": 333,
+        "right": 1359
+      },
+      "style": {
+        "appearance": "none",
+        "webkitAppearance": "none",
+        "display": "block",
+        "boxSizing": "border-box",
+        "minWidth": "0px",
+        "maxWidth": "100%",
+        "width": "503px",
+        "textAlign": "left",
+        "height": "50px",
+        "padding": "10px 14px",
+        "border": "1px solid rgb(230, 217, 198)",
+        "outline": "3px none rgb(34, 32, 33)"
+      },
+      "controls": [
+        {
+          "id": "firstName",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 600.1,
+            "bottom": 650.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 600.1,
+            "bottom": 650.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "nickname",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 696.6,
+            "bottom": 746.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "birthDate",
+          "type": "date",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 696.6,
+            "bottom": 746.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "maritalStatus",
+          "type": "select-one",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 793.1,
+            "bottom": 843.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "gender",
+          "type": "select-one",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 793.1,
+            "bottom": 843.1,
+            "height": 50
+          }
+        },
+        {
+          "id": "phone",
+          "type": "tel",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 889.6,
+            "bottom": 939.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "workDeptId",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 889.6,
+            "bottom": 939.6,
+            "height": 50
+          }
+        },
+        {
+          "id": "provinceId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 1447.9,
+            "bottom": 1497.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "amphureId",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 1447.9,
+            "bottom": 1497.9,
+            "height": 50
+          }
+        },
+        {
+          "id": "districtId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 836,
+            "width": 503,
+            "top": 1544.4,
+            "bottom": 1594.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "postalCode",
+          "type": "text",
+          "rect": {
+            "left": 856,
+            "right": 1359,
+            "width": 503,
+            "top": 1544.4,
+            "bottom": 1594.4,
+            "height": 50
+          }
+        },
+        {
+          "id": "churchId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 1359,
+            "width": 1026,
+            "top": 1851.7,
+            "bottom": 1901.7,
+            "height": 50
+          }
+        },
+        {
+          "id": "nationalId",
+          "type": "text",
+          "rect": {
+            "left": 333,
+            "right": 953,
+            "width": 620,
+            "top": 2121,
+            "bottom": 2171,
+            "height": 50
+          }
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "webkit:390x844: birth date left/right/width match firstName (single column)",
+      "ok": true,
+      "detail": "{\"date\":{\"left\":35,\"right\":355,\"width\":320,\"top\":396.9,\"bottom\":446.9,\"height\":50},\"reference\":{\"left\":35,\"right\":355,\"width\":320,\"top\":107.4,\"bottom\":157.4,\"height\":50}}"
+    },
+    {
+      "name": "webkit:390x844: birth date border box inside card content box",
+      "ok": true,
+      "detail": "{\"bd\":{\"left\":35,\"right\":355,\"width\":320,\"top\":396.9,\"bottom\":446.9,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355},\"card\":{\"left\":16,\"right\":374,\"width\":358,\"top\":-18,\"bottom\":1048.4,\"height\":1066.4}}"
+    },
+    {
+      "name": "webkit:390x844: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=390 clientWidth=390"
+    },
+    {
+      "name": "webkit:390x844: date field height matches other inputs (50px)",
+      "ok": true,
+      "detail": "{\"dateH\":50,\"refH\":50}"
+    },
+    {
+      "name": "webkit:390x844: appearance none + block border-box + shrinkable width",
+      "ok": true,
+      "detail": "{\"appearance\":\"none\",\"webkitAppearance\":\"none\",\"display\":\"block\",\"boxSizing\":\"border-box\",\"minWidth\":\"0px\",\"maxWidth\":\"100%\",\"width\":\"320px\",\"textAlign\":\"left\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"border\":\"1px solid rgb(230, 217, 198)\",\"outline\":\"3px none rgb(34, 32, 33)\"}"
+    },
+    {
+      "name": "webkit:390x844: long value 23 Dec BE 2542 kept",
+      "ok": true,
+      "detail": "{\"value\":\"1999-12-23\",\"required\":true,\"label\":\"วันเกิด *\"}"
+    },
+    {
+      "name": "webkit:390x844: max is today in Thailand",
+      "ok": true,
+      "detail": "{\"max\":\"2026-12-25\",\"expected\":\"2026-12-25\"}"
+    },
+    {
+      "name": "webkit:390x844: all field positions/sizes unchanged vs baseline except clamped date edge",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"lastName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nickname\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"birthDate\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"maritalStatus\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"gender\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"phone\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"workDeptId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"provinceId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"amphureId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"districtId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"postalCode\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"churchId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nationalId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0}]"
+    },
+    {
+      "name": "webkit:390x844: future date blocked by max attribute",
+      "ok": true,
+      "detail": "{\"overflow\":true,\"valid\":false}"
+    },
+    {
+      "name": "webkit:390x844: keyboard focus reaches birth date with visible 3px focus ring",
+      "ok": true,
+      "detail": "{\"id\":\"birthDate\",\"type\":\"date\",\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\",\"outlineOffset\":\"2px\",\"outlineColor\":\"rgb(31, 88, 176)\",\"focusVisible\":false}"
+    },
+    {
+      "name": "webkit:390x844: fixed appearance:none prevents iOS content-box simulation from widening the field",
+      "ok": true,
+      "detail": "{\"applied\":false,\"bd\":{\"left\":35,\"right\":355,\"width\":320,\"top\":396.9,\"bottom\":446.9,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355}}"
+    },
+    {
+      "name": "webkit:430x932: birth date left/right/width match firstName (single column)",
+      "ok": true,
+      "detail": "{\"date\":{\"left\":35,\"right\":395,\"width\":360,\"top\":440.9,\"bottom\":490.9,\"height\":50},\"reference\":{\"left\":35,\"right\":395,\"width\":360,\"top\":151.4,\"bottom\":201.4,\"height\":50}}"
+    },
+    {
+      "name": "webkit:430x932: birth date border box inside card content box",
+      "ok": true,
+      "detail": "{\"bd\":{\"left\":35,\"right\":395,\"width\":360,\"top\":440.9,\"bottom\":490.9,\"height\":50},\"cardContent\":{\"left\":35,\"right\":395},\"card\":{\"left\":16,\"right\":414,\"width\":398,\"top\":26,\"bottom\":1092.4,\"height\":1066.4}}"
+    },
+    {
+      "name": "webkit:430x932: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=430 clientWidth=430"
+    },
+    {
+      "name": "webkit:430x932: date field height matches other inputs (50px)",
+      "ok": true,
+      "detail": "{\"dateH\":50,\"refH\":50}"
+    },
+    {
+      "name": "webkit:430x932: appearance none + block border-box + shrinkable width",
+      "ok": true,
+      "detail": "{\"appearance\":\"none\",\"webkitAppearance\":\"none\",\"display\":\"block\",\"boxSizing\":\"border-box\",\"minWidth\":\"0px\",\"maxWidth\":\"100%\",\"width\":\"360px\",\"textAlign\":\"left\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"border\":\"1px solid rgb(230, 217, 198)\",\"outline\":\"3px none rgb(34, 32, 33)\"}"
+    },
+    {
+      "name": "webkit:430x932: long value 23 Dec BE 2542 kept",
+      "ok": true,
+      "detail": "{\"value\":\"1999-12-23\",\"required\":true,\"label\":\"วันเกิด *\"}"
+    },
+    {
+      "name": "webkit:430x932: max is today in Thailand",
+      "ok": true,
+      "detail": "{\"max\":\"2026-12-25\",\"expected\":\"2026-12-25\"}"
+    },
+    {
+      "name": "webkit:430x932: all field positions/sizes unchanged vs baseline except clamped date edge",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"lastName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nickname\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"birthDate\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"maritalStatus\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"gender\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"phone\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"workDeptId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"provinceId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"amphureId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"districtId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"postalCode\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"churchId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nationalId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0}]"
+    },
+    {
+      "name": "webkit:430x932: future date blocked by max attribute",
+      "ok": true,
+      "detail": "{\"overflow\":true,\"valid\":false}"
+    },
+    {
+      "name": "webkit:430x932: fixed appearance:none prevents iOS content-box simulation from widening the field",
+      "ok": true,
+      "detail": "{\"applied\":false,\"bd\":{\"left\":35,\"right\":395,\"width\":360,\"top\":440.9,\"bottom\":490.9,\"height\":50},\"cardContent\":{\"left\":35,\"right\":395}}"
+    },
+    {
+      "name": "webkit:1440x900: birth date left/right/width match lastName (right column)",
+      "ok": true,
+      "detail": "{\"date\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":697,\"bottom\":747,\"height\":50},\"reference\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.5,\"bottom\":650.5,\"height\":50}}"
+    },
+    {
+      "name": "webkit:1440x900: birth date border box inside card content box",
+      "ok": true,
+      "detail": "{\"bd\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":697,\"bottom\":747,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359},\"card\":{\"left\":300,\"right\":1392,\"width\":1092,\"top\":460.2,\"bottom\":1143.5,\"height\":683.3}}"
+    },
+    {
+      "name": "webkit:1440x900: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=1440 clientWidth=1440"
+    },
+    {
+      "name": "webkit:1440x900: date field height matches other inputs (50px)",
+      "ok": true,
+      "detail": "{\"dateH\":50,\"refH\":50}"
+    },
+    {
+      "name": "webkit:1440x900: appearance none + block border-box + shrinkable width",
+      "ok": true,
+      "detail": "{\"appearance\":\"none\",\"webkitAppearance\":\"none\",\"display\":\"block\",\"boxSizing\":\"border-box\",\"minWidth\":\"0px\",\"maxWidth\":\"100%\",\"width\":\"503px\",\"textAlign\":\"left\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"border\":\"1px solid rgb(230, 217, 198)\",\"outline\":\"3px none rgb(34, 32, 33)\"}"
+    },
+    {
+      "name": "webkit:1440x900: long value 23 Dec BE 2542 kept",
+      "ok": true,
+      "detail": "{\"value\":\"1999-12-23\",\"required\":true,\"label\":\"วันเกิด *\"}"
+    },
+    {
+      "name": "webkit:1440x900: max is today in Thailand",
+      "ok": true,
+      "detail": "{\"max\":\"2026-12-25\",\"expected\":\"2026-12-25\"}"
+    },
+    {
+      "name": "webkit:1440x900: all field positions/sizes unchanged vs baseline except clamped date edge",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"lastName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nickname\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"birthDate\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"maritalStatus\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"gender\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"phone\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"workDeptId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"provinceId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"amphureId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"districtId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"postalCode\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"churchId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nationalId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0}]"
+    },
+    {
+      "name": "webkit:1440x900: desktop keeps 2-column layout",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"rect\":{\"left\":333,\"right\":836,\"width\":503,\"top\":600.5,\"bottom\":650.5,\"height\":50}},{\"id\":\"lastName\",\"rect\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.5,\"bottom\":650.5,\"height\":50}}]"
+    },
+    {
+      "name": "webkit:1440x900: future date blocked by max attribute",
+      "ok": true,
+      "detail": "{\"overflow\":true,\"valid\":false}"
+    },
+    {
+      "name": "webkit:1440x900: keyboard focus reaches birth date with visible 3px focus ring",
+      "ok": true,
+      "detail": "{\"id\":\"birthDate\",\"type\":\"date\",\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\",\"outlineOffset\":\"2px\",\"outlineColor\":\"rgb(31, 88, 176)\",\"focusVisible\":false}"
+    },
+    {
+      "name": "webkit:1440x900: fixed appearance:none prevents iOS content-box simulation from widening the field",
+      "ok": true,
+      "detail": "{\"applied\":false,\"bd\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":697,\"bottom\":747,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359}}"
+    },
+    {
+      "name": "chromium:390x844: birth date left/right/width match firstName (single column)",
+      "ok": true,
+      "detail": "{\"date\":{\"left\":35,\"right\":355,\"width\":320,\"top\":426.5,\"bottom\":476.5,\"height\":50},\"reference\":{\"left\":35,\"right\":355,\"width\":320,\"top\":137,\"bottom\":187,\"height\":50}}"
+    },
+    {
+      "name": "chromium:390x844: birth date border box inside card content box",
+      "ok": true,
+      "detail": "{\"bd\":{\"left\":35,\"right\":355,\"width\":320,\"top\":426.5,\"bottom\":476.5,\"height\":50},\"cardContent\":{\"left\":35,\"right\":355},\"card\":{\"left\":16,\"right\":374,\"width\":358,\"top\":11.6,\"bottom\":1078,\"height\":1066.4}}"
+    },
+    {
+      "name": "chromium:390x844: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=390 clientWidth=390"
+    },
+    {
+      "name": "chromium:390x844: date field height matches other inputs (50px)",
+      "ok": true,
+      "detail": "{\"dateH\":50,\"refH\":50}"
+    },
+    {
+      "name": "chromium:390x844: appearance none + block border-box + shrinkable width",
+      "ok": true,
+      "detail": "{\"appearance\":\"none\",\"webkitAppearance\":\"none\",\"display\":\"block\",\"boxSizing\":\"border-box\",\"minWidth\":\"0px\",\"maxWidth\":\"100%\",\"width\":\"320px\",\"textAlign\":\"left\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"border\":\"1px solid rgb(230, 217, 198)\",\"outline\":\"3px none rgb(34, 32, 33)\"}"
+    },
+    {
+      "name": "chromium:390x844: long value 23 Dec BE 2542 kept",
+      "ok": true,
+      "detail": "{\"value\":\"1999-12-23\",\"required\":true,\"label\":\"วันเกิด *\"}"
+    },
+    {
+      "name": "chromium:390x844: max is today in Thailand",
+      "ok": true,
+      "detail": "{\"max\":\"2026-12-25\",\"expected\":\"2026-12-25\"}"
+    },
+    {
+      "name": "chromium:390x844: all field positions/sizes unchanged vs baseline except clamped date edge",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"lastName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nickname\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"birthDate\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"maritalStatus\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"gender\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"phone\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"workDeptId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"provinceId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"amphureId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"districtId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"postalCode\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"churchId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nationalId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0}]"
+    },
+    {
+      "name": "chromium:390x844: future date blocked by max attribute",
+      "ok": true,
+      "detail": "{\"overflow\":true,\"valid\":false}"
+    },
+    {
+      "name": "chromium:430x932: birth date left/right/width match firstName (single column)",
+      "ok": true,
+      "detail": "{\"date\":{\"left\":35,\"right\":395,\"width\":360,\"top\":470.5,\"bottom\":520.5,\"height\":50},\"reference\":{\"left\":35,\"right\":395,\"width\":360,\"top\":181,\"bottom\":231,\"height\":50}}"
+    },
+    {
+      "name": "chromium:430x932: birth date border box inside card content box",
+      "ok": true,
+      "detail": "{\"bd\":{\"left\":35,\"right\":395,\"width\":360,\"top\":470.5,\"bottom\":520.5,\"height\":50},\"cardContent\":{\"left\":35,\"right\":395},\"card\":{\"left\":16,\"right\":414,\"width\":398,\"top\":55.6,\"bottom\":1122,\"height\":1066.4}}"
+    },
+    {
+      "name": "chromium:430x932: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=430 clientWidth=430"
+    },
+    {
+      "name": "chromium:430x932: date field height matches other inputs (50px)",
+      "ok": true,
+      "detail": "{\"dateH\":50,\"refH\":50}"
+    },
+    {
+      "name": "chromium:430x932: appearance none + block border-box + shrinkable width",
+      "ok": true,
+      "detail": "{\"appearance\":\"none\",\"webkitAppearance\":\"none\",\"display\":\"block\",\"boxSizing\":\"border-box\",\"minWidth\":\"0px\",\"maxWidth\":\"100%\",\"width\":\"360px\",\"textAlign\":\"left\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"border\":\"1px solid rgb(230, 217, 198)\",\"outline\":\"3px none rgb(34, 32, 33)\"}"
+    },
+    {
+      "name": "chromium:430x932: long value 23 Dec BE 2542 kept",
+      "ok": true,
+      "detail": "{\"value\":\"1999-12-23\",\"required\":true,\"label\":\"วันเกิด *\"}"
+    },
+    {
+      "name": "chromium:430x932: max is today in Thailand",
+      "ok": true,
+      "detail": "{\"max\":\"2026-12-25\",\"expected\":\"2026-12-25\"}"
+    },
+    {
+      "name": "chromium:430x932: all field positions/sizes unchanged vs baseline except clamped date edge",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"lastName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nickname\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"birthDate\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"maritalStatus\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"gender\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"phone\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"workDeptId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"provinceId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"amphureId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"districtId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"postalCode\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"churchId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nationalId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0}]"
+    },
+    {
+      "name": "chromium:430x932: future date blocked by max attribute",
+      "ok": true,
+      "detail": "{\"overflow\":true,\"valid\":false}"
+    },
+    {
+      "name": "chromium:1440x900: birth date left/right/width match lastName (right column)",
+      "ok": true,
+      "detail": "{\"date\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":696.6,\"bottom\":746.6,\"height\":50},\"reference\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50}}"
+    },
+    {
+      "name": "chromium:1440x900: birth date border box inside card content box",
+      "ok": true,
+      "detail": "{\"bd\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":696.6,\"bottom\":746.6,\"height\":50},\"cardContent\":{\"left\":333,\"right\":1359},\"card\":{\"left\":300,\"right\":1392,\"width\":1092,\"top\":459.8,\"bottom\":1143.1,\"height\":683.3}}"
+    },
+    {
+      "name": "chromium:1440x900: no horizontal page overflow",
+      "ok": true,
+      "detail": "scrollWidth=1440 clientWidth=1440"
+    },
+    {
+      "name": "chromium:1440x900: date field height matches other inputs (50px)",
+      "ok": true,
+      "detail": "{\"dateH\":50,\"refH\":50}"
+    },
+    {
+      "name": "chromium:1440x900: appearance none + block border-box + shrinkable width",
+      "ok": true,
+      "detail": "{\"appearance\":\"none\",\"webkitAppearance\":\"none\",\"display\":\"block\",\"boxSizing\":\"border-box\",\"minWidth\":\"0px\",\"maxWidth\":\"100%\",\"width\":\"503px\",\"textAlign\":\"left\",\"height\":\"50px\",\"padding\":\"10px 14px\",\"border\":\"1px solid rgb(230, 217, 198)\",\"outline\":\"3px none rgb(34, 32, 33)\"}"
+    },
+    {
+      "name": "chromium:1440x900: long value 23 Dec BE 2542 kept",
+      "ok": true,
+      "detail": "{\"value\":\"1999-12-23\",\"required\":true,\"label\":\"วันเกิด *\"}"
+    },
+    {
+      "name": "chromium:1440x900: max is today in Thailand",
+      "ok": true,
+      "detail": "{\"max\":\"2026-12-25\",\"expected\":\"2026-12-25\"}"
+    },
+    {
+      "name": "chromium:1440x900: all field positions/sizes unchanged vs baseline except clamped date edge",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"lastName\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nickname\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"birthDate\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"maritalStatus\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"gender\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"phone\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"workDeptId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"provinceId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"amphureId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"districtId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"postalCode\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"churchId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0},{\"id\":\"nationalId\",\"dl\":0,\"dr\":0,\"dt\":0,\"dh\":0}]"
+    },
+    {
+      "name": "chromium:1440x900: desktop keeps 2-column layout",
+      "ok": true,
+      "detail": "[{\"id\":\"firstName\",\"rect\":{\"left\":333,\"right\":836,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50}},{\"id\":\"lastName\",\"rect\":{\"left\":856,\"right\":1359,\"width\":503,\"top\":600.1,\"bottom\":650.1,\"height\":50}}]"
+    },
+    {
+      "name": "chromium:1440x900: future date blocked by max attribute",
+      "ok": true,
+      "detail": "{\"overflow\":true,\"valid\":false}"
+    },
+    {
+      "name": "chromium:1440x900: keyboard focus reaches birth date with visible 3px focus ring",
+      "ok": true,
+      "detail": "{\"id\":\"birthDate\",\"type\":\"date\",\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\",\"outlineOffset\":\"2px\",\"outlineColor\":\"rgb(31, 88, 176)\",\"focusVisible\":true}"
+    },
+    {
+      "name": "webkit:390x844: birth date edit saves draft and reloads persisted value",
+      "ok": true,
+      "detail": "{\"dirty\":\"1998-12-23\",\"dbSaved\":\"1998-12-23\",\"reloaded\":\"1998-12-23\"}"
+    }
+  ],
+  "summary": {
+    "total": 63,
+    "passed": 63,
+    "failed": 0
+  }
+}
