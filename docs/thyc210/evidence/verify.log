@@ -1,0 +1,228 @@
+PASS before 1440×900: baseline finance shortcut entry measured {"card":{"left":308,"right":1384,"top":890.6,"bottom":993.4,"width":1076,"height":102.8},"heading":{"left":333,"right":765.9,"top":915.6,"bottom":944.6,"width":432.9,"height":29},"trigger":{"top":915.6,"bottom":967.6,"left":1115.5,"right":1359,"height":52,"visibleInViewport":false,"aboveFold844":false}}
+SHOT before-detail-finance-1440x900
+SHOT before-overview-finance-1440x900
+SHOT before-applicants-finance-1440x900
+SHOT before-reports-finance-1440x900
+SHOT before-messages-finance-1440x900
+PASS before 1440×900: messages spacing measured {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"filters":{"left":333,"right":713,"top":324.6,"bottom":368.6,"width":380,"height":44},"search":{"left":333,"right":563,"top":324.6,"bottom":368.6,"width":230,"height":44},"category":{"left":573,"right":713,"top":324.6,"bottom":368.6,"width":140,"height":44},"empty":{"left":333,"right":713,"top":368.6,"bottom":455.8,"width":380,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":333,"right":401.4,"top":264.6,"bottom":308.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":407.4,"right":490.5,"top":264.6,"bottom":308.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":496.5,"right":564.1,"top":264.6,"bottom":308.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายการเงิน","searchToCategoryGap":-44,"filtersToEmptyGap":0,"tabsGap":6,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":141.1,"available":180,"fits":true},"tabHeights":[44,44,44]}
+PASS before 390×844: baseline finance shortcut entry measured {"card":{"left":18,"right":372,"top":1327.5,"bottom":1499.1,"width":354,"height":171.6},"heading":{"left":35,"right":355,"top":1344.5,"bottom":1373.5,"width":320,"height":29},"trigger":{"top":1428.1,"bottom":1482.1,"left":35,"right":355,"height":54,"visibleInViewport":false,"aboveFold844":false}}
+SHOT before-detail-finance-390x844
+SHOT before-overview-finance-390x844
+SHOT before-applicants-finance-390x844
+SHOT before-reports-finance-390x844
+SHOT before-messages-finance-390x844
+PASS before 390×844: messages spacing measured {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"filters":{"left":35,"right":355,"top":347.6,"bottom":394.6,"width":320,"height":47},"search":{"left":35,"right":225,"top":347.6,"bottom":391.6,"width":190,"height":44},"category":{"left":235,"right":355,"top":347.6,"bottom":394.6,"width":120,"height":47},"empty":{"left":35,"right":355,"top":394.6,"bottom":481.8,"width":320,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":35,"right":103.4,"top":285.6,"bottom":329.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":107.4,"right":190.5,"top":285.6,"bottom":329.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":194.5,"right":262.1,"top":285.6,"bottom":329.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายการเงิน","searchToCategoryGap":-44,"filtersToEmptyGap":0,"tabsGap":4,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":173.7,"available":140,"fits":false},"tabHeights":[44,44,44]}
+PASS chromium:1440x900:overview: overview finance lead/role copy ข้ามไปยังเนื้อหา
+Youth Challenge 2027
+พื้นที่ทีมงาน
+
+พื้นที่ทีมงาน
+
+เมนูหลัก
+ภาพรวม
+ผู้สมัคร
+รายงาน
+ฝ
+ฝ่ายการเงิน
+
+ตรวจใบเสร็จและรายงานการเงิน
+
+ออกจากระบบ
+
+พื้นที่ทีมงาน · ฝ่ายการเงิน
+
+ภาพรวมงานรับสมัคร
+
+ดูยอดรวมวันนี้ แล้วเข้าคิวตรวจการเงินที่ต้องจัดการต่อ
+
+ข้อความ
+ดูผู้สมัครทั้งหมด
+ผู้สมัครทั้งหมด
+PASS chromium:1440x900:overview: overview has separate finance queue before latest applications 
+PASS chromium:1440x900:overview: overview has no admissions-review/endorsement prompts 
+PASS chromium:1440x900:overview: overview finance scope and before-save cards 
+PASS chromium:1440x900:overview: overview counts match API total=16 financePending=1 {"total":16,"admissionsPending":0,"financePending":1}
+PASS chromium:1440x900: overview queue link targets ?queue=finance /staff/applicants?queue=finance
+PASS chromium:1440x900: overview no horizontal overflow + all controls ≥44px {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":3}
+SHOT after-overview-finance-1440x900
+PASS chromium:1440x900: applicants finance lead/role + no Confirmed 
+PASS chromium:1440x900: applicants finance queue card badge + finance note {"financePending":1}
+PASS chromium:1440x900: applicants no horizontal overflow + controls ≥44px {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":16}
+SHOT after-applicants-finance-1440x900
+PASS chromium:1440x900: applicants queue filter keeps API counts unchanged {"status":200,"counts":{"total":16,"admissionsPending":0,"financePending":1}}
+PASS chromium:1440x900: applicants status filter keeps API counts unchanged {"status":200,"counts":{"total":16,"admissionsPending":0,"financePending":1}}
+PASS chromium:1440x900: finance review card is first under header and trigger above fold {"card":{"left":308,"right":1384,"top":219,"bottom":321.8,"width":1076,"height":102.8},"heading":{"left":333,"right":443.3,"top":244,"bottom":273,"width":110.3,"height":29},"trigger":{"top":244,"bottom":296,"left":1115.5,"right":1359,"height":52,"visibleInViewport":true,"aboveFold844":true}}
+PASS chromium:1440x900: before → after entry moved up (baseline top 915.6 → 244) {"before":{"top":915.6,"bottom":967.6,"left":1115.5,"right":1359,"height":52,"visibleInViewport":false,"aboveFold844":false},"after":{"top":244,"bottom":296,"left":1115.5,"right":1359,"height":52,"visibleInViewport":true,"aboveFold844":true}}
+PASS chromium:1440x900: finance detail copy/badges before open 
+SHOT after-detail-finance-entry-1440x900
+PASS chromium:1440x900: finance review header badges + shortened copy 
+PASS chromium:1440x900: finance note keeps scan separation + auto-approval condition 
+PASS chromium:1440x900: desktop viewer left / review right {"viewer":{"left":333,"right":897,"top":312.8,"bottom":1012.8,"width":564,"height":700},"review":{"left":917,"right":1359,"top":312.8,"bottom":1012.3,"width":442,"height":699.6}}
+PASS chromium:1440x900: preview ready enables review form 
+SHOT after-detail-finance-open-1440x900
+PASS chromium:1440x900: reason label + new placeholder visible before typing; empty reason disables submit {"label":"เหตุผล (จำเป็นเมื่อเลือกขอให้แก้ไข)"}
+PASS chromium:1440x900: disabled CTA contrast >=4.5 {"bg":"rgb(231, 227, 221)","color":"rgb(98, 93, 91)","outline":"3px none rgb(98, 93, 91)","height":"50px","disabled":true,"contrast":5.08}
+PASS chromium:1440x900: label + auto-approval note stay visible after typing and counter updates {"chars":51}
+PASS chromium:1440x900: CTA contrast normal/hover/focus >=4.5 {"normal":{"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false},"normalContrast":16.2,"hover":{"bg":"rgb(58, 54, 55)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false},"hoverContrast":11.91,"focusState":{"focused":true,"focusVisible":true,"outline":"3px solid rgb(31, 88, 176)","outlineOffset":"3px"},"focusContrast":6.82}
+SHOT after-detail-finance-typed-1440x900
+PASS chromium:1440x900: confirm step wording + reason shown ยืนยันขอให้แก้ไขใบเสร็จของใบสมัครนี้?
+
+เหตุผล: ยอดเงินไม่ตรงกับคำสั่งซื้อ 500 บาท กรุณาแนบสลิปใหม่
+
+ยืนยันบันทึกผลการเงิน
+กลับไปแก้ไขผลตรวจ
+PASS chromium:1440x900: confirm primary CTA contrast >=4.5 {"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false,"contrast":16.2}
+SHOT after-detail-finance-confirm-1440x900
+PASS chromium:1440x900: Passed confirm wording + cancel path, no payment-review write sent {"writes":[]}
+PASS chromium:1440x900: finance detail no overflow + controls ≥44px {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":7}
+PASS chromium:1440x900: finance detail no unexpected console/page errors []
+PASS chromium:1440x900: reports finance copy + single warning + no self-handoff text 
+PASS chromium:1440x900: reports finance button + CSV hint 
+PASS chromium:1440x900: reports status labels Thai + submitted values preserved [["","ทุกสถานะ"],["Draft","ยังไม่ส่ง"],["Submitted","ส่งแล้ว รอตรวจ"],["Changes requested","ต้องแก้ไข"],["Approved","อนุมัติแล้ว"],["Rejected","ปฏิเสธการสมัคร"],["Expired","หมดเวลา"]]
+PASS chromium:1440x900: reports status select (all) keeps value 
+PASS chromium:1440x900: reports status select Draft keeps value Draft
+PASS chromium:1440x900: reports status select Submitted keeps value Submitted
+PASS chromium:1440x900: reports status select Changes requested keeps value Changes requested
+PASS chromium:1440x900: reports status select Approved keeps value Approved
+PASS chromium:1440x900: reports status select Rejected keeps value Rejected
+PASS chromium:1440x900: reports status select Expired keeps value Expired
+PASS chromium:1440x900: reports filter labels + placeholder 
+PASS chromium:1440x900: reports no overflow + controls ≥44px {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":5}
+SHOT after-reports-finance-1440x900
+PASS chromium:1440x900: messages finance role badge + empty state + placeholder {"roleBadge":"ฝ่ายการเงิน","searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ"}
+PASS chromium:1440x900: messages no overflow + control/tab heights ≥44 {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"filters":{"left":333,"right":713,"top":324.6,"bottom":368.6,"width":380,"height":44},"search":{"left":333,"right":563,"top":324.6,"bottom":368.6,"width":230,"height":44},"category":{"left":573,"right":713,"top":324.6,"bottom":368.6,"width":140,"height":44},"empty":{"left":333,"right":713,"top":368.6,"bottom":455.8,"width":380,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":333,"right":401.4,"top":264.6,"bottom":308.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":407.4,"right":490.5,"top":264.6,"bottom":308.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":496.5,"right":564.1,"top":264.6,"bottom":308.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายการเงิน","searchToCategoryGap":-44,"filtersToEmptyGap":0,"tabsGap":6,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":141.1,"available":180,"fits":true},"tabHeights":[44,44,44]}
+PENDING-209 chromium:1440x900: messages spacing targets (THYC-209 owns code): search→empty ≥14px / current 0px, tab gap ≥8px / current 6px {"filtersToEmptyGap":0,"tabsGap":6,"searchToCategoryGap":-44}
+SHOT after-messages-finance-1440x900
+PASS chromium:1440x900: admission overview keeps admissions copy and has no finance queue 
+SHOT after-overview-admission-1440x900
+PASS chromium:1440x900: admission applicants keeps admissions copy, no finance queue, Thai seat wording 
+SHOT after-applicants-admission-1440x900
+PASS chromium:1440x900: admission detail has no finance shortcut, keeps applicant info 
+SHOT after-detail-admission-1440x900
+PASS chromium:1440x900: admission messages role badge + no overflow {"roleBadge":"ฝ่ายรับสมัคร","overflow":false}
+PASS chromium:1440x900: admission reports has admissions export and no finance-only hint 
+PASS chromium:390x844:overview: overview finance lead/role copy ข้ามไปยังเนื้อหา
+Youth Challenge 2027
+พื้นที่ทีมงาน
+ภาพรวม
+ผู้สมัคร
+รายงาน
+เพิ่มเติม
+
+พื้นที่ทีมงาน · ฝ่ายการเงิน
+
+ภาพรวมงานรับสมัคร
+
+ดูยอดรวมวันนี้ แล้วเข้าคิวตรวจการเงินที่ต้องจัดการต่อ
+
+ข้อความ
+ดูผู้สมัครทั้งหมด
+ผู้สมัครทั้งหมด
+16
+คน
+ยืนยันอีเมลแล้ว
+รอตรวจการเงินวันนี้
+1
+คน
+รายการรอตรวจของฝ่ายการ
+PASS chromium:390x844:overview: overview has separate finance queue before latest applications 
+PASS chromium:390x844:overview: overview has no admissions-review/endorsement prompts 
+PASS chromium:390x844:overview: overview finance scope and before-save cards 
+PASS chromium:390x844:overview: overview counts match API total=16 financePending=1 {"total":16,"admissionsPending":0,"financePending":1}
+PASS chromium:390x844: overview queue link targets ?queue=finance /staff/applicants?queue=finance
+PASS chromium:390x844: overview no horizontal overflow + all controls ≥44px {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":3}
+SHOT after-overview-finance-390x844
+SHOT after-overview-finance-queue-390x844
+PASS chromium:390x844: applicants finance lead/role + no Confirmed 
+PASS chromium:390x844: applicants finance queue card badge + finance note {"financePending":1}
+PASS chromium:390x844: applicants no horizontal overflow + controls ≥44px {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":16}
+SHOT after-applicants-finance-390x844
+SHOT after-applicants-finance-queue-390x844
+PASS chromium:390x844: applicants queue filter keeps API counts unchanged {"status":200,"counts":{"total":16,"admissionsPending":0,"financePending":1}}
+PASS chromium:390x844: applicants status filter keeps API counts unchanged {"status":200,"counts":{"total":16,"admissionsPending":0,"financePending":1}}
+PASS chromium:390x844: finance review card is first under header and trigger above fold {"card":{"left":18,"right":372,"top":293.9,"bottom":478.7,"width":354,"height":184.8},"heading":{"left":35,"right":145.3,"top":310.9,"bottom":339.9,"width":110.3,"height":29},"trigger":{"top":407.7,"bottom":461.7,"left":35,"right":355,"height":54,"visibleInViewport":true,"aboveFold844":true}}
+PASS chromium:390x844: before → after entry moved up (baseline top 1428.1 → 407.7) {"before":{"top":1428.1,"bottom":1482.1,"left":35,"right":355,"height":54,"visibleInViewport":false,"aboveFold844":false},"after":{"top":407.7,"bottom":461.7,"left":35,"right":355,"height":54,"visibleInViewport":true,"aboveFold844":true}}
+PASS chromium:390x844: finance detail copy/badges before open 
+SHOT after-detail-finance-entry-390x844
+PASS chromium:390x844: finance review header badges + shortened copy 
+PASS chromium:390x844: finance note keeps scan separation + auto-approval condition 
+PASS chromium:390x844: mobile form precedes receipt viewer {"viewer":{"left":35,"right":355,"top":1198.1,"bottom":1620.9,"width":320,"height":422.8},"review":{"left":35,"right":355,"top":477.7,"bottom":1182.1,"width":320,"height":704.4}}
+PASS chromium:390x844: preview ready enables review form 
+SHOT after-detail-finance-open-390x844
+PASS chromium:390x844: reason label + new placeholder visible before typing; empty reason disables submit {"label":"เหตุผล (จำเป็นเมื่อเลือกขอให้แก้ไข)"}
+PASS chromium:390x844: disabled CTA contrast >=4.5 {"bg":"rgb(231, 227, 221)","color":"rgb(98, 93, 91)","outline":"3px none rgb(98, 93, 91)","height":"50px","disabled":true,"contrast":5.08}
+PASS chromium:390x844: label + auto-approval note stay visible after typing and counter updates {"chars":51}
+PASS chromium:390x844: CTA contrast normal/hover/focus >=4.5 {"normal":{"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false},"normalContrast":16.2,"hover":{"bg":"rgb(58, 54, 55)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false},"hoverContrast":11.91,"focusState":{"focused":true,"focusVisible":true,"outline":"3px solid rgb(31, 88, 176)","outlineOffset":"3px"},"focusContrast":6.82}
+SHOT after-detail-finance-typed-390x844
+PASS chromium:390x844: confirm step wording + reason shown ยืนยันขอให้แก้ไขใบเสร็จของใบสมัครนี้?
+
+เหตุผล: ยอดเงินไม่ตรงกับคำสั่งซื้อ 500 บาท กรุณาแนบสลิปใหม่
+
+ยืนยันบันทึกผลการเงิน
+กลับไปแก้ไขผลตรวจ
+PASS chromium:390x844: confirm primary CTA contrast >=4.5 {"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false,"contrast":16.2}
+SHOT after-detail-finance-confirm-390x844
+PASS chromium:390x844: Passed confirm wording + cancel path, no payment-review write sent {"writes":[]}
+PASS chromium:390x844: finance detail no overflow + controls ≥44px {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":7}
+PASS chromium:390x844: finance detail no unexpected console/page errors []
+PASS chromium:390x844: reports finance copy + single warning + no self-handoff text 
+PASS chromium:390x844: reports finance button + CSV hint 
+PASS chromium:390x844: reports status labels Thai + submitted values preserved [["","ทุกสถานะ"],["Draft","ยังไม่ส่ง"],["Submitted","ส่งแล้ว รอตรวจ"],["Changes requested","ต้องแก้ไข"],["Approved","อนุมัติแล้ว"],["Rejected","ปฏิเสธการสมัคร"],["Expired","หมดเวลา"]]
+PASS chromium:390x844: reports status select (all) keeps value 
+PASS chromium:390x844: reports status select Draft keeps value Draft
+PASS chromium:390x844: reports status select Submitted keeps value Submitted
+PASS chromium:390x844: reports status select Changes requested keeps value Changes requested
+PASS chromium:390x844: reports status select Approved keeps value Approved
+PASS chromium:390x844: reports status select Rejected keeps value Rejected
+PASS chromium:390x844: reports status select Expired keeps value Expired
+PASS chromium:390x844: reports filter labels + placeholder 
+PASS chromium:390x844: reports no overflow + controls ≥44px {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":5}
+SHOT after-reports-finance-390x844
+PASS chromium:390x844: messages finance role badge + empty state + placeholder {"roleBadge":"ฝ่ายการเงิน","searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ"}
+PASS chromium:390x844: messages no overflow + control/tab heights ≥44 {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"filters":{"left":35,"right":355,"top":347.6,"bottom":394.6,"width":320,"height":47},"search":{"left":35,"right":225,"top":347.6,"bottom":391.6,"width":190,"height":44},"category":{"left":235,"right":355,"top":347.6,"bottom":394.6,"width":120,"height":47},"empty":{"left":35,"right":355,"top":394.6,"bottom":481.8,"width":320,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":35,"right":103.4,"top":285.6,"bottom":329.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":107.4,"right":190.5,"top":285.6,"bottom":329.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":194.5,"right":262.1,"top":285.6,"bottom":329.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายการเงิน","searchToCategoryGap":-44,"filtersToEmptyGap":0,"tabsGap":4,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":173.7,"available":140,"fits":false},"tabHeights":[44,44,44]}
+PENDING-209 chromium:390x844: messages search placeholder clipped (shared THYC-209 CSS): text 173.7px > available 140px {"width":173.7,"available":140,"fits":false}
+PENDING-209 chromium:390x844: messages spacing targets (THYC-209 owns code): search→empty ≥12px / current 0px, tab gap ≥8px / current 4px {"filtersToEmptyGap":0,"tabsGap":4,"searchToCategoryGap":-44}
+SHOT after-messages-finance-390x844
+PASS chromium:390x844: admission overview keeps admissions copy and has no finance queue 
+SHOT after-overview-admission-390x844
+PASS chromium:390x844: admission applicants keeps admissions copy, no finance queue, Thai seat wording 
+SHOT after-applicants-admission-390x844
+PASS chromium:390x844: admission detail has no finance shortcut, keeps applicant info 
+SHOT after-detail-admission-390x844
+PASS chromium:390x844: admission messages role badge + no overflow {"roleBadge":"ฝ่ายรับสมัคร","overflow":false}
+PASS chromium:390x844: admission reports has admissions export and no finance-only hint 
+PASS webkit:1440x900: finance /staff renders expected heading/copy, no overflow, controls ≥44 {"expected":"คิวตรวจการเงิน","audit":{"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":3}}
+PASS webkit:1440x900: finance /staff/applicants renders expected heading/copy, no overflow, controls ≥44 {"expected":"คิวตรวจการเงิน","audit":{"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":16}}
+PASS webkit:1440x900: finance /staff/reports renders expected heading/copy, no overflow, controls ≥44 {"expected":"รายงานสรุป","audit":{"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":5}}
+PENDING-209 webkit:1440x900: finance messages native select height <44 (shared THYC-209 CSS) [{"tag":"SELECT","text":"ตัวกรองเรื่อง","w":140,"h":27}]
+PASS webkit:1440x900: finance /staff/messages renders expected heading/copy, no overflow, non-select controls ≥44 {"expected":"คิวข้อความ","audit":{"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":6}}
+PASS webkit:1440x900: finance messages role badge + no overflow + tab heights ≥44 {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"filters":{"left":333,"right":713,"top":324.6,"bottom":368.6,"width":380,"height":44},"search":{"left":333,"right":563,"top":324.6,"bottom":368.6,"width":230,"height":44},"category":{"left":573,"right":713,"top":324.6,"bottom":351.6,"width":140,"height":27},"empty":{"left":333,"right":713,"top":368.6,"bottom":455.8,"width":380,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":333,"right":401.4,"top":264.6,"bottom":308.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":407.4,"right":490.5,"top":264.6,"bottom":308.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":496.5,"right":564.1,"top":264.6,"bottom":308.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายการเงิน","searchToCategoryGap":-44,"filtersToEmptyGap":0,"tabsGap":6,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":141.1,"available":204,"fits":true},"tabHeights":[44,44,44]}
+PENDING-209 webkit:1440x900: finance messages spacing targets (THYC-209 owns code): search→empty current 0px, tab gap current 6px {"filtersToEmptyGap":0,"tabsGap":6}
+PASS webkit:1440x900: admissions /staff renders expected heading/copy, no overflow, controls ≥44 {"expected":"รายการที่ควรดูก่อน","audit":{"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":2}}
+PENDING-209 webkit:1440x900: admissions messages native select height <44 (shared THYC-209 CSS) [{"tag":"SELECT","text":"ตัวกรองเรื่อง","w":140,"h":27}]
+PASS webkit:1440x900: admissions /staff/messages renders expected heading/copy, no overflow, non-select controls ≥44 {"expected":"คิวข้อความ","audit":{"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"smallControls":[],"controls":6}}
+PASS webkit:1440x900: admissions messages role badge + no overflow + tab heights ≥44 {"innerWidth":1440,"scrollWidth":1440,"clientWidth":1440,"overflow":false,"filters":{"left":333,"right":713,"top":324.6,"bottom":368.6,"width":380,"height":44},"search":{"left":333,"right":563,"top":324.6,"bottom":368.6,"width":230,"height":44},"category":{"left":573,"right":713,"top":324.6,"bottom":351.6,"width":140,"height":27},"empty":{"left":333,"right":713,"top":368.6,"bottom":455.8,"width":380,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":333,"right":401.4,"top":264.6,"bottom":308.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":407.4,"right":490.5,"top":264.6,"bottom":308.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":496.5,"right":564.1,"top":264.6,"bottom":308.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายรับสมัคร","searchToCategoryGap":-44,"filtersToEmptyGap":0,"tabsGap":6,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":141.1,"available":204,"fits":true},"tabHeights":[44,44,44]}
+PENDING-209 webkit:1440x900: admissions messages spacing targets (THYC-209 owns code): search→empty current 0px, tab gap current 6px {"filtersToEmptyGap":0,"tabsGap":6}
+PASS webkit:1440x900: finance detail first/card top + trigger above fold + badges + form/preview order {"card":{"left":308,"right":1384,"top":219,"bottom":321.8,"width":1076,"height":102.8},"trig":{"top":244,"bottom":296,"height":52,"aboveFold844":true},"viewer":{"left":333,"right":897,"top":312.8,"bottom":1012.8,"width":564,"height":700},"review":{"left":917,"right":1359,"top":312.8,"bottom":1012.3,"width":442,"height":699.6}}
+PASS webkit:1440x900: WebKit review form enabled after preview 
+PASS webkit:1440x900: WebKit label visible after typing 
+PASS webkit:1440x900: WebKit CTA contrast >=4.5 {"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false,"ratio":16.2}
+PASS webkit:390x844: finance /staff renders expected heading/copy, no overflow, controls ≥44 {"expected":"คิวตรวจการเงิน","audit":{"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":3}}
+PASS webkit:390x844: finance /staff/applicants renders expected heading/copy, no overflow, controls ≥44 {"expected":"คิวตรวจการเงิน","audit":{"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":16}}
+PASS webkit:390x844: finance /staff/reports renders expected heading/copy, no overflow, controls ≥44 {"expected":"รายงานสรุป","audit":{"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":5}}
+PENDING-209 webkit:390x844: finance messages native select height <44 (shared THYC-209 CSS) [{"tag":"SELECT","text":"ตัวกรองเรื่อง","w":120,"h":32}]
+PASS webkit:390x844: finance /staff/messages renders expected heading/copy, no overflow, non-select controls ≥44 {"expected":"คิวข้อความ","audit":{"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":6}}
+PASS webkit:390x844: finance messages role badge + no overflow + tab heights ≥44 {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"filters":{"left":35,"right":355,"top":347.6,"bottom":392.6,"width":320,"height":45},"search":{"left":35,"right":225,"top":347.6,"bottom":392.6,"width":190,"height":45},"category":{"left":235,"right":355,"top":347.6,"bottom":379.6,"width":120,"height":32},"empty":{"left":35,"right":355,"top":392.6,"bottom":479.8,"width":320,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":35,"right":103.4,"top":285.6,"bottom":329.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":107.4,"right":190.5,"top":285.6,"bottom":329.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":194.5,"right":262.1,"top":285.6,"bottom":329.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายการเงิน","searchToCategoryGap":-45,"filtersToEmptyGap":0,"tabsGap":4,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":173.7,"available":164,"fits":false},"tabHeights":[44,44,44]}
+PENDING-209 webkit:390x844: finance messages search placeholder clipped (shared THYC-209 CSS): text 173.7px > available 164px {"width":173.7,"available":164,"fits":false}
+PENDING-209 webkit:390x844: finance messages spacing targets (THYC-209 owns code): search→empty current 0px, tab gap current 4px {"filtersToEmptyGap":0,"tabsGap":4}
+PASS webkit:390x844: admissions /staff renders expected heading/copy, no overflow, controls ≥44 {"expected":"รายการที่ควรดูก่อน","audit":{"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":2}}
+PENDING-209 webkit:390x844: admissions messages native select height <44 (shared THYC-209 CSS) [{"tag":"SELECT","text":"ตัวกรองเรื่อง","w":120,"h":32}]
+PASS webkit:390x844: admissions /staff/messages renders expected heading/copy, no overflow, non-select controls ≥44 {"expected":"คิวข้อความ","audit":{"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"smallControls":[],"controls":6}}
+PASS webkit:390x844: admissions messages role badge + no overflow + tab heights ≥44 {"innerWidth":390,"scrollWidth":390,"clientWidth":390,"overflow":false,"filters":{"left":35,"right":355,"top":347.6,"bottom":392.6,"width":320,"height":45},"search":{"left":35,"right":225,"top":347.6,"bottom":392.6,"width":190,"height":45},"category":{"left":235,"right":355,"top":347.6,"bottom":379.6,"width":120,"height":32},"empty":{"left":35,"right":355,"top":392.6,"bottom":479.8,"width":320,"height":87.2},"tabs":[{"text":"รอตอบ 0","left":35,"right":103.4,"top":285.6,"bottom":329.6,"width":68.4,"height":44},{"text":"รอผู้สมัคร 0","left":107.4,"right":190.5,"top":285.6,"bottom":329.6,"width":83.2,"height":44},{"text":"ปิดแล้ว 0","left":194.5,"right":262.1,"top":285.6,"bottom":329.6,"width":67.6,"height":44}],"roleBadge":"ฝ่ายรับสมัคร","searchToCategoryGap":-45,"filtersToEmptyGap":0,"tabsGap":4,"searchPlaceholder":"ค้นหาชื่อผู้สมัครหรือหัวข้อ","searchTextFits":{"width":173.7,"available":164,"fits":false},"tabHeights":[44,44,44]}
+PENDING-209 webkit:390x844: admissions messages search placeholder clipped (shared THYC-209 CSS): text 173.7px > available 164px {"width":173.7,"available":164,"fits":false}
+PENDING-209 webkit:390x844: admissions messages spacing targets (THYC-209 owns code): search→empty current 0px, tab gap current 4px {"filtersToEmptyGap":0,"tabsGap":4}
+PASS webkit:390x844: finance detail first/card top + trigger above fold + badges + form/preview order {"card":{"left":18,"right":372,"top":293.9,"bottom":478.7,"width":354,"height":184.8},"trig":{"top":407.7,"bottom":461.7,"height":54,"aboveFold844":true},"viewer":{"left":35,"right":355,"top":1198.1,"bottom":1620.9,"width":320,"height":422.8},"review":{"left":35,"right":355,"top":477.7,"bottom":1182.1,"width":320,"height":704.4}}
+PASS webkit:390x844: WebKit review form enabled after preview 
+PASS webkit:390x844: WebKit label visible after typing 
+PASS webkit:390x844: WebKit CTA contrast >=4.5 {"bg":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","outline":"3px none rgb(255, 255, 255)","height":"50px","disabled":false,"ratio":16.2}
+SUMMARY {"total":122,"passed":122,"failed":0,"pending209":13}
