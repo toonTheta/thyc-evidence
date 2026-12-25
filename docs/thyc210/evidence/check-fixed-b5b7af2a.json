@@ -1,0 +1,528 @@
+{
+ "detailEntry": {
+  "cardTop": 293.90625,
+  "cardBottom": 478.703125,
+  "btnTop": 407.703125,
+  "btnBottom": 461.703125,
+  "btnHeight": 54,
+  "firstCardTop": 293.90625,
+  "cardIsFirst": true,
+  "scrollW": 390,
+  "innerW": 390,
+  "scrollH": 1731
+ },
+ "confirmTop": {
+  "scrollY": 878,
+  "innerH": 844,
+  "scrollH": 3199,
+  "grp": {
+   "top": 255.1,
+   "bottom": 492.5,
+   "left": 53,
+   "right": 337,
+   "h": 237.4
+  },
+  "btns": [
+   {
+    "text": "ยืนยันบันทึกผลการเงิน",
+    "top": 362.5,
+    "bottom": 412.5,
+    "left": 69,
+    "right": 257.9,
+    "h": 50
+   },
+   {
+    "text": "กลับไปแก้ไขผลตรวจ",
+    "top": 422.5,
+    "bottom": 476.5,
+    "left": 69,
+    "right": 249.8,
+    "h": 54
+   }
+  ],
+  "tab": []
+ },
+ "confirmBottom": {
+  "scrollY": 2355,
+  "innerH": 844,
+  "scrollH": 3199,
+  "grp": {
+   "top": -1221.9,
+   "bottom": -984.5,
+   "left": 53,
+   "right": 337,
+   "h": 237.4
+  },
+  "btns": [
+   {
+    "text": "ยืนยันบันทึกผลการเงิน",
+    "top": -1114.5,
+    "bottom": -1064.5,
+    "left": 69,
+    "right": 257.9,
+    "h": 50
+   },
+   {
+    "text": "กลับไปแก้ไขผลตรวจ",
+    "top": -1054.5,
+    "bottom": -1000.5,
+    "left": 69,
+    "right": 249.8,
+    "h": 54
+   }
+  ],
+  "tab": []
+ },
+ "messages:finance:1440x900": {
+  "input": {
+   "top": 324.6,
+   "bottom": 368.6,
+   "left": 333,
+   "right": 563,
+   "w": 230,
+   "h": 44,
+   "scrollW": 204,
+   "clientW": 204
+  },
+  "sel": {
+   "top": 324.6,
+   "bottom": 368.6,
+   "left": 573,
+   "right": 713,
+   "w": 140,
+   "h": 44
+  },
+  "tabs": [
+   {
+    "t": "รอตอบ 0",
+    "top": 264.6,
+    "bottom": 308.6,
+    "left": 333,
+    "right": 401.4,
+    "w": 68.4,
+    "h": 44
+   },
+   {
+    "t": "รอผู้สมัคร 0",
+    "top": 264.6,
+    "bottom": 308.6,
+    "left": 407.4,
+    "right": 490.5,
+    "w": 83.2,
+    "h": 44
+   },
+   {
+    "t": "ปิดแล้ว 0",
+    "top": 264.6,
+    "bottom": 308.6,
+    "left": 496.5,
+    "right": 564.1,
+    "w": 67.6,
+    "h": 44
+   }
+  ],
+  "empty": {
+   "top": 368.6,
+   "bottom": 455.8,
+   "left": 333,
+   "right": 713,
+   "w": 380,
+   "h": 87.2
+  },
+  "overflow": false,
+  "scrollW": 1440
+ },
+ "messages:finance:390x844": {
+  "input": {
+   "top": 347.6,
+   "bottom": 391.6,
+   "left": 35,
+   "right": 225,
+   "w": 190,
+   "h": 44,
+   "scrollW": 164,
+   "clientW": 164
+  },
+  "sel": {
+   "top": 347.6,
+   "bottom": 394.6,
+   "left": 235,
+   "right": 355,
+   "w": 120,
+   "h": 47
+  },
+  "tabs": [
+   {
+    "t": "รอตอบ 0",
+    "top": 285.6,
+    "bottom": 329.6,
+    "left": 35,
+    "right": 103.4,
+    "w": 68.4,
+    "h": 44
+   },
+   {
+    "t": "รอผู้สมัคร 0",
+    "top": 285.6,
+    "bottom": 329.6,
+    "left": 107.4,
+    "right": 190.5,
+    "w": 83.2,
+    "h": 44
+   },
+   {
+    "t": "ปิดแล้ว 0",
+    "top": 285.6,
+    "bottom": 329.6,
+    "left": 194.5,
+    "right": 262.1,
+    "w": 67.6,
+    "h": 44
+   }
+  ],
+  "empty": {
+   "top": 394.6,
+   "bottom": 481.8,
+   "left": 35,
+   "right": 355,
+   "w": 320,
+   "h": 87.2
+  },
+  "overflow": false,
+  "scrollW": 390
+ },
+ "messages:admissions:1440x900": {
+  "input": {
+   "top": 324.6,
+   "bottom": 368.6,
+   "left": 333,
+   "right": 563,
+   "w": 230,
+   "h": 44,
+   "scrollW": 204,
+   "clientW": 204
+  },
+  "sel": {
+   "top": 324.6,
+   "bottom": 368.6,
+   "left": 573,
+   "right": 713,
+   "w": 140,
+   "h": 44
+  },
+  "tabs": [
+   {
+    "t": "รอตอบ 0",
+    "top": 264.6,
+    "bottom": 308.6,
+    "left": 333,
+    "right": 401.4,
+    "w": 68.4,
+    "h": 44
+   },
+   {
+    "t": "รอผู้สมัคร 0",
+    "top": 264.6,
+    "bottom": 308.6,
+    "left": 407.4,
+    "right": 490.5,
+    "w": 83.2,
+    "h": 44
+   },
+   {
+    "t": "ปิดแล้ว 0",
+    "top": 264.6,
+    "bottom": 308.6,
+    "left": 496.5,
+    "right": 564.1,
+    "w": 67.6,
+    "h": 44
+   }
+  ],
+  "empty": {
+   "top": 368.6,
+   "bottom": 455.8,
+   "left": 333,
+   "right": 713,
+   "w": 380,
+   "h": 87.2
+  },
+  "overflow": false,
+  "scrollW": 1440
+ },
+ "messages:admissions:390x844": {
+  "input": {
+   "top": 347.6,
+   "bottom": 391.6,
+   "left": 35,
+   "right": 225,
+   "w": 190,
+   "h": 44,
+   "scrollW": 164,
+   "clientW": 164
+  },
+  "sel": {
+   "top": 347.6,
+   "bottom": 394.6,
+   "left": 235,
+   "right": 355,
+   "w": 120,
+   "h": 47
+  },
+  "tabs": [
+   {
+    "t": "รอตอบ 0",
+    "top": 285.6,
+    "bottom": 329.6,
+    "left": 35,
+    "right": 103.4,
+    "w": 68.4,
+    "h": 44
+   },
+   {
+    "t": "รอผู้สมัคร 0",
+    "top": 285.6,
+    "bottom": 329.6,
+    "left": 107.4,
+    "right": 190.5,
+    "w": 83.2,
+    "h": 44
+   },
+   {
+    "t": "ปิดแล้ว 0",
+    "top": 285.6,
+    "bottom": 329.6,
+    "left": 194.5,
+    "right": 262.1,
+    "w": 67.6,
+    "h": 44
+   }
+  ],
+  "empty": {
+   "top": 394.6,
+   "bottom": 481.8,
+   "left": 35,
+   "right": 355,
+   "w": 320,
+   "h": 87.2
+  },
+  "overflow": false,
+  "scrollW": 390
+ },
+ "overview:finance:1440": {
+  "overflow": false,
+  "small": [],
+  "q": {
+   "title": {
+    "top": 370.6,
+    "bottom": 399.6,
+    "left": 308,
+    "right": 633.8,
+    "w": 325.8,
+    "h": 29
+   },
+   "btn": {
+    "top": 374.5,
+    "bottom": 418.5,
+    "left": 1234.3,
+    "right": 1384,
+    "w": 149.7,
+    "h": 44
+   },
+   "badge": {
+    "top": 493.2,
+    "bottom": 519.2,
+    "left": 743.3,
+    "right": 861,
+    "w": 117.6,
+    "h": 26
+   },
+   "head": {
+    "top": 370.6,
+    "bottom": 422.4,
+    "left": 308,
+    "right": 1384,
+    "w": 1076,
+    "h": 51.8
+   }
+  }
+ },
+ "overview:finance:390": {
+  "overflow": false,
+  "small": [],
+  "q": {
+   "title": {
+    "top": 752,
+    "bottom": 781,
+    "left": 18,
+    "right": 288.8,
+    "w": 270.8,
+    "h": 29
+   },
+   "btn": {
+    "top": 752,
+    "bottom": 796,
+    "left": 296.8,
+    "right": 372,
+    "w": 75.3,
+    "h": 44
+   },
+   "badge": {
+    "top": 908.1,
+    "bottom": 934.1,
+    "left": 35,
+    "right": 152.6,
+    "w": 117.6,
+    "h": 26
+   },
+   "head": {
+    "top": 752,
+    "bottom": 824.5,
+    "left": 18,
+    "right": 372,
+    "w": 354,
+    "h": 72.6
+   }
+  }
+ },
+ "applicants:finance:1440": {
+  "overflow": false,
+  "small": [],
+  "q": {
+   "title": {
+    "top": 395.6,
+    "bottom": 424.6,
+    "left": 333,
+    "right": 658.8,
+    "w": 325.8,
+    "h": 29
+   },
+   "btn": null,
+   "badge": {
+    "top": 395.6,
+    "bottom": 421.6,
+    "left": 1264.3,
+    "right": 1359,
+    "w": 94.7,
+    "h": 26
+   },
+   "head": {
+    "top": 395.6,
+    "bottom": 447.4,
+    "left": 333,
+    "right": 1359,
+    "w": 1026,
+    "h": 51.8
+   }
+  }
+ },
+ "applicants:finance:390": {
+  "overflow": false,
+  "small": [],
+  "q": {
+   "title": {
+    "top": 769,
+    "bottom": 798,
+    "left": 35,
+    "right": 252.3,
+    "w": 217.3,
+    "h": 29
+   },
+   "btn": null,
+   "badge": {
+    "top": 769,
+    "bottom": 795,
+    "left": 260.3,
+    "right": 355,
+    "w": 94.7,
+    "h": 26
+   },
+   "head": {
+    "top": 769,
+    "bottom": 841.5,
+    "left": 35,
+    "right": 355,
+    "w": 320,
+    "h": 72.6
+   }
+  }
+ },
+ "reports:finance:1440": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "reports:finance:390": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "overview:admissions:1440": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "overview:admissions:390": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "applicants:admissions:1440": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "applicants:admissions:390": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "reports:admissions:1440": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "reports:admissions:390": {
+  "overflow": false,
+  "small": [],
+  "q": null
+ },
+ "ctaDefault": {
+  "bg": "rgb(34, 32, 33)",
+  "color": "rgb(255, 255, 255)",
+  "h": "50px",
+  "w": "378px",
+  "disabled": false,
+  "opacity": "1"
+ },
+ "ctaHover": {
+  "bg": "rgb(58, 54, 55)",
+  "color": "rgb(255, 255, 255)",
+  "h": "50px",
+  "w": "378px",
+  "disabled": false,
+  "opacity": "1"
+ },
+ "ctaFocus": {
+  "outline": "3px solid rgb(31, 88, 176)",
+  "offset": "3px",
+  "bg": "rgb(34, 32, 33)",
+  "color": "rgb(255, 255, 255)"
+ },
+ "ctaDisabled": {
+  "bg": "rgb(231, 227, 221)",
+  "color": "rgb(98, 93, 91)",
+  "h": "50px",
+  "w": "378px",
+  "disabled": true,
+  "opacity": "1"
+ },
+ "ctaEnabled": {
+  "bg": "rgb(34, 32, 33)",
+  "color": "rgb(255, 255, 255)",
+  "h": "50px",
+  "w": "378px",
+  "disabled": false,
+  "opacity": "1"
+ }
+}
