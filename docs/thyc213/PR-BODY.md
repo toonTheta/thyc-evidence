@@ -1,7 +1,10 @@
 # THYC-213 Web — YL self-select + `/yl/groups` empty states + Staff group disposition
 
+**Included/supersedes #137** — the THYC-211 Rev 2 Card 05 commits from #137 (`53819334`, merged into this branch as `2fd473a6`) are included in this PR; #137 is closed as superseded, not merged to main.
+
 **Base:** `origin/main` `23ee9dd0b2d393ed237de002f376e77d18c0280a` · **Tested head:** `a9604fd3f288aeef118a885aff9d9e7d2304e320` (branch `fix/thyc-213-yl-self-select-leader-replace`)
-**API contract (THYC-212, independent review PASS):** `13b6fc5c559ade6dcd238dd1d6882b6e1b312d66` · [Thai-YC/registration-api#79](https://github.com/Thai-YC/registration-api/pull/79)
+**API contract (THYC-212, final reviewed PASS at `f45e9840bdd8aaa4637fc756d6a1c2519d0d0ae1`):** `f45e9840bdd8aaa4637fc756d6a1c2519d0d0ae1` · [Thai-YC/registration-api#79](https://github.com/Thai-YC/registration-api/pull/79)
+**API review note:** `13b6fc5c` received CHANGES REQUESTED (P1 test fixture cleanup) → Ivy fixed at `f45e9840` (test-only +8/−3 in `internal/applicantrole/role_group_disposition_integration_test.go`; product logic, migrations and docs unchanged) → Mara re-review PASS (GO) at `f45e9840`. Real-app evidence in this PR was captured against API build `13b6fc5c` and was not re-run on `f45e9840`; because the diff is test-only, the same product logic applies.
 **Evidence bundle:** commit [`b71f308dc8c339a89c1c320c2d007eb42491b124`](https://github.com/toonTheta/thyc-evidence/commit/b71f308dc8c339a89c1c320c2d007eb42491b124) · [staff-manifest.json](https://raw.githubusercontent.com/toonTheta/thyc-evidence/b71f308dc8c339a89c1c320c2d007eb42491b124/docs/thyc213/evidence/staff-manifest.json) · [w1-w3-manifest.json](https://raw.githubusercontent.com/toonTheta/thyc-evidence/b71f308dc8c339a89c1c320c2d007eb42491b124/docs/thyc213/evidence/w1-w3-manifest.json)
 
 ## Summary
@@ -23,7 +26,7 @@ No API/DB/permission/group-rule/endorsement changes in this repository. No merge
 
 ## Verification Matrix V1–V12 (tested `a9604fd3` · 2026-12-26 · local isolated env)
 
-Environment: production build of `a9604fd3f288aeef118a885aff9d9e7d2304e320` on `127.0.0.1:4212`; baseline build of `23ee9dd0b2d393ed237de002f376e77d18c0280a` on `4213`; API build of THYC-212 `13b6fc5c` on `18214`; local synthetic PostgreSQL `127.0.0.1:55692` DB `registration_feature_test`. Chromium + WebKit, viewports 1440×900 and 390×844. Scripts: `Shared/THYC-213/scripts/verify-213-w1-w3.mjs`, `verify-213-staff.mjs`.
+Environment: production build of `a9604fd3f288aeef118a885aff9d9e7d2304e320` on `127.0.0.1:4212`; baseline build of `23ee9dd0b2d393ed237de002f376e77d18c0280a` on `4213`; API build of THYC-212 `13b6fc5c` on `18214` (captured evidence build; final reviewed `f45e9840` differs only in test file +8/−3); local synthetic PostgreSQL `127.0.0.1:55692` DB `registration_feature_test`. Chromium + WebKit, viewports 1440×900 and 390×844. Scripts: `Shared/THYC-213/scripts/verify-213-w1-w3.mjs`, `verify-213-staff.mjs`.
 
 | Check / AC | Result | Evidence / actual notes |
 | --- | --- | --- |
