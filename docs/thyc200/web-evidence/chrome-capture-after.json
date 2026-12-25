@@ -1,0 +1,199 @@
+{
+  "phase": "after",
+  "testedSha": "8868a1d780a9783a06da772fc11002a5d69fab6d",
+  "browser": {
+    "name": "Google Chrome",
+    "channel": "chrome",
+    "version": "159.0.8154.113",
+    "mode": "Playwright chromium channel=chrome, headless=true, ephemeral profile"
+  },
+  "environment": {
+    "webOrigin": "https://register.127.0.0.1.nip.io:13043",
+    "apiOrigin": "https://api.127.0.0.1.nip.io:18443",
+    "stack": "isolated local synthetic PostgreSQL + registration-api ea77072 + production Web build",
+    "data": "synthetic test-finance-only account only; no Production data or credentials"
+  },
+  "checks": [
+    {
+      "name": "after desktop-1440x900 fresh login has no session-ended notice",
+      "ok": true,
+      "detail": "YC27 / พื้นที่ทีมงาน Staff sign in Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+    },
+    {
+      "name": "after desktop-1440x900 fresh login remains on /staff/login",
+      "ok": true,
+      "detail": "/staff/login"
+    },
+    {
+      "name": "after desktop-1440x900 stale tab recovers to /staff",
+      "ok": true,
+      "detail": "{\"url\":\"/staff\",\"hasLoginHeading\":false,\"hasSessionEndedNotice\":false,\"hasSyntheticAccount\":true,\"hasDashboard\":true,\"text\":\"ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร รายงาน T test-finance-only ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อควา\"}"
+    },
+    {
+      "name": "after desktop-1440x900 stale tab shows authenticated Staff dashboard",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร รายงาน T test-finance-only ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อควา"
+    },
+    {
+      "name": "after desktop-1440x900 stale tab shows synthetic account test-finance-only",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร รายงาน T test-finance-only ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อควา"
+    },
+    {
+      "name": "after desktop-1440x900 stale tab clears false notice",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร รายงาน T test-finance-only ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อควา"
+    },
+    {
+      "name": "after desktop-1440x900 stale tab revalidated via session/refresh",
+      "ok": true,
+      "detail": "GET /v1/staff/auth/session, 401 GET /v1/staff/auth/session, POST /v1/staff/auth/refresh, 200 POST /v1/staff/auth/refresh, GET /v1/staff/auth/session, 200 GET /v1/staff/auth/session, GET /v1/staff/applicants, 200 GET /v1/staff/applicants, GET /v1/staff/applicants, GET /v1/staff/applicants, 200 GET /v1/staff/applicants, 200 GET /v1/staff/applicants"
+    },
+    {
+      "name": "after mobile-390x844 fresh login has no session-ended notice",
+      "ok": true,
+      "detail": "YC27 / พื้นที่ทีมงาน Staff sign in Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+    },
+    {
+      "name": "after mobile-390x844 fresh login remains on /staff/login",
+      "ok": true,
+      "detail": "/staff/login"
+    },
+    {
+      "name": "after mobile-390x844 stale tab recovers to /staff",
+      "ok": true,
+      "detail": "{\"url\":\"/staff\",\"hasLoginHeading\":false,\"hasSessionEndedNotice\":false,\"hasSyntheticAccount\":false,\"hasDashboard\":true,\"text\":\"ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อความ ดูผู้สมัครทั้งหมด ผู้สมัครทั้งหมด 0 คน ยืนยันอีเมลแล้ว รอตรวจการเงินวันนี้ 0 คน รายก\"}"
+    },
+    {
+      "name": "after mobile-390x844 stale tab shows authenticated Staff dashboard",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อความ ดูผู้สมัครทั้งหมด ผู้สมัครทั้งหมด 0 คน ยืนยันอีเมลแล้ว รอตรวจการเงินวันนี้ 0 คน รายก"
+    },
+    {
+      "name": "after mobile-390x844 stale tab clears false notice",
+      "ok": true,
+      "detail": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อความ ดูผู้สมัครทั้งหมด ผู้สมัครทั้งหมด 0 คน ยืนยันอีเมลแล้ว รอตรวจการเงินวันนี้ 0 คน รายก"
+    },
+    {
+      "name": "after mobile-390x844 stale tab revalidated via session/refresh",
+      "ok": true,
+      "detail": "GET /v1/staff/auth/session, 401 GET /v1/staff/auth/session, POST /v1/staff/auth/refresh, 200 POST /v1/staff/auth/refresh, GET /v1/staff/auth/session, 200 GET /v1/staff/auth/session, GET /v1/staff/applicants, 200 GET /v1/staff/applicants, GET /v1/staff/applicants, GET /v1/staff/applicants, 200 GET /v1/staff/applicants, 200 GET /v1/staff/applicants"
+    }
+  ],
+  "results": [
+    {
+      "phase": "after",
+      "scenario": "fresh-login",
+      "viewportLabel": "desktop-1440x900",
+      "viewport": "1440x900",
+      "testedSha": "8868a1d780a9783a06da772fc11002a5d69fab6d",
+      "file": "after-desktop-1440x900-fresh-login.png",
+      "url": "/staff/login",
+      "state": {
+        "url": "/staff/login",
+        "hasLoginHeading": true,
+        "hasSessionEndedNotice": false,
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "events": [
+        "POST /v1/staff/auth/refresh -> 401"
+      ]
+    },
+    {
+      "phase": "after",
+      "scenario": "stale-tab-after-visibilitychange",
+      "viewportLabel": "desktop-1440x900",
+      "viewport": "1440x900",
+      "testedSha": "8868a1d780a9783a06da772fc11002a5d69fab6d",
+      "file": "after-desktop-1440x900-stale-tab.png",
+      "initialTabB": {
+        "url": "/staff/login?returnTo=%2Fstaff&notice=expired",
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "afterLoginTabA": {
+        "url": "/staff"
+      },
+      "visibilityStateAtDispatch": "visible",
+      "eventDispatched": "document.dispatchEvent(new Event(\"visibilitychange\")) while visibilityState=visible (no focus event)",
+      "finalTabB": {
+        "url": "/staff",
+        "hasLoginHeading": false,
+        "hasSessionEndedNotice": false,
+        "hasSyntheticAccount": true,
+        "hasDashboard": true,
+        "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน พื้นที่ทีมงาน เมนูหลัก ภาพรวม ผู้สมัคร รายงาน T test-finance-only ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อควา"
+      },
+      "tabBNetwork": [
+        "GET /v1/staff/auth/session",
+        "401 GET /v1/staff/auth/session",
+        "POST /v1/staff/auth/refresh",
+        "200 POST /v1/staff/auth/refresh",
+        "GET /v1/staff/auth/session",
+        "200 GET /v1/staff/auth/session",
+        "GET /v1/staff/applicants",
+        "200 GET /v1/staff/applicants",
+        "GET /v1/staff/applicants",
+        "GET /v1/staff/applicants",
+        "200 GET /v1/staff/applicants",
+        "200 GET /v1/staff/applicants"
+      ]
+    },
+    {
+      "phase": "after",
+      "scenario": "fresh-login",
+      "viewportLabel": "mobile-390x844",
+      "viewport": "390x844",
+      "testedSha": "8868a1d780a9783a06da772fc11002a5d69fab6d",
+      "file": "after-mobile-390x844-fresh-login.png",
+      "url": "/staff/login",
+      "state": {
+        "url": "/staff/login",
+        "hasLoginHeading": true,
+        "hasSessionEndedNotice": false,
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "events": [
+        "POST /v1/staff/auth/refresh -> 401"
+      ]
+    },
+    {
+      "phase": "after",
+      "scenario": "stale-tab-after-visibilitychange",
+      "viewportLabel": "mobile-390x844",
+      "viewport": "390x844",
+      "testedSha": "8868a1d780a9783a06da772fc11002a5d69fab6d",
+      "file": "after-mobile-390x844-stale-tab.png",
+      "initialTabB": {
+        "url": "/staff/login?returnTo=%2Fstaff&notice=expired",
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "afterLoginTabA": {
+        "url": "/staff"
+      },
+      "visibilityStateAtDispatch": "visible",
+      "eventDispatched": "document.dispatchEvent(new Event(\"visibilitychange\")) while visibilityState=visible (no focus event)",
+      "finalTabB": {
+        "url": "/staff",
+        "hasLoginHeading": false,
+        "hasSessionEndedNotice": false,
+        "hasSyntheticAccount": false,
+        "hasDashboard": true,
+        "text": "ข้ามไปยังเนื้อหา Youth Challenge 2027 พื้นที่ทีมงาน ภาพรวม ผู้สมัคร รายงาน เพิ่มเติม พื้นที่ทีมงาน · ฝ่ายการเงิน ภาพรวมงานรับสมัคร ดูสถานะภาพรวมของใบสมัครวันนี้ แล้วเข้าตรงไปยังรายการที่ต้องจัดการก่อน โดยไม่ต้องออกจากหน้าจอหลัก ข้อความ ดูผู้สมัครทั้งหมด ผู้สมัครทั้งหมด 0 คน ยืนยันอีเมลแล้ว รอตรวจการเงินวันนี้ 0 คน รายก"
+      },
+      "tabBNetwork": [
+        "GET /v1/staff/auth/session",
+        "401 GET /v1/staff/auth/session",
+        "POST /v1/staff/auth/refresh",
+        "200 POST /v1/staff/auth/refresh",
+        "GET /v1/staff/auth/session",
+        "200 GET /v1/staff/auth/session",
+        "GET /v1/staff/applicants",
+        "200 GET /v1/staff/applicants",
+        "GET /v1/staff/applicants",
+        "GET /v1/staff/applicants",
+        "200 GET /v1/staff/applicants",
+        "200 GET /v1/staff/applicants"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "phase": "before",
+  "testedSha": "76a702db2784cebd610c02f765b662084b792b40",
+  "browser": {
+    "name": "Google Chrome",
+    "channel": "chrome",
+    "version": "159.0.8154.113",
+    "mode": "Playwright chromium channel=chrome, headless=true, ephemeral profile"
+  },
+  "environment": {
+    "webOrigin": "https://register.127.0.0.1.nip.io:13043",
+    "apiOrigin": "https://api.127.0.0.1.nip.io:18443",
+    "stack": "isolated local synthetic PostgreSQL + registration-api ea77072 + production Web build",
+    "data": "synthetic test-finance-only account only; no Production data or credentials"
+  },
+  "checks": [
+    {
+      "name": "before desktop-1440x900 fresh login shows false session-ended notice",
+      "ok": true,
+      "detail": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+    },
+    {
+      "name": "before desktop-1440x900 fresh login remains on /staff/login",
+      "ok": true,
+      "detail": "/staff/login"
+    },
+    {
+      "name": "before desktop-1440x900 stale tab stays on Staff sign in with false notice",
+      "ok": true,
+      "detail": "{\"url\":\"/staff/login?returnTo=%2Fstaff&notice=expired\",\"hasLoginHeading\":true,\"hasSessionEndedNotice\":true,\"hasSyntheticAccount\":false,\"text\":\"YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in\"}"
+    },
+    {
+      "name": "before desktop-1440x900 stale tab makes no revalidation requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "before mobile-390x844 fresh login shows false session-ended notice",
+      "ok": true,
+      "detail": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+    },
+    {
+      "name": "before mobile-390x844 fresh login remains on /staff/login",
+      "ok": true,
+      "detail": "/staff/login"
+    },
+    {
+      "name": "before mobile-390x844 stale tab stays on Staff sign in with false notice",
+      "ok": true,
+      "detail": "{\"url\":\"/staff/login?returnTo=%2Fstaff&notice=expired\",\"hasLoginHeading\":true,\"hasSessionEndedNotice\":true,\"hasSyntheticAccount\":false,\"text\":\"YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in\"}"
+    },
+    {
+      "name": "before mobile-390x844 stale tab makes no revalidation requests",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "results": [
+    {
+      "phase": "before",
+      "scenario": "fresh-login",
+      "viewportLabel": "desktop-1440x900",
+      "viewport": "1440x900",
+      "testedSha": "76a702db2784cebd610c02f765b662084b792b40",
+      "file": "before-desktop-1440x900-fresh-login.png",
+      "url": "/staff/login",
+      "state": {
+        "url": "/staff/login",
+        "hasLoginHeading": true,
+        "hasSessionEndedNotice": true,
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "events": [
+        "POST /v1/staff/auth/refresh -> 401"
+      ]
+    },
+    {
+      "phase": "before",
+      "scenario": "stale-tab-after-visibilitychange",
+      "viewportLabel": "desktop-1440x900",
+      "viewport": "1440x900",
+      "testedSha": "76a702db2784cebd610c02f765b662084b792b40",
+      "file": "before-desktop-1440x900-stale-tab.png",
+      "initialTabB": {
+        "url": "/staff/login?returnTo=%2Fstaff&notice=expired",
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "afterLoginTabA": {
+        "url": "/staff"
+      },
+      "visibilityStateAtDispatch": "visible",
+      "eventDispatched": "document.dispatchEvent(new Event(\"visibilitychange\")) while visibilityState=visible (no focus event)",
+      "finalTabB": {
+        "url": "/staff/login?returnTo=%2Fstaff&notice=expired",
+        "hasLoginHeading": true,
+        "hasSessionEndedNotice": true,
+        "hasSyntheticAccount": false,
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "tabBNetwork": []
+    },
+    {
+      "phase": "before",
+      "scenario": "fresh-login",
+      "viewportLabel": "mobile-390x844",
+      "viewport": "390x844",
+      "testedSha": "76a702db2784cebd610c02f765b662084b792b40",
+      "file": "before-mobile-390x844-fresh-login.png",
+      "url": "/staff/login",
+      "state": {
+        "url": "/staff/login",
+        "hasLoginHeading": true,
+        "hasSessionEndedNotice": true,
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "events": [
+        "POST /v1/staff/auth/refresh -> 401"
+      ]
+    },
+    {
+      "phase": "before",
+      "scenario": "stale-tab-after-visibilitychange",
+      "viewportLabel": "mobile-390x844",
+      "viewport": "390x844",
+      "testedSha": "76a702db2784cebd610c02f765b662084b792b40",
+      "file": "before-mobile-390x844-stale-tab.png",
+      "initialTabB": {
+        "url": "/staff/login?returnTo=%2Fstaff&notice=expired",
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "afterLoginTabA": {
+        "url": "/staff"
+      },
+      "visibilityStateAtDispatch": "visible",
+      "eventDispatched": "document.dispatchEvent(new Event(\"visibilitychange\")) while visibilityState=visible (no focus event)",
+      "finalTabB": {
+        "url": "/staff/login?returnTo=%2Fstaff&notice=expired",
+        "hasLoginHeading": true,
+        "hasSessionEndedNotice": true,
+        "hasSyntheticAccount": false,
+        "text": "YC27 / พื้นที่ทีมงาน Staff sign in Staff session ended. Please sign in again. Sign in with the username and password provided by your administrator. Username * Password * แสดง Sign in"
+      },
+      "tabBNetwork": []
+    }
+  ]
+}

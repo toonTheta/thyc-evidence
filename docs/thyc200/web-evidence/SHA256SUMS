@@ -1,4 +1,14 @@
-5457d74ff40d31b37a065c11537865714fed8922354d5fcaed6cf2663bebac50  ./EVIDENCE.md
+8679c8978a236dda5faf4ec45d138a8f818c765f1d40fe81aa293a93c7674a2b  ./EVIDENCE.md
 8b90d320b04fa27b128e617b0c96adb97a3bcd60fd35dc1909d612a2da448d7f  ./after-fresh-login-clean.png
 bf804c31bbbe27dcc700636b3169bb73842a3ec875449e6d164c48312a6586d1  ./after-stale-tab-recovered.png
 45315867f754b3736da76a01d927d64c00747a6fe0f80ba816f9503fba7ee749  ./before-stale-tab-notice.png
+4f68d878ab2fbbf94c32cacdc706e6802e4ab14342e86813e4eaa7a8f695477d  ./chrome-after-desktop-1440x900-fresh-login.png
+d5b31c950e15ec0f6f3d28d1573eab19c71da44fd933d77d4ba6e9f956210f34  ./chrome-after-desktop-1440x900-stale-tab.png
+fc9ca1dd27ddda29ad8ca998835f873deb4ea2e25f7e1922b3c970db7cb6e822  ./chrome-after-mobile-390x844-fresh-login.png
+29f67a875bc04ac0b3ae45c21844e7631e0013b01036531c6904a199da9b00c5  ./chrome-after-mobile-390x844-stale-tab.png
+e5114031d288937fe34d1ce0af812ec22ebd990d093c10269e308c2964c02605  ./chrome-before-desktop-1440x900-fresh-login.png
+e5114031d288937fe34d1ce0af812ec22ebd990d093c10269e308c2964c02605  ./chrome-before-desktop-1440x900-stale-tab.png
+4a7179ed7a324fc29f4ff491542c76bd78b7be3d7bdd68122c4e99c4fc27c7cd  ./chrome-before-mobile-390x844-fresh-login.png
+4a7179ed7a324fc29f4ff491542c76bd78b7be3d7bdd68122c4e99c4fc27c7cd  ./chrome-before-mobile-390x844-stale-tab.png
+14ded4511a853200898bf6f88cf7722532f53e2b10192a7b0e4af3263199bf0c  ./chrome-capture-after.json
+4ef980f7a8d7bcc82feb73219db80b7877d1fc0fba6ae6393f11d2b7a92c08eb  ./chrome-capture-before.json
