@@ -1,0 +1,11 @@
+
+> registration-web@0.1.0 start /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc213-gap-after
+> next start -p 4471 -H 127.0.0.1
+
+▲ Next.js 16.3.0
+- Local:         http://127.0.0.1:4471
+- Network:       http://127.0.0.1:4471
+✓ Ready in 149ms
+✓ Running next.config.ts took 108ms
+⚠ "next start" does not work with "output: standalone" configuration. Use "node .next/standalone/server.js" instead.
+ ELIFECYCLE  Command failed with exit code 143.
