@@ -1,0 +1,5 @@
+3cd4e110 fix(thyc-213): guard D5 saves and stale role GET
+6a594605 fix(thyc-213): lock Rev 3.1 helper copy and keep Card 05 CSS diff clean
+5a486922 fix(thyc-213): align card 05 copy and combined save behavior with Rev 3
+bc676821 fix(thyc-213): restore role options to note gap on card 05
+bb256ddc feat(thyc-213): remove role save button and save role with editor save

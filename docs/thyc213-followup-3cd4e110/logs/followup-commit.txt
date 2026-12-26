@@ -1,0 +1,8 @@
+3cd4e110 fix(thyc-213): guard D5 saves and stale role GET
+ .../components/RegistrationEditor/index.spec.tsx   | 25 ++++++++++++++++-
+ .../components/RegistrationEditor/index.tsx        |  4 +++
+ .../components/RoleChoiceCard/index.spec.tsx       | 31 +++++++++++++++++++++-
+ .../components/RoleChoiceCard/index.tsx            | 16 ++++++++---
+ .../components/RoleChoiceCard/styles.module.css    |  2 --
+ .../components/RoleChoiceCard/types.ts             |  2 ++
+ 6 files changed, 72 insertions(+), 8 deletions(-)

@@ -1,0 +1,2615 @@
+{
+  "ticket": "THYC-213",
+  "scope": "Follow-up at 3cd4e110: D5 unresolved draft/complete/submit guard, stale role GET generation guard, dead .skeletonButton CSS removal",
+  "before": {
+    "name": "before",
+    "base": "http://127.0.0.1:4480",
+    "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe"
+  },
+  "after": {
+    "name": "after",
+    "base": "http://127.0.0.1:4481",
+    "sha": "3cd4e1105caae29e714833b062d07669977c59ac"
+  },
+  "env": "production builds of real web app (6a594605 BEFORE on 4480, 3cd4e110 AFTER on 4481); real registration-api origin/main cd7a68b on 127.0.0.1:18780; isolated clone of local synthetic PostgreSQL on 127.0.0.1:55750; synthetic @example.test accounts only",
+  "startedAt": "2026-12-26T11:24:12.065Z",
+  "flows": [
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "D5 arrives: conflict alert + only reload-latest; no profile POST or toast",
+      "file": "before-d5-conflict-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "D5 unresolved: click บันทึกและถัดไป blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": "before-d5-complete-blocked-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "section",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า",
+        "inRoleCard": true,
+        "dataRoleCard": true
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "D5 unresolved: form requestSubmit blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": null,
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "section",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า",
+        "inRoleCard": true,
+        "dataRoleCard": true
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "BEFORE defect: D5 unresolved + บันทึกร่าง saves profile and toasts (profile POST 1, toast 1) while card stays D5",
+      "file": "before-d5-draft-saves-profile-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "body",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+        "inRoleCard": false,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "D5 -> reload latest (D1 v2) -> choose YL -> save: role new version then profile succeeds; D7 + draft toast",
+      "file": "before-d5-reload-choose-save-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 2,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "BEFORE defect: stale background GET (started before role POST) resolves and overwrites saved D7 with D1",
+      "file": "before-stale-get-overwrites-d7-to-d1-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D1",
+      "roleRequired": null,
+      "roleAriaBusy": "true",
+      "cardButtons": [],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": "14px",
+      "gapOptionsToNotePx": 14,
+      "noteText": "เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้เลือกได้ครั้งเดียวเมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "body",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+        "inRoleCard": false,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 2,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "1440x900",
+      "flow": "after profile response released: final state after refreshKey background GET",
+      "file": "before-stale-get-after-profile-response-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "body",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+        "inRoleCard": false,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "D5 arrives: conflict alert + only reload-latest; no profile POST or toast",
+      "file": "before-d5-conflict-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "D5 unresolved: click บันทึกและถัดไป blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": "before-d5-complete-blocked-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "section",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า",
+        "inRoleCard": true,
+        "dataRoleCard": true
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "D5 unresolved: form requestSubmit blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": null,
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "section",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า",
+        "inRoleCard": true,
+        "dataRoleCard": true
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "BEFORE defect: D5 unresolved + บันทึกร่าง saves profile and toasts (profile POST 1, toast 1) while card stays D5",
+      "file": "before-d5-draft-saves-profile-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "body",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+        "inRoleCard": false,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "D5 -> reload latest (D1 v2) -> choose YL -> save: role new version then profile succeeds; D7 + draft toast",
+      "file": "before-d5-reload-choose-save-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 2,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "BEFORE defect: stale background GET (started before role POST) resolves and overwrites saved D7 with D1",
+      "file": "before-stale-get-overwrites-d7-to-d1-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D1",
+      "roleRequired": null,
+      "roleAriaBusy": "true",
+      "cardButtons": [],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": "12px",
+      "gapOptionsToNotePx": 12,
+      "noteText": "เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้เลือกได้ครั้งเดียวเมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "body",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+        "inRoleCard": false,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 2,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "before",
+      "sha": "6a594605a280abe43209eb2adfb1bdfd2c80c0fe",
+      "viewport": "390x844",
+      "flow": "after profile response released: final state after refreshKey background GET",
+      "file": "before-stale-get-after-profile-response-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "body",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+        "inRoleCard": false,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "D5 arrives: conflict alert + only reload-latest; no profile POST or toast",
+      "file": "after-d5-conflict-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "D5 unresolved: click บันทึกและถัดไป blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": "after-d5-complete-blocked-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "D5 unresolved: form requestSubmit blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": null,
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "D5 unresolved: click บันทึกร่าง blocked (no role/profile POST, no toast, stays step 1, focus reload-latest)",
+      "file": "after-d5-draft-blocked-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "D5 -> reload latest (D1 v2) -> choose YL -> save: role new version then profile succeeds; D7 + draft toast",
+      "file": "after-d5-reload-choose-save-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 2,
+      "profilePosts": 1
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "AFTER: stale background GET (started before role POST) resolves and is ignored; saved D7 remains",
+      "file": "after-stale-get-keeps-d7-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": "true",
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "1440x900",
+      "flow": "after profile response released: final state after refreshKey background GET",
+      "file": "after-stale-get-after-profile-response-1440x900.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "D5 arrives: conflict alert + only reload-latest; no profile POST or toast",
+      "file": "after-d5-conflict-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "D5 unresolved: click บันทึกและถัดไป blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": "after-d5-complete-blocked-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "D5 unresolved: form requestSubmit blocked (no new role/profile POST, no toast, stays step 1)",
+      "file": null,
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "D5 unresolved: click บันทึกร่าง blocked (no role/profile POST, no toast, stays step 1, focus reload-latest)",
+      "file": "after-d5-draft-blocked-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D5",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "button",
+          "text": "โหลดข้อมูลล่าสุด",
+          "disabled": false,
+          "href": null
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": true,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่าง เพื่อไม่ให้บันทึกทับข้อมูลใหม่ กรุณาโหลดข้อมูลล่าสุดก่อนดำเนินการต่อ โหลดข้อมูลล่าสุด",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "button",
+        "id": null,
+        "role": null,
+        "type": "button",
+        "value": null,
+        "text": "โหลดข้อมูลล่าสุด",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 0
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "D5 -> reload latest (D1 v2) -> choose YL -> save: role new version then profile succeeds; D7 + draft toast",
+      "file": "after-d5-reload-choose-save-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 2
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 2,
+      "profilePosts": 1
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "AFTER: stale background GET (started before role POST) resolves and is ignored; saved D7 remains",
+      "file": "after-stale-get-keeps-d7-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": "true",
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    },
+    {
+      "phase": "after",
+      "sha": "3cd4e1105caae29e714833b062d07669977c59ac",
+      "viewport": "390x844",
+      "flow": "after profile response released: final state after refreshKey background GET",
+      "file": "after-stale-get-after-profile-response-390x844.png",
+      "url": "/",
+      "step": "0",
+      "roleState": "D7",
+      "roleRequired": null,
+      "roleAriaBusy": null,
+      "cardButtons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "disabled": null,
+          "href": "/yl/groups"
+        }
+      ],
+      "hasRoleSaveButton": false,
+      "reloadButton": false,
+      "fieldsetGap": null,
+      "gapOptionsToNotePx": null,
+      "noteText": null,
+      "cardText": "05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว",
+      "toastTexts": [
+        "บันทึกร่างแล้ว"
+      ],
+      "activeElement": {
+        "tag": "div",
+        "id": null,
+        "role": null,
+        "type": null,
+        "value": null,
+        "text": "✓ผู้นำกลุ่ม (YL)บันทึกแล้วบทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ",
+        "inRoleCard": true,
+        "dataRoleCard": false
+      },
+      "radiosRendered": 0,
+      "workshopHeading": false,
+      "overflowX": false,
+      "saveErrorText": null,
+      "apiCalls": [
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "postCalls": [
+        {
+          "method": "POST",
+          "path": "/v1/registration/role",
+          "role": "YL",
+          "expectedVersion": 0
+        },
+        {
+          "method": "POST",
+          "path": "/v1/registration/profile",
+          "intent": "draft"
+        }
+      ],
+      "rolePosts": 1,
+      "profilePosts": 1
+    }
+  ],
+  "checks": [
+    {
+      "name": "before-d5-1440x900 D5 state",
+      "ok": true,
+      "detail": "D5"
+    },
+    {
+      "name": "before-d5-1440x900 D5 only reload button",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"โหลดข้อมูลล่าสุด\",\"disabled\":false,\"href\":null}]"
+    },
+    {
+      "name": "before-d5-1440x900 D5 only role POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "before-d5-1440x900 D5 no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-1440x900 D5 focus reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "before-d5-1440x900 complete blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "before-d5-1440x900 complete blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-1440x900 complete blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "before-d5-1440x900 complete before focuses card (old)",
+      "ok": true,
+      "detail": "{\"tag\":\"section\",\"id\":null,\"role\":null,\"type\":null,\"value\":null,\"text\":\"05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า\",\"inRoleCard\":true,\"dataRoleCard\":true}"
+    },
+    {
+      "name": "before-d5-1440x900 form submit blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "before-d5-1440x900 form submit blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-1440x900 form submit blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "before-d5-1440x900 form submit before focuses card (old)",
+      "ok": true,
+      "detail": "{\"tag\":\"section\",\"id\":null,\"role\":null,\"type\":null,\"value\":null,\"text\":\"05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า\",\"inRoleCard\":true,\"dataRoleCard\":true}"
+    },
+    {
+      "name": "before-d5-1440x900 BEFORE draft defect saves profile",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "before-d5-1440x900 BEFORE draft defect toasts",
+      "ok": true,
+      "detail": "[\"บันทึกร่างแล้ว\"]"
+    },
+    {
+      "name": "before-d5-1440x900 BEFORE draft defect card still D5",
+      "ok": true,
+      "detail": "D5"
+    },
+    {
+      "name": "before-d5-1440x900 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-recovery-1440x900 reload returned D1 unselected v2",
+      "ok": true,
+      "detail": "{\"roleState\":\"D1\",\"rolePosts\":1,\"profilePosts\":0,\"toastTexts\":[],\"radiosRendered\":2}"
+    },
+    {
+      "name": "before-d5-recovery-1440x900 reload choose save posts role(ev2) then profile",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":2},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "before-d5-recovery-1440x900 reload choose save D7 + toast",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"toasts\":[\"บันทึกร่างแล้ว\"]}"
+    },
+    {
+      "name": "before-d5-recovery-1440x900 reload choose save DB selected",
+      "ok": true,
+      "detail": "YL|3|true|false"
+    },
+    {
+      "name": "before-d5-recovery-1440x900 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-stale-1440x900 background GET captured before save",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"version\":0,\"selected\":false,\"staffOverride\":false,\"churchId\":9902,\"active\":false,\"capabilities\":{\"manageGroups\":false}}\n"
+    },
+    {
+      "name": "before-stale-1440x900 profile POST forwarded and held",
+      "ok": true,
+      "detail": "{\"profileHeld\":true,\"status\":200,\"profileText\":\"{\\\"profile\\\":{\\\"firstName\\\":\\\"สมปอง\\\",\\\"lastName\\\":\\\"โบสถ์บี\\\",\\\"nickname\\\":\\\"ปอง\\\",\\\"birthDate\\\":\\\"1999-12-23\\\",\\\"maritalStatus\\\":\\\"single\\\",\"}"
+    },
+    {
+      "name": "before-stale-1440x900 D7 saved before stale release",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"posts\":[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]}"
+    },
+    {
+      "name": "before-stale-1440x900 while profile response held: rolePosts 1 profilePosts 1",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "before-stale-1440x900 BEFORE stale GET defect: D7 overwritten to D1 options",
+      "ok": true,
+      "detail": "{\"state\":\"D1\",\"radios\":2,\"card\":\"05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ\"}"
+    },
+    {
+      "name": "before-stale-1440x900 final toast once",
+      "ok": true,
+      "detail": "[\"บันทึกร่างแล้ว\"]"
+    },
+    {
+      "name": "before-stale-1440x900 final DB role selected",
+      "ok": true,
+      "detail": "YL|1|true|false"
+    },
+    {
+      "name": "before-stale-1440x900 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-390x844 D5 state",
+      "ok": true,
+      "detail": "D5"
+    },
+    {
+      "name": "before-d5-390x844 D5 only reload button",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"โหลดข้อมูลล่าสุด\",\"disabled\":false,\"href\":null}]"
+    },
+    {
+      "name": "before-d5-390x844 D5 only role POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "before-d5-390x844 D5 no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-390x844 D5 focus reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "before-d5-390x844 complete blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "before-d5-390x844 complete blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-390x844 complete blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "before-d5-390x844 complete before focuses card (old)",
+      "ok": true,
+      "detail": "{\"tag\":\"section\",\"id\":null,\"role\":null,\"type\":null,\"value\":null,\"text\":\"05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า\",\"inRoleCard\":true,\"dataRoleCard\":true}"
+    },
+    {
+      "name": "before-d5-390x844 form submit blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "before-d5-390x844 form submit blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-390x844 form submit blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "before-d5-390x844 form submit before focuses card (old)",
+      "ok": true,
+      "detail": "{\"tag\":\"section\",\"id\":null,\"role\":null,\"type\":null,\"value\":null,\"text\":\"05สมัครในฐานะเลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ข้อมูลบทบาทเปลี่ยนจากอีกหน้าต่า\",\"inRoleCard\":true,\"dataRoleCard\":true}"
+    },
+    {
+      "name": "before-d5-390x844 BEFORE draft defect saves profile",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "before-d5-390x844 BEFORE draft defect toasts",
+      "ok": true,
+      "detail": "[\"บันทึกร่างแล้ว\"]"
+    },
+    {
+      "name": "before-d5-390x844 BEFORE draft defect card still D5",
+      "ok": true,
+      "detail": "D5"
+    },
+    {
+      "name": "before-d5-390x844 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-d5-recovery-390x844 reload returned D1 unselected v2",
+      "ok": true,
+      "detail": "{\"roleState\":\"D1\",\"rolePosts\":1,\"profilePosts\":0,\"toastTexts\":[],\"radiosRendered\":2}"
+    },
+    {
+      "name": "before-d5-recovery-390x844 reload choose save posts role(ev2) then profile",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":2},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "before-d5-recovery-390x844 reload choose save D7 + toast",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"toasts\":[\"บันทึกร่างแล้ว\"]}"
+    },
+    {
+      "name": "before-d5-recovery-390x844 reload choose save DB selected",
+      "ok": true,
+      "detail": "YL|3|true|false"
+    },
+    {
+      "name": "before-d5-recovery-390x844 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "before-stale-390x844 background GET captured before save",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"version\":0,\"selected\":false,\"staffOverride\":false,\"churchId\":9902,\"active\":false,\"capabilities\":{\"manageGroups\":false}}\n"
+    },
+    {
+      "name": "before-stale-390x844 profile POST forwarded and held",
+      "ok": true,
+      "detail": "{\"profileHeld\":true,\"status\":200,\"profileText\":\"{\\\"profile\\\":{\\\"firstName\\\":\\\"สมปอง\\\",\\\"lastName\\\":\\\"โบสถ์บี\\\",\\\"nickname\\\":\\\"ปอง\\\",\\\"birthDate\\\":\\\"1999-12-23\\\",\\\"maritalStatus\\\":\\\"single\\\",\"}"
+    },
+    {
+      "name": "before-stale-390x844 D7 saved before stale release",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"posts\":[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]}"
+    },
+    {
+      "name": "before-stale-390x844 while profile response held: rolePosts 1 profilePosts 1",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "before-stale-390x844 BEFORE stale GET defect: D7 overwritten to D1 options",
+      "ok": true,
+      "detail": "{\"state\":\"D1\",\"radios\":2,\"card\":\"05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกใ\"}"
+    },
+    {
+      "name": "before-stale-390x844 final toast once",
+      "ok": true,
+      "detail": "[\"บันทึกร่างแล้ว\"]"
+    },
+    {
+      "name": "before-stale-390x844 final DB role selected",
+      "ok": true,
+      "detail": "YL|1|true|false"
+    },
+    {
+      "name": "before-stale-390x844 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-1440x900 D5 state",
+      "ok": true,
+      "detail": "D5"
+    },
+    {
+      "name": "after-d5-1440x900 D5 only reload button",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"โหลดข้อมูลล่าสุด\",\"disabled\":false,\"href\":null}]"
+    },
+    {
+      "name": "after-d5-1440x900 D5 only role POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-1440x900 D5 no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-1440x900 D5 focus reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 complete blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-1440x900 complete blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-1440x900 complete blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 complete blocked focuses reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 form submit blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-1440x900 form submit blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-1440x900 form submit blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 form submit blocked focuses reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 draft blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-1440x900 draft blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-1440x900 draft blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 draft blocked focuses reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-1440x900 card buttons still only reload",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"โหลดข้อมูลล่าสุด\",\"disabled\":false,\"href\":null}]"
+    },
+    {
+      "name": "after-d5-1440x900 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-recovery-1440x900 reload returned D1 unselected v2",
+      "ok": true,
+      "detail": "{\"roleState\":\"D1\",\"rolePosts\":1,\"profilePosts\":0,\"toastTexts\":[],\"radiosRendered\":2}"
+    },
+    {
+      "name": "after-d5-recovery-1440x900 reload choose save posts role(ev2) then profile",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":2},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "after-d5-recovery-1440x900 reload choose save D7 + toast",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"toasts\":[\"บันทึกร่างแล้ว\"]}"
+    },
+    {
+      "name": "after-d5-recovery-1440x900 reload choose save DB selected",
+      "ok": true,
+      "detail": "YL|3|true|false"
+    },
+    {
+      "name": "after-d5-recovery-1440x900 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-stale-1440x900 background GET captured before save",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"version\":0,\"selected\":false,\"staffOverride\":false,\"churchId\":9902,\"active\":false,\"capabilities\":{\"manageGroups\":false}}\n"
+    },
+    {
+      "name": "after-stale-1440x900 profile POST forwarded and held",
+      "ok": true,
+      "detail": "{\"profileHeld\":true,\"status\":200,\"profileText\":\"{\\\"profile\\\":{\\\"firstName\\\":\\\"สมปอง\\\",\\\"lastName\\\":\\\"โบสถ์บี\\\",\\\"nickname\\\":\\\"ปอง\\\",\\\"birthDate\\\":\\\"1999-12-23\\\",\\\"maritalStatus\\\":\\\"single\\\",\"}"
+    },
+    {
+      "name": "after-stale-1440x900 D7 saved before stale release",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"posts\":[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]}"
+    },
+    {
+      "name": "after-stale-1440x900 while profile response held: rolePosts 1 profilePosts 1",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "after-stale-1440x900 AFTER stale GET ignored, stays D7 saved (no radios)",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"radios\":0,\"card\":\"05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL ห\"}"
+    },
+    {
+      "name": "after-stale-1440x900 final toast once",
+      "ok": true,
+      "detail": "[\"บันทึกร่างแล้ว\"]"
+    },
+    {
+      "name": "after-stale-1440x900 final DB role selected",
+      "ok": true,
+      "detail": "YL|1|true|false"
+    },
+    {
+      "name": "after-stale-1440x900 AFTER final remains D7",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"radios\":0}"
+    },
+    {
+      "name": "after-stale-1440x900 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-390x844 D5 state",
+      "ok": true,
+      "detail": "D5"
+    },
+    {
+      "name": "after-d5-390x844 D5 only reload button",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"โหลดข้อมูลล่าสุด\",\"disabled\":false,\"href\":null}]"
+    },
+    {
+      "name": "after-d5-390x844 D5 only role POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-390x844 D5 no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-390x844 D5 focus reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-390x844 complete blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-390x844 complete blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-390x844 complete blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "after-d5-390x844 complete blocked focuses reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-390x844 form submit blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-390x844 form submit blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-390x844 form submit blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "after-d5-390x844 form submit blocked focuses reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-390x844 draft blocked no new POST",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0}]"
+    },
+    {
+      "name": "after-d5-390x844 draft blocked no toast",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-390x844 draft blocked stays D5 step 1",
+      "ok": true,
+      "detail": "{\"state\":\"D5\",\"step\":\"0\",\"workshop\":false}"
+    },
+    {
+      "name": "after-d5-390x844 draft blocked focuses reload-latest",
+      "ok": true,
+      "detail": "{\"tag\":\"button\",\"id\":null,\"role\":null,\"type\":\"button\",\"value\":null,\"text\":\"โหลดข้อมูลล่าสุด\",\"inRoleCard\":true,\"dataRoleCard\":false}"
+    },
+    {
+      "name": "after-d5-390x844 card buttons still only reload",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"โหลดข้อมูลล่าสุด\",\"disabled\":false,\"href\":null}]"
+    },
+    {
+      "name": "after-d5-390x844 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-d5-recovery-390x844 reload returned D1 unselected v2",
+      "ok": true,
+      "detail": "{\"roleState\":\"D1\",\"rolePosts\":1,\"profilePosts\":0,\"toastTexts\":[],\"radiosRendered\":2}"
+    },
+    {
+      "name": "after-d5-recovery-390x844 reload choose save posts role(ev2) then profile",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":2},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "after-d5-recovery-390x844 reload choose save D7 + toast",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"toasts\":[\"บันทึกร่างแล้ว\"]}"
+    },
+    {
+      "name": "after-d5-recovery-390x844 reload choose save DB selected",
+      "ok": true,
+      "detail": "YL|3|true|false"
+    },
+    {
+      "name": "after-d5-recovery-390x844 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "after-stale-390x844 background GET captured before save",
+      "ok": true,
+      "detail": "{\"role\":\"member\",\"version\":0,\"selected\":false,\"staffOverride\":false,\"churchId\":9902,\"active\":false,\"capabilities\":{\"manageGroups\":false}}\n"
+    },
+    {
+      "name": "after-stale-390x844 profile POST forwarded and held",
+      "ok": true,
+      "detail": "{\"profileHeld\":true,\"status\":200,\"profileText\":\"{\\\"profile\\\":{\\\"firstName\\\":\\\"สมปอง\\\",\\\"lastName\\\":\\\"โบสถ์บี\\\",\\\"nickname\\\":\\\"ปอง\\\",\\\"birthDate\\\":\\\"1999-12-23\\\",\\\"maritalStatus\\\":\\\"single\\\",\"}"
+    },
+    {
+      "name": "after-stale-390x844 D7 saved before stale release",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"posts\":[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]}"
+    },
+    {
+      "name": "after-stale-390x844 while profile response held: rolePosts 1 profilePosts 1",
+      "ok": true,
+      "detail": "[{\"method\":\"POST\",\"path\":\"/v1/registration/role\",\"role\":\"YL\",\"expectedVersion\":0},{\"method\":\"POST\",\"path\":\"/v1/registration/profile\",\"intent\":\"draft\"}]"
+    },
+    {
+      "name": "after-stale-390x844 AFTER stale GET ignored, stays D7 saved (no radios)",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"radios\":0,\"card\":\"05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ ผู้นำกลุ่ม (YL) บันทึกแล้ว บทบาทนี้บันทึกไว้กับบัญชีแล้ว และคุณใช้สิทธิ์จัดการกลุ่มได้ เข้าสู่พื้นที่ YL ห\"}"
+    },
+    {
+      "name": "after-stale-390x844 final toast once",
+      "ok": true,
+      "detail": "[\"บันทึกร่างแล้ว\"]"
+    },
+    {
+      "name": "after-stale-390x844 final DB role selected",
+      "ok": true,
+      "detail": "YL|1|true|false"
+    },
+    {
+      "name": "after-stale-390x844 AFTER final remains D7",
+      "ok": true,
+      "detail": "{\"state\":\"D7\",\"radios\":0}"
+    },
+    {
+      "name": "after-stale-390x844 no page/console errors",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "consoleErrors": [],
+  "finishedAt": "2026-12-26T11:24:53.236Z",
+  "summary": {
+    "total": 126,
+    "passed": 126,
+    "failed": 0
+  }
+}

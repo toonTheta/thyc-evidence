@@ -1,0 +1,13 @@
+== D5 guard before 1440x900
+== D5 recovery before 1440x900
+== stale GET before 1440x900
+== D5 guard before 390x844
+== D5 recovery before 390x844
+== stale GET before 390x844
+== D5 guard after 1440x900
+== D5 recovery after 1440x900
+== stale GET after 1440x900
+== D5 guard after 390x844
+== D5 recovery after 390x844
+== stale GET after 390x844
+DONE { total: 126, passed: 126, failed: 0 }
