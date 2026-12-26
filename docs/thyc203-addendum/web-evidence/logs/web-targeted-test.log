@@ -1,0 +1,9 @@
+
+ RUN  v5.0.2 /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc203-web
+
+
+ Test Files  3 passed (3)
+      Tests  50 passed (50)
+   Start at  15:50:53
+   Duration  3.21s (tests 54%, environment 28%, transform 9%, import 8%, worker 1%)
+

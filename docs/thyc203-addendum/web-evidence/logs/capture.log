@@ -1,0 +1,75 @@
+PASS after yl 1440x900: no console errors 
+PASS after yl 1440x900: no horizontal overflow {"overflow":false,"scrollWidth":1440,"innerWidth":1440}
+PASS after yl 1440x900: YL card rendered with ready copy พื้นที่ผู้นำกลุ่ม (YL)
+
+บทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน
+
+เข้าสู่พื้นที่ YL
+PASS after yl 1440x900: workspace link to /yl/groups, no review button {"href":"/yl/groups","button":false}
+PASS after yl 1440x900: link touch target >=44 63.4
+PASS after yl 1440x900: YL card own surface + radius {"backgroundColor":"rgb(255, 255, 255)","borderTopWidth":"1px","borderTopColor":"rgb(230, 217, 198)","borderRadius":"24px","boxShadow":"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"}
+PASS after yl 1440x900: YL card does not overlap footer {"ylBottom":758.6,"footerTop":840.6}
+PASS after yl 1440x900: separate card radius 24px, gap 24px {"radius":"24px","gap":24,"stackGap":"24px","kids":2,"sibling":true}
+PASS after yl 390x844: no console errors 
+PASS after yl 390x844: no horizontal overflow {"overflow":false,"scrollWidth":390,"innerWidth":390}
+PASS after yl 390x844: YL card rendered with ready copy พื้นที่ผู้นำกลุ่ม (YL)
+
+บทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน
+
+เข้าสู่พื้นที่ YL
+PASS after yl 390x844: workspace link to /yl/groups, no review button {"href":"/yl/groups","button":false}
+PASS after yl 390x844: link touch target >=44 63.4
+PASS after yl 390x844: YL card own surface + radius {"backgroundColor":"rgb(255, 255, 255)","borderTopWidth":"1px","borderTopColor":"rgb(230, 217, 198)","borderRadius":"20px","boxShadow":"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"}
+PASS after yl 390x844: YL card does not overlap footer {"ylBottom":460.1,"footerTop":508.1}
+PASS after yl 390x844: separate card radius 20px, gap 20px {"radius":"20px","gap":20,"stackGap":"20px","kids":2,"sibling":true}
+PASS after member 1440x900: no console errors 
+PASS after member 1440x900: no horizontal overflow {"overflow":false,"scrollWidth":1440,"innerWidth":1440}
+PASS after member 1440x900: no YL card/heading/link/button {"yl":null,"heading":false,"link":false,"button":false}
+PASS after member 1440x900: receipt rendered and no empty YL card {"kids":1,"card":{"top":51.4,"bottom":759,"left":300,"right":1392,"width":1092,"height":707.6}}
+PASS after member 390x844: no console errors 
+PASS after member 390x844: no horizontal overflow {"overflow":false,"scrollWidth":390,"innerWidth":390}
+PASS after member 390x844: no YL card/heading/link/button {"yl":null,"heading":false,"link":false,"button":false}
+PASS after member 390x844: receipt rendered and no empty YL card {"kids":1,"card":{"top":-459,"bottom":459.6,"left":16,"right":374,"width":358,"height":918.6}}
+PASS after yl-unavailable 1440x900: no console errors 
+PASS after yl-unavailable 1440x900: no horizontal overflow {"overflow":false,"scrollWidth":1440,"innerWidth":1440}
+PASS after yl-unavailable 1440x900: YL card rendered with warning banner copy พื้นที่ผู้นำกลุ่ม (YL)
+
+บทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร
+
+ตรวจสอบข้อมูลคริสตจักร
+PASS after yl-unavailable 1440x900: no workspace link; review button present with exact Thai label {"link":false,"button":{"text":"ตรวจสอบข้อมูลคริสตจักร","rect":{"top":683.2,"bottom":731.2,"left":1177.7,"right":1367,"width":189.3,"height":48},"height":48,"width":189.3,"backgroundColor":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","borderColor":"rgb(34, 32, 33)","borderRadius":"12px","fontSize":"14px","fontWeight":"600"}}
+PASS after yl-unavailable 1440x900: black filled button (#222021 bg, #FFFFFF text) {"text":"ตรวจสอบข้อมูลคริสตจักร","rect":{"top":683.2,"bottom":731.2,"left":1177.7,"right":1367,"width":189.3,"height":48},"height":48,"width":189.3,"backgroundColor":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","borderColor":"rgb(34, 32, 33)","borderRadius":"12px","fontSize":"14px","fontWeight":"600"}
+PASS after yl-unavailable 1440x900: button height >=44px (measured 48px) {"height":48,"width":189.3}
+PASS after yl-unavailable 1440x900: button inside card bounds, no horizontal overflow {"button":{"top":683.2,"bottom":731.2,"left":1177.7,"right":1367,"width":189.3,"height":48},"yl":{"top":656,"bottom":758.5,"left":300,"right":1392,"width":1092,"height":102.5}}
+PASS after yl-unavailable 1440x900: button does not overlap footer {"buttonBottom":731.2,"ylBottom":758.5,"footerTop":840.5}
+PASS after yl-unavailable 1440x900: separate card radius 24px, gap 24px {"radius":"24px","gap":24,"kids":2,"sibling":true}
+PASS after yl-unavailable 1440x900: black CTA reachable by Tab 
+PASS after yl-unavailable 1440x900: focus-visible ring present (3px outline, offset 2px) {"matchesFocusVisible":true,"outlineStyle":"solid","outlineWidth":"3px","outlineColor":"rgb(56, 126, 231)","outlineOffset":"2px"}
+PASS after yl-unavailable 1440x900: Enter returns to step 1 {"step1AriaCurrent":"step","churchHeadingFound":true,"churchSectionVisible":true,"churchSectionRect":{"top":143.7,"bottom":391},"churchHeadingRect":{"top":143.7,"bottom":172.7},"viewportHeight":900,"headingInViewport":true,"activeElement":{"tag":"INPUT","id":"churchId","text":""},"focusWithinChurchSection":true}
+PASS after yl-unavailable 1440x900: church section 03 visible and scrolled into viewport {"step1AriaCurrent":"step","churchHeadingFound":true,"churchSectionVisible":true,"churchSectionRect":{"top":143.7,"bottom":391},"churchHeadingRect":{"top":143.7,"bottom":172.7},"viewportHeight":900,"headingInViewport":true,"activeElement":{"tag":"INPUT","id":"churchId","text":""},"focusWithinChurchSection":true}
+PASS after yl-unavailable 1440x900: focus lands inside church section (heading or church input) {"tag":"INPUT","id":"churchId","text":""}
+PASS after yl-unavailable 1440x900: step 1 no horizontal overflow 
+PASS after yl-unavailable 1440x900: click returns to step 1 and focuses church section {"step1AriaCurrent":"step","churchHeadingFound":true,"churchSectionVisible":true,"churchSectionRect":{"top":143.7,"bottom":391},"churchHeadingRect":{"top":143.7,"bottom":172.7},"viewportHeight":900,"headingInViewport":true,"activeElement":{"tag":"INPUT","id":"churchId","text":""},"focusWithinChurchSection":true}
+PASS after yl-unavailable 1440x900: no console errors after CTA interaction 
+PASS after yl-unavailable 390x844: no console errors 
+PASS after yl-unavailable 390x844: no horizontal overflow {"overflow":false,"scrollWidth":390,"innerWidth":390}
+PASS after yl-unavailable 390x844: YL card rendered with warning banner copy พื้นที่ผู้นำกลุ่ม (YL)
+
+บทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร
+
+ตรวจสอบข้อมูลคริสตจักร
+PASS after yl-unavailable 390x844: no workspace link; review button present with exact Thai label {"link":false,"button":{"text":"ตรวจสอบข้อมูลคริสตจักร","rect":{"top":394.5,"bottom":442.5,"left":33,"right":357,"width":324,"height":48},"height":48,"width":324,"backgroundColor":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","borderColor":"rgb(34, 32, 33)","borderRadius":"12px","fontSize":"14px","fontWeight":"600"}}
+PASS after yl-unavailable 390x844: black filled button (#222021 bg, #FFFFFF text) {"text":"ตรวจสอบข้อมูลคริสตจักร","rect":{"top":394.5,"bottom":442.5,"left":33,"right":357,"width":324,"height":48},"height":48,"width":324,"backgroundColor":"rgb(34, 32, 33)","color":"rgb(255, 255, 255)","borderColor":"rgb(34, 32, 33)","borderRadius":"12px","fontSize":"14px","fontWeight":"600"}
+PASS after yl-unavailable 390x844: button height >=44px (measured 48px) {"height":48,"width":324}
+PASS after yl-unavailable 390x844: button inside card bounds, no horizontal overflow {"button":{"top":394.5,"bottom":442.5,"left":33,"right":357,"width":324,"height":48},"yl":{"top":286.6,"bottom":459.5,"left":16,"right":374,"width":358,"height":172.9}}
+PASS after yl-unavailable 390x844: button does not overlap footer {"buttonBottom":442.5,"ylBottom":459.5,"footerTop":507.5}
+PASS after yl-unavailable 390x844: separate card radius 20px, gap 20px {"radius":"20px","gap":20,"kids":2,"sibling":true}
+PASS after yl-unavailable 390x844: black CTA reachable by Tab 
+PASS after yl-unavailable 390x844: focus-visible ring present (3px outline, offset 2px) {"matchesFocusVisible":true,"outlineStyle":"solid","outlineWidth":"3px","outlineColor":"rgb(56, 126, 231)","outlineOffset":"2px"}
+PASS after yl-unavailable 390x844: Enter returns to step 1 {"step1AriaCurrent":"step","churchHeadingFound":true,"churchSectionVisible":true,"churchSectionRect":{"top":143.6,"bottom":448},"churchHeadingRect":{"top":143.6,"bottom":169.7},"viewportHeight":844,"headingInViewport":true,"activeElement":{"tag":"INPUT","id":"churchId","text":""},"focusWithinChurchSection":true}
+PASS after yl-unavailable 390x844: church section 03 visible and scrolled into viewport {"step1AriaCurrent":"step","churchHeadingFound":true,"churchSectionVisible":true,"churchSectionRect":{"top":143.6,"bottom":448},"churchHeadingRect":{"top":143.6,"bottom":169.7},"viewportHeight":844,"headingInViewport":true,"activeElement":{"tag":"INPUT","id":"churchId","text":""},"focusWithinChurchSection":true}
+PASS after yl-unavailable 390x844: focus lands inside church section (heading or church input) {"tag":"INPUT","id":"churchId","text":""}
+PASS after yl-unavailable 390x844: step 1 no horizontal overflow 
+PASS after yl-unavailable 390x844: click returns to step 1 and focuses church section {"step1AriaCurrent":"step","churchHeadingFound":true,"churchSectionVisible":true,"churchSectionRect":{"top":143.6,"bottom":448},"churchHeadingRect":{"top":143.6,"bottom":169.7},"viewportHeight":844,"headingInViewport":true,"activeElement":{"tag":"INPUT","id":"churchId","text":""},"focusWithinChurchSection":true}
+PASS after yl-unavailable 390x844: no console errors after CTA interaction 
+DONE 6 shots 58 checks

@@ -1,0 +1,880 @@
+{
+  "card": "THYC-203 addendum",
+  "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+  "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+  "env": "local Next production build (NEXT_PUBLIC_API_URL=http://127.0.0.1:18196) + restored isolated PostgreSQL 17 (port 55796, synthetic fixtures) + real registration-api e2a8aa22 (port 18196); synthetic fixtures only",
+  "checks": [
+    {
+      "name": "after yl 1440x900: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "after yl 1440x900: YL card rendered with ready copy",
+      "ok": true,
+      "detail": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\n\nเข้าสู่พื้นที่ YL"
+    },
+    {
+      "name": "after yl 1440x900: workspace link to /yl/groups, no review button",
+      "ok": true,
+      "detail": "{\"href\":\"/yl/groups\",\"button\":false}"
+    },
+    {
+      "name": "after yl 1440x900: link touch target >=44",
+      "ok": true,
+      "detail": "63.4"
+    },
+    {
+      "name": "after yl 1440x900: YL card own surface + radius",
+      "ok": true,
+      "detail": "{\"backgroundColor\":\"rgb(255, 255, 255)\",\"borderTopWidth\":\"1px\",\"borderTopColor\":\"rgb(230, 217, 198)\",\"borderRadius\":\"24px\",\"boxShadow\":\"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px\"}"
+    },
+    {
+      "name": "after yl 1440x900: YL card does not overlap footer",
+      "ok": true,
+      "detail": "{\"ylBottom\":758.6,\"footerTop\":840.6}"
+    },
+    {
+      "name": "after yl 1440x900: separate card radius 24px, gap 24px",
+      "ok": true,
+      "detail": "{\"radius\":\"24px\",\"gap\":24,\"stackGap\":\"24px\",\"kids\":2,\"sibling\":true}"
+    },
+    {
+      "name": "after yl 390x844: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "after yl 390x844: YL card rendered with ready copy",
+      "ok": true,
+      "detail": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\n\nเข้าสู่พื้นที่ YL"
+    },
+    {
+      "name": "after yl 390x844: workspace link to /yl/groups, no review button",
+      "ok": true,
+      "detail": "{\"href\":\"/yl/groups\",\"button\":false}"
+    },
+    {
+      "name": "after yl 390x844: link touch target >=44",
+      "ok": true,
+      "detail": "63.4"
+    },
+    {
+      "name": "after yl 390x844: YL card own surface + radius",
+      "ok": true,
+      "detail": "{\"backgroundColor\":\"rgb(255, 255, 255)\",\"borderTopWidth\":\"1px\",\"borderTopColor\":\"rgb(230, 217, 198)\",\"borderRadius\":\"20px\",\"boxShadow\":\"rgba(34, 32, 33, 0.05) 0px 10px 28px 0px\"}"
+    },
+    {
+      "name": "after yl 390x844: YL card does not overlap footer",
+      "ok": true,
+      "detail": "{\"ylBottom\":460.1,\"footerTop\":508.1}"
+    },
+    {
+      "name": "after yl 390x844: separate card radius 20px, gap 20px",
+      "ok": true,
+      "detail": "{\"radius\":\"20px\",\"gap\":20,\"stackGap\":\"20px\",\"kids\":2,\"sibling\":true}"
+    },
+    {
+      "name": "after member 1440x900: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after member 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "after member 1440x900: no YL card/heading/link/button",
+      "ok": true,
+      "detail": "{\"yl\":null,\"heading\":false,\"link\":false,\"button\":false}"
+    },
+    {
+      "name": "after member 1440x900: receipt rendered and no empty YL card",
+      "ok": true,
+      "detail": "{\"kids\":1,\"card\":{\"top\":51.4,\"bottom\":759,\"left\":300,\"right\":1392,\"width\":1092,\"height\":707.6}}"
+    },
+    {
+      "name": "after member 390x844: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after member 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "after member 390x844: no YL card/heading/link/button",
+      "ok": true,
+      "detail": "{\"yl\":null,\"heading\":false,\"link\":false,\"button\":false}"
+    },
+    {
+      "name": "after member 390x844: receipt rendered and no empty YL card",
+      "ok": true,
+      "detail": "{\"kids\":1,\"card\":{\"top\":-459,\"bottom\":459.6,\"left\":16,\"right\":374,\"width\":358,\"height\":918.6}}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: YL card rendered with warning banner copy",
+      "ok": true,
+      "detail": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร\n\nตรวจสอบข้อมูลคริสตจักร"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no workspace link; review button present with exact Thai label",
+      "ok": true,
+      "detail": "{\"link\":false,\"button\":{\"text\":\"ตรวจสอบข้อมูลคริสตจักร\",\"rect\":{\"top\":683.2,\"bottom\":731.2,\"left\":1177.7,\"right\":1367,\"width\":189.3,\"height\":48},\"height\":48,\"width\":189.3,\"backgroundColor\":\"rgb(34, 32, 33)\",\"color\":\"rgb(255, 255, 255)\",\"borderColor\":\"rgb(34, 32, 33)\",\"borderRadius\":\"12px\",\"fontSize\":\"14px\",\"fontWeight\":\"600\"}}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: black filled button (#222021 bg, #FFFFFF text)",
+      "ok": true,
+      "detail": "{\"text\":\"ตรวจสอบข้อมูลคริสตจักร\",\"rect\":{\"top\":683.2,\"bottom\":731.2,\"left\":1177.7,\"right\":1367,\"width\":189.3,\"height\":48},\"height\":48,\"width\":189.3,\"backgroundColor\":\"rgb(34, 32, 33)\",\"color\":\"rgb(255, 255, 255)\",\"borderColor\":\"rgb(34, 32, 33)\",\"borderRadius\":\"12px\",\"fontSize\":\"14px\",\"fontWeight\":\"600\"}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: button height >=44px (measured 48px)",
+      "ok": true,
+      "detail": "{\"height\":48,\"width\":189.3}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: button inside card bounds, no horizontal overflow",
+      "ok": true,
+      "detail": "{\"button\":{\"top\":683.2,\"bottom\":731.2,\"left\":1177.7,\"right\":1367,\"width\":189.3,\"height\":48},\"yl\":{\"top\":656,\"bottom\":758.5,\"left\":300,\"right\":1392,\"width\":1092,\"height\":102.5}}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: button does not overlap footer",
+      "ok": true,
+      "detail": "{\"buttonBottom\":731.2,\"ylBottom\":758.5,\"footerTop\":840.5}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: separate card radius 24px, gap 24px",
+      "ok": true,
+      "detail": "{\"radius\":\"24px\",\"gap\":24,\"kids\":2,\"sibling\":true}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: black CTA reachable by Tab",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 1440x900: focus-visible ring present (3px outline, offset 2px)",
+      "ok": true,
+      "detail": "{\"matchesFocusVisible\":true,\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(56, 126, 231)\",\"outlineOffset\":\"2px\"}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: Enter returns to step 1",
+      "ok": true,
+      "detail": "{\"step1AriaCurrent\":\"step\",\"churchHeadingFound\":true,\"churchSectionVisible\":true,\"churchSectionRect\":{\"top\":143.7,\"bottom\":391},\"churchHeadingRect\":{\"top\":143.7,\"bottom\":172.7},\"viewportHeight\":900,\"headingInViewport\":true,\"activeElement\":{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"},\"focusWithinChurchSection\":true}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: church section 03 visible and scrolled into viewport",
+      "ok": true,
+      "detail": "{\"step1AriaCurrent\":\"step\",\"churchHeadingFound\":true,\"churchSectionVisible\":true,\"churchSectionRect\":{\"top\":143.7,\"bottom\":391},\"churchHeadingRect\":{\"top\":143.7,\"bottom\":172.7},\"viewportHeight\":900,\"headingInViewport\":true,\"activeElement\":{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"},\"focusWithinChurchSection\":true}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: focus lands inside church section (heading or church input)",
+      "ok": true,
+      "detail": "{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: step 1 no horizontal overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 1440x900: click returns to step 1 and focuses church section",
+      "ok": true,
+      "detail": "{\"step1AriaCurrent\":\"step\",\"churchHeadingFound\":true,\"churchSectionVisible\":true,\"churchSectionRect\":{\"top\":143.7,\"bottom\":391},\"churchHeadingRect\":{\"top\":143.7,\"bottom\":172.7},\"viewportHeight\":900,\"headingInViewport\":true,\"activeElement\":{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"},\"focusWithinChurchSection\":true}"
+    },
+    {
+      "name": "after yl-unavailable 1440x900: no console errors after CTA interaction",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 390x844: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: YL card rendered with warning banner copy",
+      "ok": true,
+      "detail": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร\n\nตรวจสอบข้อมูลคริสตจักร"
+    },
+    {
+      "name": "after yl-unavailable 390x844: no workspace link; review button present with exact Thai label",
+      "ok": true,
+      "detail": "{\"link\":false,\"button\":{\"text\":\"ตรวจสอบข้อมูลคริสตจักร\",\"rect\":{\"top\":394.5,\"bottom\":442.5,\"left\":33,\"right\":357,\"width\":324,\"height\":48},\"height\":48,\"width\":324,\"backgroundColor\":\"rgb(34, 32, 33)\",\"color\":\"rgb(255, 255, 255)\",\"borderColor\":\"rgb(34, 32, 33)\",\"borderRadius\":\"12px\",\"fontSize\":\"14px\",\"fontWeight\":\"600\"}}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: black filled button (#222021 bg, #FFFFFF text)",
+      "ok": true,
+      "detail": "{\"text\":\"ตรวจสอบข้อมูลคริสตจักร\",\"rect\":{\"top\":394.5,\"bottom\":442.5,\"left\":33,\"right\":357,\"width\":324,\"height\":48},\"height\":48,\"width\":324,\"backgroundColor\":\"rgb(34, 32, 33)\",\"color\":\"rgb(255, 255, 255)\",\"borderColor\":\"rgb(34, 32, 33)\",\"borderRadius\":\"12px\",\"fontSize\":\"14px\",\"fontWeight\":\"600\"}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: button height >=44px (measured 48px)",
+      "ok": true,
+      "detail": "{\"height\":48,\"width\":324}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: button inside card bounds, no horizontal overflow",
+      "ok": true,
+      "detail": "{\"button\":{\"top\":394.5,\"bottom\":442.5,\"left\":33,\"right\":357,\"width\":324,\"height\":48},\"yl\":{\"top\":286.6,\"bottom\":459.5,\"left\":16,\"right\":374,\"width\":358,\"height\":172.9}}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: button does not overlap footer",
+      "ok": true,
+      "detail": "{\"buttonBottom\":442.5,\"ylBottom\":459.5,\"footerTop\":507.5}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: separate card radius 20px, gap 20px",
+      "ok": true,
+      "detail": "{\"radius\":\"20px\",\"gap\":20,\"kids\":2,\"sibling\":true}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: black CTA reachable by Tab",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 390x844: focus-visible ring present (3px outline, offset 2px)",
+      "ok": true,
+      "detail": "{\"matchesFocusVisible\":true,\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(56, 126, 231)\",\"outlineOffset\":\"2px\"}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: Enter returns to step 1",
+      "ok": true,
+      "detail": "{\"step1AriaCurrent\":\"step\",\"churchHeadingFound\":true,\"churchSectionVisible\":true,\"churchSectionRect\":{\"top\":143.6,\"bottom\":448},\"churchHeadingRect\":{\"top\":143.6,\"bottom\":169.7},\"viewportHeight\":844,\"headingInViewport\":true,\"activeElement\":{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"},\"focusWithinChurchSection\":true}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: church section 03 visible and scrolled into viewport",
+      "ok": true,
+      "detail": "{\"step1AriaCurrent\":\"step\",\"churchHeadingFound\":true,\"churchSectionVisible\":true,\"churchSectionRect\":{\"top\":143.6,\"bottom\":448},\"churchHeadingRect\":{\"top\":143.6,\"bottom\":169.7},\"viewportHeight\":844,\"headingInViewport\":true,\"activeElement\":{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"},\"focusWithinChurchSection\":true}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: focus lands inside church section (heading or church input)",
+      "ok": true,
+      "detail": "{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: step 1 no horizontal overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after yl-unavailable 390x844: click returns to step 1 and focuses church section",
+      "ok": true,
+      "detail": "{\"step1AriaCurrent\":\"step\",\"churchHeadingFound\":true,\"churchSectionVisible\":true,\"churchSectionRect\":{\"top\":143.6,\"bottom\":448},\"churchHeadingRect\":{\"top\":143.6,\"bottom\":169.7},\"viewportHeight\":844,\"headingInViewport\":true,\"activeElement\":{\"tag\":\"INPUT\",\"id\":\"churchId\",\"text\":\"\"},\"focusWithinChurchSection\":true}"
+    },
+    {
+      "name": "after yl-unavailable 390x844: no console errors after CTA interaction",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "manifest": [
+    {
+      "file": "thyc203-addendum-after-yl-1440x900.png",
+      "phase": "after",
+      "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-26T08:52:33.176Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "1440×900",
+      "state": "yl",
+      "metrics": {
+        "card": {
+          "top": -63.6,
+          "bottom": 621.2,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 684.8
+        },
+        "yl": {
+          "top": 645.2,
+          "bottom": 758.6,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 113.4
+        },
+        "footer": {
+          "top": 840.6,
+          "bottom": 899.8,
+          "left": 252,
+          "right": 1440,
+          "width": 1188,
+          "height": 59.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "24px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 24,
+        "ylBottomMinusCardBottom": 137.4,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "24px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": "/yl/groups",
+        "linkHeight": 63.4,
+        "linkWidth": 129.8,
+        "button": null,
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\n\nเข้าสู่พื้นที่ YL",
+        "hasYlLink": true,
+        "hasYlButton": false,
+        "hasYlHeading": true,
+        "receiptVisible": true,
+        "ylVisible": true,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "caption": "THYC-203 addendum (After) · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL active + manageGroups · ลิงก์ «เข้าสู่พื้นที่ YL» → /yl/groups (ไม่เปลี่ยน) · 1440×900 · tested Web cabdbe5"
+    },
+    {
+      "file": "thyc203-addendum-after-yl-390x844.png",
+      "phase": "after",
+      "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-26T08:52:35.557Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "390×844",
+      "state": "yl",
+      "metrics": {
+        "card": {
+          "top": -644,
+          "bottom": 251.8,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 895.8
+        },
+        "yl": {
+          "top": 271.8,
+          "bottom": 460.1,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 188.3
+        },
+        "footer": {
+          "top": 508.1,
+          "bottom": 744.3,
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "height": 236.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "20px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 20,
+        "ylBottomMinusCardBottom": 208.3,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "20px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": "/yl/groups",
+        "linkHeight": 63.4,
+        "linkWidth": 324,
+        "button": null,
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มพร้อมใช้งาน\n\nเข้าสู่พื้นที่ YL",
+        "hasYlLink": true,
+        "hasYlButton": false,
+        "hasYlHeading": true,
+        "receiptVisible": true,
+        "ylVisible": true,
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "caption": "THYC-203 addendum (After) · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL active + manageGroups · ลิงก์ «เข้าสู่พื้นที่ YL» → /yl/groups (ไม่เปลี่ยน) · 390×844 · tested Web cabdbe5"
+    },
+    {
+      "file": "thyc203-addendum-after-member-1440x900.png",
+      "phase": "after",
+      "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-26T08:52:37.997Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "1440×900",
+      "state": "member",
+      "metrics": {
+        "card": {
+          "top": 51.4,
+          "bottom": 759,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 707.6
+        },
+        "yl": null,
+        "footer": {
+          "top": 841,
+          "bottom": 900.2,
+          "left": 252,
+          "right": 1440,
+          "width": 1188,
+          "height": 59.2
+        },
+        "stackChildren": 1,
+        "stackDisplay": "flex",
+        "stackGap": "24px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": false,
+        "gap": null,
+        "ylBottomMinusCardBottom": null,
+        "ylStyle": null,
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "button": null,
+        "ylText": "",
+        "hasYlLink": false,
+        "hasYlButton": false,
+        "hasYlHeading": false,
+        "receiptVisible": true,
+        "ylVisible": false,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "caption": "THYC-203 addendum (After) · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · member · ไม่มีการ์ด YL/ช่องว่างว่าง · 1440×900 · tested Web cabdbe5"
+    },
+    {
+      "file": "thyc203-addendum-after-member-390x844.png",
+      "phase": "after",
+      "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-26T08:52:40.386Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "390×844",
+      "state": "member",
+      "metrics": {
+        "card": {
+          "top": -459,
+          "bottom": 459.6,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 918.6
+        },
+        "yl": null,
+        "footer": {
+          "top": 507.6,
+          "bottom": 743.8,
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "height": 236.2
+        },
+        "stackChildren": 1,
+        "stackDisplay": "flex",
+        "stackGap": "20px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": false,
+        "gap": null,
+        "ylBottomMinusCardBottom": null,
+        "ylStyle": null,
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "button": null,
+        "ylText": "",
+        "hasYlLink": false,
+        "hasYlButton": false,
+        "hasYlHeading": false,
+        "receiptVisible": true,
+        "ylVisible": false,
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "caption": "THYC-203 addendum (After) · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · member · ไม่มีการ์ด YL/ช่องว่างว่าง · 390×844 · tested Web cabdbe5"
+    },
+    {
+      "file": "thyc203-addendum-after-yl-unavailable-1440x900.png",
+      "phase": "after",
+      "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-26T08:52:42.779Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "1440×900",
+      "state": "yl-unavailable",
+      "metrics": {
+        "card": {
+          "top": -75.6,
+          "bottom": 632,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 707.6
+        },
+        "yl": {
+          "top": 656,
+          "bottom": 758.5,
+          "left": 300,
+          "right": 1392,
+          "width": 1092,
+          "height": 102.5
+        },
+        "footer": {
+          "top": 840.5,
+          "bottom": 899.6,
+          "left": 252,
+          "right": 1440,
+          "width": 1188,
+          "height": 59.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "24px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 24,
+        "ylBottomMinusCardBottom": 126.5,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "24px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "button": {
+          "text": "ตรวจสอบข้อมูลคริสตจักร",
+          "rect": {
+            "top": 683.2,
+            "bottom": 731.2,
+            "left": 1177.7,
+            "right": 1367,
+            "width": 189.3,
+            "height": 48
+          },
+          "height": 48,
+          "width": 189.3,
+          "backgroundColor": "rgb(34, 32, 33)",
+          "color": "rgb(255, 255, 255)",
+          "borderColor": "rgb(34, 32, 33)",
+          "borderRadius": "12px",
+          "fontSize": "14px",
+          "fontWeight": "600"
+        },
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร\n\nตรวจสอบข้อมูลคริสตจักร",
+        "hasYlLink": false,
+        "hasYlButton": true,
+        "hasYlHeading": true,
+        "receiptVisible": true,
+        "ylVisible": true,
+        "overflow": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "caption": "THYC-203 addendum (After) · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL active ไม่มี manageGroups · banner + ปุ่มดำ «ตรวจสอบข้อมูลคริสตจักร» สูง 48px · 1440×900 · tested Web cabdbe5",
+      "focus": {
+        "matchesFocusVisible": true,
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(56, 126, 231)",
+        "outlineOffset": "2px"
+      },
+      "afterEnter": {
+        "step1AriaCurrent": "step",
+        "churchHeadingFound": true,
+        "churchSectionVisible": true,
+        "churchSectionRect": {
+          "top": 143.7,
+          "bottom": 391
+        },
+        "churchHeadingRect": {
+          "top": 143.7,
+          "bottom": 172.7
+        },
+        "viewportHeight": 900,
+        "headingInViewport": true,
+        "activeElement": {
+          "tag": "INPUT",
+          "id": "churchId",
+          "text": ""
+        },
+        "focusWithinChurchSection": true
+      },
+      "afterClick": {
+        "step1AriaCurrent": "step",
+        "churchHeadingFound": true,
+        "churchSectionVisible": true,
+        "churchSectionRect": {
+          "top": 143.7,
+          "bottom": 391
+        },
+        "churchHeadingRect": {
+          "top": 143.7,
+          "bottom": 172.7
+        },
+        "viewportHeight": 900,
+        "headingInViewport": true,
+        "activeElement": {
+          "tag": "INPUT",
+          "id": "churchId",
+          "text": ""
+        },
+        "focusWithinChurchSection": true
+      }
+    },
+    {
+      "file": "thyc203-addendum-after-yl-unavailable-390x844.png",
+      "phase": "after",
+      "testedWeb": "cabdbe58d697a1ba0d8ac7fa6836d3e595da4eec",
+      "testedApi": "e2a8aa2220f148c331aaa6f954a648da137706ad",
+      "dateUtc": "2026-12-26T08:52:47.278Z",
+      "route": "/",
+      "step": "3 ใบเสร็จสมัครค่าย",
+      "viewport": "390×844",
+      "state": "yl-unavailable",
+      "metrics": {
+        "card": {
+          "top": -652,
+          "bottom": 266.6,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 918.6
+        },
+        "yl": {
+          "top": 286.6,
+          "bottom": 459.5,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 172.9
+        },
+        "footer": {
+          "top": 507.5,
+          "bottom": 743.7,
+          "left": 0,
+          "right": 390,
+          "width": 390,
+          "height": 236.2
+        },
+        "stackChildren": 2,
+        "stackDisplay": "flex",
+        "stackGap": "20px",
+        "ylInsideCard": false,
+        "ylIsSiblingOfCard": true,
+        "gap": 20,
+        "ylBottomMinusCardBottom": 192.9,
+        "ylStyle": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopWidth": "1px",
+          "borderTopColor": "rgb(230, 217, 198)",
+          "borderRadius": "20px",
+          "boxShadow": "rgba(34, 32, 33, 0.05) 0px 10px 28px 0px"
+        },
+        "linkHref": null,
+        "linkHeight": null,
+        "linkWidth": null,
+        "button": {
+          "text": "ตรวจสอบข้อมูลคริสตจักร",
+          "rect": {
+            "top": 394.5,
+            "bottom": 442.5,
+            "left": 33,
+            "right": 357,
+            "width": 324,
+            "height": 48
+          },
+          "height": 48,
+          "width": 324,
+          "backgroundColor": "rgb(34, 32, 33)",
+          "color": "rgb(255, 255, 255)",
+          "borderColor": "rgb(34, 32, 33)",
+          "borderRadius": "12px",
+          "fontSize": "14px",
+          "fontWeight": "600"
+        },
+        "ylText": "พื้นที่ผู้นำกลุ่ม (YL)\n\nบทบาทผู้นำกลุ่ม (YL) · สิทธิ์จัดการกลุ่มยังไม่พร้อม กรุณาตรวจสอบข้อมูลคริสตจักร\n\nตรวจสอบข้อมูลคริสตจักร",
+        "hasYlLink": false,
+        "hasYlButton": true,
+        "hasYlHeading": true,
+        "receiptVisible": true,
+        "ylVisible": true,
+        "overflow": false,
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "caption": "THYC-203 addendum (After) · / ขั้นที่ 3 «ใบเสร็จสมัครค่าย» · YL active ไม่มี manageGroups · banner + ปุ่มดำ «ตรวจสอบข้อมูลคริสตจักร» สูง 48px · 390×844 · tested Web cabdbe5",
+      "focus": {
+        "matchesFocusVisible": true,
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(56, 126, 231)",
+        "outlineOffset": "2px"
+      },
+      "afterEnter": {
+        "step1AriaCurrent": "step",
+        "churchHeadingFound": true,
+        "churchSectionVisible": true,
+        "churchSectionRect": {
+          "top": 143.6,
+          "bottom": 448
+        },
+        "churchHeadingRect": {
+          "top": 143.6,
+          "bottom": 169.7
+        },
+        "viewportHeight": 844,
+        "headingInViewport": true,
+        "activeElement": {
+          "tag": "INPUT",
+          "id": "churchId",
+          "text": ""
+        },
+        "focusWithinChurchSection": true
+      },
+      "afterClick": {
+        "step1AriaCurrent": "step",
+        "churchHeadingFound": true,
+        "churchSectionVisible": true,
+        "churchSectionRect": {
+          "top": 143.6,
+          "bottom": 448
+        },
+        "churchHeadingRect": {
+          "top": 143.6,
+          "bottom": 169.7
+        },
+        "viewportHeight": 844,
+        "headingInViewport": true,
+        "activeElement": {
+          "tag": "INPUT",
+          "id": "churchId",
+          "text": ""
+        },
+        "focusWithinChurchSection": true
+      }
+    }
+  ],
+  "networkLog": [
+    {
+      "flow": "yl 1440x900",
+      "requests": [
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        }
+      ]
+    },
+    {
+      "flow": "yl 390x844",
+      "requests": [
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        }
+      ]
+    },
+    {
+      "flow": "yl-unavailable 1440x900",
+      "requests": [
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        }
+      ]
+    },
+    {
+      "flow": "yl-unavailable 390x844",
+      "requests": [
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/profile"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        },
+        {
+          "status": 200,
+          "method": "GET",
+          "path": "/v1/registration/yl-access"
+        }
+      ]
+    }
+  ]
+}
