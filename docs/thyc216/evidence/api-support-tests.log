@@ -1,0 +1,43 @@
+=== RUN   TestConcurrentCreateRespectsMaxOpen
+    concurrency_notify_fix_test.go:78: concurrent creates: successes=1 open=5
+--- PASS: TestConcurrentCreateRespectsMaxOpen (0.46s)
+=== RUN   TestStaffReplyCreatesNoNotificationAndWorkerNeverSends
+--- PASS: TestStaffReplyCreatesNoNotificationAndWorkerNeverSends (0.14s)
+=== RUN   TestRetiredWorkerIgnoresLegacyPendingFailedAndSendingRows
+--- PASS: TestRetiredWorkerIgnoresLegacyPendingFailedAndSendingRows (0.18s)
+=== RUN   TestSupportLifecycleSharedQueueAndUnread
+--- PASS: TestSupportLifecycleSharedQueueAndUnread (0.19s)
+=== RUN   TestSupportIdempotencyAndValidation
+--- PASS: TestSupportIdempotencyAndValidation (0.14s)
+=== RUN   TestSupportRoleSecurityAndAuditRollback
+--- PASS: TestSupportRoleSecurityAndAuditRollback (0.15s)
+=== RUN   TestSupportConcurrencyNoLostMessagesOrBadClose
+--- PASS: TestSupportConcurrencyNoLostMessagesOrBadClose (0.15s)
+=== RUN   TestSupportRateLimits
+--- PASS: TestSupportRateLimits (0.30s)
+=== RUN   TestSupportValidation
+=== RUN   TestSupportValidation/subject_4_rejected
+=== RUN   TestSupportValidation/subject_5_accepted
+=== RUN   TestSupportValidation/subject_100_accepted
+=== RUN   TestSupportValidation/subject_101_rejected
+=== RUN   TestSupportValidation/subject_control_rejected
+=== RUN   TestSupportValidation/body_blank_rejected
+=== RUN   TestSupportValidation/body_1_accepted
+=== RUN   TestSupportValidation/body_2000_accepted
+=== RUN   TestSupportValidation/body_2001_rejected
+=== RUN   TestSupportValidation/body_control_rejected
+=== RUN   TestSupportValidation/bad_category_rejected
+--- PASS: TestSupportValidation (0.00s)
+    --- PASS: TestSupportValidation/subject_4_rejected (0.00s)
+    --- PASS: TestSupportValidation/subject_5_accepted (0.00s)
+    --- PASS: TestSupportValidation/subject_100_accepted (0.00s)
+    --- PASS: TestSupportValidation/subject_101_rejected (0.00s)
+    --- PASS: TestSupportValidation/subject_control_rejected (0.00s)
+    --- PASS: TestSupportValidation/body_blank_rejected (0.00s)
+    --- PASS: TestSupportValidation/body_1_accepted (0.00s)
+    --- PASS: TestSupportValidation/body_2000_accepted (0.00s)
+    --- PASS: TestSupportValidation/body_2001_rejected (0.00s)
+    --- PASS: TestSupportValidation/body_control_rejected (0.00s)
+    --- PASS: TestSupportValidation/bad_category_rejected (0.00s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/support	3.110s

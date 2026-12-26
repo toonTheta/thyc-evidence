@@ -1,0 +1,8 @@
+PASS BEFORE 390x844 old helper text visible :: visible=mobile text="ผู้สมัครจะได้รับอีเมลแจ้งเตือน" clipped=false overflow=false
+SHOT before-staff-support-reply-390x844.png
+PASS BEFORE 1440x900 old helper text visible :: visible=desktop text="ผู้สมัครจะได้รับการแจ้งเตือนทางอีเมลเมื่อส่งคำตอบ" clipped=false overflow=false
+SHOT before-staff-support-reply-1440x900.png
+PASS AFTER 390x844 new helper text visible, old promise absent :: visible=mobile text="ผู้สมัครจะเห็นในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน" clipped=false overflow=false oldTextInDom=false
+SHOT after-staff-support-reply-390x844.png
+PASS AFTER 1440x900 new helper text visible, old promise absent :: visible=desktop text="ผู้สมัครจะเห็นคำตอบนี้ในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน" clipped=false overflow=false oldTextInDom=false
+SHOT after-staff-support-reply-1440x900.png

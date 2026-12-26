@@ -1,0 +1,5 @@
+ok  	github.com/Thai-YC/registration-api/internal/support	3.306s
+ok  	github.com/Thai-YC/registration-api/internal/email	1.196s
+ok  	github.com/Thai-YC/registration-api/internal/config	1.166s
+ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	2.781s
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	21.461s

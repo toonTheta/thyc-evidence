@@ -1,0 +1,11 @@
+ok  	github.com/Thai-YC/registration-api/internal/support	2.200s
+ok  	github.com/Thai-YC/registration-api/internal/email	0.161s
+ok  	github.com/Thai-YC/registration-api/internal/config	0.125s
+?   	github.com/Thai-YC/registration-api/cmd/api	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/endorsement-pdf	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/expiry	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/file-scan	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/mcp-admin	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/reference-codes	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/staff	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/workshop	[no test files]

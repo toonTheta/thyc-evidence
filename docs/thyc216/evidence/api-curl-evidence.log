@@ -1,0 +1,22 @@
+# THYC-216 real curl evidence
+# Date: 2026-12-26T05:38:59Z UTC
+# API rev: d05e8ddce05cde66d813a2b0897f317ea2345cbc (local build, 127.0.0.1:18218)
+# Environment: local isolated PostgreSQL registration_thyc215 (127.0.0.1:55692), synthetic staff/applicant/ticket only
+# Synthetic ticket: 21600000-0000-4000-8000-000000000101 (applicant email verified)
+
+## 1. Staff login (password passed via stdin; access token redacted)
+curl -sS -X POST http://127.0.0.1:18218/v1/staff/auth/login -H "Origin: http://127.0.0.1:4239" -H "Content-Type: application/json" --data-binary @-   # password from protected file
+HTTP 200; response body: {"accessToken":"<REDACTED>", ...} (redacted; login succeeded: yes)
+
+## 2. Staff replies to the applicant ticket (real endpoint)
+curl -sS -X POST http://127.0.0.1:18218/v1/staff/tickets/21600000-0000-4000-8000-000000000101/messages -H "Origin: http://127.0.0.1:4239" -H "Authorization: Bearer <REDACTED>" -H "Content-Type: application/json" -H "Idempotency-Key: 21600000-0000-4000-8000-000000000902" --data-binary '{"body":"ตรวจยอดให้แล้วครับ ดูรายละเอียดได้ในกล่องข้อความนี้"}'
+HTTP 200
+Observed response (trimmed): {"ticket": {"id": "21600000-0000-4000-8000-000000000101", "status": "waiting_applicant", "version": 3}, "messages": [{"id": 1, "authorKind": "applicant", "authorRole": null, "body": "สวัสดีครับ ผมโอนค่าลงทะเบียนแล้ว ต้องส่งหลักฐานเพิ่มไหมครับ", "mine": false}, {"id": 2, "authorKind": "staff", "authorRole": "admissions", "body": "ตรวจยอดให้แล้วครับ ดูรายละเอียดได้ในกล่องข้อความนี้", "mine": true}, {"id": 3, "authorKind": "staff", "authorRole": "admissions", "body": "ตรวจยอดให้แล้วครับ ดูรายละเอียดได้ในกล่องข้อความนี้", "mine": true}]}
+support_notifications rows for ticket BEFORE=0 AFTER=0
+EXPECTED: HTTP 200, staff message committed in thread, 0 new support_notifications rows
+RESULT: PASS
+
+## 3. Legacy pending/failed/sending rows
+Covered by Go integration test TestRetiredWorkerIgnoresLegacyPendingFailedAndSendingRows (evidence/thyc216/api-support-tests.log): worker.DeliverDue/Run never calls SendSupportReply and leaves legacy rows untouched. Production main does not start the worker.
+
+Cleanup: local API/Postgres/web processes are isolated synthetic test instances; no production access.

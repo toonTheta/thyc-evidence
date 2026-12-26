@@ -1,0 +1,152 @@
+{
+  "ticket": "THYC-216",
+  "webSha": "05ba936a0b7e90f971c5f03b8a67486b2a8a9a59",
+  "baseSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+  "beforeUrl": "http://127.0.0.1:4238",
+  "afterUrl": "http://127.0.0.1:4239",
+  "apiUrl": "http://127.0.0.1:18218",
+  "env": "local production builds + local API build (THYC-216) on 18218 + isolated local PostgreSQL registration_thyc215 (55692) + synthetic ticket 21600000-0000-4000-8000-000000000101; browser Chromium headless; no reply sent",
+  "testedAt": "2026-12-26T05:38:59.068Z",
+  "checks": [
+    {
+      "name": "BEFORE 390x844 old helper text visible",
+      "ok": true,
+      "detail": "visible=mobile text=\"ผู้สมัครจะได้รับอีเมลแจ้งเตือน\" clipped=false overflow=false"
+    },
+    {
+      "name": "BEFORE 1440x900 old helper text visible",
+      "ok": true,
+      "detail": "visible=desktop text=\"ผู้สมัครจะได้รับการแจ้งเตือนทางอีเมลเมื่อส่งคำตอบ\" clipped=false overflow=false"
+    },
+    {
+      "name": "AFTER 390x844 new helper text visible, old promise absent",
+      "ok": true,
+      "detail": "visible=mobile text=\"ผู้สมัครจะเห็นในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน\" clipped=false overflow=false oldTextInDom=false"
+    },
+    {
+      "name": "AFTER 1440x900 new helper text visible, old promise absent",
+      "ok": true,
+      "detail": "visible=desktop text=\"ผู้สมัครจะเห็นคำตอบนี้ในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน\" clipped=false overflow=false oldTextInDom=false"
+    }
+  ],
+  "shots": [
+    {
+      "file": "before-staff-support-reply-390x844.png",
+      "scope": "before",
+      "viewport": "390x844",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "helperText": "ผู้สมัครจะได้รับอีเมลแจ้งเตือน",
+      "url": "/staff/messages/21600000-0000-4000-8000-000000000101",
+      "state": "staff thread with applicant question, reply composer visible, no message sent"
+    },
+    {
+      "file": "before-staff-support-reply-1440x900.png",
+      "scope": "before",
+      "viewport": "1440x900",
+      "webSha": "23ee9dd0b2d393ed237de002f376e77d18c0280a",
+      "helperText": "ผู้สมัครจะได้รับการแจ้งเตือนทางอีเมลเมื่อส่งคำตอบ",
+      "url": "/staff/messages/21600000-0000-4000-8000-000000000101",
+      "state": "staff thread with applicant question, reply composer visible, no message sent"
+    },
+    {
+      "file": "after-staff-support-reply-390x844.png",
+      "scope": "after",
+      "viewport": "390x844",
+      "webSha": "05ba936a0b7e90f971c5f03b8a67486b2a8a9a59",
+      "helperText": "ผู้สมัครจะเห็นในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+      "url": "/staff/messages/21600000-0000-4000-8000-000000000101",
+      "state": "staff thread with applicant question, reply composer visible, no message sent"
+    },
+    {
+      "file": "after-staff-support-reply-1440x900.png",
+      "scope": "after",
+      "viewport": "1440x900",
+      "webSha": "05ba936a0b7e90f971c5f03b8a67486b2a8a9a59",
+      "helperText": "ผู้สมัครจะเห็นคำตอบนี้ในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+      "url": "/staff/messages/21600000-0000-4000-8000-000000000101",
+      "state": "staff thread with applicant question, reply composer visible, no message sent"
+    }
+  ],
+  "metrics": {
+    "before": {
+      "390x844": {
+        "desktopText": "ผู้สมัครจะได้รับการแจ้งเตือนทางอีเมลเมื่อส่งคำตอบ",
+        "mobileText": "ผู้สมัครจะได้รับอีเมลแจ้งเตือน",
+        "desktopVisible": false,
+        "mobileVisible": true,
+        "helperText": "ผู้สมัครจะได้รับอีเมลแจ้งเตือน",
+        "helperRect": {
+          "x": 35,
+          "y": 638.4,
+          "width": 151.5,
+          "height": 21,
+          "bottom": 659.4
+        },
+        "helperParentWidth": 320,
+        "helperClipped": false,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflow": false
+      },
+      "1440x900": {
+        "desktopText": "ผู้สมัครจะได้รับการแจ้งเตือนทางอีเมลเมื่อส่งคำตอบ",
+        "mobileText": "ผู้สมัครจะได้รับอีเมลแจ้งเตือน",
+        "desktopVisible": true,
+        "mobileVisible": false,
+        "helperText": "ผู้สมัครจะได้รับการแจ้งเตือนทางอีเมลเมื่อส่งคำตอบ",
+        "helperRect": {
+          "x": 787,
+          "y": 614,
+          "width": 262.4,
+          "height": 21,
+          "bottom": 635
+        },
+        "helperParentWidth": 572,
+        "helperClipped": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "overflow": false
+      }
+    },
+    "after": {
+      "390x844": {
+        "desktopText": "ผู้สมัครจะเห็นคำตอบนี้ในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+        "mobileText": "ผู้สมัครจะเห็นในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+        "desktopVisible": false,
+        "mobileVisible": true,
+        "helperText": "ผู้สมัครจะเห็นในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+        "helperRect": {
+          "x": 35,
+          "y": 638.4,
+          "width": 249,
+          "height": 21,
+          "bottom": 659.4
+        },
+        "helperParentWidth": 320,
+        "helperClipped": false,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflow": false
+      },
+      "1440x900": {
+        "desktopText": "ผู้สมัครจะเห็นคำตอบนี้ในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+        "mobileText": "ผู้สมัครจะเห็นในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+        "desktopVisible": true,
+        "mobileVisible": false,
+        "helperText": "ผู้สมัครจะเห็นคำตอบนี้ในกล่องข้อความ ไม่มีอีเมลแจ้งเตือน",
+        "helperRect": {
+          "x": 787,
+          "y": 614,
+          "width": 294.2,
+          "height": 21,
+          "bottom": 635
+        },
+        "helperParentWidth": 572,
+        "helperClipped": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "overflow": false
+      }
+    }
+  }
+}
