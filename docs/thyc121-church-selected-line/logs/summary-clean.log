@@ -1,0 +1,12 @@
+== install ==
+install_exit=0
+== test ==
+test_exit=0
+== typecheck ==
+typecheck_exit=0
+== lint ==
+lint_exit=0
+== sitemap:check ==
+sitemap_exit=0
+== build ==
+build_exit=0

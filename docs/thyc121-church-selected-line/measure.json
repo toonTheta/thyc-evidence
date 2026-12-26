@@ -1,0 +1,6014 @@
+[
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "unselected",
+    "file": "before-unselected-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2762,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 313.3,
+      "bottom": 745.98
+    },
+    "nextCardTop": 765.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "selected",
+    "file": "before-selected-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2762,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 313.3,
+      "bottom": 745.98
+    },
+    "nextCardTop": 765.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "bodyExact": true
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "search กรุงเทพ -> pick โรงเรียนกรุงเทพคริสเตียนวิทยาลัย"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "changed",
+    "file": "before-changed-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2762,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 313.3,
+      "bottom": 745.98
+    },
+    "nextCardTop": 765.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "คริสตจักรพระพร",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: คริสตจักรพระพร",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: คริสตจักรพระพร",
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%9E%E0%B8%A3%E0%B8%B0",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick first church, then search พระ -> pick คริสตจักรพระพร"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "cleared",
+    "file": "before-cleared-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2762,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 313.3,
+      "bottom": 745.98
+    },
+    "nextCardTop": 765.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick church, then clear search input"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "unselected-error",
+    "file": "before-unselected-error-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2874,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 346.09,
+      "bottom": 778.78
+    },
+    "nextCardTop": 798.78,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 724.98,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": null,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "click บันทึกร่าง with empty church"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "selected-error",
+    "file": "before-selected-error-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2874,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 346.09,
+      "bottom": 778.78
+    },
+    "nextCardTop": 798.78,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัยกรุณาเลือกคริสตจักร",
+      "bodyExact": true
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 724.98,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": 101,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "pick church, stub profile POST returns 422 churchId error"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "unselected",
+    "file": "before-unselected-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3686,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 354.39,
+      "bottom": 768.02
+    },
+    "nextCardTop": 788.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "selected",
+    "file": "before-selected-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3686,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 354.39,
+      "bottom": 768.02
+    },
+    "nextCardTop": 788.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "bodyExact": true
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "search กรุงเทพ -> pick โรงเรียนกรุงเทพคริสเตียนวิทยาลัย"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "changed",
+    "file": "before-changed-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3686,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 354.39,
+      "bottom": 768.02
+    },
+    "nextCardTop": 788.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "คริสตจักรพระพร",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: คริสตจักรพระพร",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: คริสตจักรพระพร",
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%9E%E0%B8%A3%E0%B8%B0",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick first church, then search พระ -> pick คริสตจักรพระพร"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "cleared",
+    "file": "before-cleared-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3686,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 354.39,
+      "bottom": 768.02
+    },
+    "nextCardTop": 788.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick church, then clear search input"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "unselected-error",
+    "file": "before-unselected-error-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3797,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 387.19,
+      "bottom": 800.81
+    },
+    "nextCardTop": 820.81,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 755.02,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": null,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "click บันทึกร่าง with empty church"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "selected-error",
+    "file": "before-selected-error-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3797,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 387.19,
+      "bottom": 800.81
+    },
+    "nextCardTop": 820.81,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัยกรุณาเลือกคริสตจักร",
+      "bodyExact": true
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 755.02,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": 101,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "pick church, stub profile POST returns 422 churchId error"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "unselected",
+    "file": "before-unselected-320x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3838,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 378.19,
+      "bottom": 791.86
+    },
+    "nextCardTop": 811.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "selected",
+    "file": "before-selected-320x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3838,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 378.19,
+      "bottom": 791.86
+    },
+    "nextCardTop": 811.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "bodyExact": true
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "search กรุงเทพ -> pick โรงเรียนกรุงเทพคริสเตียนวิทยาลัย"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "changed",
+    "file": "before-changed-320x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3838,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 378.19,
+      "bottom": 791.86
+    },
+    "nextCardTop": 811.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "คริสตจักรพระพร",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: คริสตจักรพระพร",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: คริสตจักรพระพร",
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%9E%E0%B8%A3%E0%B8%B0",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick first church, then search พระ -> pick คริสตจักรพระพร"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "cleared",
+    "file": "before-cleared-320x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3838,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 378.19,
+      "bottom": 791.86
+    },
+    "nextCardTop": 811.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick church, then clear search input"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "unselected-error",
+    "file": "before-unselected-error-320x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3949,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 410.98,
+      "bottom": 824.66
+    },
+    "nextCardTop": 844.66,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 778.86,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": null,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "click บันทึกร่าง with empty church"
+  },
+  {
+    "phase": "before",
+    "sha": "f43057de1cc689768ed4b780c82a18b33796643e",
+    "state": "selected-error",
+    "file": "before-selected-error-320x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3949,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 410.98,
+      "bottom": 824.66
+    },
+    "nextCardTop": 844.66,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 1,
+      "index": 71,
+      "snippet": "ะบุเองค้นหาคริสตจักรเลือกแล้ว: โรงเรียนกรุงเทพคริสเตียนวิทยาลัยกรุณาเลือกคริสตจักร",
+      "bodyExact": true
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 778.86,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": 101,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "pick church, stub profile POST returns 422 churchId error"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "unselected",
+    "file": "after-unselected-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2762,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 313.3,
+      "bottom": 745.98
+    },
+    "nextCardTop": 765.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": "church-help",
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "selected",
+    "file": "after-selected-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2736,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 287.3,
+      "bottom": 719.98
+    },
+    "nextCardTop": 739.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "search กรุงเทพ -> pick โรงเรียนกรุงเทพคริสเตียนวิทยาลัย"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "changed",
+    "file": "after-changed-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2736,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 287.3,
+      "bottom": 719.98
+    },
+    "nextCardTop": 739.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "คริสตจักรพระพร",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%9E%E0%B8%A3%E0%B8%B0",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick first church, then search พระ -> pick คริสตจักรพระพร"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "cleared",
+    "file": "after-cleared-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2762,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 313.3,
+      "bottom": 745.98
+    },
+    "nextCardTop": 765.98,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": "church-help",
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick church, then clear search input"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "unselected-error",
+    "file": "after-unselected-error-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2874,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 346.09,
+      "bottom": 778.78
+    },
+    "nextCardTop": 798.78,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": "church-error church-help",
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 692.98,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 724.98,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": null,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "click บันทึกร่าง with empty church"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "selected-error",
+    "file": "after-selected-error-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 2848,
+    "churchRootPresent": true,
+    "card": {
+      "top": 432.69,
+      "w": 1092,
+      "h": 320.09,
+      "bottom": 752.78
+    },
+    "nextCardTop": 772.78,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 542.48,
+      "h": 52
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 636.98,
+      "bottom": 686.98,
+      "w": 1026,
+      "h": 50,
+      "ariaDescribedby": "church-error",
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 698.98,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": 101,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "pick church, stub profile POST returns 422 churchId error"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "unselected",
+    "file": "after-unselected-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3686,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 354.39,
+      "bottom": 768.02
+    },
+    "nextCardTop": 788.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": "church-help",
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "selected",
+    "file": "after-selected-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3660,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 328.39,
+      "bottom": 742.02
+    },
+    "nextCardTop": 762.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "search กรุงเทพ -> pick โรงเรียนกรุงเทพคริสเตียนวิทยาลัย"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "changed",
+    "file": "after-changed-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3660,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 328.39,
+      "bottom": 742.02
+    },
+    "nextCardTop": 762.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "คริสตจักรพระพร",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%9E%E0%B8%A3%E0%B8%B0",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick first church, then search พระ -> pick คริสตจักรพระพร"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "cleared",
+    "file": "after-cleared-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3686,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 354.39,
+      "bottom": 768.02
+    },
+    "nextCardTop": 788.02,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": "church-help",
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick church, then clear search input"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "unselected-error",
+    "file": "after-unselected-error-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3797,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 387.19,
+      "bottom": 800.81
+    },
+    "nextCardTop": 820.81,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": "church-error church-help",
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 723.02,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 755.02,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": null,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "click บันทึกร่าง with empty church"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "selected-error",
+    "file": "after-selected-error-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 3771,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.63,
+      "w": 358,
+      "h": 361.19,
+      "bottom": 774.81
+    },
+    "nextCardTop": 794.81,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 508.52,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 667.02,
+      "bottom": 717.02,
+      "w": 320,
+      "h": 50,
+      "ariaDescribedby": "church-error",
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 729.02,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": 101,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "pick church, stub profile POST returns 422 churchId error"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "unselected",
+    "file": "after-unselected-320x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3838,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 378.19,
+      "bottom": 791.86
+    },
+    "nextCardTop": 811.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": "church-help",
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "selected",
+    "file": "after-selected-320x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3812,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 352.19,
+      "bottom": 765.86
+    },
+    "nextCardTop": 785.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "search กรุงเทพ -> pick โรงเรียนกรุงเทพคริสเตียนวิทยาลัย"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "changed",
+    "file": "after-changed-320x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3812,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 352.19,
+      "bottom": 765.86
+    },
+    "nextCardTop": 785.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "คริสตจักรพระพร",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%9E%E0%B8%A3%E0%B8%B0",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick first church, then search พระ -> pick คริสตจักรพระพร"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "cleared",
+    "file": "after-cleared-320x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3838,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 378.19,
+      "bottom": 791.86
+    },
+    "nextCardTop": 811.86,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": "church-help",
+      "ariaInvalid": null,
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 0,
+      "text": null,
+      "role": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromPrevious": null
+    },
+    "helpAfterErrorOrInput": null,
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      }
+    ],
+    "action": "pick church, then clear search input"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "unselected-error",
+    "file": "after-unselected-error-320x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3949,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 410.98,
+      "bottom": 824.66
+    },
+    "nextCardTop": 844.66,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": "church-error church-help",
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 1,
+      "text": "เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง”",
+      "visible": true,
+      "top": 746.86,
+      "h": 20,
+      "gapFromInput": 6
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 778.86,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": null,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "click บันทึกร่าง with empty church"
+  },
+  {
+    "phase": "after",
+    "sha": "852c910f648ac1a43f2717f7c3aed63638d2a38e",
+    "state": "selected-error",
+    "file": "after-selected-error-320x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 320,
+      "h": 844
+    },
+    "overflowX": false,
+    "scrollWidth": 320,
+    "docHeight": 3923,
+    "churchRootPresent": true,
+    "card": {
+      "top": 413.67,
+      "w": 288,
+      "h": 384.98,
+      "bottom": 798.66
+    },
+    "nextCardTop": 818.66,
+    "cardGapToNext": 20,
+    "mode": {
+      "value": "search",
+      "top": 532.36,
+      "h": 116
+    },
+    "input": {
+      "value": "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
+      "placeholder": "พิมพ์ชื่อคริสตจักรอย่างน้อย 2 ตัวอักษร",
+      "top": 690.86,
+      "bottom": 740.86,
+      "w": 250,
+      "h": 50,
+      "ariaDescribedby": "church-error",
+      "ariaInvalid": "true",
+      "ariaExpanded": "false",
+      "role": "combobox"
+    },
+    "help": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "top": null,
+      "h": null,
+      "gapFromInput": null
+    },
+    "selectedLine": {
+      "count": 0,
+      "index": -1,
+      "snippet": null,
+      "bodyExact": false
+    },
+    "error": {
+      "count": 1,
+      "text": "กรุณาเลือกคริสตจักร",
+      "role": "alert",
+      "visible": true,
+      "top": 752.86,
+      "h": 20.8,
+      "gapFromPrevious": 12
+    },
+    "helpAfterErrorOrInput": 12,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "body": {},
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/churchs?q=%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+        "body": null,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/profile",
+        "body": {
+          "profile": {
+            "firstName": "",
+            "lastName": "",
+            "nickname": "",
+            "birthDate": "1990-01-01",
+            "maritalStatus": "",
+            "gender": "",
+            "phone": "",
+            "lineId": "",
+            "workDeptId": null,
+            "occupationOther": "",
+            "addressLine": "",
+            "provinceId": null,
+            "amphureId": null,
+            "districtId": null,
+            "postalCode": "",
+            "country": "",
+            "churchId": 101,
+            "churchOther": "",
+            "foodAllergies": ""
+          },
+          "intent": "draft",
+          "nationalIdConsent": false
+        },
+        "status": 422
+      }
+    ],
+    "action": "pick church, stub profile POST returns 422 churchId error"
+  }
+]

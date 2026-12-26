@@ -1,0 +1,37 @@
+before unselected 1440x900 value= "" help= 1 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before selected 1440x900 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 1 selectedLine= 1 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before changed 1440x900 value= "คริสตจักรพระพร" help= 1 selectedLine= 1 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before cleared 1440x900 value= "" help= 1 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before unselected-error 1440x900 value= "" help= 1 selectedLine= 0 err= 1 describedby= null invalid= true gapInputNext= 6 overflow= false
+before selected-error 1440x900 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 1 selectedLine= 1 err= 1 describedby= null invalid= true gapInputNext= 6 overflow= false
+before unselected 390x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before selected 390x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 1 selectedLine= 1 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before changed 390x844 value= "คริสตจักรพระพร" help= 1 selectedLine= 1 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before cleared 390x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before unselected-error 390x844 value= "" help= 1 selectedLine= 0 err= 1 describedby= null invalid= true gapInputNext= 6 overflow= false
+before selected-error 390x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 1 selectedLine= 1 err= 1 describedby= null invalid= true gapInputNext= 6 overflow= false
+before unselected 320x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before selected 320x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 1 selectedLine= 1 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before changed 320x844 value= "คริสตจักรพระพร" help= 1 selectedLine= 1 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before cleared 320x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= 6 overflow= false
+before unselected-error 320x844 value= "" help= 1 selectedLine= 0 err= 1 describedby= null invalid= true gapInputNext= 6 overflow= false
+before selected-error 320x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 1 selectedLine= 1 err= 1 describedby= null invalid= true gapInputNext= 6 overflow= false
+after unselected 1440x900 value= "" help= 1 selectedLine= 0 err= 0 describedby= "church-help" invalid= null gapInputNext= 6 overflow= false
+after selected 1440x900 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 0 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= null overflow= false
+after changed 1440x900 value= "คริสตจักรพระพร" help= 0 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= null overflow= false
+after cleared 1440x900 value= "" help= 1 selectedLine= 0 err= 0 describedby= "church-help" invalid= null gapInputNext= 6 overflow= false
+after unselected-error 1440x900 value= "" help= 1 selectedLine= 0 err= 1 describedby= "church-error church-help" invalid= true gapInputNext= 6 overflow= false
+after selected-error 1440x900 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 0 selectedLine= 0 err= 1 describedby= "church-error" invalid= true gapInputNext= 12 overflow= false
+after unselected 390x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= "church-help" invalid= null gapInputNext= 6 overflow= false
+after selected 390x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 0 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= null overflow= false
+after changed 390x844 value= "คริสตจักรพระพร" help= 0 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= null overflow= false
+after cleared 390x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= "church-help" invalid= null gapInputNext= 6 overflow= false
+after unselected-error 390x844 value= "" help= 1 selectedLine= 0 err= 1 describedby= "church-error church-help" invalid= true gapInputNext= 6 overflow= false
+after selected-error 390x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 0 selectedLine= 0 err= 1 describedby= "church-error" invalid= true gapInputNext= 12 overflow= false
+after unselected 320x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= "church-help" invalid= null gapInputNext= 6 overflow= false
+after selected 320x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 0 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= null overflow= false
+after changed 320x844 value= "คริสตจักรพระพร" help= 0 selectedLine= 0 err= 0 describedby= null invalid= null gapInputNext= null overflow= false
+after cleared 320x844 value= "" help= 1 selectedLine= 0 err= 0 describedby= "church-help" invalid= null gapInputNext= 6 overflow= false
+after unselected-error 320x844 value= "" help= 1 selectedLine= 0 err= 1 describedby= "church-error church-help" invalid= true gapInputNext= 6 overflow= false
+after selected-error 320x844 value= "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย" help= 0 selectedLine= 0 err= 1 describedby= "church-error" invalid= true gapInputNext= 12 overflow= false
+done 36
