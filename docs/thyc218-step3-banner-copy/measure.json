@@ -2,375 +2,8 @@
   {
     "phase": "before",
     "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
-    "state": "warning-only",
-    "file": "before-warning-only-1440x900.png",
-    "url": "http://127.0.0.1:4492/",
-    "viewport": {
-      "w": 1440,
-      "h": 900
-    },
-    "scrollY": 0,
-    "overflowX": false,
-    "scrollWidth": 1440,
-    "docHeight": 900,
-    "pageTitle": "ใบเสร็จสมัครค่าย",
-    "warning": {
-      "left": 340,
-      "top": 466.34,
-      "right": 1352,
-      "bottom": 536.94,
-      "width": 1012,
-      "height": 70.59,
-      "contentLeft": 382,
-      "paddingLeft": "14px",
-      "ulPaddingLeft": "18px",
-      "ulListStyle": "none",
-      "icon": {
-        "left": 354,
-        "top": 480.34,
-        "width": 18,
-        "height": 18,
-        "tag": "svg",
-        "className": "lucide lucide-triangle-alert lucide-alert-triangle"
-      },
-      "title": {
-        "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
-        "rectLeft": 382,
-        "rectTop": 478.34,
-        "rectWidth": 428.69,
-        "rectHeight": 21,
-        "textLeft": 382,
-        "textTop": 477.34,
-        "textRight": 648.55,
-        "textBottom": 500.34,
-        "lineHeight": "21px",
-        "fontSize": "14px"
-      },
-      "items": [
-        {
-          "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
-          "rectLeft": 400,
-          "rectTop": 503.34,
-          "rectWidth": 410.69,
-          "rectHeight": 21.59,
-          "textLeft": 400,
-          "textTop": 502.34,
-          "textRight": 810.69,
-          "textBottom": 524.34,
-          "lineHeight": "21.6px",
-          "fontSize": "13.5px"
-        }
-      ],
-      "itemCount": 1,
-      "note": null,
-      "allTextLefts": [
-        382,
-        400
-      ],
-      "maxTextLeftDelta": 18,
-      "iconToTextGap": 10
-    },
-    "yl": null,
-    "readyCopy": null,
-    "submitButton": {
-      "text": "ส่งใบสมัคร",
-      "disabled": true
-    },
-    "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
-    "consoleErrors": [],
-    "requests": [
-      {
-        "method": "POST",
-        "path": "/v1/auth/refresh",
-        "status": 200,
-        "body": {}
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/profile",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/provinces",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/work-dept",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/amphures?provinceId=1",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      }
-    ]
-  },
-  {
-    "phase": "before",
-    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
-    "state": "yl-only",
-    "file": "before-yl-only-1440x900.png",
-    "url": "http://127.0.0.1:4492/",
-    "viewport": {
-      "w": 1440,
-      "h": 900
-    },
-    "scrollY": 0,
-    "overflowX": false,
-    "scrollWidth": 1440,
-    "docHeight": 937,
-    "pageTitle": "ใบเสร็จสมัครค่าย",
-    "warning": null,
-    "yl": {
-      "left": 340,
-      "top": 542.02,
-      "right": 1352,
-      "bottom": 661.86,
-      "width": 1012,
-      "height": 119.84,
-      "contentLeft": 383,
-      "paddingLeft": "14px",
-      "ulPaddingLeft": "18px",
-      "ulListStyle": "none",
-      "icon": {
-        "left": 355,
-        "top": 557.02,
-        "width": 18,
-        "height": 18,
-        "tag": "svg",
-        "className": "lucide lucide-info"
-      },
-      "title": {
-        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ",
-        "rectLeft": 383,
-        "rectTop": 555.02,
-        "rectWidth": 641.63,
-        "rectHeight": 20.25,
-        "textLeft": 383,
-        "textTop": 554.02,
-        "textRight": 586.39,
-        "textBottom": 576.02,
-        "lineHeight": "20.25px",
-        "fontSize": "13.5px"
-      },
-      "items": [
-        {
-          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบเงื่อนไข",
-          "rectLeft": 401,
-          "rectTop": 579.27,
-          "rectWidth": 623.63,
-          "rectHeight": 20.8,
-          "textLeft": 401,
-          "textTop": 578.27,
-          "textRight": 604.23,
-          "textBottom": 600.27,
-          "lineHeight": "20.8px",
-          "fontSize": "13px"
-        },
-        {
-          "text": "อัปโหลดจดหมายรับรองจาก YL ของกลุ่ม",
-          "rectLeft": 401,
-          "rectTop": 602.06,
-          "rectWidth": 623.63,
-          "rectHeight": 20.8,
-          "textLeft": 401,
-          "textTop": 601.06,
-          "textRight": 613.8,
-          "textBottom": 623.06,
-          "lineHeight": "20.8px",
-          "fontSize": "13px"
-        }
-      ],
-      "itemCount": 2,
-      "note": {
-        "text": "รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ ส่วน Staff ยังตรวจเงื่อนไขกลุ่มและจดหมายตามเดิมก่อนอนุมัติ",
-        "rectLeft": 383,
-        "rectTop": 628.86,
-        "rectWidth": 641.63,
-        "rectHeight": 20,
-        "textLeft": 383,
-        "textTop": 627.86,
-        "textRight": 1024.63,
-        "textBottom": 648.86,
-        "lineHeight": "20px",
-        "fontSize": "12.5px"
-      },
-      "allTextLefts": [
-        383,
-        401,
-        401,
-        383
-      ],
-      "maxTextLeftDelta": 18,
-      "iconToTextGap": 10
-    },
-    "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
-    "submitButton": {
-      "text": "ส่งใบสมัคร",
-      "disabled": false
-    },
-    "refreshButton": true,
-    "bodyHasOldTitle": true,
-    "bodyHasOldNote": true,
-    "consoleErrors": [],
-    "requests": [
-      {
-        "method": "POST",
-        "path": "/v1/auth/refresh",
-        "status": 200,
-        "body": {}
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/profile",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/amphures?provinceId=1",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/provinces",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/work-dept",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      }
-    ]
-  },
-  {
-    "phase": "before",
-    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
-    "state": "both",
-    "file": "before-both-1440x900.png",
+    "state": "missing",
+    "file": "before-missing-1440x900.png",
     "url": "http://127.0.0.1:4492/",
     "viewport": {
       "w": 1440,
@@ -521,13 +154,19 @@
       "iconToTextGap": 10
     },
     "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": true
     },
     "refreshButton": true,
-    "bodyHasOldTitle": true,
-    "bodyHasOldNote": true,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": true,
+      "oldReceiptCatchAll": true
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -621,203 +260,33 @@
   {
     "phase": "before",
     "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
-    "state": "warning-only",
-    "file": "before-warning-only-390x844.png",
+    "state": "scanning",
+    "file": "before-scanning-1440x900.png",
     "url": "http://127.0.0.1:4492/",
     "viewport": {
-      "w": 390,
-      "h": 844
+      "w": 1440,
+      "h": 900
     },
-    "scrollY": 95,
+    "scrollY": 0,
     "overflowX": false,
-    "scrollWidth": 390,
-    "docHeight": 1228,
-    "pageTitle": "ใบเสร็จสมัครค่าย",
-    "warning": {
-      "left": 40,
-      "top": 516.56,
-      "right": 350,
-      "bottom": 606.41,
-      "width": 310,
-      "height": 89.84,
-      "contentLeft": 80,
-      "paddingLeft": "12px",
-      "ulPaddingLeft": "18px",
-      "ulListStyle": "none",
-      "icon": {
-        "left": 52,
-        "top": 530.56,
-        "width": 18,
-        "height": 18,
-        "tag": "svg",
-        "className": "lucide lucide-triangle-alert lucide-alert-triangle"
-      },
-      "title": {
-        "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
-        "rectLeft": 80,
-        "rectTop": 528.56,
-        "rectWidth": 258,
-        "rectHeight": 20.25,
-        "textLeft": 80,
-        "textTop": 527.56,
-        "textRight": 337.02,
-        "textBottom": 549.56,
-        "lineHeight": "20.25px",
-        "fontSize": "13.5px"
-      },
-      "items": [
-        {
-          "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
-          "rectLeft": 98,
-          "rectTop": 552.81,
-          "rectWidth": 240,
-          "rectHeight": 41.59,
-          "textLeft": 98,
-          "textTop": 551.81,
-          "textRight": 323.5,
-          "textBottom": 594.61,
-          "lineHeight": "20.8px",
-          "fontSize": "13px"
-        }
-      ],
-      "itemCount": 1,
-      "note": null,
-      "allTextLefts": [
-        80,
-        98
-      ],
-      "maxTextLeftDelta": 18,
-      "iconToTextGap": 10
-    },
-    "yl": null,
-    "readyCopy": null,
-    "submitButton": {
-      "text": "ส่งใบสมัคร",
-      "disabled": true
-    },
-    "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
-    "consoleErrors": [],
-    "requests": [
-      {
-        "method": "POST",
-        "path": "/v1/auth/refresh",
-        "status": 200,
-        "body": {}
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/profile",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/provinces",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/work-dept",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/amphures?provinceId=1",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      }
-    ]
-  },
-  {
-    "phase": "before",
-    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
-    "state": "yl-only",
-    "file": "before-yl-only-390x844.png",
-    "url": "http://127.0.0.1:4492/",
-    "viewport": {
-      "w": 390,
-      "h": 844
-    },
-    "scrollY": 287,
-    "overflowX": false,
-    "scrollWidth": 390,
-    "docHeight": 1419,
+    "scrollWidth": 1440,
+    "docHeight": 978,
     "pageTitle": "ใบเสร็จสมัครค่าย",
     "warning": null,
     "yl": {
-      "left": 40,
-      "top": 389.89,
-      "right": 350,
-      "bottom": 549.73,
-      "width": 310,
-      "height": 159.84,
-      "contentLeft": 83,
+      "left": 340,
+      "top": 548.02,
+      "right": 1352,
+      "bottom": 667.86,
+      "width": 1012,
+      "height": 119.84,
+      "contentLeft": 383,
       "paddingLeft": "14px",
       "ulPaddingLeft": "18px",
       "ulListStyle": "none",
       "icon": {
-        "left": 55,
-        "top": 404.89,
+        "left": 355,
+        "top": 563.02,
         "width": 18,
         "height": 18,
         "tag": "svg",
@@ -825,41 +294,41 @@
       },
       "title": {
         "text": "สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ",
-        "rectLeft": 83,
-        "rectTop": 402.89,
-        "rectWidth": 252,
+        "rectLeft": 383,
+        "rectTop": 561.02,
+        "rectWidth": 641.63,
         "rectHeight": 20.25,
-        "textLeft": 83,
-        "textTop": 401.89,
-        "textRight": 286.39,
-        "textBottom": 423.89,
+        "textLeft": 383,
+        "textTop": 560.02,
+        "textRight": 586.39,
+        "textBottom": 582.02,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
       },
       "items": [
         {
           "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบเงื่อนไข",
-          "rectLeft": 101,
-          "rectTop": 427.14,
-          "rectWidth": 234,
+          "rectLeft": 401,
+          "rectTop": 585.27,
+          "rectWidth": 623.63,
           "rectHeight": 20.8,
-          "textLeft": 101,
-          "textTop": 426.14,
-          "textRight": 304.23,
-          "textBottom": 448.14,
+          "textLeft": 401,
+          "textTop": 584.27,
+          "textRight": 604.23,
+          "textBottom": 606.27,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         },
         {
           "text": "อัปโหลดจดหมายรับรองจาก YL ของกลุ่ม",
-          "rectLeft": 101,
-          "rectTop": 449.94,
-          "rectWidth": 234,
+          "rectLeft": 401,
+          "rectTop": 608.06,
+          "rectWidth": 623.63,
           "rectHeight": 20.8,
-          "textLeft": 101,
-          "textTop": 448.94,
-          "textRight": 313.8,
-          "textBottom": 470.94,
+          "textLeft": 401,
+          "textTop": 607.06,
+          "textRight": 613.8,
+          "textBottom": 629.06,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         }
@@ -867,34 +336,308 @@
       "itemCount": 2,
       "note": {
         "text": "รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ ส่วน Staff ยังตรวจเงื่อนไขกลุ่มและจดหมายตามเดิมก่อนอนุมัติ",
-        "rectLeft": 83,
-        "rectTop": 476.73,
-        "rectWidth": 252,
-        "rectHeight": 60,
-        "textLeft": 83,
-        "textTop": 475.73,
-        "textRight": 325.7,
-        "textBottom": 536.73,
+        "rectLeft": 383,
+        "rectTop": 634.86,
+        "rectWidth": 641.63,
+        "rectHeight": 20,
+        "textLeft": 383,
+        "textTop": 633.86,
+        "textRight": 1024.63,
+        "textBottom": 654.86,
         "lineHeight": "20px",
         "fontSize": "12.5px"
       },
       "allTextLefts": [
-        83,
-        101,
-        101,
-        83
+        383,
+        401,
+        401,
+        383
       ],
       "maxTextLeftDelta": 18,
       "iconToTextGap": 10
     },
     "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "scanPendingNote": "ส่งใบสมัครได้ทันทีระหว่างรอตรวจไฟล์ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น",
+    "receiptUploaderText": "หลักฐานการชำระเงิน · กำลังตรวจ receipt-scanning.pdf 240 KB กำลังตรวจไฟล์ อัปโหลดแล้ว · กำลังตรวจไฟล์ ยังเปิดดูหรือดาวน์โหลดไม่ได้จนกว่าจะตรวจเสร็จ หลังตรวจไฟล์เสร็จ จะส่งให้ฝ่ายการเงินตรวจหลักฐานการชำระเงินต่อ · อัปเดตสถานะไฟล์",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": false
     },
     "refreshButton": true,
-    "bodyHasOldTitle": true,
-    "bodyHasOldNote": true,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
+    "state": "rejected",
+    "file": "before-rejected-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scrollY": 0,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 997,
+    "pageTitle": "ใบเสร็จสมัครค่าย",
+    "warning": {
+      "left": 340,
+      "top": 553.08,
+      "right": 1352,
+      "bottom": 623.67,
+      "width": 1012,
+      "height": 70.59,
+      "contentLeft": 382,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "18px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 354,
+        "top": 567.08,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-triangle-alert lucide-alert-triangle"
+      },
+      "title": {
+        "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
+        "rectLeft": 382,
+        "rectTop": 565.08,
+        "rectWidth": 428.69,
+        "rectHeight": 21,
+        "textLeft": 382,
+        "textTop": 564.08,
+        "textRight": 648.55,
+        "textBottom": 587.08,
+        "lineHeight": "21px",
+        "fontSize": "14px"
+      },
+      "items": [
+        {
+          "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
+          "rectLeft": 400,
+          "rectTop": 590.08,
+          "rectWidth": 410.69,
+          "rectHeight": 21.59,
+          "textLeft": 400,
+          "textTop": 589.08,
+          "textRight": 810.69,
+          "textBottom": 611.08,
+          "lineHeight": "21.6px",
+          "fontSize": "13.5px"
+        }
+      ],
+      "itemCount": 1,
+      "note": null,
+      "allTextLefts": [
+        382,
+        400
+      ],
+      "maxTextLeftDelta": 18,
+      "iconToTextGap": 10
+    },
+    "yl": {
+      "left": 340,
+      "top": 635.67,
+      "right": 1352,
+      "bottom": 755.52,
+      "width": 1012,
+      "height": 119.84,
+      "contentLeft": 383,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "18px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 355,
+        "top": 650.67,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ",
+        "rectLeft": 383,
+        "rectTop": 648.67,
+        "rectWidth": 641.63,
+        "rectHeight": 20.25,
+        "textLeft": 383,
+        "textTop": 647.67,
+        "textRight": 586.39,
+        "textBottom": 669.67,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบเงื่อนไข",
+          "rectLeft": 401,
+          "rectTop": 672.92,
+          "rectWidth": 623.63,
+          "rectHeight": 20.8,
+          "textLeft": 401,
+          "textTop": 671.92,
+          "textRight": 604.23,
+          "textBottom": 693.92,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรองจาก YL ของกลุ่ม",
+          "rectLeft": 401,
+          "rectTop": 695.72,
+          "rectWidth": 623.63,
+          "rectHeight": 20.8,
+          "textLeft": 401,
+          "textTop": 694.72,
+          "textRight": 613.8,
+          "textBottom": 716.72,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ ส่วน Staff ยังตรวจเงื่อนไขกลุ่มและจดหมายตามเดิมก่อนอนุมัติ",
+        "rectLeft": 383,
+        "rectTop": 722.52,
+        "rectWidth": 641.63,
+        "rectHeight": 20,
+        "textLeft": 383,
+        "textTop": 721.52,
+        "textRight": 1024.63,
+        "textBottom": 742.52,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        383,
+        401,
+        401,
+        383
+      ],
+      "maxTextLeftDelta": 18,
+      "iconToTextGap": 10
+    },
+    "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "receipt-rejected.pdf 240 KB ไฟล์นี้ยังใช้งานไม่ได้ ไฟล์ไม่ผ่านการตรวจความปลอดภัยหรือรูปแบบ · ไม่สามารถเปิดดูหรือดาวน์โหลดได้ · ไฟล์นี้ยังใช้งานไม่ได้ กรุณาเลือกไฟล์ใหม่ อัปโหลดหลักฐานการชำระเงิน เลือกไฟล์ใหม่เพื่ออัปโหลดอีกครั้ง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์",
+    "submitButton": {
+      "text": "ส่งใบสมัคร",
+      "disabled": true
+    },
+    "refreshButton": true,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": true,
+      "oldReceiptCatchAll": true
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -988,8 +731,8 @@
   {
     "phase": "before",
     "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
-    "state": "both",
-    "file": "before-both-390x844.png",
+    "state": "missing",
+    "file": "before-missing-390x844.png",
     "url": "http://127.0.0.1:4492/",
     "viewport": {
       "w": 390,
@@ -1140,13 +883,19 @@
       "iconToTextGap": 10
     },
     "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": true
     },
     "refreshButton": true,
-    "bodyHasOldTitle": true,
-    "bodyHasOldNote": true,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": true,
+      "oldReceiptCatchAll": true
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -1167,22 +916,22 @@
       },
       {
         "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
         "path": "/v1/reference/provinces",
         "status": 200
       },
       {
         "method": "GET",
-        "path": "/v1/reference/work-dept",
+        "path": "/v1/registration/reservations",
         "status": 200
       },
       {
         "method": "GET",
         "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
         "status": 200
       },
       {
@@ -1238,34 +987,460 @@
     ]
   },
   {
-    "phase": "after",
-    "sha": "a2339d86fbf9ccca1b8eeac1774b289f6952c796",
-    "state": "warning-only",
-    "file": "after-warning-only-1440x900.png",
-    "url": "http://127.0.0.1:4493/",
+    "phase": "before",
+    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
+    "state": "scanning",
+    "file": "before-scanning-390x844.png",
+    "url": "http://127.0.0.1:4492/",
     "viewport": {
-      "w": 1440,
-      "h": 900
+      "w": 390,
+      "h": 844
     },
-    "scrollY": 0,
+    "scrollY": 311,
     "overflowX": false,
-    "scrollWidth": 1440,
-    "docHeight": 900,
+    "scrollWidth": 390,
+    "docHeight": 1443,
     "pageTitle": "ใบเสร็จสมัครค่าย",
-    "warning": {
-      "left": 340,
-      "top": 466.34,
-      "right": 1352,
-      "bottom": 536.94,
-      "width": 1012,
-      "height": 70.59,
-      "contentLeft": 382,
+    "warning": null,
+    "yl": {
+      "left": 40,
+      "top": 310.69,
+      "right": 350,
+      "bottom": 470.53,
+      "width": 310,
+      "height": 159.84,
+      "contentLeft": 83,
       "paddingLeft": "14px",
-      "ulPaddingLeft": "0px",
+      "ulPaddingLeft": "18px",
       "ulListStyle": "none",
       "icon": {
-        "left": 354,
-        "top": 480.34,
+        "left": 55,
+        "top": 325.69,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ",
+        "rectLeft": 83,
+        "rectTop": 323.69,
+        "rectWidth": 252,
+        "rectHeight": 20.25,
+        "textLeft": 83,
+        "textTop": 322.69,
+        "textRight": 286.39,
+        "textBottom": 344.69,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบเงื่อนไข",
+          "rectLeft": 101,
+          "rectTop": 347.94,
+          "rectWidth": 234,
+          "rectHeight": 20.8,
+          "textLeft": 101,
+          "textTop": 346.94,
+          "textRight": 304.23,
+          "textBottom": 368.94,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรองจาก YL ของกลุ่ม",
+          "rectLeft": 101,
+          "rectTop": 370.73,
+          "rectWidth": 234,
+          "rectHeight": 20.8,
+          "textLeft": 101,
+          "textTop": 369.73,
+          "textRight": 313.8,
+          "textBottom": 391.73,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ ส่วน Staff ยังตรวจเงื่อนไขกลุ่มและจดหมายตามเดิมก่อนอนุมัติ",
+        "rectLeft": 83,
+        "rectTop": 397.53,
+        "rectWidth": 252,
+        "rectHeight": 60,
+        "textLeft": 83,
+        "textTop": 396.53,
+        "textRight": 325.7,
+        "textBottom": 457.53,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        83,
+        101,
+        101,
+        83
+      ],
+      "maxTextLeftDelta": 18,
+      "iconToTextGap": 10
+    },
+    "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "scanPendingNote": "ส่งใบสมัครได้ทันทีระหว่างรอตรวจไฟล์ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น",
+    "receiptUploaderText": "หลักฐานการชำระเงิน · กำลังตรวจ receipt-scanning.pdf 240 KB กำลังตรวจไฟล์ อัปโหลดแล้ว · กำลังตรวจไฟล์ ยังเปิดดูหรือดาวน์โหลดไม่ได้จนกว่าจะตรวจเสร็จ หลังตรวจไฟล์เสร็จ จะส่งให้ฝ่ายการเงินตรวจหลักฐานการชำระเงินต่อ · อัปเดตสถานะไฟล์",
+    "submitButton": {
+      "text": "ส่งใบสมัคร",
+      "disabled": false
+    },
+    "refreshButton": true,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
+    "state": "scanning-uploader",
+    "file": "before-scanning-uploader-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 132,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 1443,
+    "pageTitle": "ใบเสร็จสมัครค่าย",
+    "warning": null,
+    "yl": {
+      "left": 40,
+      "top": 489.69,
+      "right": 350,
+      "bottom": 649.53,
+      "width": 310,
+      "height": 159.84,
+      "contentLeft": 83,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "18px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 55,
+        "top": 504.69,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ",
+        "rectLeft": 83,
+        "rectTop": 502.69,
+        "rectWidth": 252,
+        "rectHeight": 20.25,
+        "textLeft": 83,
+        "textTop": 501.69,
+        "textRight": 286.39,
+        "textBottom": 523.69,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบเงื่อนไข",
+          "rectLeft": 101,
+          "rectTop": 526.94,
+          "rectWidth": 234,
+          "rectHeight": 20.8,
+          "textLeft": 101,
+          "textTop": 525.94,
+          "textRight": 304.23,
+          "textBottom": 547.94,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรองจาก YL ของกลุ่ม",
+          "rectLeft": 101,
+          "rectTop": 549.73,
+          "rectWidth": 234,
+          "rectHeight": 20.8,
+          "textLeft": 101,
+          "textTop": 548.73,
+          "textRight": 313.8,
+          "textBottom": 570.73,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ ส่วน Staff ยังตรวจเงื่อนไขกลุ่มและจดหมายตามเดิมก่อนอนุมัติ",
+        "rectLeft": 83,
+        "rectTop": 576.53,
+        "rectWidth": 252,
+        "rectHeight": 60,
+        "textLeft": 83,
+        "textTop": 575.53,
+        "textRight": 325.7,
+        "textBottom": 636.53,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        83,
+        101,
+        101,
+        83
+      ],
+      "maxTextLeftDelta": 18,
+      "iconToTextGap": 10
+    },
+    "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "scanPendingNote": "ส่งใบสมัครได้ทันทีระหว่างรอตรวจไฟล์ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น",
+    "receiptUploaderText": "หลักฐานการชำระเงิน · กำลังตรวจ receipt-scanning.pdf 240 KB กำลังตรวจไฟล์ อัปโหลดแล้ว · กำลังตรวจไฟล์ ยังเปิดดูหรือดาวน์โหลดไม่ได้จนกว่าจะตรวจเสร็จ หลังตรวจไฟล์เสร็จ จะส่งให้ฝ่ายการเงินตรวจหลักฐานการชำระเงินต่อ · อัปเดตสถานะไฟล์",
+    "submitButton": {
+      "text": "ส่งใบสมัคร",
+      "disabled": false
+    },
+    "refreshButton": true,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "7f9a911ea89f03e843587a0a916cc5a4e4cf6891",
+    "state": "rejected",
+    "file": "before-rejected-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 368,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 1500,
+    "pageTitle": "ใบเสร็จสมัครค่าย",
+    "warning": {
+      "left": 40,
+      "top": 344.39,
+      "right": 350,
+      "bottom": 434.23,
+      "width": 310,
+      "height": 89.84,
+      "contentLeft": 80,
+      "paddingLeft": "12px",
+      "ulPaddingLeft": "18px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 52,
+        "top": 358.39,
         "width": 18,
         "height": 18,
         "tag": "svg",
@@ -1273,247 +1448,138 @@
       },
       "title": {
         "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
-        "rectLeft": 382,
-        "rectTop": 478.34,
-        "rectWidth": 410.69,
-        "rectHeight": 21,
-        "textLeft": 382,
-        "textTop": 477.34,
-        "textRight": 648.55,
-        "textBottom": 500.34,
-        "lineHeight": "21px",
-        "fontSize": "14px"
+        "rectLeft": 80,
+        "rectTop": 356.39,
+        "rectWidth": 258,
+        "rectHeight": 20.25,
+        "textLeft": 80,
+        "textTop": 355.39,
+        "textRight": 337.02,
+        "textBottom": 377.39,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
       },
       "items": [
         {
           "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
-          "rectLeft": 382,
-          "rectTop": 503.34,
-          "rectWidth": 410.69,
-          "rectHeight": 21.59,
-          "textLeft": 382,
-          "textTop": 502.34,
-          "textRight": 792.69,
-          "textBottom": 524.34,
-          "lineHeight": "21.6px",
-          "fontSize": "13.5px"
+          "rectLeft": 98,
+          "rectTop": 380.64,
+          "rectWidth": 240,
+          "rectHeight": 41.59,
+          "textLeft": 98,
+          "textTop": 379.64,
+          "textRight": 323.5,
+          "textBottom": 422.44,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
         }
       ],
       "itemCount": 1,
       "note": null,
       "allTextLefts": [
-        382,
-        382
+        80,
+        98
       ],
-      "maxTextLeftDelta": 0,
+      "maxTextLeftDelta": 18,
       "iconToTextGap": 10
     },
-    "yl": null,
-    "readyCopy": null,
-    "submitButton": {
-      "text": "ส่งใบสมัคร",
-      "disabled": true
-    },
-    "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
-    "consoleErrors": [],
-    "requests": [
-      {
-        "method": "POST",
-        "path": "/v1/auth/refresh",
-        "status": 200,
-        "body": {}
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/profile",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/provinces",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/work-dept",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/reference/amphures?provinceId=1",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/workshops",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/reservations",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/documents",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/status",
-        "status": 200
-      }
-    ]
-  },
-  {
-    "phase": "after",
-    "sha": "a2339d86fbf9ccca1b8eeac1774b289f6952c796",
-    "state": "yl-only",
-    "file": "after-yl-only-1440x900.png",
-    "url": "http://127.0.0.1:4493/",
-    "viewport": {
-      "w": 1440,
-      "h": 900
-    },
-    "scrollY": 0,
-    "overflowX": false,
-    "scrollWidth": 1440,
-    "docHeight": 937,
-    "pageTitle": "ใบเสร็จสมัครค่าย",
-    "warning": null,
     "yl": {
-      "left": 340,
-      "top": 542.02,
-      "right": 1352,
-      "bottom": 661.86,
-      "width": 1012,
-      "height": 119.84,
-      "contentLeft": 383,
+      "left": 40,
+      "top": 446.23,
+      "right": 350,
+      "bottom": 606.08,
+      "width": 310,
+      "height": 159.84,
+      "contentLeft": 83,
       "paddingLeft": "14px",
-      "ulPaddingLeft": "0px",
+      "ulPaddingLeft": "18px",
       "ulListStyle": "none",
       "icon": {
-        "left": 355,
-        "top": 557.02,
+        "left": 55,
+        "top": 461.23,
         "width": 18,
         "height": 18,
         "tag": "svg",
         "className": "lucide lucide-info"
       },
       "title": {
-        "text": "สิ่งที่ YL ต้องทำ",
-        "rectLeft": 383,
-        "rectTop": 555.02,
-        "rectWidth": 308.55,
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ",
+        "rectLeft": 83,
+        "rectTop": 459.23,
+        "rectWidth": 252,
         "rectHeight": 20.25,
-        "textLeft": 383,
-        "textTop": 554.02,
-        "textRight": 468.61,
-        "textBottom": 576.02,
+        "textLeft": 83,
+        "textTop": 458.23,
+        "textRight": 286.39,
+        "textBottom": 480.23,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
       },
       "items": [
         {
-          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
-          "rectLeft": 383,
-          "rectTop": 579.27,
-          "rectWidth": 308.55,
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบเงื่อนไข",
+          "rectLeft": 101,
+          "rectTop": 483.48,
+          "rectWidth": 234,
           "rectHeight": 20.8,
-          "textLeft": 383,
-          "textTop": 578.27,
-          "textRight": 548.11,
-          "textBottom": 600.27,
+          "textLeft": 101,
+          "textTop": 482.48,
+          "textRight": 304.23,
+          "textBottom": 504.48,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         },
         {
-          "text": "อัปโหลดจดหมายรับรอง",
-          "rectLeft": 383,
-          "rectTop": 602.06,
-          "rectWidth": 308.55,
+          "text": "อัปโหลดจดหมายรับรองจาก YL ของกลุ่ม",
+          "rectLeft": 101,
+          "rectTop": 506.28,
+          "rectWidth": 234,
           "rectHeight": 20.8,
-          "textLeft": 383,
-          "textTop": 601.06,
-          "textRight": 508.58,
-          "textBottom": 623.06,
+          "textLeft": 101,
+          "textTop": 505.28,
+          "textRight": 313.8,
+          "textBottom": 527.28,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         }
       ],
       "itemCount": 2,
       "note": {
-        "text": "ส่งใบสมัครได้ก่อน ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
-        "rectLeft": 383,
-        "rectTop": 628.86,
-        "rectWidth": 308.55,
-        "rectHeight": 20,
-        "textLeft": 383,
-        "textTop": 627.86,
-        "textRight": 691.55,
-        "textBottom": 648.86,
+        "text": "รายการเหล่านี้เป็นงานของ YL จึงไม่บล็อกการส่งใบสมัครของคุณ ส่วน Staff ยังตรวจเงื่อนไขกลุ่มและจดหมายตามเดิมก่อนอนุมัติ",
+        "rectLeft": 83,
+        "rectTop": 533.08,
+        "rectWidth": 252,
+        "rectHeight": 60,
+        "textLeft": 83,
+        "textTop": 532.08,
+        "textRight": 325.7,
+        "textBottom": 593.08,
         "lineHeight": "20px",
         "fontSize": "12.5px"
       },
       "allTextLefts": [
-        383,
-        383,
-        383,
-        383
+        83,
+        101,
+        101,
+        83
       ],
-      "maxTextLeftDelta": 0,
+      "maxTextLeftDelta": 18,
       "iconToTextGap": 10
     },
-    "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "receipt-rejected.pdf 240 KB ไฟล์นี้ยังใช้งานไม่ได้ ไฟล์ไม่ผ่านการตรวจความปลอดภัยหรือรูปแบบ · ไม่สามารถเปิดดูหรือดาวน์โหลดได้ · ไฟล์นี้ยังใช้งานไม่ได้ กรุณาเลือกไฟล์ใหม่ อัปโหลดหลักฐานการชำระเงิน เลือกไฟล์ใหม่เพื่ออัปโหลดอีกครั้ง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์",
     "submitButton": {
       "text": "ส่งใบสมัคร",
-      "disabled": false
+      "disabled": true
     },
     "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
+    "oldCopy": {
+      "oldYlHeading": true,
+      "oldYlNote": true,
+      "oldWarningHeading": true,
+      "oldReceiptCatchAll": true
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -1549,17 +1615,17 @@
       },
       {
         "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
         "path": "/v1/reference/amphures?provinceId=1",
         "status": 200
       },
       {
         "method": "GET",
         "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
         "status": 200
       },
       {
@@ -1606,9 +1672,9 @@
   },
   {
     "phase": "after",
-    "sha": "a2339d86fbf9ccca1b8eeac1774b289f6952c796",
-    "state": "both",
-    "file": "after-both-1440x900.png",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "missing",
+    "file": "after-missing-1440x900.png",
     "url": "http://127.0.0.1:4493/",
     "viewport": {
       "w": 1440,
@@ -1639,28 +1705,28 @@
         "className": "lucide lucide-triangle-alert lucide-alert-triangle"
       },
       "title": {
-        "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
+        "text": "ยังส่งใบสมัครไม่ได้",
         "rectLeft": 382,
         "rectTop": 478.34,
-        "rectWidth": 410.69,
+        "rectWidth": 222.58,
         "rectHeight": 21,
         "textLeft": 382,
         "textTop": 477.34,
-        "textRight": 648.55,
+        "textRight": 488.89,
         "textBottom": 500.34,
         "lineHeight": "21px",
         "fontSize": "14px"
       },
       "items": [
         {
-          "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
+          "text": "อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร",
           "rectLeft": 382,
           "rectTop": 503.34,
-          "rectWidth": 410.69,
+          "rectWidth": 222.58,
           "rectHeight": 21.59,
           "textLeft": 382,
           "textTop": 502.34,
-          "textRight": 792.69,
+          "textRight": 604.58,
           "textBottom": 524.34,
           "lineHeight": "21.6px",
           "fontSize": "13.5px"
@@ -1695,14 +1761,14 @@
         "className": "lucide lucide-info"
       },
       "title": {
-        "text": "สิ่งที่ YL ต้องทำ",
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
         "rectLeft": 383,
         "rectTop": 561.94,
-        "rectWidth": 308.55,
+        "rectWidth": 484.63,
         "rectHeight": 20.25,
         "textLeft": 383,
         "textTop": 560.94,
-        "textRight": 468.61,
+        "textRight": 526.88,
         "textBottom": 582.94,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
@@ -1712,7 +1778,7 @@
           "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
           "rectLeft": 383,
           "rectTop": 586.19,
-          "rectWidth": 308.55,
+          "rectWidth": 484.63,
           "rectHeight": 20.8,
           "textLeft": 383,
           "textTop": 585.19,
@@ -1725,7 +1791,7 @@
           "text": "อัปโหลดจดหมายรับรอง",
           "rectLeft": 383,
           "rectTop": 608.98,
-          "rectWidth": 308.55,
+          "rectWidth": 484.63,
           "rectHeight": 20.8,
           "textLeft": 383,
           "textTop": 607.98,
@@ -1737,14 +1803,14 @@
       ],
       "itemCount": 2,
       "note": {
-        "text": "ส่งใบสมัครได้ก่อน ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
         "rectLeft": 383,
         "rectTop": 635.78,
-        "rectWidth": 308.55,
+        "rectWidth": 484.63,
         "rectHeight": 20,
         "textLeft": 383,
         "textTop": 634.78,
-        "textRight": 691.55,
+        "textRight": 867.63,
         "textBottom": 655.78,
         "lineHeight": "20px",
         "fontSize": "12.5px"
@@ -1759,13 +1825,19 @@
       "iconToTextGap": 10
     },
     "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": true
     },
     "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -1786,12 +1858,12 @@
       },
       {
         "method": "GET",
-        "path": "/v1/registration/reservations",
+        "path": "/v1/reference/provinces",
         "status": 200
       },
       {
         "method": "GET",
-        "path": "/v1/reference/provinces",
+        "path": "/v1/registration/reservations",
         "status": 200
       },
       {
@@ -1801,7 +1873,7 @@
       },
       {
         "method": "GET",
-        "path": "/v1/registration/documents",
+        "path": "/v1/registration/yl-access",
         "status": 200
       },
       {
@@ -1811,7 +1883,7 @@
       },
       {
         "method": "GET",
-        "path": "/v1/registration/yl-access",
+        "path": "/v1/registration/documents",
         "status": 200
       },
       {
@@ -1858,62 +1930,533 @@
   },
   {
     "phase": "after",
-    "sha": "a2339d86fbf9ccca1b8eeac1774b289f6952c796",
-    "state": "warning-only",
-    "file": "after-warning-only-390x844.png",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "scanning",
+    "file": "after-scanning-1440x900.png",
     "url": "http://127.0.0.1:4493/",
     "viewport": {
-      "w": 390,
-      "h": 844
+      "w": 1440,
+      "h": 900
     },
-    "scrollY": 95,
+    "scrollY": 0,
     "overflowX": false,
-    "scrollWidth": 390,
-    "docHeight": 1228,
+    "scrollWidth": 1440,
+    "docHeight": 978,
     "pageTitle": "ใบเสร็จสมัครค่าย",
-    "warning": {
-      "left": 40,
-      "top": 516.56,
-      "right": 350,
-      "bottom": 606.41,
-      "width": 310,
-      "height": 89.84,
-      "contentLeft": 80,
-      "paddingLeft": "12px",
+    "warning": null,
+    "yl": {
+      "left": 340,
+      "top": 548.02,
+      "right": 1352,
+      "bottom": 667.86,
+      "width": 1012,
+      "height": 119.84,
+      "contentLeft": 383,
+      "paddingLeft": "14px",
       "ulPaddingLeft": "0px",
       "ulListStyle": "none",
       "icon": {
-        "left": 52,
-        "top": 530.56,
+        "left": 355,
+        "top": 563.02,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
+        "rectLeft": 383,
+        "rectTop": 561.02,
+        "rectWidth": 484.63,
+        "rectHeight": 20.25,
+        "textLeft": 383,
+        "textTop": 560.02,
+        "textRight": 526.88,
+        "textBottom": 582.02,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
+          "rectLeft": 383,
+          "rectTop": 585.27,
+          "rectWidth": 484.63,
+          "rectHeight": 20.8,
+          "textLeft": 383,
+          "textTop": 584.27,
+          "textRight": 548.11,
+          "textBottom": 606.27,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรอง",
+          "rectLeft": 383,
+          "rectTop": 608.06,
+          "rectWidth": 484.63,
+          "rectHeight": 20.8,
+          "textLeft": 383,
+          "textTop": 607.06,
+          "textRight": 508.58,
+          "textBottom": 629.06,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "rectLeft": 383,
+        "rectTop": 634.86,
+        "rectWidth": 484.63,
+        "rectHeight": 20,
+        "textLeft": 383,
+        "textTop": 633.86,
+        "textRight": 867.63,
+        "textBottom": 654.86,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        383,
+        383,
+        383,
+        383
+      ],
+      "maxTextLeftDelta": 0,
+      "iconToTextGap": 10
+    },
+    "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "scanPendingNote": "ใบเสร็จสมัครค่ายกำลังตรวจไฟล์ ส่งใบสมัครได้ทันทีระหว่างรอตรวจ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น",
+    "receiptUploaderText": "หลักฐานการชำระเงิน · กำลังตรวจ receipt-scanning.pdf 240 KB กำลังตรวจไฟล์ อัปโหลดแล้ว · กำลังตรวจไฟล์ ยังเปิดดูหรือดาวน์โหลดไม่ได้จนกว่าจะตรวจเสร็จ หลังตรวจไฟล์เสร็จ จะส่งให้ฝ่ายการเงินตรวจหลักฐานการชำระเงินต่อ · อัปเดตสถานะไฟล์",
+    "submitButton": {
+      "text": "ส่งใบสมัคร",
+      "disabled": false
+    },
+    "refreshButton": true,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "rejected",
+    "file": "after-rejected-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scrollY": 0,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "docHeight": 997,
+    "pageTitle": "ใบเสร็จสมัครค่าย",
+    "warning": {
+      "left": 340,
+      "top": 553.08,
+      "right": 1352,
+      "bottom": 623.67,
+      "width": 1012,
+      "height": 70.59,
+      "contentLeft": 382,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "0px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 354,
+        "top": 567.08,
         "width": 18,
         "height": 18,
         "tag": "svg",
         "className": "lucide lucide-triangle-alert lucide-alert-triangle"
       },
       "title": {
-        "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
-        "rectLeft": 80,
-        "rectTop": 528.56,
-        "rectWidth": 258,
+        "text": "ยังส่งใบสมัครไม่ได้",
+        "rectLeft": 382,
+        "rectTop": 565.08,
+        "rectWidth": 333.67,
+        "rectHeight": 21,
+        "textLeft": 382,
+        "textTop": 564.08,
+        "textRight": 488.89,
+        "textBottom": 587.08,
+        "lineHeight": "21px",
+        "fontSize": "14px"
+      },
+      "items": [
+        {
+          "text": "ไฟล์ใบเสร็จสมัครค่ายไม่ผ่านการตรวจ กรุณาอัปโหลดไฟล์ใหม่",
+          "rectLeft": 382,
+          "rectTop": 590.08,
+          "rectWidth": 333.67,
+          "rectHeight": 21.59,
+          "textLeft": 382,
+          "textTop": 589.08,
+          "textRight": 715.67,
+          "textBottom": 611.08,
+          "lineHeight": "21.6px",
+          "fontSize": "13.5px"
+        }
+      ],
+      "itemCount": 1,
+      "note": null,
+      "allTextLefts": [
+        382,
+        382
+      ],
+      "maxTextLeftDelta": 0,
+      "iconToTextGap": 10
+    },
+    "yl": {
+      "left": 340,
+      "top": 635.67,
+      "right": 1352,
+      "bottom": 755.52,
+      "width": 1012,
+      "height": 119.84,
+      "contentLeft": 383,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "0px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 355,
+        "top": 650.67,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
+        "rectLeft": 383,
+        "rectTop": 648.67,
+        "rectWidth": 484.63,
         "rectHeight": 20.25,
-        "textLeft": 80,
-        "textTop": 527.56,
-        "textRight": 337.02,
-        "textBottom": 549.56,
+        "textLeft": 383,
+        "textTop": 647.67,
+        "textRight": 526.88,
+        "textBottom": 669.67,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
       },
       "items": [
         {
-          "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
+          "rectLeft": 383,
+          "rectTop": 672.92,
+          "rectWidth": 484.63,
+          "rectHeight": 20.8,
+          "textLeft": 383,
+          "textTop": 671.92,
+          "textRight": 548.11,
+          "textBottom": 693.92,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรอง",
+          "rectLeft": 383,
+          "rectTop": 695.72,
+          "rectWidth": 484.63,
+          "rectHeight": 20.8,
+          "textLeft": 383,
+          "textTop": 694.72,
+          "textRight": 508.58,
+          "textBottom": 716.72,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "rectLeft": 383,
+        "rectTop": 722.52,
+        "rectWidth": 484.63,
+        "rectHeight": 20,
+        "textLeft": 383,
+        "textTop": 721.52,
+        "textRight": 867.63,
+        "textBottom": 742.52,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        383,
+        383,
+        383,
+        383
+      ],
+      "maxTextLeftDelta": 0,
+      "iconToTextGap": 10
+    },
+    "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "receipt-rejected.pdf 240 KB ไฟล์นี้ยังใช้งานไม่ได้ ไฟล์ไม่ผ่านการตรวจความปลอดภัยหรือรูปแบบ · ไม่สามารถเปิดดูหรือดาวน์โหลดได้ · ไฟล์นี้ยังใช้งานไม่ได้ กรุณาเลือกไฟล์ใหม่ อัปโหลดหลักฐานการชำระเงิน เลือกไฟล์ใหม่เพื่ออัปโหลดอีกครั้ง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์",
+    "submitButton": {
+      "text": "ส่งใบสมัคร",
+      "disabled": true
+    },
+    "refreshButton": true,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "missing",
+    "file": "after-missing-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 226,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 1359,
+    "pageTitle": "ใบเสร็จสมัครค่าย",
+    "warning": {
+      "left": 40,
+      "top": 385.56,
+      "right": 350,
+      "bottom": 454.61,
+      "width": 310,
+      "height": 69.05,
+      "contentLeft": 80,
+      "paddingLeft": "12px",
+      "ulPaddingLeft": "0px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 52,
+        "top": 399.56,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-triangle-alert lucide-alert-triangle"
+      },
+      "title": {
+        "text": "ยังส่งใบสมัครไม่ได้",
+        "rectLeft": 80,
+        "rectTop": 397.56,
+        "rectWidth": 214.34,
+        "rectHeight": 20.25,
+        "textLeft": 80,
+        "textTop": 396.56,
+        "textRight": 183.06,
+        "textBottom": 418.56,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร",
           "rectLeft": 80,
-          "rectTop": 552.81,
-          "rectWidth": 258,
-          "rectHeight": 41.59,
+          "rectTop": 421.81,
+          "rectWidth": 214.34,
+          "rectHeight": 20.8,
           "textLeft": 80,
-          "textTop": 551.81,
-          "textRight": 328.59,
-          "textBottom": 594.61,
+          "textTop": 420.81,
+          "textRight": 294.34,
+          "textBottom": 442.81,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         }
@@ -1927,15 +2470,103 @@
       "maxTextLeftDelta": 0,
       "iconToTextGap": 10
     },
-    "yl": null,
+    "yl": {
+      "left": 40,
+      "top": 466.61,
+      "right": 350,
+      "bottom": 606.45,
+      "width": 310,
+      "height": 139.84,
+      "contentLeft": 83,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "0px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 55,
+        "top": 481.61,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
+        "rectLeft": 83,
+        "rectTop": 479.61,
+        "rectWidth": 252,
+        "rectHeight": 20.25,
+        "textLeft": 83,
+        "textTop": 478.61,
+        "textRight": 226.88,
+        "textBottom": 500.61,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
+          "rectLeft": 83,
+          "rectTop": 503.86,
+          "rectWidth": 252,
+          "rectHeight": 20.8,
+          "textLeft": 83,
+          "textTop": 502.86,
+          "textRight": 248.11,
+          "textBottom": 524.86,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรอง",
+          "rectLeft": 83,
+          "rectTop": 526.66,
+          "rectWidth": 252,
+          "rectHeight": 20.8,
+          "textLeft": 83,
+          "textTop": 525.66,
+          "textRight": 208.58,
+          "textBottom": 547.66,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "rectLeft": 83,
+        "rectTop": 553.45,
+        "rectWidth": 252,
+        "rectHeight": 40,
+        "textLeft": 83,
+        "textTop": 552.45,
+        "textRight": 330.83,
+        "textBottom": 593.45,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        83,
+        83,
+        83,
+        83
+      ],
+      "maxTextLeftDelta": 0,
+      "iconToTextGap": 10
+    },
     "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": true
     },
     "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -1961,22 +2592,22 @@
       },
       {
         "method": "GET",
-        "path": "/v1/reference/work-dept",
-        "status": 200
-      },
-      {
-        "method": "GET",
         "path": "/v1/reference/provinces",
         "status": 200
       },
       {
         "method": "GET",
-        "path": "/v1/registration/documents",
+        "path": "/v1/reference/work-dept",
         "status": 200
       },
       {
         "method": "GET",
         "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
         "status": 200
       },
       {
@@ -2028,25 +2659,25 @@
   },
   {
     "phase": "after",
-    "sha": "a2339d86fbf9ccca1b8eeac1774b289f6952c796",
-    "state": "yl-only",
-    "file": "after-yl-only-390x844.png",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "scanning",
+    "file": "after-scanning-390x844.png",
     "url": "http://127.0.0.1:4493/",
     "viewport": {
       "w": 390,
       "h": 844
     },
-    "scrollY": 267,
+    "scrollY": 291,
     "overflowX": false,
     "scrollWidth": 390,
-    "docHeight": 1399,
+    "docHeight": 1423,
     "pageTitle": "ใบเสร็จสมัครค่าย",
     "warning": null,
     "yl": {
       "left": 40,
-      "top": 409.89,
+      "top": 330.69,
       "right": 350,
-      "bottom": 549.73,
+      "bottom": 470.53,
       "width": 310,
       "height": 139.84,
       "contentLeft": 83,
@@ -2055,22 +2686,22 @@
       "ulListStyle": "none",
       "icon": {
         "left": 55,
-        "top": 424.89,
+        "top": 345.69,
         "width": 18,
         "height": 18,
         "tag": "svg",
         "className": "lucide lucide-info"
       },
       "title": {
-        "text": "สิ่งที่ YL ต้องทำ",
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
         "rectLeft": 83,
-        "rectTop": 422.89,
+        "rectTop": 343.69,
         "rectWidth": 252,
         "rectHeight": 20.25,
         "textLeft": 83,
-        "textTop": 421.89,
-        "textRight": 168.61,
-        "textBottom": 443.89,
+        "textTop": 342.69,
+        "textRight": 226.88,
+        "textBottom": 364.69,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
       },
@@ -2078,41 +2709,41 @@
         {
           "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
           "rectLeft": 83,
-          "rectTop": 447.14,
+          "rectTop": 367.94,
           "rectWidth": 252,
           "rectHeight": 20.8,
           "textLeft": 83,
-          "textTop": 446.14,
+          "textTop": 366.94,
           "textRight": 248.11,
-          "textBottom": 468.14,
+          "textBottom": 388.94,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         },
         {
           "text": "อัปโหลดจดหมายรับรอง",
           "rectLeft": 83,
-          "rectTop": 469.94,
+          "rectTop": 390.73,
           "rectWidth": 252,
           "rectHeight": 20.8,
           "textLeft": 83,
-          "textTop": 468.94,
+          "textTop": 389.73,
           "textRight": 208.58,
-          "textBottom": 490.94,
+          "textBottom": 411.73,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         }
       ],
       "itemCount": 2,
       "note": {
-        "text": "ส่งใบสมัครได้ก่อน ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
         "rectLeft": 83,
-        "rectTop": 496.73,
+        "rectTop": 417.53,
         "rectWidth": 252,
         "rectHeight": 40,
         "textLeft": 83,
-        "textTop": 495.73,
-        "textRight": 294.5,
-        "textBottom": 536.73,
+        "textTop": 416.53,
+        "textRight": 330.83,
+        "textBottom": 457.53,
         "lineHeight": "20px",
         "fontSize": "12.5px"
       },
@@ -2126,13 +2757,19 @@
       "iconToTextGap": 10
     },
     "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "scanPendingNote": "ใบเสร็จสมัครค่ายกำลังตรวจไฟล์ ส่งใบสมัครได้ทันทีระหว่างรอตรวจ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น",
+    "receiptUploaderText": "หลักฐานการชำระเงิน · กำลังตรวจ receipt-scanning.pdf 240 KB กำลังตรวจไฟล์ อัปโหลดแล้ว · กำลังตรวจไฟล์ ยังเปิดดูหรือดาวน์โหลดไม่ได้จนกว่าจะตรวจเสร็จ หลังตรวจไฟล์เสร็จ จะส่งให้ฝ่ายการเงินตรวจหลักฐานการชำระเงินต่อ · อัปเดตสถานะไฟล์",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": false
     },
     "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -2158,12 +2795,12 @@
       },
       {
         "method": "GET",
-        "path": "/v1/reference/provinces",
+        "path": "/v1/reference/work-dept",
         "status": 200
       },
       {
         "method": "GET",
-        "path": "/v1/reference/work-dept",
+        "path": "/v1/reference/provinces",
         "status": 200
       },
       {
@@ -2220,29 +2857,252 @@
         "method": "GET",
         "path": "/v1/registration/status",
         "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
       }
     ]
   },
   {
     "phase": "after",
-    "sha": "a2339d86fbf9ccca1b8eeac1774b289f6952c796",
-    "state": "both",
-    "file": "after-both-390x844.png",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "scanning-uploader",
+    "file": "after-scanning-uploader-390x844.png",
     "url": "http://127.0.0.1:4493/",
     "viewport": {
       "w": 390,
       "h": 844
     },
-    "scrollY": 247,
+    "scrollY": 132,
     "overflowX": false,
     "scrollWidth": 390,
-    "docHeight": 1379,
+    "docHeight": 1423,
+    "pageTitle": "ใบเสร็จสมัครค่าย",
+    "warning": null,
+    "yl": {
+      "left": 40,
+      "top": 489.69,
+      "right": 350,
+      "bottom": 629.53,
+      "width": 310,
+      "height": 139.84,
+      "contentLeft": 83,
+      "paddingLeft": "14px",
+      "ulPaddingLeft": "0px",
+      "ulListStyle": "none",
+      "icon": {
+        "left": 55,
+        "top": 504.69,
+        "width": 18,
+        "height": 18,
+        "tag": "svg",
+        "className": "lucide lucide-info"
+      },
+      "title": {
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
+        "rectLeft": 83,
+        "rectTop": 502.69,
+        "rectWidth": 252,
+        "rectHeight": 20.25,
+        "textLeft": 83,
+        "textTop": 501.69,
+        "textRight": 226.88,
+        "textBottom": 523.69,
+        "lineHeight": "20.25px",
+        "fontSize": "13.5px"
+      },
+      "items": [
+        {
+          "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
+          "rectLeft": 83,
+          "rectTop": 526.94,
+          "rectWidth": 252,
+          "rectHeight": 20.8,
+          "textLeft": 83,
+          "textTop": 525.94,
+          "textRight": 248.11,
+          "textBottom": 547.94,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        },
+        {
+          "text": "อัปโหลดจดหมายรับรอง",
+          "rectLeft": 83,
+          "rectTop": 549.73,
+          "rectWidth": 252,
+          "rectHeight": 20.8,
+          "textLeft": 83,
+          "textTop": 548.73,
+          "textRight": 208.58,
+          "textBottom": 570.73,
+          "lineHeight": "20.8px",
+          "fontSize": "13px"
+        }
+      ],
+      "itemCount": 2,
+      "note": {
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "rectLeft": 83,
+        "rectTop": 576.53,
+        "rectWidth": 252,
+        "rectHeight": 40,
+        "textLeft": 83,
+        "textTop": 575.53,
+        "textRight": 330.83,
+        "textBottom": 616.53,
+        "lineHeight": "20px",
+        "fontSize": "12.5px"
+      },
+      "allTextLefts": [
+        83,
+        83,
+        83,
+        83
+      ],
+      "maxTextLeftDelta": 0,
+      "iconToTextGap": 10
+    },
+    "readyCopy": "พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง",
+    "scanPendingNote": "ใบเสร็จสมัครค่ายกำลังตรวจไฟล์ ส่งใบสมัครได้ทันทีระหว่างรอตรวจ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น",
+    "receiptUploaderText": "หลักฐานการชำระเงิน · กำลังตรวจ receipt-scanning.pdf 240 KB กำลังตรวจไฟล์ อัปโหลดแล้ว · กำลังตรวจไฟล์ ยังเปิดดูหรือดาวน์โหลดไม่ได้จนกว่าจะตรวจเสร็จ หลังตรวจไฟล์เสร็จ จะส่งให้ฝ่ายการเงินตรวจหลักฐานการชำระเงินต่อ · อัปเดตสถานะไฟล์",
+    "submitButton": {
+      "text": "ส่งใบสมัคร",
+      "disabled": false
+    },
+    "refreshButton": true,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "0c0508b4ba5cce0a2457d39144b6edaa09bbbd99",
+    "state": "rejected",
+    "file": "after-rejected-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 348,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "docHeight": 1480,
     "pageTitle": "ใบเสร็จสมัครค่าย",
     "warning": {
       "left": 40,
-      "top": 364.56,
+      "top": 364.39,
       "right": 350,
-      "bottom": 454.41,
+      "bottom": 454.23,
       "width": 310,
       "height": 89.84,
       "contentLeft": 80,
@@ -2251,36 +3111,36 @@
       "ulListStyle": "none",
       "icon": {
         "left": 52,
-        "top": 378.56,
+        "top": 378.39,
         "width": 18,
         "height": 18,
         "tag": "svg",
         "className": "lucide lucide-triangle-alert lucide-alert-triangle"
       },
       "title": {
-        "text": "ยังส่งใบสมัครไม่ได้ เพราะยังขาดเงื่อนไขต่อไปนี้",
+        "text": "ยังส่งใบสมัครไม่ได้",
         "rectLeft": 80,
-        "rectTop": 376.56,
+        "rectTop": 376.39,
         "rectWidth": 258,
         "rectHeight": 20.25,
         "textLeft": 80,
-        "textTop": 375.56,
-        "textRight": 337.02,
-        "textBottom": 397.56,
+        "textTop": 375.39,
+        "textRight": 183.06,
+        "textBottom": 397.39,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
       },
       "items": [
         {
-          "text": "ใบเสร็จสมัครค่ายยังไม่พร้อมใช้งาน (รอไฟล์ผ่านการตรวจหรือเลือกไฟล์ใหม่)",
+          "text": "ไฟล์ใบเสร็จสมัครค่ายไม่ผ่านการตรวจ กรุณาอัปโหลดไฟล์ใหม่",
           "rectLeft": 80,
-          "rectTop": 400.81,
+          "rectTop": 400.64,
           "rectWidth": 258,
           "rectHeight": 41.59,
           "textLeft": 80,
-          "textTop": 399.81,
-          "textRight": 328.59,
-          "textBottom": 442.61,
+          "textTop": 399.64,
+          "textRight": 331.7,
+          "textBottom": 442.44,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         }
@@ -2296,9 +3156,9 @@
     },
     "yl": {
       "left": 40,
-      "top": 466.41,
+      "top": 466.23,
       "right": 350,
-      "bottom": 606.25,
+      "bottom": 606.08,
       "width": 310,
       "height": 139.84,
       "contentLeft": 83,
@@ -2307,22 +3167,22 @@
       "ulListStyle": "none",
       "icon": {
         "left": 55,
-        "top": 481.41,
+        "top": 481.23,
         "width": 18,
         "height": 18,
         "tag": "svg",
         "className": "lucide lucide-info"
       },
       "title": {
-        "text": "สิ่งที่ YL ต้องทำ",
+        "text": "สิ่งที่ผู้นำกลุ่ม (YL) ต้องทำ",
         "rectLeft": 83,
-        "rectTop": 479.41,
+        "rectTop": 479.23,
         "rectWidth": 252,
         "rectHeight": 20.25,
         "textLeft": 83,
-        "textTop": 478.41,
-        "textRight": 168.61,
-        "textBottom": 500.41,
+        "textTop": 478.23,
+        "textRight": 226.88,
+        "textBottom": 500.23,
         "lineHeight": "20.25px",
         "fontSize": "13.5px"
       },
@@ -2330,41 +3190,41 @@
         {
           "text": "สร้างกลุ่มและเพิ่มสมาชิกให้ครบ",
           "rectLeft": 83,
-          "rectTop": 503.66,
+          "rectTop": 503.48,
           "rectWidth": 252,
           "rectHeight": 20.8,
           "textLeft": 83,
-          "textTop": 502.66,
+          "textTop": 502.48,
           "textRight": 248.11,
-          "textBottom": 524.66,
+          "textBottom": 524.48,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         },
         {
           "text": "อัปโหลดจดหมายรับรอง",
           "rectLeft": 83,
-          "rectTop": 526.45,
+          "rectTop": 526.28,
           "rectWidth": 252,
           "rectHeight": 20.8,
           "textLeft": 83,
-          "textTop": 525.45,
+          "textTop": 525.28,
           "textRight": 208.58,
-          "textBottom": 547.45,
+          "textBottom": 547.28,
           "lineHeight": "20.8px",
           "fontSize": "13px"
         }
       ],
       "itemCount": 2,
       "note": {
-        "text": "ส่งใบสมัครได้ก่อน ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
+        "text": "คุณไม่ต้องรอให้ YL ทำรายการข้างต้นก่อนส่งใบสมัคร ทีมงานจะตรวจกลุ่มและจดหมายก่อนอนุมัติ",
         "rectLeft": 83,
-        "rectTop": 553.25,
+        "rectTop": 553.08,
         "rectWidth": 252,
         "rectHeight": 40,
         "textLeft": 83,
-        "textTop": 552.25,
-        "textRight": 294.5,
-        "textBottom": 593.25,
+        "textTop": 552.08,
+        "textRight": 330.83,
+        "textBottom": 593.08,
         "lineHeight": "20px",
         "fontSize": "12.5px"
       },
@@ -2378,13 +3238,19 @@
       "iconToTextGap": 10
     },
     "readyCopy": null,
+    "scanPendingNote": null,
+    "receiptUploaderText": "receipt-rejected.pdf 240 KB ไฟล์นี้ยังใช้งานไม่ได้ ไฟล์ไม่ผ่านการตรวจความปลอดภัยหรือรูปแบบ · ไม่สามารถเปิดดูหรือดาวน์โหลดได้ · ไฟล์นี้ยังใช้งานไม่ได้ กรุณาเลือกไฟล์ใหม่ อัปโหลดหลักฐานการชำระเงิน เลือกไฟล์ใหม่เพื่ออัปโหลดอีกครั้ง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์",
     "submitButton": {
       "text": "ส่งใบสมัคร",
       "disabled": true
     },
     "refreshButton": true,
-    "bodyHasOldTitle": false,
-    "bodyHasOldNote": false,
+    "oldCopy": {
+      "oldYlHeading": false,
+      "oldYlNote": false,
+      "oldWarningHeading": false,
+      "oldReceiptCatchAll": false
+    },
     "consoleErrors": [],
     "requests": [
       {
@@ -2415,22 +3281,22 @@
       },
       {
         "method": "GET",
-        "path": "/v1/reference/amphures?provinceId=1",
-        "status": 200
-      },
-      {
-        "method": "GET",
-        "path": "/v1/registration/yl-access",
-        "status": 200
-      },
-      {
-        "method": "GET",
         "path": "/v1/reference/work-dept",
         "status": 200
       },
       {
         "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
         "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
         "status": 200
       },
       {

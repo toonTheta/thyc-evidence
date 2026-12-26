@@ -1,9 +1,9 @@
 
-> registration-web@0.1.0 lint /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218/after-src
+> registration-web@0.1.0 lint /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r2/after-src
 > eslint .
 
 
-/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218/after-src/src/modules/staff/services/operations/index.ts
+/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r2/after-src/src/modules/staff/services/operations/index.ts
   18:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
 
 ✖ 1 problem (0 errors, 1 warning)

@@ -1,7 +1,7 @@
 import http from "node:http";
 
-const PORT = 18777;
-let mode = "both";
+const PORT = 18778;
+let mode = "missing";
 let requests = [];
 
 const user = { id: "00000000-0000-4000-8000-000000000218", email: "synthetic.applicant218@example.test", createdAt: "2026-12-01T00:00:00Z" };
@@ -13,8 +13,8 @@ const profile = {
     postalCode: "10000", country: "", churchId: 101, churchOther: "", foodAllergies: "ไม่มี",
   },
   churchName: "โรงเรียนกรุงเทพคริสเตียนวิทยาลัย",
-  updatedAt: "2026-12-26T13:00:00Z",
-  completedAt: "2026-12-26T13:00:00Z",
+  updatedAt: "2026-12-27T09:00:00Z",
+  completedAt: "2026-12-27T09:00:00Z",
   nationalIdLast4: "1234",
   nationalIdConsent: true,
   referenceCode: "YC27-SYN-0218",
@@ -41,47 +41,47 @@ function submissionState(state) {
     submissionBlockers: [],
     blockers: [],
   };
-  if (state === "warning-only") {
+  if (state === "scanning") {
+    // Real /v1/registration/status contract: latest non-activated receipt Pending/Scanning
+    // sets receiptPendingScan=true and adds NO receipt_not_passed blocker (provisional submit allowed).
     return {
       ...base,
-      requirements: { ...base.requirements, receiptPassed: false },
-      submissionBlockers: ["receipt_not_passed"],
-      blockers: ["receipt_not_passed"],
-    };
-  }
-  if (state === "yl-only") {
-    return {
-      ...base,
-      ready: true,
+      ready: false,
       canSubmit: true,
-      requirements: { ...base.requirements, groupConfirmed: false, groupEligible: false, endorsementPassed: false },
+      requirements: { ...base.requirements, receiptPassed: false, receiptPendingScan: true, groupConfirmed: false, groupEligible: false, endorsementPassed: false },
       submissionBlockers: [],
       blockers: ["group_missing", "endorsement_not_passed"],
     };
   }
-  // both: one applicant-owned blocker (yellow) + YL follow-ups (gray)
+  // missing and rejected: no Passed receipt and no provisional Pending/Scanning receipt
+  // => server adds receipt_not_passed; YL follow-ups stay visible for Staff approval.
   return {
     ...base,
-    requirements: { ...base.requirements, receiptPassed: false, groupConfirmed: false, groupEligible: false, endorsementPassed: false },
+    requirements: { ...base.requirements, receiptPassed: false, receiptPendingScan: false, groupConfirmed: false, groupEligible: false, endorsementPassed: false },
     submissionBlockers: ["receipt_not_passed"],
     blockers: ["group_missing", "endorsement_not_passed", "receipt_not_passed"],
   };
 }
 
 function documentList(state) {
-  const passedReceipt = {
-    id: "doc-receipt-0001", kind: "receipt", version: 1,
-    name: "receipt-synthetic.pdf", contentType: "application/pdf", size: 245760,
-    createdAt: "2026-12-26T10:00:00Z", scanStatus: "Passed", active: true,
+  const base = {
+    items: [], candidates: [],
+    status: "Draft", applicationVersion: 12,
+    admissions: { status: "Pending" }, finance: { status: "Pending" },
   };
-  return {
-    items: state === "yl-only" ? [passedReceipt] : [],
-    candidates: [],
-    status: "Draft",
-    applicationVersion: 12,
-    admissions: { status: "Pending" },
-    finance: { status: "Pending" },
-  };
+  if (state === "scanning") {
+    return {
+      ...base,
+      candidates: [{ id: "doc-receipt-scanning", kind: "receipt", version: 1, name: "receipt-scanning.pdf", contentType: "application/pdf", size: 245760, createdAt: "2026-12-27T08:30:00Z", scanStatus: "Scanning", active: false }],
+    };
+  }
+  if (state === "rejected") {
+    return {
+      ...base,
+      candidates: [{ id: "doc-receipt-rejected", kind: "receipt", version: 1, name: "receipt-rejected.pdf", contentType: "application/pdf", size: 245760, createdAt: "2026-12-27T08:30:00Z", scanStatus: "Rejected", scanReason: "security threat detected", active: false }],
+    };
+  }
+  return base;
 }
 
 function send(res, code, body) {
@@ -142,4 +142,4 @@ http.createServer(async (req, res) => {
   if (url.pathname === "/v1/reference/work-dept") { reply(200, { items: [{ id: 1, name: "ค้าขาย" }, { id: 9, name: "อื่นๆ" }] }); return; }
   if (url.pathname.startsWith("/v1/reference/")) { reply(200, { items: [] }); return; }
   reply(404, { code: "not_found", message: `synthetic stub has no route for ${req.method} ${url.pathname}` });
-}).listen(PORT, "127.0.0.1", () => console.log(`THYC-218 synthetic API stub on http://127.0.0.1:${PORT}`));
+}).listen(PORT, "127.0.0.1", () => console.log(`THYC-218 r2 synthetic API stub on http://127.0.0.1:${PORT}`));

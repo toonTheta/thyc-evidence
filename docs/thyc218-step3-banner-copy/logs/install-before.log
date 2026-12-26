@@ -2,9 +2,7 @@ Lockfile is up to date, resolution step is skipped
 Progress: resolved 1, reused 0, downloaded 0, added 0
 Packages: +482
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-Progress: resolved 482, reused 482, downloaded 0, added 152
-Progress: resolved 482, reused 482, downloaded 0, added 459
-Progress: resolved 482, reused 482, downloaded 0, added 480
+Progress: resolved 482, reused 482, downloaded 0, added 414
 Progress: resolved 482, reused 482, downloaded 0, added 481
 Progress: resolved 482, reused 482, downloaded 0, added 482, done
 
@@ -47,4 +45,4 @@ devDependencies:
 │   to run scripts.                                                            │
 │                                                                              │
 ╰──────────────────────────────────────────────────────────────────────────────╯
-Done in 4.5s using pnpm v10.29.3
+Done in 3s using pnpm v10.29.3
