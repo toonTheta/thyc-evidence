@@ -1,0 +1,1282 @@
+{
+  "ticket": "THYC-215",
+  "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+  "baseSha": "038a01f8d639f5165839120f7293b9b1152db4e8",
+  "apiSha": "d22d494a685dab2cac79d59753b83fefbf3910aa",
+  "beforeUrl": "http://127.0.0.1:4261",
+  "afterUrl": "http://127.0.0.1:4260",
+  "apiUrl": "http://127.0.0.1:18230",
+  "env": "local production builds BEFORE 038a01f8 :4261 / AFTER ac9185bd9d3aa937633a4c018f338d7e94b9902f :4260; local API d22d494 :18230 (same binary/env as :18215, own port + CORS for :4260/:4261); isolated synthetic PostgreSQL registration_thyc215_rebase :55741 (own DB on the same cluster; schema cloned from migrated registration_feature_test + THYC-214 seed SQL; 153 eligible rows, 2 rounds / 3 workshops; shared registration_feature_test was emptied externally at 15:48)",
+  "startedAt": "2026-12-26T08:56:31.858Z",
+  "checks": [
+    {
+      "name": "BEFORE workshops 1440x900: baseline main still shows room title, room card and room-less per-row copy",
+      "ok": true,
+      "detail": "title=Workshop และห้องเรียน; roomWords=ห้องเรียน|ความจุห้อง|ยังไม่ระบุห้อง; rows=2; overflow=false (1440/1440)"
+    },
+    {
+      "name": "BEFORE reports 1440x900: admissions has Name Tag only; no workshop roster section/button",
+      "ok": true,
+      "detail": "hasRoster=false; hasNameTag=true; hasFinance=false; overflow=false (1440/1440)"
+    },
+    {
+      "name": "BEFORE reports 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "BEFORE workshops 390x844: baseline main still shows room title, room card and room-less per-row copy",
+      "ok": true,
+      "detail": "title=Workshop และห้องเรียน; roomWords=ห้องเรียน|ความจุห้อง|ยังไม่ระบุห้อง; rows=2; overflow=false (390/390)"
+    },
+    {
+      "name": "BEFORE reports 390x844: admissions has Name Tag only; no workshop roster section/button",
+      "ok": true,
+      "detail": "hasRoster=false; hasNameTag=true; hasFinance=false; overflow=false (390/390)"
+    },
+    {
+      "name": "BEFORE reports 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "AFTER workshops 1440x900: title/heading = Workshop และยอดจอง + ยอดจองและที่ว่าง",
+      "ok": true,
+      "detail": "title=Workshop และยอดจอง; headings=Workshop และยอดจอง|ยอดจองและที่ว่าง|Workshop A|Workshop B"
+    },
+    {
+      "name": "AFTER workshops 1440x900: zero room wording in rendered DOM",
+      "ok": true,
+      "detail": "roomWords="
+    },
+    {
+      "name": "AFTER workshops 1440x900: 4 cards จองแล้ว/ยืนยันแล้ว/รอตรวจ/วิชาเต็ม with DB-matching counts",
+      "ok": true,
+      "detail": "metrics=[{\"label\":\"จองแล้ว\",\"value\":\"81คน\",\"sub\":\"จากโควตารวม 200 คน\"},{\"label\":\"ยืนยันแล้ว\",\"value\":\"80คน\",\"sub\":\"ยืนยันที่นั่งแล้วในรอบนี้\"},{\"label\":\"รอตรวจ\",\"value\":\"1คน\",\"sub\":\"รอตรวจจากฝ่ายรับสมัคร\"},{\"label\":\"วิชาเต็ม\",\"value\":\"0จาก 2 วิชา\",\"sub\":\"ยังไม่มีวิชาที่เต็ม\"}]; DB r1 booked=81 confirmed=80 pending=1"
+    },
+    {
+      "name": "AFTER workshops 1440x900: round 1 shows 2 workshop rows (of 3 across 2 rounds: Workshop A, Workshop B, Workshop C) and note copy kept",
+      "ok": true,
+      "detail": "rows=2; sample=Workshop Aจองแล้วจองแล้ว 39 จาก 100 คนยืนยันแล้ว39รอตรวจ0คงเ / Workshop Bจองแล้วจองแล้ว 42 จาก 100 คนยืนยันแล้ว41รอตรวจ1คงเ"
+    },
+    {
+      "name": "AFTER workshops 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "AFTER workshops 1440x900: controls >=44px high",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"รีเฟรช\",\"width\":110,\"height\":48,\"disabled\":false},{\"tag\":\"a\",\"text\":\"กลับไปหน้าผู้สมัคร\",\"width\":184,\"height\":52,\"disabled\":false}]"
+    },
+    {
+      "name": "AFTER workshops 1440x900: round selector switches to round 2 (Workshop C, room wording still absent)",
+      "ok": true,
+      "detail": "rounds=รอบที่ 1|รอบที่ 2; r2rows=[\"Workshop Cจองแล้วจองแล้ว 76 จาก 100 คนยืนยันแล้ว76รอตรวจ0คงเหลือ24\"]; roomWords="
+    },
+    {
+      "name": "AFTER workshops 1440x900: keyboard focus ring visible",
+      "ok": true,
+      "detail": "{\"text\":\"รีเฟรช\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(56, 126, 231)\",\"boxShadow\":\"rgb(227, 212, 189) 3px 3px 0px 0px\",\"tag\":\"button\",\"matchesFocusVisible\":true}"
+    },
+    {
+      "name": "AFTER reports admissions 1440x900: workshop roster section + description visible",
+      "ok": true,
+      "detail": "section=true; desc=true"
+    },
+    {
+      "name": "AFTER reports admissions 1440x900: Name Tag preserved, no Finance export (admissions-only account), no Room report",
+      "ok": true,
+      "detail": "nameTag=true; finance=false; roomReport=false"
+    },
+    {
+      "name": "AFTER reports admissions 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "AFTER reports admissions 1440x900: controls >=44px high, roster button 480x52",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"ส่งออกรายชื่อผู้ยืนยันแล้ว\",\"width\":480,\"height\":52,\"disabled\":false},{\"tag\":\"button\",\"text\":\"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\",\"width\":480,\"height\":52,\"disabled\":false}]"
+    },
+    {
+      "name": "AFTER reports admissions 1440x900: keyboard focus ring visible on roster export",
+      "ok": true,
+      "detail": "{\"text\":\"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(56, 126, 231)\",\"boxShadow\":\"rgb(227, 212, 189) 3px 3px 0px 0px\",\"tag\":\"button\",\"matchesFocusVisible\":true}"
+    },
+    {
+      "name": "AFTER workshops 390x844: title/heading = Workshop และยอดจอง + ยอดจองและที่ว่าง",
+      "ok": true,
+      "detail": "title=Workshop และยอดจอง; headings=Workshop และยอดจอง|ยอดจองและที่ว่าง|Workshop A|Workshop B"
+    },
+    {
+      "name": "AFTER workshops 390x844: zero room wording in rendered DOM",
+      "ok": true,
+      "detail": "roomWords="
+    },
+    {
+      "name": "AFTER workshops 390x844: 4 cards จองแล้ว/ยืนยันแล้ว/รอตรวจ/วิชาเต็ม with DB-matching counts",
+      "ok": true,
+      "detail": "metrics=[{\"label\":\"จองแล้ว\",\"value\":\"81คน\",\"sub\":\"จากโควตารวม 200 คน\"},{\"label\":\"ยืนยันแล้ว\",\"value\":\"80คน\",\"sub\":\"ยืนยันที่นั่งแล้วในรอบนี้\"},{\"label\":\"รอตรวจ\",\"value\":\"1คน\",\"sub\":\"รอตรวจจากฝ่ายรับสมัคร\"},{\"label\":\"วิชาเต็ม\",\"value\":\"0จาก 2 วิชา\",\"sub\":\"ยังไม่มีวิชาที่เต็ม\"}]; DB r1 booked=81 confirmed=80 pending=1"
+    },
+    {
+      "name": "AFTER workshops 390x844: round 1 shows 2 workshop rows (of 3 across 2 rounds: Workshop A, Workshop B, Workshop C) and note copy kept",
+      "ok": true,
+      "detail": "rows=2; sample=Workshop Aจองแล้วจองแล้ว 39 จาก 100 คนยืนยันแล้ว39รอตรวจ0คงเ / Workshop Bจองแล้วจองแล้ว 42 จาก 100 คนยืนยันแล้ว41รอตรวจ1คงเ"
+    },
+    {
+      "name": "AFTER workshops 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "AFTER workshops 390x844: controls >=44px high",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"รีเฟรช\",\"width\":354,\"height\":48,\"disabled\":false},{\"tag\":\"a\",\"text\":\"กลับไปหน้าผู้สมัคร\",\"width\":184,\"height\":54,\"disabled\":false}]"
+    },
+    {
+      "name": "AFTER workshops 390x844: mobile More sheet shows Workshop และยอดจอง",
+      "ok": true,
+      "detail": "เมนูเพิ่มเติม พื้นที่ทีมงาน Workshop และยอดจอง กลุ่มและ YL I ivy214-admissions ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ"
+    },
+    {
+      "name": "AFTER workshops 390x844: keyboard focus ring visible",
+      "ok": true,
+      "detail": "{\"text\":\"รีเฟรช\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(56, 126, 231)\",\"boxShadow\":\"rgb(227, 212, 189) 3px 3px 0px 0px\",\"tag\":\"button\",\"matchesFocusVisible\":true}"
+    },
+    {
+      "name": "AFTER reports admissions 390x844: workshop roster section + description visible",
+      "ok": true,
+      "detail": "section=true; desc=true"
+    },
+    {
+      "name": "AFTER reports admissions 390x844: Name Tag preserved, no Finance export (admissions-only account), no Room report",
+      "ok": true,
+      "detail": "nameTag=true; finance=false; roomReport=false"
+    },
+    {
+      "name": "AFTER reports admissions 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "AFTER reports admissions 390x844: controls >=44px high, roster button 320x54",
+      "ok": true,
+      "detail": "[{\"tag\":\"button\",\"text\":\"ส่งออกรายชื่อผู้ยืนยันแล้ว\",\"width\":320,\"height\":54,\"disabled\":false},{\"tag\":\"button\",\"text\":\"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\",\"width\":320,\"height\":54,\"disabled\":false}]"
+    },
+    {
+      "name": "AFTER reports admissions 390x844: keyboard focus ring visible on roster export",
+      "ok": true,
+      "detail": "{\"text\":\"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"3px\",\"outlineColor\":\"rgb(56, 126, 231)\",\"boxShadow\":\"rgb(227, 212, 189) 3px 3px 0px 0px\",\"tag\":\"button\",\"matchesFocusVisible\":true}"
+    },
+    {
+      "name": "API contract: GET /v1/staff/reports/workshop-rosters.csv Admissions -> 200 text/csv attachment yc-workshop-rosters.csv",
+      "ok": true,
+      "detail": "status=200; content-type=text/csv; charset=utf-8; disposition=attachment; filename=\"yc-workshop-rosters.csv\""
+    },
+    {
+      "name": "API CSV: UTF-8 BOM + exact 11-column header + 153 data rows matching DB eligible count",
+      "ok": true,
+      "detail": "bytes=24244; bom=true; cols=11; rows=153; dbEligible=153; +07:00=true; noEmail=true; sha256=fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42; header=round_id,round_name,starts_at,ends_at,workshop_id,workshop_name,reference_code,first_name,last_name,nickname,church; workshops=Workshop A|Workshop B|Workshop C"
+    },
+    {
+      "name": "API authz: Finance -> 403 forbidden, no session -> 401 unauthenticated",
+      "ok": true,
+      "detail": "finance=403; anon=401"
+    },
+    {
+      "name": "API validation: any query string on workshop-rosters -> 400 invalid_request",
+      "ok": true,
+      "detail": "[{\"q\":\"?q=x\",\"status\":400},{\"q\":\"?status=Approved\",\"status\":400},{\"q\":\"?page=1\",\"status\":400},{\"q\":\"?foo=1\",\"status\":400}]"
+    },
+    {
+      "name": "API preserved: legacy /v1/staff/reports/room.csv still 404",
+      "ok": true,
+      "detail": "status=404"
+    },
+    {
+      "name": "W2 real click 1440x900: GET /v1/staff/reports/workshop-rosters.csv with no query string",
+      "ok": true,
+      "detail": "GET http://127.0.0.1:18230/v1/staff/reports/workshop-rosters.csv"
+    },
+    {
+      "name": "W2 real click 1440x900: downloaded filename yc-workshop-rosters.csv, HTTP 200 text/csv",
+      "ok": true,
+      "detail": "filename=yc-workshop-rosters.csv; status=200; content-type=text/csv; charset=utf-8"
+    },
+    {
+      "name": "W2 real click 1440x900: downloaded CSV has BOM, 11 columns, 153 data rows, +07:00, no email, byte-identical to API",
+      "ok": true,
+      "detail": "downloaded=24244b sha256=fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42; api=24244b sha256=fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42; equalApi=true; equalBrowserResp=true; rows=153; cols=11"
+    },
+    {
+      "name": "W2 real click 1440x900: success notice shown and button re-enabled",
+      "ok": true,
+      "detail": "เตรียมไฟล์รายชื่อผู้เข้าร่วม Workshop สำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว"
+    },
+    {
+      "name": "W2 real click 390x844: downloads yc-workshop-rosters.csv with 153 rows / 11 cols, equal to API",
+      "ok": true,
+      "detail": "filename=yc-workshop-rosters.csv; bytes=24244; rows=153; equalApi=true"
+    },
+    {
+      "name": "W2 real click 390x844: success notice shown and button re-enabled",
+      "ok": true,
+      "detail": "เตรียมไฟล์รายชื่อผู้เข้าร่วม Workshop สำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว"
+    },
+    {
+      "name": "W2 pending 1440x900: button disabled + กำลังเตรียมไฟล์… while real request in flight, other export disabled too",
+      "ok": true,
+      "detail": "{\"buttons\":[{\"text\":\"ส่งออกรายชื่อผู้ยืนยันแล้ว\",\"disabled\":true},{\"text\":\"กำลังเตรียมไฟล์…\",\"disabled\":true}],\"busyText\":true}"
+    },
+    {
+      "name": "W2 pending 1440x900: delayed real request completes with yc-workshop-rosters.csv and re-enables button",
+      "ok": true,
+      "detail": "routed=1; status=200; rows=153"
+    },
+    {
+      "name": "W2 error 1440x900: 500 shows alert, roster button back to normal/enabled, no false success, no download",
+      "ok": true,
+      "detail": "{\"alert\":\"โหลดข้อมูลไม่สำเร็จดาวน์โหลดไม่สำเร็จ กรุณาตรวจการเชื่อมต่อและสิทธิ์ แล้วลองอีกครั้งลองใหม่\",\"buttonText\":\"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\",\"disabled\":false,\"successShown\":false,\"downloadFired\":0}"
+    },
+    {
+      "name": "W2 error recovery 1440x900: retry after error downloads yc-workshop-rosters.csv and shows success",
+      "ok": true,
+      "detail": "เตรียมไฟล์รายชื่อผู้เข้าร่วม Workshop สำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว"
+    },
+    {
+      "name": "W3 Admissions Name Tag export preserved: original endpoint name-tags.csv?q=, filename yc-name-tags.csv, success notice",
+      "ok": true,
+      "detail": "GET http://127.0.0.1:18230/v1/staff/reports/name-tags.csv?q=; status=200; file=yc-name-tags.csv; notice=เตรียมไฟล์รายชื่อสำหรับป้ายชื่อสำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว"
+    },
+    {
+      "name": "AFTER reports finance-only 1440x900: no workshop roster heading/button/description",
+      "ok": true,
+      "detail": "textHasRoster=false"
+    },
+    {
+      "name": "AFTER reports finance-only 1440x900: Finance report visible & >=44px, Name Tag hidden, no Room report",
+      "ok": true,
+      "detail": "controls=[{\"tag\":\"summary\",\"text\":\"ตัวกรอง\",\"width\":78,\"height\":44,\"disabled\":false},{\"tag\":\"button\",\"text\":\"ดาวน์โหลดรายงานการเงิน\",\"width\":480,\"height\":52,\"disabled\":false}]"
+    },
+    {
+      "name": "AFTER reports finance-only 1440x900: no horizontal overflow",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "AFTER reports finance-only 390x844: no workshop roster heading/button/description",
+      "ok": true,
+      "detail": "textHasRoster=false"
+    },
+    {
+      "name": "AFTER reports finance-only 390x844: Finance report visible & >=44px, Name Tag hidden, no Room report",
+      "ok": true,
+      "detail": "controls=[{\"tag\":\"summary\",\"text\":\"ตัวกรอง\",\"width\":78,\"height\":44,\"disabled\":false},{\"tag\":\"button\",\"text\":\"ดาวน์โหลดรายงานการเงิน\",\"width\":320,\"height\":54,\"disabled\":false}]"
+    },
+    {
+      "name": "AFTER reports finance-only 390x844: no horizontal overflow",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "W3 Finance report export preserved: original endpoint finance.csv?q=, filename yc-finance.csv, success notice",
+      "ok": true,
+      "detail": "GET http://127.0.0.1:18230/v1/staff/reports/finance.csv?q=; status=200; file=yc-finance.csv; notice=เตรียมไฟล์รายงานการเงินสำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว"
+    },
+    {
+      "name": "AFTER workshops finance-only 1440x900: denied copy, no workshop rows, no room wording, no overflow",
+      "ok": true,
+      "detail": "พื้นที่ทีมงาน · ฝ่ายรับสมัคร Workshop และยอดจอง ตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน สิทธิ์การใช้งาน หน้า Workshop และยอดจองสำหรับฝ่ายรับสมัครเท่านั้น"
+    },
+    {
+      "name": "AFTER workshops finance-only 390x844: denied copy, no workshop rows, no room wording, no overflow",
+      "ok": true,
+      "detail": "พื้นที่ทีมงาน · ฝ่ายรับสมัคร Workshop และยอดจอง ตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน สิทธิ์การใช้งาน หน้า Workshop และยอดจองสำหรับฝ่ายรับสมัครเท่านั้น"
+    }
+  ],
+  "shots": [
+    {
+      "file": "before-staff-workshops-1440x900.png",
+      "scope": "before",
+      "webSha": "038a01f8d639f5165839120f7293b9b1152db4e8",
+      "page": "/staff/workshops",
+      "state": "baseline main 038a01f8 (Admissions): room card, room note, per-row ยังไม่ระบุห้อง",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "before-staff-reports-admissions-1440x900.png",
+      "scope": "before",
+      "webSha": "038a01f8d639f5165839120f7293b9b1152db4e8",
+      "page": "/staff/reports",
+      "state": "baseline main 038a01f8 (Admissions): Name Tag export only, no workshop roster export",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "before-staff-workshops-390x844.png",
+      "scope": "before",
+      "webSha": "038a01f8d639f5165839120f7293b9b1152db4e8",
+      "page": "/staff/workshops",
+      "state": "baseline main 038a01f8 (Admissions): room card, room note, per-row ยังไม่ระบุห้อง",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "before-staff-reports-admissions-390x844.png",
+      "scope": "before",
+      "webSha": "038a01f8d639f5165839120f7293b9b1152db4e8",
+      "page": "/staff/reports",
+      "state": "baseline main 038a01f8 (Admissions): Name Tag export only, no workshop roster export",
+      "viewport": "390x844",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-workshops-round2-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/workshops",
+      "state": "round 2 selected: Workshop C; no room copy; 4 booking/quota cards",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-workshops-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/workshops",
+      "state": "Admissions round 1: rooms removed; title Workshop และยอดจอง; booking/quota cards + 3 seeded workshops across 2 rounds",
+      "viewport": "1440x900",
+      "engine": "chromium",
+      "measured": {
+        "title": "Workshop และยอดจอง",
+        "overflow": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "controls": [
+          {
+            "tag": "button",
+            "text": "รีเฟรช",
+            "width": 110,
+            "height": 48,
+            "disabled": false
+          },
+          {
+            "tag": "a",
+            "text": "กลับไปหน้าผู้สมัคร",
+            "width": 184,
+            "height": 52,
+            "disabled": false
+          }
+        ],
+        "metrics": [
+          {
+            "label": "จองแล้ว",
+            "value": "81คน",
+            "sub": "จากโควตารวม 200 คน"
+          },
+          {
+            "label": "ยืนยันแล้ว",
+            "value": "80คน",
+            "sub": "ยืนยันที่นั่งแล้วในรอบนี้"
+          },
+          {
+            "label": "รอตรวจ",
+            "value": "1คน",
+            "sub": "รอตรวจจากฝ่ายรับสมัคร"
+          },
+          {
+            "label": "วิชาเต็ม",
+            "value": "0จาก 2 วิชา",
+            "sub": "ยังไม่มีวิชาที่เต็ม"
+          }
+        ],
+        "rooms": 0
+      }
+    },
+    {
+      "file": "after-staff-reports-admissions-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "Admissions: Name Tag export + new Workshop roster export section/button/description; no Room report",
+      "viewport": "1440x900",
+      "engine": "chromium",
+      "measured": {
+        "title": "รายงานสรุป",
+        "overflow": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "controls": [
+          {
+            "tag": "button",
+            "text": "ส่งออกรายชื่อผู้ยืนยันแล้ว",
+            "width": 480,
+            "height": 52,
+            "disabled": false
+          },
+          {
+            "tag": "button",
+            "text": "ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop",
+            "width": 480,
+            "height": 52,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "file": "after-staff-workshops-390x844.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/workshops",
+      "state": "Admissions round 1: rooms removed; title Workshop และยอดจอง; booking/quota cards + 3 seeded workshops across 2 rounds",
+      "viewport": "390x844",
+      "engine": "chromium",
+      "measured": {
+        "title": "Workshop และยอดจอง",
+        "overflow": false,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "controls": [
+          {
+            "tag": "button",
+            "text": "รีเฟรช",
+            "width": 354,
+            "height": 48,
+            "disabled": false
+          },
+          {
+            "tag": "a",
+            "text": "กลับไปหน้าผู้สมัคร",
+            "width": 184,
+            "height": 54,
+            "disabled": false
+          }
+        ],
+        "metrics": [
+          {
+            "label": "จองแล้ว",
+            "value": "81คน",
+            "sub": "จากโควตารวม 200 คน"
+          },
+          {
+            "label": "ยืนยันแล้ว",
+            "value": "80คน",
+            "sub": "ยืนยันที่นั่งแล้วในรอบนี้"
+          },
+          {
+            "label": "รอตรวจ",
+            "value": "1คน",
+            "sub": "รอตรวจจากฝ่ายรับสมัคร"
+          },
+          {
+            "label": "วิชาเต็ม",
+            "value": "0จาก 2 วิชา",
+            "sub": "ยังไม่มีวิชาที่เต็ม"
+          }
+        ],
+        "rooms": 0
+      }
+    },
+    {
+      "file": "after-staff-reports-admissions-390x844.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "Admissions: Name Tag export + new Workshop roster export section/button/description; no Room report",
+      "viewport": "390x844",
+      "engine": "chromium",
+      "measured": {
+        "title": "รายงานสรุป",
+        "overflow": false,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "controls": [
+          {
+            "tag": "button",
+            "text": "ส่งออกรายชื่อผู้ยืนยันแล้ว",
+            "width": 320,
+            "height": 54,
+            "disabled": false
+          },
+          {
+            "tag": "button",
+            "text": "ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop",
+            "width": 320,
+            "height": 54,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "file": "after-staff-reports-roster-success-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "after real roster export click: success notice, button re-enabled, yc-workshop-rosters.csv downloaded (153 rows)",
+      "viewport": "1440x900",
+      "engine": "chromium",
+      "measured": {
+        "downloadedBytes": 24244,
+        "rows": 153,
+        "cols": 11,
+        "sha256": "fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42"
+      }
+    },
+    {
+      "file": "after-staff-reports-roster-success-390x844.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "after real roster export click on mobile: success notice, yc-workshop-rosters.csv downloaded (153 rows)",
+      "viewport": "390x844",
+      "engine": "chromium",
+      "measured": {
+        "downloadedBytes": 24244,
+        "rows": 153,
+        "cols": 11,
+        "sha256": "fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42"
+      }
+    },
+    {
+      "file": "after-staff-reports-roster-pending-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "pending export (real request delayed 900ms): buttons disabled, กำลังเตรียมไฟล์…",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-reports-roster-error-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "500 error: alert shown, button re-enabled, no download",
+      "viewport": "1440x900",
+      "engine": "chromium"
+    },
+    {
+      "file": "after-staff-reports-finance-only-1440x900.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "Finance-only: no workshop roster section/button; Finance report remains",
+      "viewport": "1440x900",
+      "engine": "chromium",
+      "measured": {
+        "controls": [
+          {
+            "tag": "summary",
+            "text": "ตัวกรอง",
+            "width": 78,
+            "height": 44,
+            "disabled": false
+          },
+          {
+            "tag": "button",
+            "text": "ดาวน์โหลดรายงานการเงิน",
+            "width": 480,
+            "height": 52,
+            "disabled": false
+          }
+        ],
+        "overflow": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      }
+    },
+    {
+      "file": "after-staff-reports-finance-only-390x844.png",
+      "scope": "after",
+      "webSha": "ac9185bd9d3aa937633a4c018f338d7e94b9902f",
+      "page": "/staff/reports",
+      "state": "Finance-only: no workshop roster section/button; Finance report remains",
+      "viewport": "390x844",
+      "engine": "chromium",
+      "measured": {
+        "controls": [
+          {
+            "tag": "summary",
+            "text": "ตัวกรอง",
+            "width": 78,
+            "height": 44,
+            "disabled": false
+          },
+          {
+            "tag": "button",
+            "text": "ดาวน์โหลดรายงานการเงิน",
+            "width": 320,
+            "height": 54,
+            "disabled": false
+          }
+        ],
+        "overflow": false,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      }
+    }
+  ],
+  "beforeMetrics": {
+    "workshops-1440x900": {
+      "title": "Workshop และห้องเรียน",
+      "headings": [
+        "Workshop และห้องเรียน",
+        "ห้องเรียนและยอดจอง",
+        "Workshop A",
+        "Workshop B"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\n\nพื้นที่ทีมงาน\n\nเมนูหลัก\nภาพรวม\nผู้สมัคร\nWorkshop และห้องเรียน\nเช็คอิน\nรายงาน\nกลุ่มและ YL\nI\nivy214-admissions\n\nทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน\n\nออกจากระบบ\n\nพื้นที่ทีมงาน · ฝ่ายรับสมัคร\n\nWorkshop และห้องเรียน\n\nตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน\n\nรีเฟรช\nรอบกิจกรรม\nรอบที่ 1\nรอบที่ 2\nความจุห้องรวม\n—\nยังไม่ระบุห้องเรียน\nจองแล้ว\n81\nคน\nยืนยันแล้ว 80 · รอตรวจ 1\nโควตารวม\n200\nคน\nตามโควตาของแต่ละวิชา\nวิชาเต็ม\n0\nจาก 2 วิชา\nยังไม่มีวิชาที่เต็ม\nห้องเรียนและยอดจอง\nเปิดรับทุกวิชาในรอบนี้\nห้องเรียนและความจุห้องยังไม่ระบุสำหรับรอบนี้ · ใช้โควตาของแต่ละวิชาเป็นเกณฑ์\nวิชา\nจองแล้ว\nยืนยันแล้ว\nรอตรวจ\nคงเหลือ\nWorkshop A\n\nยังไม่ระบุห้อง\n\n39 จาก 100 คน\n39\n0\n61\nWorkshop B\n\nยังไม่ระบุห้อง\n\n42 จาก 100 คน\n41\n1\n58\nแสดง 2 จาก 2 วิชา · รอบที่ 1\nกลับไปหน้าผู้สมัคร\n\nวิธีอ่านยอดจอง\n\nแถบสีเข้มคือยอดยืนยัน สีอ่อนคือยอดรอตรวจ ทั้งสองส่วนใช้โควตาเดียวกัน จำนวนคงเหลือเป็นโควตาที่ยังว่าง จองได้เฉพาะวิชาที่เปิดรับ",
+      "textLength": 961,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "รีเฟรช",
+          "width": 110,
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าผู้สมัคร",
+          "width": 184,
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 48,
+      "roomWords": [
+        "ห้องเรียน",
+        "ความจุห้อง",
+        "ยังไม่ระบุห้อง"
+      ],
+      "metrics": [
+        {
+          "label": "ความจุห้องรวม",
+          "value": "—",
+          "sub": "ยังไม่ระบุห้องเรียน"
+        },
+        {
+          "label": "จองแล้ว",
+          "value": "81คน",
+          "sub": "ยืนยันแล้ว 80 · รอตรวจ 1"
+        },
+        {
+          "label": "โควตารวม",
+          "value": "200คน",
+          "sub": "ตามโควตาของแต่ละวิชา"
+        },
+        {
+          "label": "วิชาเต็ม",
+          "value": "0จาก 2 วิชา",
+          "sub": "ยังไม่มีวิชาที่เต็ม"
+        }
+      ]
+    },
+    "reports-admissions-1440x900": {
+      "title": "รายงานสรุป",
+      "headings": [
+        "รายงานสรุป",
+        "ความคืบหน้าการรับสมัคร",
+        "รายการที่พร้อมส่งต่อ"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\n\nพื้นที่ทีมงาน\n\nเมนูหลัก\nภาพรวม\nผู้สมัคร\nWorkshop และห้องเรียน\nเช็คอิน\nรายงาน\nกลุ่มและ YL\nI\nivy214-admissions\n\nทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน\n\nออกจากระบบ\n\nพื้นที่ทีมงาน · สรุปผล\n\nรายงานสรุป\n\nตัวเลขสำหรับประชุมทีมและส่งต่อฝ่ายการเงิน\n\nฝ่ายรับสมัคร\nยืนยันเข้าร่วม\n0\nคน\nอนุมัติแล้ว\nรอตรวจ\n0\nคน\nยังไม่ตัดสินผล\nที่นั่งคงเหลือ\n—\nที่นั่ง\nยังไม่กำหนดเป้าหมาย\nส่งกลับแก้ไข\n0\nคน\nรอผู้สมัครแก้ไข\nความคืบหน้าการรับสมัคร\n\nภาพรวมจำนวนผู้สมัครล่าสุด\n\nรับแล้ว\n156 คน\nอนุมัติแล้ว\n0 คน\nรอตรวจ\n0 คน\nรายการที่พร้อมส่งต่อ\n\nรายชื่อผู้ยืนยันแล้วสำหรับทำป้ายชื่อ\n\nส่งออกรายชื่อผู้ยืนยันแล้ว\n\nไฟล์ CSV · ฝ่ายรับสมัคร\n\nก่อนส่งออกไฟล์\n\nส่งออกได้ตามสิทธิ์ของฝ่ายคุณ ระบบบันทึกผู้ดาวน์โหลดทุกครั้ง และควรตรวจไฟล์ CSV ก่อนนำไปใช้งานต่อ",
+      "textLength": 768,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "ส่งออกรายชื่อผู้ยืนยันแล้ว",
+          "width": 480,
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 52,
+      "roomWords": [
+        "ห้องเรียน"
+      ],
+      "metrics": [
+        {
+          "label": "ยืนยันเข้าร่วม",
+          "value": "0คน",
+          "sub": "อนุมัติแล้ว"
+        },
+        {
+          "label": "รอตรวจ",
+          "value": "0คน",
+          "sub": "ยังไม่ตัดสินผล"
+        },
+        {
+          "label": "ที่นั่งคงเหลือ",
+          "value": "—ที่นั่ง",
+          "sub": "ยังไม่กำหนดเป้าหมาย"
+        },
+        {
+          "label": "ส่งกลับแก้ไข",
+          "value": "0คน",
+          "sub": "รอผู้สมัครแก้ไข"
+        }
+      ]
+    },
+    "workshops-390x844": {
+      "title": "Workshop และห้องเรียน",
+      "headings": [
+        "Workshop และห้องเรียน",
+        "ห้องเรียนและยอดจอง",
+        "Workshop A",
+        "Workshop B"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\nภาพรวม\nผู้สมัคร\nเช็คอิน\nรายงาน\nเพิ่มเติม\n\nพื้นที่ทีมงาน · ฝ่ายรับสมัคร\n\nWorkshop และห้องเรียน\n\nตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน\n\nรีเฟรช\nรอบกิจกรรม\nรอบที่ 1\nรอบที่ 2\nความจุห้องรวม\n—\nยังไม่ระบุห้องเรียน\nจองแล้ว\n81\nคน\nยืนยันแล้ว 80 · รอตรวจ 1\nโควตารวม\n200\nคน\nตามโควตาของแต่ละวิชา\nวิชาเต็ม\n0\nจาก 2 วิชา\nยังไม่มีวิชาที่เต็ม\nห้องเรียนและยอดจอง\nเปิดรับทุกวิชาในรอบนี้\nห้องเรียนและความจุห้องยังไม่ระบุสำหรับรอบนี้ · ใช้โควตาของแต่ละวิชาเป็นเกณฑ์\nWorkshop A\n\nยังไม่ระบุห้อง\n\nจองแล้ว\nจองแล้ว 39 จาก 100 คน\nยืนยันแล้ว\n39\nรอตรวจ\n0\nคงเหลือ\n61\nWorkshop B\n\nยังไม่ระบุห้อง\n\nจองแล้ว\nจองแล้ว 42 จาก 100 คน\nยืนยันแล้ว\n41\nรอตรวจ\n1\nคงเหลือ\n58\nแสดง 2 จาก 2 วิชา · รอบที่ 1\nกลับไปหน้าผู้สมัคร\n\nวิธีอ่านยอดจอง\n\nแถบสีเข้มคือยอดยืนยัน สีอ่อนคือยอดรอตรวจ ทั้งสองส่วนใช้โควตาเดียวกัน จำนวนคงเหลือเป็นโควตาที่ยังว่าง จองได้เฉพาะวิชาที่เปิดรับ",
+      "textLength": 882,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "รีเฟรช",
+          "width": 354,
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าผู้สมัคร",
+          "width": 184,
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 48,
+      "roomWords": [
+        "ห้องเรียน",
+        "ความจุห้อง",
+        "ยังไม่ระบุห้อง"
+      ],
+      "metrics": [
+        {
+          "label": "ความจุห้องรวม",
+          "value": "—",
+          "sub": "ยังไม่ระบุห้องเรียน"
+        },
+        {
+          "label": "จองแล้ว",
+          "value": "81คน",
+          "sub": "ยืนยันแล้ว 80 · รอตรวจ 1"
+        },
+        {
+          "label": "โควตารวม",
+          "value": "200คน",
+          "sub": "ตามโควตาของแต่ละวิชา"
+        },
+        {
+          "label": "วิชาเต็ม",
+          "value": "0จาก 2 วิชา",
+          "sub": "ยังไม่มีวิชาที่เต็ม"
+        }
+      ]
+    },
+    "reports-admissions-390x844": {
+      "title": "รายงานสรุป",
+      "headings": [
+        "รายงานสรุป",
+        "ความคืบหน้าการรับสมัคร",
+        "รายการที่พร้อมส่งต่อ"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\nภาพรวม\nผู้สมัคร\nเช็คอิน\nรายงาน\nเพิ่มเติม\n\nพื้นที่ทีมงาน · สรุปผล\n\nรายงานสรุป\n\nตัวเลขสำหรับประชุมทีมและส่งต่อฝ่ายการเงิน\n\nฝ่ายรับสมัคร\nยืนยันเข้าร่วม\n0\nคน\nอนุมัติแล้ว\nรอตรวจ\n0\nคน\nยังไม่ตัดสินผล\nที่นั่งคงเหลือ\n—\nที่นั่ง\nยังไม่กำหนดเป้าหมาย\nส่งกลับแก้ไข\n0\nคน\nรอผู้สมัครแก้ไข\nความคืบหน้าการรับสมัคร\n\nภาพรวมจำนวนผู้สมัครล่าสุด\n\nรับแล้ว\n156 คน\nอนุมัติแล้ว\n0 คน\nรอตรวจ\n0 คน\nรายการที่พร้อมส่งต่อ\n\nรายชื่อผู้ยืนยันแล้วสำหรับทำป้ายชื่อ\n\nส่งออกรายชื่อผู้ยืนยันแล้ว\n\nไฟล์ CSV · ฝ่ายรับสมัคร\n\nก่อนส่งออกไฟล์\n\nส่งออกได้ตามสิทธิ์ของฝ่ายคุณ ระบบบันทึกผู้ดาวน์โหลดทุกครั้ง และควรตรวจไฟล์ CSV ก่อนนำไปใช้งานต่อ",
+      "textLength": 644,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "ส่งออกรายชื่อผู้ยืนยันแล้ว",
+          "width": 320,
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 54,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "ยืนยันเข้าร่วม",
+          "value": "0คน",
+          "sub": "อนุมัติแล้ว"
+        },
+        {
+          "label": "รอตรวจ",
+          "value": "0คน",
+          "sub": "ยังไม่ตัดสินผล"
+        },
+        {
+          "label": "ที่นั่งคงเหลือ",
+          "value": "—ที่นั่ง",
+          "sub": "ยังไม่กำหนดเป้าหมาย"
+        },
+        {
+          "label": "ส่งกลับแก้ไข",
+          "value": "0คน",
+          "sub": "รอผู้สมัครแก้ไข"
+        }
+      ]
+    }
+  },
+  "afterMetrics": {
+    "workshops-1440x900": {
+      "title": "Workshop และยอดจอง",
+      "headings": [
+        "Workshop และยอดจอง",
+        "ยอดจองและที่ว่าง",
+        "Workshop A",
+        "Workshop B"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\n\nพื้นที่ทีมงาน\n\nเมนูหลัก\nภาพรวม\nผู้สมัคร\nWorkshop และยอดจอง\nเช็คอิน\nรายงาน\nกลุ่มและ YL\nI\nivy214-admissions\n\nทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน\n\nออกจากระบบ\n\nพื้นที่ทีมงาน · ฝ่ายรับสมัคร\n\nWorkshop และยอดจอง\n\nตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน\n\nรีเฟรช\nรอบกิจกรรม\nรอบที่ 1\nรอบที่ 2\nจองแล้ว\n81\nคน\nจากโควตารวม 200 คน\nยืนยันแล้ว\n80\nคน\nยืนยันที่นั่งแล้วในรอบนี้\nรอตรวจ\n1\nคน\nรอตรวจจากฝ่ายรับสมัคร\nวิชาเต็ม\n0\nจาก 2 วิชา\nยังไม่มีวิชาที่เต็ม\nยอดจองและที่ว่าง\nเปิดรับทุกวิชาในรอบนี้\nวิชา\nจองแล้ว\nยืนยันแล้ว\nรอตรวจ\nคงเหลือ\nWorkshop A\n39 จาก 100 คน\n39\n0\n61\nWorkshop B\n42 จาก 100 คน\n41\n1\n58\nแสดง 2 จาก 2 วิชา · รอบที่ 1\nกลับไปหน้าผู้สมัคร\n\nวิธีอ่านยอดจอง\n\nแถบสีเข้มคือยอดยืนยัน สีอ่อนคือยอดรอตรวจ ทั้งสองส่วนใช้โควตาเดียวกัน จำนวนคงเหลือเป็นโควตาที่ยังว่าง จองได้เฉพาะวิชาที่เปิดรับ",
+      "textLength": 840,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "รีเฟรช",
+          "width": 110,
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าผู้สมัคร",
+          "width": 184,
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 48,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "จองแล้ว",
+          "value": "81คน",
+          "sub": "จากโควตารวม 200 คน"
+        },
+        {
+          "label": "ยืนยันแล้ว",
+          "value": "80คน",
+          "sub": "ยืนยันที่นั่งแล้วในรอบนี้"
+        },
+        {
+          "label": "รอตรวจ",
+          "value": "1คน",
+          "sub": "รอตรวจจากฝ่ายรับสมัคร"
+        },
+        {
+          "label": "วิชาเต็ม",
+          "value": "0จาก 2 วิชา",
+          "sub": "ยังไม่มีวิชาที่เต็ม"
+        }
+      ],
+      "rows": [
+        "Workshop Aจองแล้วจองแล้ว 39 จาก 100 คนยืนยันแล้ว39รอตรวจ0คงเหลือ61",
+        "Workshop Bจองแล้วจองแล้ว 42 จาก 100 คนยืนยันแล้ว41รอตรวจ1คงเหลือ58"
+      ]
+    },
+    "reports-admissions-1440x900": {
+      "title": "รายงานสรุป",
+      "headings": [
+        "รายงานสรุป",
+        "ความคืบหน้าการรับสมัคร",
+        "รายการที่พร้อมส่งต่อ",
+        "รายชื่อผู้เข้าร่วม Workshop"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\n\nพื้นที่ทีมงาน\n\nเมนูหลัก\nภาพรวม\nผู้สมัคร\nWorkshop และยอดจอง\nเช็คอิน\nรายงาน\nกลุ่มและ YL\nI\nivy214-admissions\n\nทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน\n\nออกจากระบบ\n\nพื้นที่ทีมงาน · สรุปผล\n\nรายงานสรุป\n\nตัวเลขสำหรับประชุมทีมและส่งต่อฝ่ายการเงิน\n\nฝ่ายรับสมัคร\nยืนยันเข้าร่วม\n0\nคน\nอนุมัติแล้ว\nรอตรวจ\n0\nคน\nยังไม่ตัดสินผล\nที่นั่งคงเหลือ\n—\nที่นั่ง\nยังไม่กำหนดเป้าหมาย\nส่งกลับแก้ไข\n0\nคน\nรอผู้สมัครแก้ไข\nความคืบหน้าการรับสมัคร\n\nภาพรวมจำนวนผู้สมัครล่าสุด\n\nรับแล้ว\n156 คน\nอนุมัติแล้ว\n0 คน\nรอตรวจ\n0 คน\nรายการที่พร้อมส่งต่อ\n\nรายชื่อผู้ยืนยันแล้วสำหรับทำป้ายชื่อ\n\nส่งออกรายชื่อผู้ยืนยันแล้ว\n\nไฟล์ CSV · ฝ่ายรับสมัคร\n\nรายชื่อผู้เข้าร่วม Workshop\nดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\n\nเฉพาะผู้สมัครที่อนุมัติแล้วและยืนยันที่นั่งในวิชานั้น · ใช้ส่งต่อทีมวิชาการ\n\nก่อนส่งออกไฟล์\n\nส่งออกได้ตามสิทธิ์ของฝ่ายคุณ ระบบบันทึกผู้ดาวน์โหลดทุกครั้ง และควรตรวจไฟล์ CSV ก่อนนำไปใช้งานต่อ",
+      "textLength": 908,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "ส่งออกรายชื่อผู้ยืนยันแล้ว",
+          "width": 480,
+          "height": 52,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop",
+          "width": 480,
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 52,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "ยืนยันเข้าร่วม",
+          "value": "0คน",
+          "sub": "อนุมัติแล้ว"
+        },
+        {
+          "label": "รอตรวจ",
+          "value": "0คน",
+          "sub": "ยังไม่ตัดสินผล"
+        },
+        {
+          "label": "ที่นั่งคงเหลือ",
+          "value": "—ที่นั่ง",
+          "sub": "ยังไม่กำหนดเป้าหมาย"
+        },
+        {
+          "label": "ส่งกลับแก้ไข",
+          "value": "0คน",
+          "sub": "รอผู้สมัครแก้ไข"
+        }
+      ]
+    },
+    "workshops-390x844": {
+      "title": "Workshop และยอดจอง",
+      "headings": [
+        "Workshop และยอดจอง",
+        "ยอดจองและที่ว่าง",
+        "Workshop A",
+        "Workshop B"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\nภาพรวม\nผู้สมัคร\nเช็คอิน\nรายงาน\nเพิ่มเติม\n\nพื้นที่ทีมงาน · ฝ่ายรับสมัคร\n\nWorkshop และยอดจอง\n\nตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน\n\nรีเฟรช\nรอบกิจกรรม\nรอบที่ 1\nรอบที่ 2\nจองแล้ว\n81\nคน\nจากโควตารวม 200 คน\nยืนยันแล้ว\n80\nคน\nยืนยันที่นั่งแล้วในรอบนี้\nรอตรวจ\n1\nคน\nรอตรวจจากฝ่ายรับสมัคร\nวิชาเต็ม\n0\nจาก 2 วิชา\nยังไม่มีวิชาที่เต็ม\nยอดจองและที่ว่าง\nเปิดรับทุกวิชาในรอบนี้\nWorkshop A\nจองแล้ว\nจองแล้ว 39 จาก 100 คน\nยืนยันแล้ว\n39\nรอตรวจ\n0\nคงเหลือ\n61\nWorkshop B\nจองแล้ว\nจองแล้ว 42 จาก 100 คน\nยืนยันแล้ว\n41\nรอตรวจ\n1\nคงเหลือ\n58\nแสดง 2 จาก 2 วิชา · รอบที่ 1\nกลับไปหน้าผู้สมัคร\n\nวิธีอ่านยอดจอง\n\nแถบสีเข้มคือยอดยืนยัน สีอ่อนคือยอดรอตรวจ ทั้งสองส่วนใช้โควตาเดียวกัน จำนวนคงเหลือเป็นโควตาที่ยังว่าง จองได้เฉพาะวิชาที่เปิดรับ",
+      "textLength": 764,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "รีเฟรช",
+          "width": 354,
+          "height": 48,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าผู้สมัคร",
+          "width": 184,
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 48,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "จองแล้ว",
+          "value": "81คน",
+          "sub": "จากโควตารวม 200 คน"
+        },
+        {
+          "label": "ยืนยันแล้ว",
+          "value": "80คน",
+          "sub": "ยืนยันที่นั่งแล้วในรอบนี้"
+        },
+        {
+          "label": "รอตรวจ",
+          "value": "1คน",
+          "sub": "รอตรวจจากฝ่ายรับสมัคร"
+        },
+        {
+          "label": "วิชาเต็ม",
+          "value": "0จาก 2 วิชา",
+          "sub": "ยังไม่มีวิชาที่เต็ม"
+        }
+      ],
+      "rows": [
+        "Workshop Aจองแล้วจองแล้ว 39 จาก 100 คนยืนยันแล้ว39รอตรวจ0คงเหลือ61",
+        "Workshop Bจองแล้วจองแล้ว 42 จาก 100 คนยืนยันแล้ว41รอตรวจ1คงเหลือ58"
+      ]
+    },
+    "reports-admissions-390x844": {
+      "title": "รายงานสรุป",
+      "headings": [
+        "รายงานสรุป",
+        "ความคืบหน้าการรับสมัคร",
+        "รายการที่พร้อมส่งต่อ",
+        "รายชื่อผู้เข้าร่วม Workshop"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\nภาพรวม\nผู้สมัคร\nเช็คอิน\nรายงาน\nเพิ่มเติม\n\nพื้นที่ทีมงาน · สรุปผล\n\nรายงานสรุป\n\nตัวเลขสำหรับประชุมทีมและส่งต่อฝ่ายการเงิน\n\nฝ่ายรับสมัคร\nยืนยันเข้าร่วม\n0\nคน\nอนุมัติแล้ว\nรอตรวจ\n0\nคน\nยังไม่ตัดสินผล\nที่นั่งคงเหลือ\n—\nที่นั่ง\nยังไม่กำหนดเป้าหมาย\nส่งกลับแก้ไข\n0\nคน\nรอผู้สมัครแก้ไข\nความคืบหน้าการรับสมัคร\n\nภาพรวมจำนวนผู้สมัครล่าสุด\n\nรับแล้ว\n156 คน\nอนุมัติแล้ว\n0 คน\nรอตรวจ\n0 คน\nรายการที่พร้อมส่งต่อ\n\nรายชื่อผู้ยืนยันแล้วสำหรับทำป้ายชื่อ\n\nส่งออกรายชื่อผู้ยืนยันแล้ว\n\nไฟล์ CSV · ฝ่ายรับสมัคร\n\nรายชื่อผู้เข้าร่วม Workshop\nดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop\n\nเฉพาะผู้สมัครที่อนุมัติแล้วและยืนยันที่นั่งในวิชานั้น · ใช้ส่งต่อทีมวิชาการ\n\nก่อนส่งออกไฟล์\n\nส่งออกได้ตามสิทธิ์ของฝ่ายคุณ ระบบบันทึกผู้ดาวน์โหลดทุกครั้ง และควรตรวจไฟล์ CSV ก่อนนำไปใช้งานต่อ",
+      "textLength": 787,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "button",
+          "text": "ส่งออกรายชื่อผู้ยืนยันแล้ว",
+          "width": 320,
+          "height": 54,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop",
+          "width": 320,
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 54,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "ยืนยันเข้าร่วม",
+          "value": "0คน",
+          "sub": "อนุมัติแล้ว"
+        },
+        {
+          "label": "รอตรวจ",
+          "value": "0คน",
+          "sub": "ยังไม่ตัดสินผล"
+        },
+        {
+          "label": "ที่นั่งคงเหลือ",
+          "value": "—ที่นั่ง",
+          "sub": "ยังไม่กำหนดเป้าหมาย"
+        },
+        {
+          "label": "ส่งกลับแก้ไข",
+          "value": "0คน",
+          "sub": "รอผู้สมัครแก้ไข"
+        }
+      ]
+    },
+    "reports-finance-only-1440x900": {
+      "title": "รายงานสรุป",
+      "headings": [
+        "รายงานสรุป",
+        "ความคืบหน้าการรับสมัคร",
+        "รายการที่พร้อมส่งต่อ"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\n\nพื้นที่ทีมงาน\n\nเมนูหลัก\nภาพรวม\nผู้สมัคร\nรายงาน\nฝ\nฝ่ายการเงิน\n\nตรวจใบเสร็จและรายงานการเงิน\n\nออกจากระบบ\n\nพื้นที่ทีมงาน · รายงานการเงิน\n\nรายงานสรุป\n\nตัวเลขล่าสุดสำหรับประชุมทีมและจัดทำรายงานการเงิน\n\nฝ่ายการเงิน\nยืนยันเข้าร่วม\n0\nคน\nอนุมัติแล้ว\nรอตรวจการเงิน\n0\nคน\nรายการรอตรวจของฝ่ายการเงิน\nที่นั่งคงเหลือ\n—\nที่นั่ง\nยังไม่กำหนดเป้าหมายที่นั่ง\nส่งกลับแก้ไข\n0\nคน\nรอผู้สมัครแก้ไข\nความคืบหน้าการรับสมัคร\n\nภาพรวมจำนวนผู้สมัครล่าสุด\n\nรับแล้ว\n156 คน\nอนุมัติแล้ว\n0 คน\nรอตรวจการเงิน\n0 คน\nรายการที่พร้อมส่งต่อ\n\nส่งออกไฟล์ CSV ตามสิทธิ์ของฝ่ายการเงิน\n\nตัวกรอง\nดาวน์โหลดรายงานการเงิน\n\nไฟล์ CSV · ฝ่ายการเงิน\n\nก่อนส่งออกไฟล์\n\nส่งออกได้ตามสิทธิ์ของฝ่ายคุณ ระบบบันทึกผู้ดาวน์โหลดทุกครั้ง และควรตรวจไฟล์ CSV ก่อนนำไปใช้งานต่อ",
+      "textLength": 757,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "summary",
+          "text": "ตัวกรอง",
+          "width": 78,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "ดาวน์โหลดรายงานการเงิน",
+          "width": 480,
+          "height": 52,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 44,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "ยืนยันเข้าร่วม",
+          "value": "0คน",
+          "sub": "อนุมัติแล้ว"
+        },
+        {
+          "label": "รอตรวจการเงิน",
+          "value": "0คน",
+          "sub": "รายการรอตรวจของฝ่ายการเงิน"
+        },
+        {
+          "label": "ที่นั่งคงเหลือ",
+          "value": "—ที่นั่ง",
+          "sub": "ยังไม่กำหนดเป้าหมายที่นั่ง"
+        },
+        {
+          "label": "ส่งกลับแก้ไข",
+          "value": "0คน",
+          "sub": "รอผู้สมัครแก้ไข"
+        }
+      ]
+    },
+    "reports-finance-only-390x844": {
+      "title": "รายงานสรุป",
+      "headings": [
+        "รายงานสรุป",
+        "ความคืบหน้าการรับสมัคร",
+        "รายการที่พร้อมส่งต่อ"
+      ],
+      "text": "ข้ามไปยังเนื้อหา\nYouth Challenge 2027\nพื้นที่ทีมงาน\nภาพรวม\nผู้สมัคร\nรายงาน\nเพิ่มเติม\n\nพื้นที่ทีมงาน · รายงานการเงิน\n\nรายงานสรุป\n\nตัวเลขล่าสุดสำหรับประชุมทีมและจัดทำรายงานการเงิน\n\nฝ่ายการเงิน\nยืนยันเข้าร่วม\n0\nคน\nอนุมัติแล้ว\nรอตรวจการเงิน\n0\nคน\nรายการรอตรวจของฝ่ายการเงิน\nที่นั่งคงเหลือ\n—\nที่นั่ง\nยังไม่กำหนดเป้าหมายที่นั่ง\nส่งกลับแก้ไข\n0\nคน\nรอผู้สมัครแก้ไข\nความคืบหน้าการรับสมัคร\n\nภาพรวมจำนวนผู้สมัครล่าสุด\n\nรับแล้ว\n156 คน\nอนุมัติแล้ว\n0 คน\nรอตรวจการเงิน\n0 คน\nรายการที่พร้อมส่งต่อ\n\nส่งออกไฟล์ CSV ตามสิทธิ์ของฝ่ายการเงิน\n\nตัวกรอง\nดาวน์โหลดรายงานการเงิน\n\nไฟล์ CSV · ฝ่ายการเงิน\n\nก่อนส่งออกไฟล์\n\nส่งออกได้ตามสิทธิ์ของฝ่ายคุณ ระบบบันทึกผู้ดาวน์โหลดทุกครั้ง และควรตรวจไฟล์ CSV ก่อนนำไปใช้งานต่อ",
+      "textLength": 687,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false,
+      "controls": [
+        {
+          "tag": "summary",
+          "text": "ตัวกรอง",
+          "width": 78,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "ดาวน์โหลดรายงานการเงิน",
+          "width": 320,
+          "height": 54,
+          "disabled": false
+        }
+      ],
+      "minControlHeight": 44,
+      "roomWords": [],
+      "metrics": [
+        {
+          "label": "ยืนยันเข้าร่วม",
+          "value": "0คน",
+          "sub": "อนุมัติแล้ว"
+        },
+        {
+          "label": "รอตรวจการเงิน",
+          "value": "0คน",
+          "sub": "รายการรอตรวจของฝ่ายการเงิน"
+        },
+        {
+          "label": "ที่นั่งคงเหลือ",
+          "value": "—ที่นั่ง",
+          "sub": "ยังไม่กำหนดเป้าหมายที่นั่ง"
+        },
+        {
+          "label": "ส่งกลับแก้ไข",
+          "value": "0คน",
+          "sub": "รอผู้สมัครแก้ไข"
+        }
+      ]
+    }
+  },
+  "downloads": {
+    "api": {
+      "bytes": 24244,
+      "sha256": "fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42",
+      "bom": true,
+      "header": [
+        "round_id",
+        "round_name",
+        "starts_at",
+        "ends_at",
+        "workshop_id",
+        "workshop_name",
+        "reference_code",
+        "first_name",
+        "last_name",
+        "nickname",
+        "church"
+      ],
+      "headerCols": 11,
+      "headerExact": true,
+      "dataRows": 153,
+      "rowsCounted": 153,
+      "timesPlus07": true,
+      "noEmailColumn": true,
+      "allRows11Cols": true,
+      "workshops": [
+        "Workshop A",
+        "Workshop B",
+        "Workshop C"
+      ]
+    },
+    "ui1440": {
+      "bytes": 24244,
+      "sha256": "fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42",
+      "bom": true,
+      "header": [
+        "round_id",
+        "round_name",
+        "starts_at",
+        "ends_at",
+        "workshop_id",
+        "workshop_name",
+        "reference_code",
+        "first_name",
+        "last_name",
+        "nickname",
+        "church"
+      ],
+      "headerCols": 11,
+      "headerExact": true,
+      "dataRows": 153,
+      "rowsCounted": 153,
+      "timesPlus07": true,
+      "noEmailColumn": true,
+      "allRows11Cols": true,
+      "workshops": [
+        "Workshop A",
+        "Workshop B",
+        "Workshop C"
+      ],
+      "filename": "yc-workshop-rosters.csv",
+      "requestUrl": "http://127.0.0.1:18230/v1/staff/reports/workshop-rosters.csv",
+      "requestMethod": "GET",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8"
+    },
+    "ui390": {
+      "bytes": 24244,
+      "sha256": "fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42",
+      "bom": true,
+      "header": [
+        "round_id",
+        "round_name",
+        "starts_at",
+        "ends_at",
+        "workshop_id",
+        "workshop_name",
+        "reference_code",
+        "first_name",
+        "last_name",
+        "nickname",
+        "church"
+      ],
+      "headerCols": 11,
+      "headerExact": true,
+      "dataRows": 153,
+      "rowsCounted": 153,
+      "timesPlus07": true,
+      "noEmailColumn": true,
+      "allRows11Cols": true,
+      "workshops": [
+        "Workshop A",
+        "Workshop B",
+        "Workshop C"
+      ],
+      "filename": "yc-workshop-rosters.csv",
+      "status": 200
+    }
+  },
+  "finishedAt": "2026-12-26T08:56:52.722Z",
+  "summary": {
+    "total": 57,
+    "passed": 57,
+    "failed": 0
+  }
+}

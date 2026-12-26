@@ -1,0 +1,19 @@
+
+> registration-web@0.1.0 ds:check /Users/siradanaisutin/OpenBot/Agents/agent-982b23b6-ae3a-40e6-8762-7585bad8a183/worktrees/thyc215-web
+> node tooling/design-system/tokens.mjs --check && node tooling/design-system/editorial-tokens.mjs --check && node --test tooling/design-system/*.spec.mjs
+
+YC27: 82 tokens validated (/Users/siradanaisutin/OpenBot/Agents/agent-982b23b6-ae3a-40e6-8762-7585bad8a183/worktrees/thyc215-web/src/common/design-system/tokens.css)
+YC27 editorial: 284 tokens validated (src/common/design-system/editorial/tokens.css)
+✔ editorial tokens v2.2 compile every alias with Off White canvas, role buttons and JaoLatte display (2.60375ms)
+✔ editorial token compiler rejects missing aliases, cycles and stale-looking invalid sections (0.611667ms)
+✔ rejects missing aliases, cycles, duplicate names and type mismatches before emitting CSS (0.82075ms)
+✔ rejects invalid identifiers and invalid CSS values (0.143084ms)
+✔ the full Penpot source resolves every alias and yields reproducible checked-in CSS (0.59675ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 56.552042

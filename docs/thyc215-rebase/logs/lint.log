@@ -1,0 +1,10 @@
+
+> registration-web@0.1.0 lint /Users/siradanaisutin/OpenBot/Agents/agent-982b23b6-ae3a-40e6-8762-7585bad8a183/worktrees/thyc215-web
+> eslint .
+
+
+/Users/siradanaisutin/OpenBot/Agents/agent-982b23b6-ae3a-40e6-8762-7585bad8a183/worktrees/thyc215-web/src/modules/staff/services/operations/index.ts
+  18:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+✖ 1 problem (0 errors, 1 warning)
+

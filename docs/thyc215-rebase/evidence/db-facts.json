@@ -1,0 +1,35 @@
+{
+  "eligible": 153,
+  "rounds": 2,
+  "workshops": 3,
+  "byRound": {
+    "r1": {
+      "name": "รอบที่ 1",
+      "workshops": [
+        {
+          "name": "Workshop A",
+          "capacity": 100,
+          "confirmed": 39,
+          "pending": 0
+        },
+        {
+          "name": "Workshop B",
+          "capacity": 100,
+          "confirmed": 41,
+          "pending": 1
+        }
+      ]
+    },
+    "r2": {
+      "name": "รอบที่ 2",
+      "workshops": [
+        {
+          "name": "Workshop C",
+          "capacity": 100,
+          "confirmed": 76,
+          "pending": 0
+        }
+      ]
+    }
+  }
+}

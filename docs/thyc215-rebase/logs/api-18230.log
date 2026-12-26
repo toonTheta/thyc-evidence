@@ -1,0 +1,5 @@
+{"time":"2026-12-26T15:50:56.36857+07:00","level":"WARN","msg":"development authentication bypass enabled","environment":"development"}
+{"time":"2026-12-26T15:50:56.368665+07:00","level":"WARN","msg":"approval confirmation email worker disabled","environment":"development"}
+{"time":"2026-12-26T15:50:56.368672+07:00","level":"WARN","msg":"scan failure email worker disabled","environment":"development"}
+{"time":"2026-12-26T15:50:56.368676+07:00","level":"INFO","msg":"support reply notification emails retired; worker not started","event":"support_notification_retired"}
+{"time":"2026-12-26T15:50:56.634312+07:00","level":"INFO","msg":"api listening","address":"127.0.0.1:18230","environment":"development"}
