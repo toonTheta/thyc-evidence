@@ -1,20 +1,20 @@
 
-> registration-web@0.1.0 build /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r2/after-src
+> registration-web@0.1.0 build /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r3/after-src
 > next build
 
 ▲ Next.js 16.3.0 (Turbopack)
-✓ Running next.config.ts took 1053ms
+✓ Running next.config.ts took 1143ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 3.6s
+✓ Compiled successfully in 3.7s
   Running TypeScript ...
-  Finished TypeScript in 6.1s ...
+  Finished TypeScript in 6.3s ...
   Collecting page data using 9 workers ...
   Generating static pages using 9 workers (0/24) ...
   Generating static pages using 9 workers (6/24) 
   Generating static pages using 9 workers (12/24) 
   Generating static pages using 9 workers (18/24) 
-✓ Generating static pages using 9 workers (24/24) in 303ms
+✓ Generating static pages using 9 workers (24/24) in 354ms
   Finalizing page optimization ...
 
 Route (app)

@@ -1,6 +1,6 @@
 import http from "node:http";
 
-const PORT = 18778;
+const PORT = 18779;
 let mode = "missing";
 let requests = [];
 
@@ -51,6 +51,19 @@ function submissionState(state) {
       requirements: { ...base.requirements, receiptPassed: false, receiptPendingScan: true, groupConfirmed: false, groupEligible: false, endorsementPassed: false },
       submissionBlockers: [],
       blockers: ["group_missing", "endorsement_not_passed"],
+    };
+  }
+  if (state === "wrapped") {
+    // Real status codes with long status-driven YL items:
+    // group_ineligible (confirmed group outside size rule) + endorsement_pending_scan
+    // (provisional endorsement scan, so server adds no endorsement_not_passed).
+    return {
+      ...base,
+      ready: false,
+      canSubmit: false,
+      requirements: { ...base.requirements, receiptPassed: false, receiptPendingScan: false, groupConfirmed: true, groupEligible: false, endorsementPassed: false, endorsementPendingScan: true },
+      submissionBlockers: ["receipt_not_passed"],
+      blockers: ["group_ineligible", "receipt_not_passed"],
     };
   }
   // missing and rejected: no Passed receipt and no provisional Pending/Scanning receipt
@@ -142,4 +155,4 @@ http.createServer(async (req, res) => {
   if (url.pathname === "/v1/reference/work-dept") { reply(200, { items: [{ id: 1, name: "ค้าขาย" }, { id: 9, name: "อื่นๆ" }] }); return; }
   if (url.pathname.startsWith("/v1/reference/")) { reply(200, { items: [] }); return; }
   reply(404, { code: "not_found", message: `synthetic stub has no route for ${req.method} ${url.pathname}` });
-}).listen(PORT, "127.0.0.1", () => console.log(`THYC-218 r2 synthetic API stub on http://127.0.0.1:${PORT}`));
+}).listen(PORT, "127.0.0.1", () => console.log(`THYC-218 r3 synthetic API stub on http://127.0.0.1:${PORT}`));

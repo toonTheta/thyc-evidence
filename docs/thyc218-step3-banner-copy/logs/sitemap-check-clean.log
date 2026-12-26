@@ -1,5 +1,5 @@
 
-> registration-web@0.1.0 sitemap:check /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r2/after-src
+> registration-web@0.1.0 sitemap:check /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r3/after-src
 > node tooling/docs/check-app-sitemap.mjs
 
 App sitemap OK: 31 routes, 89 local links

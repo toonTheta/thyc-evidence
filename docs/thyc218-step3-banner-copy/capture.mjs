@@ -1,14 +1,14 @@
 import { chromium } from '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc216-web/node_modules/.pnpm/playwright@1.65.1/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
 
-const OUT = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r2';
-const API = 'http://127.0.0.1:18778';
+const OUT = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc218-r3';
+const API = 'http://127.0.0.1:18779';
 const phases = [
   { phase: 'before', base: 'http://127.0.0.1:4492', sha: '7f9a911ea89f03e843587a0a916cc5a4e4cf6891' },
   { phase: 'after', base: 'http://127.0.0.1:4493', sha: process.env.AFTER_SHA || 'after-head' },
 ];
 const viewports = [{ w: 1440, h: 900 }, { w: 390, h: 844 }];
-const states = ['missing', 'scanning', 'rejected'];
+const states = ['missing', 'scanning', 'rejected', 'wrapped'];
 
 async function control(body) {
   const response = await fetch(`${API}/__control`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -29,7 +29,8 @@ async function metrics(page) {
       range.selectNodeContents(el);
       const r = range.getBoundingClientRect();
       const cs = getComputedStyle(el);
-      return { text: (el.textContent ?? '').trim(), rectLeft: px(rect(el).left), rectTop: px(rect(el).top), rectWidth: px(rect(el).width), rectHeight: px(rect(el).height), textLeft: px(r.left), textTop: px(r.top), textRight: px(r.right), textBottom: px(r.bottom), lineHeight: cs.lineHeight, fontSize: cs.fontSize };
+      const lines = Array.from(range.getClientRects()).map(line => ({ left: px(line.left), top: px(line.top), right: px(line.right), bottom: px(line.bottom), width: px(line.width), height: px(line.height) }));
+      return { text: (el.textContent ?? '').trim(), rectLeft: px(rect(el).left), rectTop: px(rect(el).top), rectWidth: px(rect(el).width), rectHeight: px(rect(el).height), textLeft: px(r.left), textTop: px(r.top), textRight: px(r.right), textBottom: px(r.bottom), lineHeight: cs.lineHeight, fontSize: cs.fontSize, lines, lineCount: lines.length, lineLefts: lines.map(line => line.left), wrapped: lines.length > 1 };
     };
     const panel = selector => {
       const box = document.querySelector(selector);
@@ -45,6 +46,31 @@ async function metrics(page) {
       const br = rect(box);
       const contentDiv = box.querySelector(':scope > div');
       const titles = [title, ...itemBoxes, note].filter(Boolean);
+      const iconRect = icon ? rect(icon) : null;
+      const markers = items.map((li, index) => {
+        const cs = getComputedStyle(li, '::before');
+        const lr = rect(li);
+        const txt = itemBoxes[index];
+        const hasMarker = cs.content && cs.content !== 'none' && cs.content !== 'normal' && cs.width !== 'auto' && parseFloat(cs.width) > 0;
+        if (!hasMarker) return { content: cs.content, present: false, liRectLeft: px(lr.left), textLeft: txt?.textLeft ?? null };
+        const markerLeft = px(lr.left + parseFloat(cs.left));
+        const markerWidth = parseFloat(cs.width);
+        const markerRight = px(markerLeft + markerWidth);
+        const matrix = cs.transform && cs.transform !== 'none' ? cs.transform.split(',').map(Number) : [1, 0, 0, 1, 0, 0];
+        const translateY = Number.isFinite(matrix[5]) ? matrix[5] : 0;
+        const markerCenterY = px(lr.top + parseFloat(cs.top) + translateY);
+        const iconRight = iconRect ? px(iconRect.right) : null;
+        return {
+          content: cs.content, present: true, position: cs.position, left: cs.left, top: cs.top, width: cs.width, height: cs.height,
+          borderRadius: cs.borderRadius, backgroundColor: cs.backgroundColor, transform: cs.transform,
+          liRectLeft: px(lr.left), markerLeft, markerRight, markerWidth: px(markerWidth), markerHeight: px(parseFloat(cs.height)), markerCenterY,
+          firstLineCenterY: txt?.lines?.[0] ? px((txt.lines[0].top + txt.lines[0].bottom) / 2) : null,
+          iconRight, textLeft: txt?.textLeft ?? null,
+          gapFromIcon: iconRight != null ? px(markerLeft - iconRight) : null,
+          gapToText: txt ? px(txt.textLeft - markerRight) : null,
+          inGutter: iconRight != null && txt ? (markerLeft >= px(iconRight) && markerRight <= txt.textLeft) : null,
+        };
+      });
       return {
         left: px(br.left), top: px(br.top), right: px(br.right), bottom: px(br.bottom), width: px(br.width), height: px(br.height),
         contentLeft: contentDiv ? px(rect(contentDiv).left) : null,
@@ -55,6 +81,8 @@ async function metrics(page) {
         title,
         items: itemBoxes,
         itemCount: itemBoxes.length,
+        markers,
+        markersInGutter: markers.map(m => m.inGutter),
         note,
         allTextLefts: titles.map(t => t.textLeft),
         maxTextLeftDelta: titles.length ? px(Math.max(...titles.map(t => t.textLeft)) - Math.min(...titles.map(t => t.textLeft))) : null,
@@ -109,7 +137,7 @@ try {
         }, null, { timeout: 30000 });
         await page.getByRole('button', { name: /ใบเสร็จสมัครค่าย/ }).click();
         await page.waitForSelector('.receipt-submit', { timeout: 30000 });
-        if (state === 'missing' || state === 'rejected') await page.waitForSelector('.receipt-submit-blockers', { timeout: 15000 });
+        if (state === 'missing' || state === 'rejected' || state === 'wrapped') await page.waitForSelector('.receipt-submit-blockers', { timeout: 15000 });
         await page.waitForSelector('.receipt-submit-followups', { timeout: 15000 });
         if (state === 'scanning') await page.waitForSelector('.receipt-submit-scan-note', { timeout: 15000 });
         await page.waitForTimeout(700);
@@ -127,7 +155,8 @@ try {
         const api = await apiState();
         results.push({ phase, sha, state, file, ...m, consoleErrors: errors, requests: api.requests });
         const fmt = p => p ? `title=${JSON.stringify(p.title?.text)} x=${p.title?.textLeft} items=[${p.items.map(i => `${i.textLeft}:${JSON.stringify(i.text)}`).join(' | ')}] noteLeft=${p.note?.textLeft ?? '-'} delta=${p.maxTextLeftDelta} iconLeft=${p.icon?.left} boxH=${p.height}` : 'none';
-        console.log(phase, state, `${w}x${h}`, '| warning:', fmt(m.warning), '| yl:', fmt(m.yl), '| submitDisabled=', m.submitButton?.disabled, '| scanNote=', JSON.stringify(m.scanPendingNote), '| overflow=', m.overflowX, '| errors=', errors.length);
+        const fmtLines = p => p ? `title(${p.title?.lineCount}L ${p.title?.lineLefts?.join(',')}) items[${p.items.map(i => `${i.lineCount}L [${i.lineLefts?.join(',')}]`).join(' | ')}] note(${p.note?.lineCount}L ${p.note?.lineLefts?.join(',')}) markers[${p.markers.map(mk => mk.present ? `${mk.markerLeft}-${mk.markerRight} inGutter=${mk.inGutter} gaps=${mk.gapFromIcon}/${mk.gapToText}` : `none(content=${mk.content})`).join(' | ')}]` : 'none';
+        console.log(phase, state, `${w}x${h}`, '| warning:', fmt(m.warning), '| yl:', fmt(m.yl), '| ylLine/bullet:', fmtLines(m.yl), '| submitDisabled=', m.submitButton?.disabled, '| scanNote=', JSON.stringify(m.scanPendingNote), '| overflow=', m.overflowX, '| errors=', errors.length);
         if (state === 'scanning' && w === 390) {
           // Extra mobile view: focus the receipt uploader's real "กำลังตรวจไฟล์" row/chip while keeping the YL panel and submit state visible.
           await page.evaluate(() => {
