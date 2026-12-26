@@ -1,0 +1,19 @@
+
+> registration-web@0.1.0 ds:check /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc213-final-verify
+> node tooling/design-system/tokens.mjs --check && node tooling/design-system/editorial-tokens.mjs --check && node --test tooling/design-system/*.spec.mjs
+
+YC27: 82 tokens validated (/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc213-final-verify/src/common/design-system/tokens.css)
+YC27 editorial: 284 tokens validated (src/common/design-system/editorial/tokens.css)
+✔ editorial tokens v2.2 compile every alias with Off White canvas, role buttons and JaoLatte display (2.576458ms)
+✔ editorial token compiler rejects missing aliases, cycles and stale-looking invalid sections (0.586917ms)
+✔ rejects missing aliases, cycles, duplicate names and type mismatches before emitting CSS (0.832625ms)
+✔ rejects invalid identifiers and invalid CSS values (0.150541ms)
+✔ the full Penpot source resolves every alias and yields reproducible checked-in CSS (0.585792ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 54.114958
