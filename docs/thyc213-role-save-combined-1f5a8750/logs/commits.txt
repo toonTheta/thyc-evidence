@@ -1,0 +1,4 @@
+1f5a8750 fix(thyc-213): block draft saves while D5 conflict is unresolved
+ce922ad9 fix(thyc-213): lock Rev 3.1 helper copy and keep no-role save synchronous
+b96a6ef2 feat(thyc-213): remove card role save button and combine role save with main form
+ad741fbd fix(thyc-213): restore role options to note gap on card 05

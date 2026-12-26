@@ -1,0 +1,10 @@
+ .../components/RegistrationEditor/index.spec.tsx   | 325 +++++++++++++++++++--
+ .../components/RegistrationEditor/index.tsx        |  25 +-
+ .../components/RoleChoiceCard/index.spec.tsx       | 235 +++++++++++----
+ .../components/RoleChoiceCard/index.tsx            | 118 ++++++--
+ .../components/RoleChoiceCard/locales.ts           |  13 +-
+ .../components/RoleChoiceCard/styles.module.css    |   6 +-
+ .../components/RoleChoiceCard/styles.spec.ts       |  23 ++
+ .../components/RoleChoiceCard/types.ts             |  12 +
+ .../RegistrationPage/component/index.spec.tsx      |   2 +-
+ 9 files changed, 637 insertions(+), 122 deletions(-)
