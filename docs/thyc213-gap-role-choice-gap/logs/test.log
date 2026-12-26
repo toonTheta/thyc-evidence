@@ -1,0 +1,9 @@
+
+ RUN  v5.0.2 /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc213-gap-after
+
+
+ Test Files  4 passed (4)
+      Tests  61 passed (61)
+   Start at  17:37:46
+   Duration  3.82s (tests 43%, environment 39%, transform 9%, import 8%, worker 1%)
+

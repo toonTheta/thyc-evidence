@@ -1,0 +1,58 @@
+
+> registration-web@0.1.0 build /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc213-gap-after
+> next build
+
+▲ Next.js 16.3.0 (Turbopack)
+✓ Running next.config.ts took 1170ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 4.2s
+  Running TypeScript ...
+  Finished TypeScript in 6.6s ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/24) ...
+  Generating static pages using 9 workers (6/24) 
+  Generating static pages using 9 workers (12/24) 
+  Generating static pages using 9 workers (18/24) 
+✓ Generating static pages using 9 workers (24/24) in 370ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /ci-preview
+├ ○ /dev/design-system
+├ ƒ /healthz
+├ ○ /help
+├ ○ /icon.png
+├ ○ /messages
+├ ƒ /messages/[id]
+├ ○ /staff
+├ ○ /staff/applicants
+├ ƒ /staff/applicants/[id]
+├ ƒ /staff/applicants/[id]/documents
+├ ƒ /staff/applicants/[id]/manage
+├ ƒ /staff/applicants/[id]/workshops
+├ ○ /staff/check-in
+├ ○ /staff/completed
+├ ○ /staff/expired
+├ ○ /staff/groups
+├ ƒ /staff/groups/[id]
+├ ○ /staff/groups/manage
+├ ○ /staff/login
+├ ○ /staff/messages
+├ ƒ /staff/messages/[id]
+├ ○ /staff/password
+├ ○ /staff/reports
+├ ○ /staff/workshops
+├ ○ /status
+├ ○ /yl
+├ ○ /yl/groups
+├ ƒ /yl/groups/[id]
+├ ƒ /yl/groups/[id]/endorsement
+└ ƒ /yl/groups/[id]/members/[memberId]/workshops
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
