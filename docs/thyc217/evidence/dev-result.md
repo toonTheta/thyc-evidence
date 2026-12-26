@@ -1,6 +1,6 @@
 # THYC-217 — Dev Result: Persistent applicant shell
 
-**Status:** Ready for independent review (Vera / Mara). PR open, not merged, not deployed.
+**Status:** Ready for independent review (Vera / Mara). Vera CONDITIONAL follow-up addendum complete on the same SHA. PR open, not merged, not deployed. **No production code changed after Vera/Mara review started; tested SHA remains `9944f5a7f347db7eaee911d564e451b62abce1e0`.**
 
 - **Tested Web commit (after):** `9944f5a7f347db7eaee911d564e451b62abce1e0` — branch `fix/thyc-217-persistent-applicant-shell`
 - **Base:** `origin/main` `f43057de1cc689768ed4b780c82a18b33796643e` (before)
@@ -11,6 +11,42 @@
 ## Result
 
 Switching between the 5 applicant tabs (`/`, `/status`, `/messages`, `/help`, `/yl/groups`) and their child routes now keeps the same top bar, sidebar and mobile bottom tab bar DOM nodes. Only the content area changes. Session restore (`POST /v1/auth/refresh`) runs once per app entry; tab switches make zero refresh calls and never show "กำลังตรวจสอบเซสชัน…" or the login screen. `/help` stays public with the guest shell. Staff remains on its separate `StaffArea` and session stack. No API, DB, auth rule, permission, menu label, icon, layout or page logic was changed.
+
+## Addendum — Vera CONDITIONAL follow-up (same SHA `9944f5a7`, no production code change)
+
+New evidence scripts run against the same local production build of `9944f5a7` + THYC-59 synthetic fixture API on `127.0.0.1:8459`, Chromium headless (Playwright 1.65.1), no real API/DB/production. Addendum report: **16/16 checks passed** ([addendum/addendum-report.json](addendum/addendum-report.json)); AC3 timing evidence: ([addendum/ac3-timing.json](addendum/ac3-timing.json)). Scripts: [addendum/ac3-timing.mjs](addendum/ac3-timing.mjs), [addendum/verify-217-addendum.mjs](addendum/verify-217-addendum.mjs).
+
+### 1) AC3 — heading and `aria-current` at the same timestamp (390×844, normal motion)
+
+Script: `addendum/ac3-timing.mjs` (CDP `Page.startScreencast` frames with epoch-ms metadata + DOM sampled every `requestAnimationFrame` using `performance.timeOrigin + performance.now`). Transition: click "คู่มือ" from `/messages` → `/help`.
+
+- **Result: no functional mismatch and no bug; no code change needed.** Across **101 rAF DOM samples**, `domMismatchCount = 0`: no sample showed `/help` guide content with `aria-current` still on `/messages`.
+- First `/help` sample at epoch **`1798299807350.4` ms**: `path=/help`, `active=/help`, `heading="ขั้นตอนการสมัคร YC Camp"` all changed in the same rAF sample.
+- Key frame at epoch **`1798299807364` ms (+13.6 ms after DOM commit)**: [addendum/ac3-frame-guide-visible-aria-current-help-390x844.png](addendum/ac3-frame-guide-visible-aria-current-help-390x844.png). In this frame the guide content is visible and the old "ข้อความ" tab color is still fading out. DOM samples immediately before (`…350.4`) and after (`…366.2`) this frame both report `path=/help` and **`aria-current="/help"`**.
+- **Why the earlier mid-switch frame looked out of sync:** the existing `.navItem` color transition uses `--yc-motion-duration-fast` = **150 ms** (`navItemTransitionDuration: "0.15s"`). `aria-current` flips atomically with the content; the orange tab color then eases from old to new over 150 ms. The earlier frame was captured at the start of that visual color fade. Settled frame at **+180.6 ms** shows guide content + "คู่มือ" highlighted orange: [addendum/ac3-frame-guide-settled-390x844.png](addendum/ac3-frame-guide-settled-390x844.png).
+
+### 2) AC4 — real retry click + YL success content + permissions
+
+- **`/status` error → retry (real browser click, 390×844):** fixture forced `error` on `/v1/registration/status` (response **503**) showed alert "โหลดสถานะใบสมัครไม่สำเร็จ" and "ลองใหม่" button. Fixture reset to `normal`, then clicked the real "ลองใหม่" button: a second `GET /v1/registration/status` returned **200**, alert count became 0, Draft overview "ยังไม่ส่งใบสมัคร" rendered inside content, same `nav`/`main`/`brand` DOM nodes, `POST /v1/auth/refresh` remained 1. Screenshots: [addendum/ac4-status-error-before-retry-390x844.png](addendum/ac4-status-error-before-retry-390x844.png) → [addendum/ac4-status-after-retry-success-390x844.png](addendum/ac4-status-after-retry-success-390x844.png).
+- **Why the old YL verify shots showed errors:** the THYC-59 fixture server does not implement `candidate-search` or group `endorsements` (returns 501), so the UI rendered its error state even though the shell checks passed. For this addendum those two endpoints were supplied as **synthetic success JSON via controlled browser route interception** (labelled synthetic; still not real API integration):
+  - `POST /v1/yl/groups/59000000-0000-4000-8000-000000000002/candidate-search` → 1 synthetic candidate "สมชาย สังเคราะห์".
+  - `GET /v1/yl/groups/59000000-0000-4000-8000-000000000002/endorsements` → 1 eligible member, 0 uploads, 0 documents.
+- **YL success content inside shell (leader):** group page shows candidate row + "เพิ่ม" button + "จดหมายรับรองของกลุ่ม" link, **0 error alerts**; endorsement page shows church form, "ต้องกรอกชื่อในแบบฟอร์ม 1 คน", "ยังไม่มีไฟล์ที่อัปโหลดผ่าน YL", **0 error alerts**. Same `nav`/`main`/`brand` DOM nodes, refresh stays 1. Screenshots: [group 390](addendum/ac4-yl-group-tab-390x844.png) · [group 1440](addendum/ac4-yl-group-tab-1440x900.png) · [endorsement 390](addendum/ac4-yl-endorsement-from-group-390x844.png) · [endorsement 1440](addendum/ac4-yl-endorsement-from-group-1440x900.png).
+- **Permission check (non-leader member, synthetic group response via route interception with `leaderId` = another member):** group page shows read-only notice "คุณเป็นสมาชิกในกลุ่มนี้ · ดูข้อมูลได้อย่างเดียว…", **no** candidate search section, **no** endorsement link, 0 error alerts ([addendum/ac4-yl-group-readonly-nonleader-390x844.png](addendum/ac4-yl-group-readonly-nonleader-390x844.png)); endorsement URL shows denied alert "สิทธิ์หรือเซสชันเปลี่ยนแปลง ไม่สามารถแสดงข้อมูลกลุ่มนี้ได้" with no form, shell/tab bar stays ([addendum/ac4-yl-endorsement-denied-nonleader-390x844.png](addendum/ac4-yl-endorsement-denied-nonleader-390x844.png)). Leader sees manage controls; non-leader sees read-only/denied. Existing permission logic was not modified.
+
+### 3) AC5 — YL child routes entered from the real tab + reload (390×844 and 1440×900)
+
+Start at `/status`, click the real "จัดการกลุ่ม" tab → `/yl/groups` (same shell nodes, refresh 1) → click "จดหมายรับรองของกลุ่ม" → `/yl/groups/[id]/endorsement` (same shell nodes, refresh 1) → click "กลับไปดูกลุ่ม" → `/yl/groups/[id]` (same shell nodes, refresh 1) → reload `/yl/groups/[id]` (refresh 2) → click endorsement link → reload `/yl/groups/[id]/endorsement` (refresh 3). On both reloads: one refresh per reload, active tab `/yl/groups`, shell visible, success content, 0 error alerts, no horizontal overflow. Checks passed on both viewports.
+
+| Step | 390×844 screenshot | 1440×900 screenshot |
+| --- | --- | --- |
+| `/yl/groups/[id]` entered via back link (in-app) | [ac5-yl-group-id-from-real-link-390x844.png](addendum/ac5-yl-group-id-from-real-link-390x844.png) | [ac5-yl-group-id-from-real-link-1440x900.png](addendum/ac5-yl-group-id-from-real-link-1440x900.png) |
+| `/yl/groups/[id]` after reload (refresh 2) | [ac5-yl-group-id-after-reload-390x844.png](addendum/ac5-yl-group-id-after-reload-390x844.png) | [ac5-yl-group-id-after-reload-1440x900.png](addendum/ac5-yl-group-id-after-reload-1440x900.png) |
+| `/yl/groups/[id]/endorsement` after reload (refresh 3) | [ac5-yl-endorsement-after-reload-390x844.png](addendum/ac5-yl-endorsement-after-reload-390x844.png) | [ac5-yl-endorsement-after-reload-1440x900.png](addendum/ac5-yl-endorsement-after-reload-1440x900.png) |
+
+### 4) Known behavior — `/status` content area blank ~300 ms on first cold switch (not an AC failure)
+
+On the local production build, the first cold switch to `/status` shows about 300 ms of blank **content area** while the code-split `ApplicationStatusPage` chunk loads. The top bar, sidebar and mobile bottom tab bar remain mounted, visible and clickable during this time; the existing loading skeleton then appears inside the content area. This is pre-existing `core/loadable` chunk-fallback behavior, unchanged in THYC-217 (page internals are out of scope). Recorded here as known behavior, not as an AC failure.
 
 ### What changed
 
@@ -95,6 +131,7 @@ All screenshots below are from the real local production builds, not mockups. Le
 
 - Local production builds plus the synthetic THYC-59 fixture API only. No real API, database, email, Turnstile service, or production environment was used; no merge or deploy was performed.
 - Support inbox/thread payloads are synthetic responses injected in the browser because the fixture server does not implement `/v1/registration/tickets`. The real support API contract was not exercised here (existing support unit tests cover page behaviour).
+- Addendum YL success and permission evidence uses synthetic JSON injected in the browser for endpoints the fixture server does not implement (`candidate-search`, group `endorsements`) and a synthetic non-leader group response. Those addendum shots are not real API integration; the real API was not changed or exercised.
 - Login form completion used a browser Turnstile stub (fixture OTP `654321`); real Cloudflare Turnstile and real email delivery were not exercised.
 - Chromium headless only (screenshots at 390×844 and 1440×900); no real iPhone/Safari, no Firefox/WebKit run. Videos are mobile only; desktop is covered by screenshots and DOM measurements.
 - First cold switch to `/status` shows about 300 ms of blank content area while the code-split `ApplicationStatusPage` chunk loads; the top bar and bottom tab bar remain mounted, visible and clickable, and the loading skeleton then appears inside the content area. This chunk fallback was pre-existing in `core/loadable` and was left unchanged because page internals are out of scope for this layout/session ticket.

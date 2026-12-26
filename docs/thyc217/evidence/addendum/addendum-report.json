@@ -1,0 +1,116 @@
+{
+  "ticket": "THYC-217",
+  "scope": "Vera CONDITIONAL addendum: AC3 timestamp sync, AC4 retry + YL success + permissions, AC5 YL child route reload",
+  "testedSha": "9944f5a7f347db7eaee911d564e451b62abce1e0",
+  "testedAt": "2026-12-26T15:45:24.267Z",
+  "environment": "Real local production build (next start) of 9944f5a7 + THYC-59 synthetic fixture API; Chromium headless (Playwright 1.65.1); no real API/DB/production; no production code change",
+  "controlledInputs": {
+    "fixtureApi": "THYC-59 synthetic fixture on 127.0.0.1:8459",
+    "routeInterceptedSuccess": [
+      "POST /v1/yl/groups/{id}/candidate-search -> 1 synthetic candidate (fixture returns 501 fixture_not_implemented)",
+      "GET /v1/yl/groups/{id}/endorsements -> synthetic GroupEndorsements with 1 eligible member, no uploads (fixture returns 501)"
+    ],
+    "routeInterceptedPermission": [
+      "GET /v1/yl/groups/{id} -> synthetic non-leader group (leaderId is another synthetic member) to exercise the existing read-only / denied UI"
+    ],
+    "retryScenario": "fixture actor applicant state error target /v1/registration/status -> reset to normal before clicking the real retry button"
+  },
+  "checks": [
+    {
+      "name": "AC4 390x844 /status error shows alert + retry inside shell",
+      "ok": true,
+      "detail": "{\"alertText\":\"โหลดสถานะใบสมัครไม่สำเร็จ\\n\\nไม่สามารถโหลดสถานะใบสมัครได้ กรุณาลองใหม่อีกครั้ง\\n\\nลองใหม่\",\"retryVisible\":true,\"statusRequests\":1}"
+    },
+    {
+      "name": "AC4 390x844 clicking retry calls /v1/registration/status again and renders Draft content in same shell",
+      "ok": true,
+      "detail": "{\"after\":{\"path\":\"/status\",\"active\":\"/status\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"สถานะใบสมัคร\",\"overflowX\":false},\"afterData\":{\"alertCount\":0,\"overview\":\"ยังไม่ส่งใบสมัคร\",\"statusMessage\":\"ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 19 ต.ค. 2569 07:00 (เวลาไทย)\"},\"statusCalls\":2,\"statusResponses\":[503,200],\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 390x844 entry restores session once before entering YL tab",
+      "ok": true,
+      "detail": "refresh=1"
+    },
+    {
+      "name": "AC4/AC5 390x844 /yl/groups entered from tab renders real group content (candidate success, no error) in same shell",
+      "ok": true,
+      "detail": "{\"groupTab\":{\"path\":\"/yl/groups\",\"active\":\"/yl/groups\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"กลุ่มของฉัน\",\"overflowX\":false},\"groupTabData\":{\"alerts\":[],\"candidateVisible\":true,\"addButtonVisible\":true,\"endorsementLinkVisible\":true},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC4/AC5 390x844 /yl/groups/[id]/endorsement reached by tapping from group renders success content in same shell",
+      "ok": true,
+      "detail": "{\"endorsementFromGroup\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002/endorsement\",\"active\":\"/yl/groups\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"จดหมายรับรองของกลุ่ม\",\"overflowX\":false},\"endorsementData\":{\"alerts\":[],\"recipientCountVisible\":true,\"noUploadsTextVisible\":true,\"formCardVisible\":true},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 390x844 /yl/groups/[id] entered from in-app link keeps the exact same shell DOM nodes",
+      "ok": true,
+      "detail": "{\"groupIdFromLink\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002\",\"active\":\"/yl/groups\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"กลุ่มของฉัน\",\"overflowX\":false},\"groupIdData\":{\"alerts\":[],\"candidateVisible\":true},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 390x844 reload /yl/groups/[id] restores once (refresh 2) with same active tab and success content",
+      "ok": true,
+      "detail": "{\"groupReload\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002\",\"active\":\"/yl/groups\",\"navSame\":null,\"mainSame\":null,\"brandSame\":null,\"navVisible\":true,\"heading\":\"กลุ่มของฉัน\",\"overflowX\":false},\"groupReloadData\":{\"alerts\":[],\"candidateVisible\":true},\"refresh\":2,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 390x844 reload /yl/groups/[id]/endorsement restores once (refresh 3) with same active tab and success content",
+      "ok": true,
+      "detail": "{\"endorsementReload\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002/endorsement\",\"active\":\"/yl/groups\",\"navSame\":null,\"mainSame\":null,\"brandSame\":null,\"navVisible\":true,\"heading\":\"จดหมายรับรองของกลุ่ม\",\"overflowX\":false},\"endorsementReloadData\":{\"alerts\":[],\"recipientCountVisible\":true,\"noUploadsTextVisible\":true},\"refresh\":3,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 1440x900 entry restores session once before entering YL tab",
+      "ok": true,
+      "detail": "refresh=1"
+    },
+    {
+      "name": "AC4/AC5 1440x900 /yl/groups entered from tab renders real group content (candidate success, no error) in same shell",
+      "ok": true,
+      "detail": "{\"groupTab\":{\"path\":\"/yl/groups\",\"active\":\"/yl/groups\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"กลุ่มของฉัน\",\"overflowX\":false},\"groupTabData\":{\"alerts\":[],\"candidateVisible\":true,\"addButtonVisible\":true,\"endorsementLinkVisible\":true},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC4/AC5 1440x900 /yl/groups/[id]/endorsement reached by tapping from group renders success content in same shell",
+      "ok": true,
+      "detail": "{\"endorsementFromGroup\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002/endorsement\",\"active\":\"/yl/groups\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"จดหมายรับรองของกลุ่ม\",\"overflowX\":false},\"endorsementData\":{\"alerts\":[],\"recipientCountVisible\":true,\"noUploadsTextVisible\":true,\"formCardVisible\":true},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 1440x900 /yl/groups/[id] entered from in-app link keeps the exact same shell DOM nodes",
+      "ok": true,
+      "detail": "{\"groupIdFromLink\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002\",\"active\":\"/yl/groups\",\"navSame\":true,\"mainSame\":true,\"brandSame\":true,\"navVisible\":true,\"heading\":\"กลุ่มของฉัน\",\"overflowX\":false},\"groupIdData\":{\"alerts\":[],\"candidateVisible\":true},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 1440x900 reload /yl/groups/[id] restores once (refresh 2) with same active tab and success content",
+      "ok": true,
+      "detail": "{\"groupReload\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002\",\"active\":\"/yl/groups\",\"navSame\":null,\"mainSame\":null,\"brandSame\":null,\"navVisible\":true,\"heading\":\"กลุ่มของฉัน\",\"overflowX\":false},\"groupReloadData\":{\"alerts\":[],\"candidateVisible\":true},\"refresh\":2,\"errors\":[]}"
+    },
+    {
+      "name": "AC5 1440x900 reload /yl/groups/[id]/endorsement restores once (refresh 3) with same active tab and success content",
+      "ok": true,
+      "detail": "{\"endorsementReload\":{\"path\":\"/yl/groups/59000000-0000-4000-8000-000000000002/endorsement\",\"active\":\"/yl/groups\",\"navSame\":null,\"mainSame\":null,\"brandSame\":null,\"navVisible\":true,\"heading\":\"จดหมายรับรองของกลุ่ม\",\"overflowX\":false},\"endorsementReloadData\":{\"alerts\":[],\"recipientCountVisible\":true,\"noUploadsTextVisible\":true},\"refresh\":3,\"errors\":[]}"
+    },
+    {
+      "name": "AC4 390x844 non-leader member sees read-only group inside shell (no candidate search / no endorsement link, no error)",
+      "ok": true,
+      "detail": "{\"readOnly\":{\"readOnlyNotice\":true,\"candidateSection\":false,\"endorsementLink\":false,\"active\":\"/yl/groups\",\"navVisible\":true,\"errorAlerts\":0},\"refresh\":1,\"errors\":[]}"
+    },
+    {
+      "name": "AC4 390x844 non-leader is denied endorsement form inside shell with denied alert",
+      "ok": true,
+      "detail": "{\"denied\":{\"alertText\":\"สิทธิ์หรือเซสชันเปลี่ยนแปลง ไม่สามารถแสดงข้อมูลกลุ่มนี้ได้\",\"recipientForm\":false,\"active\":\"/yl/groups\",\"navVisible\":true},\"refresh\":2,\"errors\":[]}"
+    }
+  ],
+  "shots": [
+    "ac4-status-error-before-retry-390x844.png",
+    "ac4-status-after-retry-success-390x844.png",
+    "ac4-yl-group-tab-390x844.png",
+    "ac4-yl-endorsement-from-group-390x844.png",
+    "ac5-yl-group-id-from-real-link-390x844.png",
+    "ac5-yl-group-id-after-reload-390x844.png",
+    "ac5-yl-endorsement-after-reload-390x844.png",
+    "ac4-yl-group-tab-1440x900.png",
+    "ac4-yl-endorsement-from-group-1440x900.png",
+    "ac5-yl-group-id-from-real-link-1440x900.png",
+    "ac5-yl-group-id-after-reload-1440x900.png",
+    "ac5-yl-endorsement-after-reload-1440x900.png",
+    "ac4-yl-group-readonly-nonleader-390x844.png",
+    "ac4-yl-endorsement-denied-nonleader-390x844.png"
+  ]
+}
