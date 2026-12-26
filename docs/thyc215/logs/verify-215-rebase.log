@@ -1,0 +1,75 @@
+DB {"eligible":153,"rounds":2,"workshops":3,"byRound":{"r1":{"name":"รอบที่ 1","workshops":[{"name":"Workshop A","capacity":100,"confirmed":39,"pending":0},{"name":"Workshop B","capacity":100,"confirmed":41,"pending":1}]},"r2":{"name":"รอบที่ 2","workshops":[{"name":"Workshop C","capacity":100,"confirmed":76,"pending":0}]}}}
+PASS BEFORE workshops 1440x900: baseline main still shows room title, room card and room-less per-row copy :: title=Workshop และห้องเรียน; roomWords=ห้องเรียน|ความจุห้อง|ยังไม่ระบุห้อง; rows=2; overflow=false (1440/1440)
+SHOT before-staff-workshops-1440x900
+PASS BEFORE reports 1440x900: admissions has Name Tag only; no workshop roster section/button :: hasRoster=false; hasNameTag=true; hasFinance=false; overflow=false (1440/1440)
+PASS BEFORE reports 1440x900: no horizontal overflow :: 1440/1440
+SHOT before-staff-reports-admissions-1440x900
+PASS BEFORE workshops 390x844: baseline main still shows room title, room card and room-less per-row copy :: title=Workshop และห้องเรียน; roomWords=ห้องเรียน|ความจุห้อง|ยังไม่ระบุห้อง; rows=2; overflow=false (390/390)
+SHOT before-staff-workshops-390x844
+PASS BEFORE reports 390x844: admissions has Name Tag only; no workshop roster section/button :: hasRoster=false; hasNameTag=true; hasFinance=false; overflow=false (390/390)
+PASS BEFORE reports 390x844: no horizontal overflow :: 390/390
+SHOT before-staff-reports-admissions-390x844
+PASS AFTER workshops 1440x900: title/heading = Workshop และยอดจอง + ยอดจองและที่ว่าง :: title=Workshop และยอดจอง; headings=Workshop และยอดจอง|ยอดจองและที่ว่าง|Workshop A|Workshop B
+PASS AFTER workshops 1440x900: zero room wording in rendered DOM :: roomWords=
+PASS AFTER workshops 1440x900: 4 cards จองแล้ว/ยืนยันแล้ว/รอตรวจ/วิชาเต็ม with DB-matching counts :: metrics=[{"label":"จองแล้ว","value":"81คน","sub":"จากโควตารวม 200 คน"},{"label":"ยืนยันแล้ว","value":"80คน","sub":"ยืนยันที่นั่งแล้วในรอบนี้"},{"label":"รอตรวจ","value":"1คน","sub":"รอตรวจจากฝ่ายรับสมัคร"},{"label":"วิชาเต็ม","value":"0จาก 2 วิชา","sub":"ยังไม่มีวิชาที่เต็ม"}]; DB r1 booked=81 confirmed=80 pending=1
+PASS AFTER workshops 1440x900: round 1 shows 2 workshop rows (of 3 across 2 rounds: Workshop A, Workshop B, Workshop C) and note copy kept :: rows=2; sample=Workshop Aจองแล้วจองแล้ว 39 จาก 100 คนยืนยันแล้ว39รอตรวจ0คงเ / Workshop Bจองแล้วจองแล้ว 42 จาก 100 คนยืนยันแล้ว41รอตรวจ1คงเ
+PASS AFTER workshops 1440x900: no horizontal overflow :: 1440/1440
+PASS AFTER workshops 1440x900: controls >=44px high :: [{"tag":"button","text":"รีเฟรช","width":110,"height":48,"disabled":false},{"tag":"a","text":"กลับไปหน้าผู้สมัคร","width":184,"height":52,"disabled":false}]
+PASS AFTER workshops 1440x900: round selector switches to round 2 (Workshop C, room wording still absent) :: rounds=รอบที่ 1|รอบที่ 2; r2rows=["Workshop Cจองแล้วจองแล้ว 76 จาก 100 คนยืนยันแล้ว76รอตรวจ0คงเหลือ24"]; roomWords=
+SHOT after-staff-workshops-round2-1440x900
+PASS AFTER workshops 1440x900: keyboard focus ring visible :: {"text":"รีเฟรช","outlineStyle":"solid","outlineWidth":"3px","outlineColor":"rgb(56, 126, 231)","boxShadow":"rgb(227, 212, 189) 3px 3px 0px 0px","tag":"button","matchesFocusVisible":true}
+SHOT after-staff-workshops-1440x900
+PASS AFTER reports admissions 1440x900: workshop roster section + description visible :: section=true; desc=true
+PASS AFTER reports admissions 1440x900: Name Tag preserved, no Finance export (admissions-only account), no Room report :: nameTag=true; finance=false; roomReport=false
+PASS AFTER reports admissions 1440x900: no horizontal overflow :: 1440/1440
+PASS AFTER reports admissions 1440x900: controls >=44px high, roster button 480x52 :: [{"tag":"button","text":"ส่งออกรายชื่อผู้ยืนยันแล้ว","width":480,"height":52,"disabled":false},{"tag":"button","text":"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop","width":480,"height":52,"disabled":false}]
+PASS AFTER reports admissions 1440x900: keyboard focus ring visible on roster export :: {"text":"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop","outlineStyle":"solid","outlineWidth":"3px","outlineColor":"rgb(56, 126, 231)","boxShadow":"rgb(227, 212, 189) 3px 3px 0px 0px","tag":"button","matchesFocusVisible":true}
+SHOT after-staff-reports-admissions-1440x900
+PASS AFTER workshops 390x844: title/heading = Workshop และยอดจอง + ยอดจองและที่ว่าง :: title=Workshop และยอดจอง; headings=Workshop และยอดจอง|ยอดจองและที่ว่าง|Workshop A|Workshop B
+PASS AFTER workshops 390x844: zero room wording in rendered DOM :: roomWords=
+PASS AFTER workshops 390x844: 4 cards จองแล้ว/ยืนยันแล้ว/รอตรวจ/วิชาเต็ม with DB-matching counts :: metrics=[{"label":"จองแล้ว","value":"81คน","sub":"จากโควตารวม 200 คน"},{"label":"ยืนยันแล้ว","value":"80คน","sub":"ยืนยันที่นั่งแล้วในรอบนี้"},{"label":"รอตรวจ","value":"1คน","sub":"รอตรวจจากฝ่ายรับสมัคร"},{"label":"วิชาเต็ม","value":"0จาก 2 วิชา","sub":"ยังไม่มีวิชาที่เต็ม"}]; DB r1 booked=81 confirmed=80 pending=1
+PASS AFTER workshops 390x844: round 1 shows 2 workshop rows (of 3 across 2 rounds: Workshop A, Workshop B, Workshop C) and note copy kept :: rows=2; sample=Workshop Aจองแล้วจองแล้ว 39 จาก 100 คนยืนยันแล้ว39รอตรวจ0คงเ / Workshop Bจองแล้วจองแล้ว 42 จาก 100 คนยืนยันแล้ว41รอตรวจ1คงเ
+PASS AFTER workshops 390x844: no horizontal overflow :: 390/390
+PASS AFTER workshops 390x844: controls >=44px high :: [{"tag":"button","text":"รีเฟรช","width":354,"height":48,"disabled":false},{"tag":"a","text":"กลับไปหน้าผู้สมัคร","width":184,"height":54,"disabled":false}]
+PASS AFTER workshops 390x844: mobile More sheet shows Workshop และยอดจอง :: เมนูเพิ่มเติม พื้นที่ทีมงาน Workshop และยอดจอง กลุ่มและ YL I ivy214-admissions ทีมรับสมัคร / ฝ่ายรับสมัครหรือฝ่ายการเงิน ออกจากระบบ
+PASS AFTER workshops 390x844: keyboard focus ring visible :: {"text":"รีเฟรช","outlineStyle":"solid","outlineWidth":"3px","outlineColor":"rgb(56, 126, 231)","boxShadow":"rgb(227, 212, 189) 3px 3px 0px 0px","tag":"button","matchesFocusVisible":true}
+SHOT after-staff-workshops-390x844
+PASS AFTER reports admissions 390x844: workshop roster section + description visible :: section=true; desc=true
+PASS AFTER reports admissions 390x844: Name Tag preserved, no Finance export (admissions-only account), no Room report :: nameTag=true; finance=false; roomReport=false
+PASS AFTER reports admissions 390x844: no horizontal overflow :: 390/390
+PASS AFTER reports admissions 390x844: controls >=44px high, roster button 320x54 :: [{"tag":"button","text":"ส่งออกรายชื่อผู้ยืนยันแล้ว","width":320,"height":54,"disabled":false},{"tag":"button","text":"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop","width":320,"height":54,"disabled":false}]
+PASS AFTER reports admissions 390x844: keyboard focus ring visible on roster export :: {"text":"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop","outlineStyle":"solid","outlineWidth":"3px","outlineColor":"rgb(56, 126, 231)","boxShadow":"rgb(227, 212, 189) 3px 3px 0px 0px","tag":"button","matchesFocusVisible":true}
+SHOT after-staff-reports-admissions-390x844
+PASS API contract: GET /v1/staff/reports/workshop-rosters.csv Admissions -> 200 text/csv attachment yc-workshop-rosters.csv :: status=200; content-type=text/csv; charset=utf-8; disposition=attachment; filename="yc-workshop-rosters.csv"
+PASS API CSV: UTF-8 BOM + exact 11-column header + 153 data rows matching DB eligible count :: bytes=24244; bom=true; cols=11; rows=153; dbEligible=153; +07:00=true; noEmail=true; sha256=fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42; header=round_id,round_name,starts_at,ends_at,workshop_id,workshop_name,reference_code,first_name,last_name,nickname,church; workshops=Workshop A|Workshop B|Workshop C
+PASS API authz: Finance -> 403 forbidden, no session -> 401 unauthenticated :: finance=403; anon=401
+PASS API validation: any query string on workshop-rosters -> 400 invalid_request :: [{"q":"?q=x","status":400},{"q":"?status=Approved","status":400},{"q":"?page=1","status":400},{"q":"?foo=1","status":400}]
+PASS API preserved: legacy /v1/staff/reports/room.csv still 404 :: status=404
+PASS W2 real click 1440x900: GET /v1/staff/reports/workshop-rosters.csv with no query string :: GET http://127.0.0.1:18230/v1/staff/reports/workshop-rosters.csv
+PASS W2 real click 1440x900: downloaded filename yc-workshop-rosters.csv, HTTP 200 text/csv :: filename=yc-workshop-rosters.csv; status=200; content-type=text/csv; charset=utf-8
+PASS W2 real click 1440x900: downloaded CSV has BOM, 11 columns, 153 data rows, +07:00, no email, byte-identical to API :: downloaded=24244b sha256=fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42; api=24244b sha256=fbeac4e01347c2f33cc44831d28634cf7740e437e43817dedf88b93498da9f42; equalApi=true; equalBrowserResp=true; rows=153; cols=11
+PASS W2 real click 1440x900: success notice shown and button re-enabled :: เตรียมไฟล์รายชื่อผู้เข้าร่วม Workshop สำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว
+SHOT after-staff-reports-roster-success-1440x900
+PASS W2 real click 390x844: downloads yc-workshop-rosters.csv with 153 rows / 11 cols, equal to API :: filename=yc-workshop-rosters.csv; bytes=24244; rows=153; equalApi=true
+PASS W2 real click 390x844: success notice shown and button re-enabled :: เตรียมไฟล์รายชื่อผู้เข้าร่วม Workshop สำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว
+SHOT after-staff-reports-roster-success-390x844
+PASS W2 pending 1440x900: button disabled + กำลังเตรียมไฟล์… while real request in flight, other export disabled too :: {"buttons":[{"text":"ส่งออกรายชื่อผู้ยืนยันแล้ว","disabled":true},{"text":"กำลังเตรียมไฟล์…","disabled":true}],"busyText":true}
+SHOT after-staff-reports-roster-pending-1440x900
+PASS W2 pending 1440x900: delayed real request completes with yc-workshop-rosters.csv and re-enables button :: routed=1; status=200; rows=153
+PASS W2 error 1440x900: 500 shows alert, roster button back to normal/enabled, no false success, no download :: {"alert":"โหลดข้อมูลไม่สำเร็จดาวน์โหลดไม่สำเร็จ กรุณาตรวจการเชื่อมต่อและสิทธิ์ แล้วลองอีกครั้งลองใหม่","buttonText":"ดาวน์โหลดรายชื่อผู้เข้าร่วม Workshop","disabled":false,"successShown":false,"downloadFired":0}
+SHOT after-staff-reports-roster-error-1440x900
+PASS W2 error recovery 1440x900: retry after error downloads yc-workshop-rosters.csv and shows success :: เตรียมไฟล์รายชื่อผู้เข้าร่วม Workshop สำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว
+PASS W3 Admissions Name Tag export preserved: original endpoint name-tags.csv?q=, filename yc-name-tags.csv, success notice :: GET http://127.0.0.1:18230/v1/staff/reports/name-tags.csv?q=; status=200; file=yc-name-tags.csv; notice=เตรียมไฟล์รายชื่อสำหรับป้ายชื่อสำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว
+PASS AFTER reports finance-only 1440x900: no workshop roster heading/button/description :: textHasRoster=false
+PASS AFTER reports finance-only 1440x900: Finance report visible & >=44px, Name Tag hidden, no Room report :: controls=[{"tag":"summary","text":"ตัวกรอง","width":78,"height":44,"disabled":false},{"tag":"button","text":"ดาวน์โหลดรายงานการเงิน","width":480,"height":52,"disabled":false}]
+PASS AFTER reports finance-only 1440x900: no horizontal overflow :: 1440/1440
+SHOT after-staff-reports-finance-only-1440x900
+PASS AFTER reports finance-only 390x844: no workshop roster heading/button/description :: textHasRoster=false
+PASS AFTER reports finance-only 390x844: Finance report visible & >=44px, Name Tag hidden, no Room report :: controls=[{"tag":"summary","text":"ตัวกรอง","width":78,"height":44,"disabled":false},{"tag":"button","text":"ดาวน์โหลดรายงานการเงิน","width":320,"height":54,"disabled":false}]
+PASS AFTER reports finance-only 390x844: no horizontal overflow :: 390/390
+SHOT after-staff-reports-finance-only-390x844
+PASS W3 Finance report export preserved: original endpoint finance.csv?q=, filename yc-finance.csv, success notice :: GET http://127.0.0.1:18230/v1/staff/reports/finance.csv?q=; status=200; file=yc-finance.csv; notice=เตรียมไฟล์รายงานการเงินสำเร็จและส่งให้เบราว์เซอร์ดาวน์โหลดแล้ว
+PASS AFTER workshops finance-only 1440x900: denied copy, no workshop rows, no room wording, no overflow :: พื้นที่ทีมงาน · ฝ่ายรับสมัคร Workshop และยอดจอง ตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน สิทธิ์การใช้งาน หน้า Workshop และยอดจองสำหรับฝ่ายรับสมัครเท่านั้น
+PASS AFTER workshops finance-only 390x844: denied copy, no workshop rows, no room wording, no overflow :: พื้นที่ทีมงาน · ฝ่ายรับสมัคร Workshop และยอดจอง ตรวจยอดจองและที่ว่างแต่ละรอบ วิชาละไม่เกิน 100 คน สิทธิ์การใช้งาน หน้า Workshop และยอดจองสำหรับฝ่ายรับสมัครเท่านั้น
+
+SUMMARY 57/57 passed, 0 failed
