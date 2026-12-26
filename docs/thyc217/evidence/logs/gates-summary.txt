@@ -1,0 +1,15 @@
+THYC-217 gates — tested commit 9944f5a7f347db7eaee911d564e451b62abce1e0
+Branch: fix/thyc-217-persistent-applicant-shell (base origin/main f43057de1cc689768ed4b780c82a18b33796643e)
+Date: 2026-12-26 (Asia/Bangkok)
+
+pnpm typecheck      exit 0  (tsc --noEmit, no errors)
+pnpm lint           exit 0  (0 errors, 1 pre-existing warning: src/modules/staff/services/operations/index.ts untouched)
+pnpm test           exit 0  (vitest: 110 files / 981 tests passed; tooling eslint+ux specs passed)
+pnpm sitemap:check  exit 0  (App sitemap OK: 31 routes, 89 local links)
+pnpm build          exit 0  (Next 16.3.0 production build; routes /, /status, /messages, /messages/[id], /help, /yl, /yl/groups, /yl/groups/[id], endorsement, delegated workshops and all /staff routes present)
+
+Browser verification (Chromium headless via Playwright 1.65.1, real local production builds + THYC-59 synthetic fixture API on 127.0.0.1:8459):
+- before build: origin/main f43057de on 127.0.0.1:3059
+- after build: 9944f5a7 on 127.0.0.1:3059
+- verify-217.mjs: 39/39 checks passed (see verify/verify-report.json)
+- probe-shell.mjs before/after: see before/probe-before.json and after/probe-after.json

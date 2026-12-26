@@ -1,0 +1,569 @@
+{
+  "ticket": "THYC-217",
+  "scope": "after",
+  "base": "http://127.0.0.1:3059",
+  "testedSha": "9944f5a7f347db7eaee911d564e451b62abce1e0",
+  "testedAt": "2026-12-26T15:17:53.125Z",
+  "viewports": {
+    "390x844": {
+      "refreshAfterEntry": 1,
+      "tabs": [
+        {
+          "step": 1,
+          "tab": "ใบสมัคร",
+          "href": "/",
+          "immediate": {
+            "currentHref": "/",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "มารู้จักกันอีกนิดนะ",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 116,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-01-application-390x844.png"
+        },
+        {
+          "step": 2,
+          "tab": "สถานะ",
+          "href": "/status",
+          "immediate": {
+            "currentHref": "/",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/status",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/status",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "สถานะใบสมัคร",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 118,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-02-status-390x844.png"
+        },
+        {
+          "step": 3,
+          "tab": "ข้อความ",
+          "href": "/messages",
+          "immediate": {
+            "currentHref": "/status",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/messages",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/messages",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "ข้อความถึงทีมงาน",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 110,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-03-messages-390x844.png"
+        },
+        {
+          "step": 4,
+          "tab": "คู่มือ",
+          "href": "/help",
+          "immediate": {
+            "currentHref": "/messages",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/help",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/help",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "ขั้นตอนการสมัคร YC Camp",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 135,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-04-guide-390x844.png"
+        },
+        {
+          "step": 5,
+          "tab": "จัดการกลุ่ม",
+          "href": "/yl/groups",
+          "immediate": {
+            "currentHref": "/help",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/yl/groups",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/yl/groups",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "กลุ่มของฉัน",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 106,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-05-groups-390x844.png"
+        },
+        {
+          "step": 6,
+          "tab": "ข้อความ",
+          "href": "/messages",
+          "immediate": {
+            "currentHref": "/yl/groups",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/messages",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/messages",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "ข้อความถึงทีมงาน",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 110,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-06-messages-again-390x844.png"
+        },
+        {
+          "step": 7,
+          "tab": "สถานะ",
+          "href": "/status",
+          "immediate": {
+            "currentHref": "/messages",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/status",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/status",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "สถานะใบสมัคร",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 118,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-07-status-again-390x844.png"
+        },
+        {
+          "step": 8,
+          "tab": "ใบสมัคร",
+          "href": "/",
+          "immediate": {
+            "currentHref": "/status",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "มารู้จักกันอีกนิดนะ",
+            "navRect": {
+              "x": 0,
+              "y": 776,
+              "w": 390,
+              "h": 68
+            },
+            "h1Top": 116,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-08-application-again-390x844.png"
+        }
+      ],
+      "refreshTotal": 1,
+      "pageErrors": []
+    },
+    "1440x900": {
+      "refreshAfterEntry": 1,
+      "tabs": [
+        {
+          "step": 1,
+          "tab": "ใบสมัคร",
+          "href": "/",
+          "immediate": {
+            "currentHref": "/",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "มารู้จักกันอีกนิดนะ",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 71,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-01-application-1440x900.png"
+        },
+        {
+          "step": 2,
+          "tab": "สถานะ",
+          "href": "/status",
+          "immediate": {
+            "currentHref": "/",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/status",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/status",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "สถานะใบสมัคร",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 73,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-02-status-1440x900.png"
+        },
+        {
+          "step": 3,
+          "tab": "ข้อความ",
+          "href": "/messages",
+          "immediate": {
+            "currentHref": "/status",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/messages",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/messages",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "ข้อความถึงทีมงาน",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 61,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-03-messages-1440x900.png"
+        },
+        {
+          "step": 4,
+          "tab": "คู่มือ",
+          "href": "/help",
+          "immediate": {
+            "currentHref": "/messages",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/help",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/help",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "ขั้นตอนการสมัคร YC Camp",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 86,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-04-guide-1440x900.png"
+        },
+        {
+          "step": 5,
+          "tab": "จัดการกลุ่ม",
+          "href": "/yl/groups",
+          "immediate": {
+            "currentHref": "/help",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/yl/groups",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/yl/groups",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "กลุ่มของฉัน",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 53,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-05-groups-1440x900.png"
+        },
+        {
+          "step": 6,
+          "tab": "ข้อความ",
+          "href": "/messages",
+          "immediate": {
+            "currentHref": "/yl/groups",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/messages",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/messages",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "ข้อความถึงทีมงาน",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 61,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-06-messages-again-1440x900.png"
+        },
+        {
+          "step": 7,
+          "tab": "สถานะ",
+          "href": "/status",
+          "immediate": {
+            "currentHref": "/messages",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/status",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/status",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "สถานะใบสมัคร",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 73,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-07-status-again-1440x900.png"
+        },
+        {
+          "step": 8,
+          "tab": "ใบสมัคร",
+          "href": "/",
+          "immediate": {
+            "currentHref": "/status",
+            "checkingText": false,
+            "pageInRunning": 0,
+            "mainHasShell": true
+          },
+          "after": {
+            "path": "/",
+            "navSameNode": true,
+            "brandSameNode": true,
+            "mainSameNode": true,
+            "currentHref": "/",
+            "checkingSeen": false,
+            "loginSeen": false,
+            "navDisconnectedSeen": false,
+            "brandDisconnectedSeen": false,
+            "pageInRunning": 0,
+            "heading": "มารู้จักกันอีกนิดนะ",
+            "navRect": {
+              "x": 16,
+              "y": 134,
+              "w": 219,
+              "h": 284
+            },
+            "h1Top": 71,
+            "overflowX": false
+          },
+          "refreshDuring": 0,
+          "file": "after-08-application-again-1440x900.png"
+        }
+      ],
+      "refreshTotal": 1,
+      "pageErrors": []
+    }
+  },
+  "nav": null,
+  "video": "/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/evidence/thyc217/after/video-raw/page@7f37087526c059e6d0f203c36bad025b.webm"
+}

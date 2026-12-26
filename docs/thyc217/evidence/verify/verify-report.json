@@ -1,0 +1,220 @@
+{
+  "ticket": "THYC-217",
+  "testedSha": "9944f5a7f347db7eaee911d564e451b62abce1e0",
+  "base": "http://127.0.0.1:3059",
+  "fixture": "http://127.0.0.1:8459",
+  "browser": "Chromium headless (Playwright 1.65.1)",
+  "testedAt": "2026-12-26T15:17:48.407Z",
+  "env": "Local production build (next start) + THYC-59 synthetic fixture API; synthetic support tickets via browser route interception; browser Turnstile stub for OTP form; no real API/DB/production; screenshots reducedMotion=reduce, video no-preference",
+  "checks": [
+    {
+      "name": "A 390x844 cold entry restores session once",
+      "ok": true,
+      "detail": "POST /v1/auth/refresh = 1"
+    },
+    {
+      "name": "A 390x844 same AppShell DOM nodes across all 5 tabs (no unmount, no login/session-check flash)",
+      "ok": true,
+      "detail": "errors=0 latencyMs=/status:11.7 /messages:7.1 /help:7.2 /yl/groups:7.3 /:2.9"
+    },
+    {
+      "name": "A 390x844 aria-current updates on the next paint (<100ms local)",
+      "ok": true,
+      "detail": "/status:11.7ms /messages:7.1ms /help:7.2ms /yl/groups:7.3ms /:2.9ms"
+    },
+    {
+      "name": "A 390x844 zero refreshToken calls while switching tabs",
+      "ok": true,
+      "detail": "total refresh = 1 (entry 1)"
+    },
+    {
+      "name": "A 390x844 back/forward keeps the same shell and active tab",
+      "ok": true,
+      "detail": "back={\"navSame\":true,\"mainSame\":true,\"active\":\"/status\"} forward={\"navSame\":true,\"mainSame\":true,\"active\":\"/messages\"} refresh=1"
+    },
+    {
+      "name": "A 1440x900 cold entry restores session once",
+      "ok": true,
+      "detail": "POST /v1/auth/refresh = 1"
+    },
+    {
+      "name": "A 1440x900 same AppShell DOM nodes across all 5 tabs (no unmount, no login/session-check flash)",
+      "ok": true,
+      "detail": "errors=0 latencyMs=/status:13.9 /messages:5.8 /help:6.2 /yl/groups:4.2 /:2.1"
+    },
+    {
+      "name": "A 1440x900 aria-current updates on the next paint (<100ms local)",
+      "ok": true,
+      "detail": "/status:13.9ms /messages:5.8ms /help:6.2ms /yl/groups:4.2ms /:2.1ms"
+    },
+    {
+      "name": "A 1440x900 zero refreshToken calls while switching tabs",
+      "ok": true,
+      "detail": "total refresh = 1 (entry 1)"
+    },
+    {
+      "name": "A 1440x900 back/forward keeps the same shell and active tab",
+      "ok": true,
+      "detail": "back={\"navSame\":true,\"mainSame\":true,\"active\":\"/status\"} forward={\"navSame\":true,\"mainSame\":true,\"active\":\"/messages\"} refresh=1"
+    },
+    {
+      "name": "C 390x844 cold load + reload /",
+      "ok": true,
+      "detail": "heading=\"มารู้จักกันอีกนิดนะ\" active=/ overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 390x844 cold load + reload /status",
+      "ok": true,
+      "detail": "heading=\"สถานะใบสมัคร\" active=/status overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 390x844 cold load + reload /messages",
+      "ok": true,
+      "detail": "heading=\"ข้อความถึงทีมงาน\" active=/messages overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 390x844 cold load + reload /messages/59000000-0000-4000-8000-000000000301",
+      "ok": true,
+      "detail": "heading=\"คำถามเรื่องค่าเล่าเรียน\" active=/messages overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 390x844 cold load + reload /help",
+      "ok": true,
+      "detail": "heading=\"ขั้นตอนการสมัคร YC Camp\" active=/help overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 390x844 cold load + reload /yl/groups",
+      "ok": true,
+      "detail": "heading=\"กลุ่มของฉัน\" active=/yl/groups overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 1440x900 cold load + reload /",
+      "ok": true,
+      "detail": "heading=\"มารู้จักกันอีกนิดนะ\" active=/ overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 1440x900 cold load + reload /status",
+      "ok": true,
+      "detail": "heading=\"สถานะใบสมัคร\" active=/status overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 1440x900 cold load + reload /messages",
+      "ok": true,
+      "detail": "heading=\"ข้อความถึงทีมงาน\" active=/messages overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 1440x900 cold load + reload /messages/59000000-0000-4000-8000-000000000301",
+      "ok": true,
+      "detail": "heading=\"คำถามเรื่องค่าเล่าเรียน\" active=/messages overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 1440x900 cold load + reload /help",
+      "ok": true,
+      "detail": "heading=\"ขั้นตอนการสมัคร YC Camp\" active=/help overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 1440x900 cold load + reload /yl/groups",
+      "ok": true,
+      "detail": "heading=\"กลุ่มของฉัน\" active=/yl/groups overflowX=false refresh first=1 afterReload=2 errors=0"
+    },
+    {
+      "name": "C 390x844 YL deep link /yl/groups/59000000-0000-4000-8000-000000000002 inside shell",
+      "ok": true,
+      "detail": "heading=\"กลุ่มของฉัน\" refresh=1 errors=0"
+    },
+    {
+      "name": "C 390x844 YL deep link /yl/groups/59000000-0000-4000-8000-000000000002/endorsement inside shell",
+      "ok": true,
+      "detail": "heading=\"จดหมายรับรองของกลุ่ม\" refresh=1 errors=0"
+    },
+    {
+      "name": "D 390x844 anonymous protected deep link shows login at the same URL",
+      "ok": true,
+      "detail": "{\"path\":\"/status\",\"nav\":false,\"signOut\":false} refresh=1"
+    },
+    {
+      "name": "D 390x844 login completes on the same /status URL with shell visible and refresh unchanged",
+      "ok": true,
+      "detail": "{\"path\":\"/status\",\"active\":\"/status\",\"account\":false,\"heading\":\"สถานะใบสมัคร\"} refresh=1"
+    },
+    {
+      "name": "D 390x844 tab switch after login does not refresh again",
+      "ok": true,
+      "detail": "refresh=1"
+    },
+    {
+      "name": "D 390x844 anonymous /help stays public with guest shell and no sign-out",
+      "ok": true,
+      "detail": "{\"path\":\"/help\",\"nav\":true,\"signOut\":false,\"email\":false,\"heading\":\"ขั้นตอนการสมัคร YC Camp\",\"overflowX\":false}"
+    },
+    {
+      "name": "D 1440x900 anonymous protected deep link shows login at the same URL",
+      "ok": true,
+      "detail": "{\"path\":\"/status\",\"nav\":false,\"signOut\":false} refresh=1"
+    },
+    {
+      "name": "D 1440x900 login completes on the same /status URL with shell visible and refresh unchanged",
+      "ok": true,
+      "detail": "{\"path\":\"/status\",\"active\":\"/status\",\"account\":true,\"heading\":\"สถานะใบสมัคร\"} refresh=1"
+    },
+    {
+      "name": "D 1440x900 tab switch after login does not refresh again",
+      "ok": true,
+      "detail": "refresh=1"
+    },
+    {
+      "name": "D 1440x900 anonymous /help stays public with guest shell and no sign-out",
+      "ok": true,
+      "detail": "{\"path\":\"/help\",\"nav\":true,\"signOut\":false,\"email\":false,\"heading\":\"ขั้นตอนการสมัคร YC Camp\",\"overflowX\":false}"
+    },
+    {
+      "name": "E 390x844 loading stays inside content; tab bar visible and clickable during load",
+      "ok": true,
+      "detail": "{\"navVisible\":true,\"loadingInMain\":true,\"fullChecking\":false,\"navTop\":776} afterClickPath=/help"
+    },
+    {
+      "name": "E 390x844 status error + retry render inside content with shell visible",
+      "ok": true,
+      "detail": "{\"navVisible\":true,\"alert\":true,\"overflowX\":false} retryButtons=1"
+    },
+    {
+      "name": "E 390x844 messages empty state renders inside content with shell visible",
+      "ok": true,
+      "detail": "textHasMessages=true"
+    },
+    {
+      "name": "F 390x844 staff login + dashboard unchanged, outside applicant shell and without applicant refresh",
+      "ok": true,
+      "detail": "{\"path\":\"/staff\",\"applicantNav\":false,\"heading\":\"ภาพรวมงานรับสมัคร\",\"overflowX\":false} applicantRefresh=0 staffAuth=/v1/staff/auth/refresh,/v1/staff/auth/login"
+    },
+    {
+      "name": "F 1440x900 staff login + dashboard unchanged, outside applicant shell and without applicant refresh",
+      "ok": true,
+      "detail": "{\"path\":\"/staff\",\"applicantNav\":false,\"heading\":\"ภาพรวมงานรับสมัคร\",\"overflowX\":false} applicantRefresh=0 staffAuth=/v1/staff/auth/refresh,/v1/staff/auth/login"
+    },
+    {
+      "name": "G 1440x900 shared-shell sign-out returns to login in place without re-restoring",
+      "ok": true,
+      "detail": "{\"path\":\"/status\",\"nav\":false,\"account\":false} refresh=1"
+    },
+    {
+      "name": "H 390x844 tab-switch video recorded (WebM)",
+      "ok": true,
+      "detail": "/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/evidence/thyc217/verify/video-raw/page@7a5010589cf9e6b590adf35915d95d32.webm"
+    }
+  ],
+  "shots": [
+    "deep-yl-390x844-group.png",
+    "deep-yl-390x844-endorsement.png",
+    "gate-login-390x844-status.png",
+    "gate-logged-in-390x844-status.png",
+    "gate-guest-help-390x844.png",
+    "gate-logged-in-1440x900-status.png",
+    "gate-guest-help-1440x900.png",
+    "content-loading-390x844-status.png",
+    "content-error-390x844-status.png",
+    "content-empty-390x844-messages.png",
+    "staff-regression-390x844.png",
+    "staff-regression-1440x900.png"
+  ]
+}
