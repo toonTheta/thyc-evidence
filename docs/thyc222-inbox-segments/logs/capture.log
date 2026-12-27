@@ -1,0 +1,19 @@
+THYC-219 before 1440x900 | removedCopy=7 state=ready btnDisabled=false cardH=282.61 | errors=0
+THYC-219 before 390x844 | removedCopy=7 state=ready btnDisabled=false cardH=289.7 | errors=0
+THYC-219 after 1440x900 | removedCopy=0 state=ready btnDisabled=false cardH=156 | errors=0
+THYC-219 after 390x844 | removedCopy=0 state=ready btnDisabled=false cardH=140 | errors=0
+THYC-220 before 1440x900 | meta="PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์" MiB=1 MB=0 step=ใบเสร็จสมัครค่าย | errors=0
+THYC-220 before 390x844 | meta="PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์" MiB=1 MB=0 step=ใบเสร็จสมัครค่าย | errors=0
+THYC-220 after 1440x900 | meta="PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์" MiB=0 MB=1 step=ใบเสร็จสมัครค่าย | errors=0
+THYC-220 after 390x844 | meta="PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์" MiB=0 MB=1 step=ใบเสร็จสมัครค่าย | errors=0
+THYC-221 before 1440x900 | dialog=true removedInDialog=5 removedInPage=5 choices=4 | errors=0
+THYC-221 before 390x844 | dialog=true removedInDialog=5 removedInPage=5 choices=4 | errors=0
+THYC-221 after 1440x900 | dialog=true removedInDialog=0 removedInPage=0 choices=4 | errors=0
+THYC-221 after 390x844 | dialog=true removedInDialog=0 removedInPage=0 choices=4 | errors=0
+THYC-222 before 1440x900 | rows=1 display=flex wrap=nowrap overflowX=auto scrollable=false scrollW=1090/1090 pageOverflow=false single=true tickets=6 | errors=0
+THYC-222 before 390x844 | rows=2 display=grid wrap=nowrap overflowX=visible scrollable=false scrollW=352/352 pageOverflow=false single=true tickets=6 | errors=0
+THYC-222 before 320x700 | rows=2 display=grid wrap=nowrap overflowX=visible scrollable=false scrollW=282/282 pageOverflow=false single=true tickets=6 | errors=0
+THYC-222 after 1440x900 | rows=1 display=flex wrap=wrap overflowX=visible scrollable=false scrollW=1090/1090 pageOverflow=false single=true tickets=6 | errors=0
+THYC-222 after 390x844 | rows=1 display=flex wrap=nowrap overflowX=auto scrollable=false scrollW=352/352 pageOverflow=false single=true tickets=6 | errors=0
+THYC-222 after 320x700 | rows=1 display=flex wrap=nowrap overflowX=auto scrollable=true scrollW=326/282 pageOverflow=false single=true tickets=6 | errors=0
+done 18

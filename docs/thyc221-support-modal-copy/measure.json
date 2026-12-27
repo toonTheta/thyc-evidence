@@ -1,0 +1,884 @@
+[
+  {
+    "card": "THYC-221",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-empty",
+    "slug": "new-question-modal",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc221-before-new-question-modal-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages?new=1",
+      "dialogOpen": true,
+      "dialogTitle": "เปิดคำถามใหม่",
+      "dialogRect": {
+        "left": 340,
+        "top": 70,
+        "width": 760,
+        "height": 760
+      },
+      "dialogTextExcerpt": "เปิดคำถามใหม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ทีมงานทั้งสองฝ่ายเห็นข้อความนี้ ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน” ยกเลิก ส่งคำถาม",
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า",
+          "inDialog": true,
+          "inPage": true
+        }
+      ],
+      "removedCopyInDialog": 5,
+      "removedCopyInPage": 5,
+      "categoryChoiceCount": 4,
+      "categoryTitles": [
+        "หัวข้อคำถาม",
+        "การสมัคร",
+        "การเงิน",
+        "Workshop",
+        "ทั่วไป",
+        "รายละเอียด"
+      ],
+      "subjectLabelPresent": true,
+      "categoryLabelPresent": true,
+      "bodyLabelPresent": true,
+      "buttons": [
+        {
+          "text": "ปิด",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ยกเลิก",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ส่งคำถาม",
+          "disabled": false,
+          "type": "button"
+        }
+      ],
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-221",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-empty",
+    "slug": "new-question-modal",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc221-before-new-question-modal-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages?new=1",
+      "dialogOpen": true,
+      "dialogTitle": "เปิดคำถามใหม่",
+      "dialogRect": {
+        "left": 0,
+        "top": 67.53,
+        "width": 390,
+        "height": 776.47
+      },
+      "dialogTextExcerpt": "เปิดคำถามใหม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ทีมงานทั้งสองฝ่ายเห็นข้อความนี้ ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน” ยกเลิก ส่งคำถาม",
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "inDialog": true,
+          "inPage": true
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า",
+          "inDialog": true,
+          "inPage": true
+        }
+      ],
+      "removedCopyInDialog": 5,
+      "removedCopyInPage": 5,
+      "categoryChoiceCount": 4,
+      "categoryTitles": [
+        "หัวข้อคำถาม",
+        "การสมัคร",
+        "การเงิน",
+        "Workshop",
+        "ทั่วไป",
+        "รายละเอียด"
+      ],
+      "subjectLabelPresent": true,
+      "categoryLabelPresent": true,
+      "bodyLabelPresent": true,
+      "buttons": [
+        {
+          "text": "ปิด",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ยกเลิก",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ส่งคำถาม",
+          "disabled": false,
+          "type": "button"
+        }
+      ],
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-221",
+    "phase": "after",
+    "sha": "6db23eb30ebe0c57960f225b255b09b6c5eed5e4",
+    "mode": "support-empty",
+    "slug": "new-question-modal",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc221-after-new-question-modal-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4495/messages?new=1",
+      "dialogOpen": true,
+      "dialogTitle": "เปิดคำถามใหม่",
+      "dialogRect": {
+        "left": 340,
+        "top": 70,
+        "width": 760,
+        "height": 760
+      },
+      "dialogTextExcerpt": "เปิดคำถามใหม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ยกเลิก ส่งคำถาม",
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า",
+          "inDialog": false,
+          "inPage": false
+        }
+      ],
+      "removedCopyInDialog": 0,
+      "removedCopyInPage": 0,
+      "categoryChoiceCount": 4,
+      "categoryTitles": [
+        "หัวข้อคำถาม",
+        "การสมัคร",
+        "การเงิน",
+        "Workshop",
+        "ทั่วไป",
+        "รายละเอียด"
+      ],
+      "subjectLabelPresent": true,
+      "categoryLabelPresent": true,
+      "bodyLabelPresent": true,
+      "buttons": [
+        {
+          "text": "ปิด",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ยกเลิก",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ส่งคำถาม",
+          "disabled": false,
+          "type": "button"
+        }
+      ],
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-221",
+    "phase": "after",
+    "sha": "6db23eb30ebe0c57960f225b255b09b6c5eed5e4",
+    "mode": "support-empty",
+    "slug": "new-question-modal",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc221-after-new-question-modal-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4495/messages?new=1",
+      "dialogOpen": true,
+      "dialogTitle": "เปิดคำถามใหม่",
+      "dialogRect": {
+        "left": 0,
+        "top": 67.53,
+        "width": 390,
+        "height": 776.47
+      },
+      "dialogTextExcerpt": "เปิดคำถามใหม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ยกเลิก ส่งคำถาม",
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "inDialog": false,
+          "inPage": false
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า",
+          "inDialog": false,
+          "inPage": false
+        }
+      ],
+      "removedCopyInDialog": 0,
+      "removedCopyInPage": 0,
+      "categoryChoiceCount": 4,
+      "categoryTitles": [
+        "หัวข้อคำถาม",
+        "การสมัคร",
+        "การเงิน",
+        "Workshop",
+        "ทั่วไป",
+        "รายละเอียด"
+      ],
+      "subjectLabelPresent": true,
+      "categoryLabelPresent": true,
+      "bodyLabelPresent": true,
+      "buttons": [
+        {
+          "text": "ปิด",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ยกเลิก",
+          "disabled": false,
+          "type": "button"
+        },
+        {
+          "text": "ส่งคำถาม",
+          "disabled": false,
+          "type": "button"
+        }
+      ],
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-221",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-empty",
+    "slug": "new-question-modal-bottom",
+    "variant": "bottom",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc221-before-new-question-modal-bottom-1440x900.png",
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages?new=1",
+      "dialogRect": {
+        "left": 340,
+        "top": 70,
+        "right": 1100,
+        "bottom": 830,
+        "width": 760,
+        "height": 760
+      },
+      "scrolled": [
+        {
+          "tag": "DIV",
+          "cls": "components-module__5hFBZa__dialogPanel components-module__5hFBZa__dialog_lg",
+          "scrollHeight": 966,
+          "clientHeight": 756
+        }
+      ],
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "presentInDom": true,
+          "rect": {
+            "left": 366,
+            "top": 324.88,
+            "right": 1074,
+            "bottom": 344.88,
+            "width": 708,
+            "height": 20
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "presentInDom": true,
+          "rect": {
+            "left": 417,
+            "top": 599.06,
+            "right": 711.14,
+            "bottom": 623.7,
+            "width": 294.14,
+            "height": 24.64
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "presentInDom": true,
+          "rect": {
+            "left": 417,
+            "top": 627.7,
+            "right": 711.14,
+            "bottom": 649.8,
+            "width": 294.14,
+            "height": 22.09
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "presentInDom": true,
+          "rect": {
+            "left": 417,
+            "top": 649.8,
+            "right": 711.14,
+            "bottom": 671.89,
+            "width": 294.14,
+            "height": 22.09
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน”",
+          "presentInDom": true,
+          "rect": {
+            "left": 366,
+            "top": 706.89,
+            "right": 1074,
+            "bottom": 728.14,
+            "width": 708,
+            "height": 21.25
+          },
+          "inViewport": true
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "rect": {
+            "left": 1030,
+            "top": -114,
+            "right": 1074,
+            "bottom": -70,
+            "width": 44,
+            "height": 44
+          },
+          "disabled": false
+        },
+        {
+          "text": "ยกเลิก",
+          "rect": {
+            "left": 865.14,
+            "top": 752.14,
+            "right": 952.06,
+            "bottom": 804.14,
+            "width": 86.92,
+            "height": 52
+          },
+          "disabled": false
+        },
+        {
+          "text": "ส่งคำถาม",
+          "rect": {
+            "left": 964.06,
+            "top": 752.14,
+            "right": 1074,
+            "bottom": 804.14,
+            "width": 109.94,
+            "height": 52
+          },
+          "disabled": false
+        }
+      ],
+      "dialogTextTail": "ม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ทีมงานทั้งสองฝ่ายเห็นข้อความนี้ ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน” ยกเลิก ส่งคำถาม"
+    },
+    "consoleErrors": [],
+    "requests": []
+  },
+  {
+    "card": "THYC-221",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-empty",
+    "slug": "new-question-modal-bottom",
+    "variant": "bottom",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc221-before-new-question-modal-bottom-390x844.png",
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages?new=1",
+      "dialogRect": {
+        "left": 0,
+        "top": 67.53,
+        "right": 390,
+        "bottom": 844,
+        "width": 390,
+        "height": 776.47
+      },
+      "scrolled": [
+        {
+          "tag": "DIV",
+          "cls": "components-module__5hFBZa__dialogPanel components-module__5hFBZa__dialog_lg",
+          "scrollHeight": 1259,
+          "clientHeight": 772
+        }
+      ],
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "presentInDom": true,
+          "rect": {
+            "left": 18,
+            "top": 255.91,
+            "right": 372,
+            "bottom": 275.91,
+            "width": 354,
+            "height": 20
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "presentInDom": true,
+          "rect": {
+            "left": 69,
+            "top": 530.09,
+            "right": 353,
+            "bottom": 554.73,
+            "width": 284,
+            "height": 24.64
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "presentInDom": true,
+          "rect": {
+            "left": 69,
+            "top": 558.73,
+            "right": 353,
+            "bottom": 602.92,
+            "width": 284,
+            "height": 44.19
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "presentInDom": true,
+          "rect": {
+            "left": 69,
+            "top": 602.92,
+            "right": 353,
+            "bottom": 625.02,
+            "width": 284,
+            "height": 22.09
+          },
+          "inViewport": true
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน”",
+          "presentInDom": true,
+          "rect": {
+            "left": 18,
+            "top": 660.02,
+            "right": 372,
+            "bottom": 681.27,
+            "width": 354,
+            "height": 21.25
+          },
+          "inViewport": true
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "rect": {
+            "left": 328,
+            "top": -401.47,
+            "right": 372,
+            "bottom": -357.47,
+            "width": 44,
+            "height": 44
+          },
+          "disabled": false
+        },
+        {
+          "text": "ยกเลิก",
+          "rect": {
+            "left": 18,
+            "top": 771.27,
+            "right": 372,
+            "bottom": 825.27,
+            "width": 354,
+            "height": 54
+          },
+          "disabled": false
+        },
+        {
+          "text": "ส่งคำถาม",
+          "rect": {
+            "left": 18,
+            "top": 705.27,
+            "right": 372,
+            "bottom": 759.27,
+            "width": 354,
+            "height": 54
+          },
+          "disabled": false
+        }
+      ],
+      "dialogTextTail": "ม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ทีมงานทั้งสองฝ่ายเห็นข้อความนี้ ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน” ยกเลิก ส่งคำถาม"
+    },
+    "consoleErrors": [],
+    "requests": []
+  },
+  {
+    "card": "THYC-221",
+    "phase": "after",
+    "sha": "6db23eb30ebe0c57960f225b255b09b6c5eed5e4",
+    "mode": "support-empty",
+    "slug": "new-question-modal-bottom",
+    "variant": "bottom",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc221-after-new-question-modal-bottom-1440x900.png",
+    "metrics": {
+      "url": "http://127.0.0.1:4495/messages?new=1",
+      "dialogRect": {
+        "left": 340,
+        "top": 70,
+        "right": 1100,
+        "bottom": 830,
+        "width": 760,
+        "height": 760
+      },
+      "scrolled": [
+        {
+          "tag": "DIV",
+          "cls": "components-module__5hFBZa__dialogPanel components-module__5hFBZa__dialog_lg",
+          "scrollHeight": 772,
+          "clientHeight": 756
+        }
+      ],
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน”",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "rect": {
+            "left": 1030,
+            "top": 80,
+            "right": 1074,
+            "bottom": 124,
+            "width": 44,
+            "height": 44
+          },
+          "disabled": false
+        },
+        {
+          "text": "ยกเลิก",
+          "rect": {
+            "left": 865.14,
+            "top": 752.06,
+            "right": 952.06,
+            "bottom": 804.06,
+            "width": 86.92,
+            "height": 52
+          },
+          "disabled": false
+        },
+        {
+          "text": "ส่งคำถาม",
+          "rect": {
+            "left": 964.06,
+            "top": 752.06,
+            "right": 1074,
+            "bottom": 804.06,
+            "width": 109.94,
+            "height": 52
+          },
+          "disabled": false
+        }
+      ],
+      "dialogTextTail": "เปิดคำถามใหม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ยกเลิก ส่งคำถาม"
+    },
+    "consoleErrors": [],
+    "requests": []
+  },
+  {
+    "card": "THYC-221",
+    "phase": "after",
+    "sha": "6db23eb30ebe0c57960f225b255b09b6c5eed5e4",
+    "mode": "support-empty",
+    "slug": "new-question-modal-bottom",
+    "variant": "bottom",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc221-after-new-question-modal-bottom-390x844.png",
+    "metrics": {
+      "url": "http://127.0.0.1:4495/messages?new=1",
+      "dialogRect": {
+        "left": 0,
+        "top": 67.53,
+        "right": 390,
+        "bottom": 844,
+        "width": 390,
+        "height": 776.47
+      },
+      "scrolled": [
+        {
+          "tag": "DIV",
+          "cls": "components-module__5hFBZa__dialogPanel components-module__5hFBZa__dialog_lg",
+          "scrollHeight": 1043,
+          "clientHeight": 772
+        }
+      ],
+      "removedCopy": [
+        {
+          "text": "ช่วยให้ทีมงานส่งต่อได้ถูกฝ่าย",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ทีมงานทั้งสองฝ่ายเห็นข้อความนี้",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ฝ่ายรับสมัครและฝ่ายการเงินช่วยกันตอบจากคิวเดียวกัน",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ไม่ควรใส่รหัสผ่าน เลขบัตร หรือข้อมูลลับในข้อความ",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        },
+        {
+          "text": "ส่งแล้วจะได้รับคำตอบในหน้า “ข้อความถึงทีมงาน”",
+          "presentInDom": false,
+          "rect": null,
+          "inViewport": null
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "rect": {
+            "left": 328,
+            "top": -185.47,
+            "right": 372,
+            "bottom": -141.47,
+            "width": 44,
+            "height": 44
+          },
+          "disabled": false
+        },
+        {
+          "text": "ยกเลิก",
+          "rect": {
+            "left": 18,
+            "top": 771.09,
+            "right": 372,
+            "bottom": 825.09,
+            "width": 354,
+            "height": 54
+          },
+          "disabled": false
+        },
+        {
+          "text": "ส่งคำถาม",
+          "rect": {
+            "left": 18,
+            "top": 705.09,
+            "right": 372,
+            "bottom": 759.09,
+            "width": 354,
+            "height": 54
+          },
+          "disabled": false
+        }
+      ],
+      "dialogTextTail": "เปิดคำถามใหม่ เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น หัวข้อคำถาม 5–100 ตัวอักษร · 0 / 100 เรื่องที่ถาม การสมัคร การเงิน Workshop ทั่วไป รายละเอียด 1–2,000 ตัวอักษร · 0 / 2,000 ยกเลิก ส่งคำถาม"
+    },
+    "consoleErrors": [],
+    "requests": []
+  }
+]

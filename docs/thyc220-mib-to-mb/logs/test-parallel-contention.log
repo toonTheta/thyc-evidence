@@ -1,0 +1,865 @@
+
+> registration-web@0.1.0 test /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc219-222-r1/c220-src
+> vitest run && node --test tooling/eslint/*.spec.mjs && node --test tooling/ux/*.spec.mjs
+
+
+ RUN  v5.0.2 /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc219-222-r1/c220-src
+
+ ❯ src/modules/support/pages/ApplicantInboxPage/index.spec.tsx (4 tests | 1 failed) 1694ms
+   ❯ ApplicantInboxPage editorial (4)
+     × keeps the DS list skeleton for at least 300 ms on a fast API, then shows tickets, tabs and unread state 445ms
+ ❯ src/client/App/flow.spec.tsx (1 test | 1 failed) 2511ms
+   × loads both real page wrappers and completes login, profile loading, and logout 2511ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/client/App/flow.spec.tsx > loads both real page wrappers and completes login, profile loading, and logout
+TestingLibraryElementError: Unable to find a label with the text of: /^ชื่อจริง/
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"_scope_5d9ff7 yc27-applicant"[39m
+      [33mdata-density[39m=[32m"comfortable"[39m
+      [33mdata-yc27-system[39m=[32m""[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"_shell_af39b0"[39m
+        [33mdata-tone[39m=[32m"applicant"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"_skipLink_af39b0"[39m
+          [33mhref[39m=[32m"#_r_1_"[39m
+        [36m>[39m
+          [0mข้ามไปยังเนื้อหา[0m
+        [36m</a>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"_sidebar_af39b0"[39m
+          [33mdata-tone[39m=[32m"applicant"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_brand_af39b0"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33maria-label[39m=[32m"หน้าหลัก YC Camp"[39m
+              [33mhref[39m=[32m"/"[39m
+            [36m>[39m
+              [36m<img[39m
+                [33malt[39m=[32m""[39m
+                [33mclass[39m=[32m"brand-logo"[39m
+                [33mdata-nimg[39m=[32m"1"[39m
+                [33mdecoding[39m=[32m"async"[39m
+                [33mheight[39m=[32m"777"[39m
+                [33mloading[39m=[32m"lazy"[39m
+                [33msrc[39m=[32m"/_next/image?url=%2Fyc27%2Flogo.png&w=3840&q=75"[39m
+                [33msrcset[39m=[32m"/_next/image?url=%2Fyc27%2Flogo.png&w=1200&q=75 1x, /_next/image?url=%2Fyc27%2Flogo.png&w=3840&q=75 2x"[39m
+                [33mstyle[39m=[32m"color: transparent;"[39m
+                [33mwidth[39m=[32m"1200"[39m
+              [36m/>[39m
+            [36m</a>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_brandCopy_af39b0"[39m
+            [36m>[39m
+              [36m<strong>[39m
+                [0mYouth Challenge 2027[0m
+              [36m</strong>[39m
+              [36m<span>[39m
+                [0mผู้สมัคร YC Camp 2027[0m
+              [36m</span>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_topbarArea_af39b0"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"_topbarDot_af39b0"[39m
+              [36m/>[39m
+              [0mผู้สมัคร YC Camp 2027[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_workspace_af39b0"[39m
+          [36m>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_workspaceLabel_af39b0"[39m
+            [36m>[39m
+              [0mผู้สมัคร YC Camp 2027[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_workspaceEdition_af39b0"[39m
+            [36m>[39m
+              [0mYouth Challenge 2027[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<nav[39m
+            [33maria-label[39m=[32m"เมนูผู้สมัคร"[39m
+            [33mclass[39m=[32m"_nav_af39b0"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_navSection_af39b0"[39m
+            [36m>[39m
+              [36m<span>[39m
+                [0mเมนูหลัก[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<ul[39m
+              [33mclass[39m=[32m"_navList_af39b0"[39m
+            [36m>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-current[39m=[32m"page"[39m
+                  [33maria-label[39m=[32m"ใบสมัครของฉัน"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-file-text"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M14 2v5a1 1 0 0 0 1 1h5"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M10 9H8"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M16 13H8"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M16 17H8"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mใบสมัครของฉัน[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mใบสมัคร[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"สถานะใบสมัคร"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/status"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-clipboard-check"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<rect[39m
+                        [33mheight[39m=[32m"4"[39m
+                        [33mrx[39m=[32m"1"[39m
+                        [33mry[39m=[32m"1"[39m
+                        [33mwidth[39m=[32m"8"[39m
+                        [33mx[39m=[32m"8"[39m
+                        [33my[39m=[32m"2"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"m9 14 2 2 4-4"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mสถานะใบสมัคร[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mสถานะ[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"ข้อความถึงทีมงาน"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/messages"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-message-square"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mข้อความถึงทีมงาน[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mข้อความ[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"คู่มือการสมัคร"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/help"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-book-open"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M12 5v16"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mคู่มือการสมัคร[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mคู่มือ[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"จัดการกลุ่ม"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/yl/groups"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-users-round lucide-users-2"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M18 21a8 8 0 0 0-16 0"[39m
+                      [36m/>[39m
+                      [36m<circle[39m
+                        [33mcx[39m=[32m"10"[39m
+                        [33mcy[39m=[32m"8"[39m
+                        [33mr[39m=[32m"5"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mจัดการกลุ่ม[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mจัดการกลุ่ม[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+            [36m</ul>[39m
+          [36m</nav>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_account_af39b0"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_accountRow_af39b0"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"_avatar_af39b0"[39m
+              [36m>[39m
+                [0mU[0m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"_accountCopy_af39b0"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0muser@example.test[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"_accountDetail_af39b0"[39m
+                [36m>[39m
+                  [0mผู้สมัคร YC Camp 2027[0m
+                [36m</p>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ออกจากระบบ"[39m
+              [33mclass[39m=[32m"_button_339145 _button_ghost_339145 _accountButton_af39b0"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-log-out"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"17"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"17"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m16 17 5-5-5-5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M21 12H9"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"_accountLabel_af39b0"[39m
+                [36m>[39m
+                  [0mออกจากระบบ[0m
+                [36m</span>[39m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<main[39m
+          [33mclass[39m=[32m"_main_af39b0 application-main"[39m
+          [33mid[39m=[32m"_r_1_"[39m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"_scope_5d9ff7 yc27-applicant"[39m
+      [33mdata-density[39m=[32m"comfortable"[39m
+      [33mdata-yc27-system[39m=[32m""[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"_shell_af39b0"[39m
+        [33mdata-tone[39m=[32m"applicant"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"_skipLink_af39b0"[39m
+          [33mhref[39m=[32m"#_r_1_"[39m
+        [36m>[39m
+          [0mข้ามไปยังเนื้อหา[0m
+        [36m</a>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"_sidebar_af39b0"[39m
+          [33mdata-tone[39m=[32m"applicant"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_brand_af39b0"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33maria-label[39m=[32m"หน้าหลัก YC Camp"[39m
+              [33mhref[39m=[32m"/"[39m
+            [36m>[39m
+              [36m<img[39m
+                [33malt[39m=[32m""[39m
+                [33mclass[39m=[32m"brand-logo"[39m
+                [33mdata-nimg[39m=[32m"1"[39m
+                [33mdecoding[39m=[32m"async"[39m
+                [33mheight[39m=[32m"777"[39m
+                [33mloading[39m=[32m"lazy"[39m
+                [33msrc[39m=[32m"/_next/image?url=%2Fyc27%2Flogo.png&w=3840&q=75"[39m
+                [33msrcset[39m=[32m"/_next/image?url=%2Fyc27%2Flogo.png&w=1200&q=75 1x, /_next/image?url=%2Fyc27%2Flogo.png&w=3840&q=75 2x"[39m
+                [33mstyle[39m=[32m"color: transparent;"[39m
+                [33mwidth[39m=[32m"1200"[39m
+              [36m/>[39m
+            [36m</a>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_brandCopy_af39b0"[39m
+            [36m>[39m
+              [36m<strong>[39m
+                [0mYouth Challenge 2027[0m
+              [36m</strong>[39m
+              [36m<span>[39m
+                [0mผู้สมัคร YC Camp 2027[0m
+              [36m</span>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"_topbarArea_af39b0"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"_topbarDot_af39b0"[39m
+              [36m/>[39m
+              [0mผู้สมัคร YC Camp 2027[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_workspace_af39b0"[39m
+          [36m>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_workspaceLabel_af39b0"[39m
+            [36m>[39m
+              [0mผู้สมัคร YC Camp 2027[0m
+            [36m</p>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"_workspaceEdition_af39b0"[39m
+            [36m>[39m
+              [0mYouth Challenge 2027[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<nav[39m
+            [33maria-label[39m=[32m"เมนูผู้สมัคร"[39m
+            [33mclass[39m=[32m"_nav_af39b0"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_navSection_af39b0"[39m
+            [36m>[39m
+              [36m<span>[39m
+                [0mเมนูหลัก[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<ul[39m
+              [33mclass[39m=[32m"_navList_af39b0"[39m
+            [36m>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-current[39m=[32m"page"[39m
+                  [33maria-label[39m=[32m"ใบสมัครของฉัน"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-file-text"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M14 2v5a1 1 0 0 0 1 1h5"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M10 9H8"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M16 13H8"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M16 17H8"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mใบสมัครของฉัน[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mใบสมัคร[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"สถานะใบสมัคร"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/status"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-clipboard-check"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<rect[39m
+                        [33mheight[39m=[32m"4"[39m
+                        [33mrx[39m=[32m"1"[39m
+                        [33mry[39m=[32m"1"[39m
+                        [33mwidth[39m=[32m"8"[39m
+                        [33mx[39m=[32m"8"[39m
+                        [33my[39m=[32m"2"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"m9 14 2 2 4-4"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mสถานะใบสมัคร[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mสถานะ[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"ข้อความถึงทีมงาน"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/messages"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-message-square"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mข้อความถึงทีมงาน[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mข้อความ[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"คู่มือการสมัคร"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/help"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-book-open"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M12 5v16"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mคู่มือการสมัคร[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mคู่มือ[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+              [36m<li>[39m
+                [36m<a[39m
+                  [33maria-label[39m=[32m"จัดการกลุ่ม"[39m
+                  [33mclass[39m=[32m"_navItem_af39b0"[39m
+                  [33mhref[39m=[32m"/yl/groups"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"_navMark_af39b0"[39m
+                  [36m>[39m
+                    [36m<svg[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"lucide lucide-users-round lucide-users-2"[39m
+                      [33mfill[39m=[32m"none"[39m
+                      [33mheight[39m=[32m"17"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"2"[39m
+                      [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [33mwidth[39m=[32m"17"[39m
+                      [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                    [36m>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M18 21a8 8 0 0 0-16 0"[39m
+                      [36m/>[39m
+                      [36m<circle[39m
+                        [33mcx[39m=[32m"10"[39m
+                        [33mcy[39m=[32m"8"[39m
+                        [33mr[39m=[32m"5"[39m
+                      [36m/>[39m
+                      [36m<path[39m
+                        [33md[39m=[32m"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"[39m
+                      [36m/>[39m
+                    [36m</svg>[39m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelDesktop_af39b0"[39m
+                  [36m>[39m
+                    [0mจัดการกลุ่ม[0m
+                  [36m</span>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"_labelShort_af39b0"[39m
+                  [36m>[39m
+                    [0mจัดการกลุ่ม[0m
+                  [36m</span>[39m
+                [36m</a>[39m
+              [36m</li>[39m
+            [36m</ul>[39m
+          [36m</nav>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"_account_af39b0"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"_accountRow_af39b0"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"_avatar_af39b0"[39m
+              [36m>[39m
+                [0mU[0m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"_accountCopy_af39b0"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0muser@example.test[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"_accountDetail_af39b0"[39m
+                [36m>[39m
+                  [0mผู้สมัคร YC Camp 2027[0m
+                [36m</p>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"ออกจากระบบ"[39m
+              [33mclass[39m=[32m"_button_339145 _button_ghost_339145 _accountButton_af39b0"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"_buttonLabel_339145"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-log-out"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"17"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"17"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m16 17 5-5-5-5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M21 12H9"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"_accountLabel_af39b0"[39m
+                [36m>[39m
+                  [0mออกจากระบบ[0m
+                [36m</span>[39m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<main[39m
+          [33mclass[39m=[32m"_main_af39b0 application-main"[39m
+          [33mid[39m=[32m"_r_1_"[39m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/client/App/flow.spec.tsx:45:23
+     43|   fireEvent.change(await screen.findByLabelText("รหัสยืนยัน"), { targe…
+     44|   fireEvent.click(screen.getByRole("button", { name: "ยืนยันและเข้าสู่…
+     45|   expect(await screen.findByLabelText(/^ชื่อจริง/)).toBeTruthy();
+       |                       ^
+     46|   expect(screen.getByText("user@example.test")).toBeTruthy();
+     47|   fireEvent.click(screen.getByRole("button", { name: "ออกจากระบบ" }));
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/modules/support/pages/ApplicantInboxPage/index.spec.tsx > ApplicantInboxPage editorial > keeps the DS list skeleton for at least 300 ms on a fast API, then shows tickets, tabs and unread state
+AssertionError: expected <h2 class="_ticketSubject_0cc324"></h2> to be null
+
+- Expected:
+null
+
++ Received:
+<h2
+  class="_ticketSubject_0cc324"
+>
+  คำถามเรื่องค่าเล่าเรียน
+</h2>
+
+ ❯ src/modules/support/pages/ApplicantInboxPage/index.spec.tsx:65:59
+     63|
+     64|     await new Promise(resolve => setTimeout(resolve, 100));
+     65|     expect(screen.queryByText("คำถามเรื่องค่าเล่าเรียน")).toBeNull();
+       |                                                           ^
+     66|
+     67|     await waitFor(() => expect(screen.getByText("คำถามเรื่องค่าเล่าเรี…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 110 passed (112)
+      Tests  2 failed | 995 passed (997)
+   Start at  08:40:02
+   Duration  89.19s (tests 42%, environment 39%, import 10%, transform 7%, worker 1%, setup 1%)
+
+Environment  jsdom was created 112 times · 292.36s total, 39% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+ ELIFECYCLE  Test failed. See above for more details.

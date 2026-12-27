@@ -1,0 +1,6 @@
+install=0
+test=0 (solo run; first parallel run under 4-branch CPU contention failed 2-3 timing tests, kept in test-parallel-contention.log)
+typecheck=0
+lint=0
+sitemap=0
+build=0

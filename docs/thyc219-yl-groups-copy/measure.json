@@ -1,0 +1,442 @@
+[
+  {
+    "card": "THYC-219",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "yl-ready",
+    "slug": "yl-groups-ready",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc219-before-yl-groups-ready-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/yl/groups",
+      "groupState": "ready",
+      "title": "สร้างกลุ่มของคุณ",
+      "createButton": {
+        "text": "สร้างกลุ่ม",
+        "disabled": false,
+        "ariaBusy": null
+      },
+      "createCard": {
+        "left": 300,
+        "top": 126.55,
+        "width": 732,
+        "height": 282.61
+      },
+      "aside": {
+        "left": 1052,
+        "top": 126.55,
+        "width": 340,
+        "height": 295.5
+      },
+      "emptyGrid": {
+        "left": 300,
+        "top": 126.55,
+        "width": 1092,
+        "height": 295.5
+      },
+      "seenCopy": {
+        "createBodyPresent": true,
+        "readyBarPresent": true,
+        "createHelperPresent": true,
+        "next1HintPresent": true,
+        "next2HintPresent": true,
+        "next3HintPresent": true
+      },
+      "removedCopyCounts": [
+        {
+          "text": "สร้างกลุ่มโดยมีคุณเป็นหัวหน้า",
+          "count": 1
+        },
+        {
+          "text": "พร้อมสร้างกลุ่ม",
+          "count": 1
+        },
+        {
+          "text": "ข้อมูลทั่วไปครบ",
+          "count": 1
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่ยืนยัน",
+          "count": 1
+        },
+        {
+          "text": "ค้นหาจากคริสตจักรเดียวกัน",
+          "count": 1
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่พร้อม",
+          "count": 1
+        },
+        {
+          "text": "ดูว่าสมาชิกคนไหนยังไม่ได้รับรอง",
+          "count": 1
+        }
+      ],
+      "removedCopyTotal": 7,
+      "asideTitle": "หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ",
+      "nextItems": [
+        "เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า",
+        "กด “ยืนยันกลุ่ม”",
+        "ไปที่จดหมายรับรองของกลุ่ม"
+      ],
+      "bodyText": "สร้างกลุ่มของคุณ สร้างกลุ่มโดยมีคุณเป็นหัวหน้า แล้วเพิ่มสมาชิก 3–5 คนรวมคุณก่อนกดยืนยันกลุ่ม พร้อมสร้างกลุ่ม ข้อมูลทั่วไปครบ · มีคริสตจักรอ้างอิงแล้ว สร้างกลุ่ม กลุ่มฉบับร่างยังไม่ยืนยันจนกว่าจะครบเงื่อนไข หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า ค้นหาจากคริสตจักรเดียวกันที่ข้อมูลครบ ยังไม่อนุมัติ และยังไม่มีกลุ่ม กด “ยืนยันกลุ่ม” กลุ่มฉบับร่างยังไม่พร้อมสำหรับขั้นตอนถัดไปจนกว่าจะยืนยัน ไปที่จดหมายรับรองของกลุ่ม ดูว่าสมาชิกคนไหนยังไม่ได้รับรอง แล้วส่งแบบฟอร์มได้เลย"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/yl/groups?page=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-219",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "yl-ready",
+    "slug": "yl-groups-ready",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc219-before-yl-groups-ready-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/yl/groups",
+      "groupState": "ready",
+      "title": "สร้างกลุ่มของคุณ",
+      "createButton": {
+        "text": "สร้างกลุ่ม",
+        "disabled": false,
+        "ariaBusy": null
+      },
+      "createCard": {
+        "left": 14,
+        "top": 133.19,
+        "width": 362,
+        "height": 289.7
+      },
+      "aside": {
+        "left": 14,
+        "top": 442.89,
+        "width": 362,
+        "height": 267.5
+      },
+      "emptyGrid": {
+        "left": 14,
+        "top": 133.19,
+        "width": 362,
+        "height": 577.2
+      },
+      "seenCopy": {
+        "createBodyPresent": true,
+        "readyBarPresent": true,
+        "createHelperPresent": true,
+        "next1HintPresent": true,
+        "next2HintPresent": true,
+        "next3HintPresent": true
+      },
+      "removedCopyCounts": [
+        {
+          "text": "สร้างกลุ่มโดยมีคุณเป็นหัวหน้า",
+          "count": 1
+        },
+        {
+          "text": "พร้อมสร้างกลุ่ม",
+          "count": 1
+        },
+        {
+          "text": "ข้อมูลทั่วไปครบ",
+          "count": 1
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่ยืนยัน",
+          "count": 1
+        },
+        {
+          "text": "ค้นหาจากคริสตจักรเดียวกัน",
+          "count": 1
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่พร้อม",
+          "count": 1
+        },
+        {
+          "text": "ดูว่าสมาชิกคนไหนยังไม่ได้รับรอง",
+          "count": 1
+        }
+      ],
+      "removedCopyTotal": 7,
+      "asideTitle": "หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ",
+      "nextItems": [
+        "เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า",
+        "กด “ยืนยันกลุ่ม”",
+        "ไปที่จดหมายรับรองของกลุ่ม"
+      ],
+      "bodyText": "สร้างกลุ่มของคุณ สร้างกลุ่มโดยมีคุณเป็นหัวหน้า แล้วเพิ่มสมาชิก 3–5 คนรวมคุณก่อนกดยืนยันกลุ่ม พร้อมสร้างกลุ่ม ข้อมูลทั่วไปครบ · มีคริสตจักรอ้างอิงแล้ว สร้างกลุ่ม กลุ่มฉบับร่างยังไม่ยืนยันจนกว่าจะครบเงื่อนไข หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า ค้นหาจากคริสตจักรเดียวกันที่ข้อมูลครบ ยังไม่อนุมัติ และยังไม่มีกลุ่ม กด “ยืนยันกลุ่ม” กลุ่มฉบับร่างยังไม่พร้อมสำหรับขั้นตอนถัดไปจนกว่าจะยืนยัน ไปที่จดหมายรับรองของกลุ่ม ดูว่าสมาชิกคนไหนยังไม่ได้รับรอง แล้วส่งแบบฟอร์มได้เลย"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/yl/groups?page=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-219",
+    "phase": "after",
+    "sha": "53f47528ae8a6b8aa3460db5c2c63c0089cd5e8d",
+    "mode": "yl-ready",
+    "slug": "yl-groups-ready",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc219-after-yl-groups-ready-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4493/yl/groups",
+      "groupState": "ready",
+      "title": "สร้างกลุ่มของคุณ",
+      "createButton": {
+        "text": "สร้างกลุ่ม",
+        "disabled": false,
+        "ariaBusy": null
+      },
+      "createCard": {
+        "left": 300,
+        "top": 126.55,
+        "width": 732,
+        "height": 156
+      },
+      "aside": {
+        "left": 1052,
+        "top": 126.55,
+        "width": 340,
+        "height": 175.5
+      },
+      "emptyGrid": {
+        "left": 300,
+        "top": 126.55,
+        "width": 1092,
+        "height": 175.5
+      },
+      "seenCopy": {
+        "createBodyPresent": false,
+        "readyBarPresent": false,
+        "createHelperPresent": false,
+        "next1HintPresent": false,
+        "next2HintPresent": false,
+        "next3HintPresent": false
+      },
+      "removedCopyCounts": [
+        {
+          "text": "สร้างกลุ่มโดยมีคุณเป็นหัวหน้า",
+          "count": 0
+        },
+        {
+          "text": "พร้อมสร้างกลุ่ม",
+          "count": 0
+        },
+        {
+          "text": "ข้อมูลทั่วไปครบ",
+          "count": 0
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่ยืนยัน",
+          "count": 0
+        },
+        {
+          "text": "ค้นหาจากคริสตจักรเดียวกัน",
+          "count": 0
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่พร้อม",
+          "count": 0
+        },
+        {
+          "text": "ดูว่าสมาชิกคนไหนยังไม่ได้รับรอง",
+          "count": 0
+        }
+      ],
+      "removedCopyTotal": 0,
+      "asideTitle": "หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ",
+      "nextItems": [
+        "เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า",
+        "กด “ยืนยันกลุ่ม”",
+        "ไปที่จดหมายรับรองของกลุ่ม"
+      ],
+      "bodyText": "สร้างกลุ่มของคุณ สร้างกลุ่ม หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า กด “ยืนยันกลุ่ม” ไปที่จดหมายรับรองของกลุ่ม"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/yl/groups?page=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-219",
+    "phase": "after",
+    "sha": "53f47528ae8a6b8aa3460db5c2c63c0089cd5e8d",
+    "mode": "yl-ready",
+    "slug": "yl-groups-ready",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc219-after-yl-groups-ready-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4493/yl/groups",
+      "groupState": "ready",
+      "title": "สร้างกลุ่มของคุณ",
+      "createButton": {
+        "text": "สร้างกลุ่ม",
+        "disabled": false,
+        "ariaBusy": null
+      },
+      "createCard": {
+        "left": 14,
+        "top": 214.19,
+        "width": 362,
+        "height": 140
+      },
+      "aside": {
+        "left": 14,
+        "top": 374.19,
+        "width": 362,
+        "height": 167.5
+      },
+      "emptyGrid": {
+        "left": 14,
+        "top": 214.19,
+        "width": 362,
+        "height": 327.5
+      },
+      "seenCopy": {
+        "createBodyPresent": false,
+        "readyBarPresent": false,
+        "createHelperPresent": false,
+        "next1HintPresent": false,
+        "next2HintPresent": false,
+        "next3HintPresent": false
+      },
+      "removedCopyCounts": [
+        {
+          "text": "สร้างกลุ่มโดยมีคุณเป็นหัวหน้า",
+          "count": 0
+        },
+        {
+          "text": "พร้อมสร้างกลุ่ม",
+          "count": 0
+        },
+        {
+          "text": "ข้อมูลทั่วไปครบ",
+          "count": 0
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่ยืนยัน",
+          "count": 0
+        },
+        {
+          "text": "ค้นหาจากคริสตจักรเดียวกัน",
+          "count": 0
+        },
+        {
+          "text": "กลุ่มฉบับร่างยังไม่พร้อม",
+          "count": 0
+        },
+        {
+          "text": "ดูว่าสมาชิกคนไหนยังไม่ได้รับรอง",
+          "count": 0
+        }
+      ],
+      "removedCopyTotal": 0,
+      "asideTitle": "หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ",
+      "nextItems": [
+        "เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า",
+        "กด “ยืนยันกลุ่ม”",
+        "ไปที่จดหมายรับรองของกลุ่ม"
+      ],
+      "bodyText": "สร้างกลุ่มของคุณ สร้างกลุ่ม หลังกดสร้างกลุ่ม ต้องทำต่อให้ครบ เพิ่มสมาชิกให้ครบ 3–5 คนรวมหัวหน้า กด “ยืนยันกลุ่ม” ไปที่จดหมายรับรองของกลุ่ม"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/yl/groups?page=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  }
+]

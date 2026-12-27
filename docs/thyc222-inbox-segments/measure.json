@@ -1,0 +1,896 @@
+[
+  {
+    "card": "THYC-222",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-inbox",
+    "slug": "messages-filter",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc222-before-messages-filter-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages",
+      "tabListCount": 1,
+      "tabBar": {
+        "rect": {
+          "left": 300,
+          "top": 165.31,
+          "right": 1392,
+          "bottom": 218.31,
+          "width": 1092,
+          "height": 53
+        },
+        "display": "flex",
+        "flexWrap": "nowrap",
+        "gridTemplateColumns": "none",
+        "gap": "4px",
+        "overflowX": "auto",
+        "whiteSpace": "normal",
+        "borderRadius": "14px",
+        "scrollWidth": 1090,
+        "clientWidth": 1090,
+        "scrollable": false,
+        "scrollbarWidth": "auto"
+      },
+      "tabCount": 4,
+      "tabs": [
+        {
+          "text": "ทั้งหมด 6",
+          "selected": "true",
+          "rect": {
+            "left": 305,
+            "top": 170.31,
+            "right": 393.42,
+            "bottom": 214.31,
+            "width": 88.42,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "88.4219px"
+        },
+        {
+          "text": "รอทีมงานตอบ 2",
+          "selected": "false",
+          "rect": {
+            "left": 397.42,
+            "top": 170.31,
+            "right": 527.66,
+            "bottom": 214.31,
+            "width": 130.23,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "130.234px"
+        },
+        {
+          "text": "รอคุณตอบกลับ 2",
+          "selected": "false",
+          "rect": {
+            "left": 531.66,
+            "top": 170.31,
+            "right": 669.83,
+            "bottom": 214.31,
+            "width": 138.17,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "138.172px"
+        },
+        {
+          "text": "ปิดแล้ว 2",
+          "selected": "false",
+          "rect": {
+            "left": 673.83,
+            "top": 170.31,
+            "right": 761.08,
+            "bottom": 214.31,
+            "width": 87.25,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "87.25px"
+        }
+      ],
+      "rows": 1,
+      "allTabsSingleLine": true,
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "ticketCount": 6,
+      "pageTitle": "ข้อความถึงทีมงาน",
+      "listRect": {
+        "left": 300,
+        "top": 242.31,
+        "right": 1392,
+        "bottom": 1424.06,
+        "width": 1092,
+        "height": 1181.75
+      },
+      "filterClick": {
+        "waitingStaffVisibleTickets": 2,
+        "allVisibleTickets": 6,
+        "selectedAfterReturn": "true"
+      }
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-222",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-inbox",
+    "slug": "messages-filter",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc222-before-messages-filter-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages",
+      "tabListCount": 1,
+      "tabBar": {
+        "rect": {
+          "left": 18,
+          "top": 298.06,
+          "right": 372,
+          "bottom": 403.06,
+          "width": 354,
+          "height": 105
+        },
+        "display": "grid",
+        "flexWrap": "nowrap",
+        "gridTemplateColumns": "168px 168px",
+        "gap": "8px",
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "borderRadius": "22px",
+        "scrollWidth": 352,
+        "clientWidth": 352,
+        "scrollable": false,
+        "scrollbarWidth": "auto"
+      },
+      "tabCount": 4,
+      "tabs": [
+        {
+          "text": "ทั้งหมด 6",
+          "selected": "true",
+          "rect": {
+            "left": 23,
+            "top": 303.06,
+            "right": 191,
+            "bottom": 347.06,
+            "width": 168,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "168px"
+        },
+        {
+          "text": "รอทีมงานตอบ 2",
+          "selected": "false",
+          "rect": {
+            "left": 199,
+            "top": 303.06,
+            "right": 367,
+            "bottom": 347.06,
+            "width": 168,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "168px"
+        },
+        {
+          "text": "รอคุณตอบกลับ 2",
+          "selected": "false",
+          "rect": {
+            "left": 23,
+            "top": 355.06,
+            "right": 191,
+            "bottom": 399.06,
+            "width": 168,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "168px"
+        },
+        {
+          "text": "ปิดแล้ว 2",
+          "selected": "false",
+          "rect": {
+            "left": 199,
+            "top": 355.06,
+            "right": 367,
+            "bottom": 399.06,
+            "width": 168,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "168px"
+        }
+      ],
+      "rows": 2,
+      "allTabsSingleLine": true,
+      "pageOverflowX": false,
+      "scrollWidth": 390,
+      "ticketCount": 6,
+      "pageTitle": "ข้อความถึงทีมงาน",
+      "listRect": {
+        "left": 18,
+        "top": 423.06,
+        "right": 372,
+        "bottom": 1625.2,
+        "width": 354,
+        "height": 1202.14
+      },
+      "filterClick": {
+        "waitingStaffVisibleTickets": 2,
+        "allVisibleTickets": 6,
+        "selectedAfterReturn": "true"
+      }
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-222",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "support-inbox",
+    "slug": "messages-filter",
+    "viewport": {
+      "w": 320,
+      "h": 700
+    },
+    "file": "thyc222-before-messages-filter-320x700.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/messages",
+      "tabListCount": 1,
+      "tabBar": {
+        "rect": {
+          "left": 18,
+          "top": 297.06,
+          "right": 302,
+          "bottom": 402.06,
+          "width": 284,
+          "height": 105
+        },
+        "display": "grid",
+        "flexWrap": "nowrap",
+        "gridTemplateColumns": "133px 133px",
+        "gap": "8px",
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "borderRadius": "22px",
+        "scrollWidth": 282,
+        "clientWidth": 282,
+        "scrollable": false,
+        "scrollbarWidth": "auto"
+      },
+      "tabCount": 4,
+      "tabs": [
+        {
+          "text": "ทั้งหมด 6",
+          "selected": "true",
+          "rect": {
+            "left": 23,
+            "top": 302.06,
+            "right": 156,
+            "bottom": 346.06,
+            "width": 133,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "133px"
+        },
+        {
+          "text": "รอทีมงานตอบ 2",
+          "selected": "false",
+          "rect": {
+            "left": 164,
+            "top": 302.06,
+            "right": 297,
+            "bottom": 346.06,
+            "width": 133,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "133px"
+        },
+        {
+          "text": "รอคุณตอบกลับ 2",
+          "selected": "false",
+          "rect": {
+            "left": 23,
+            "top": 354.06,
+            "right": 156,
+            "bottom": 398.06,
+            "width": 133,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "133px"
+        },
+        {
+          "text": "ปิดแล้ว 2",
+          "selected": "false",
+          "rect": {
+            "left": 164,
+            "top": 354.06,
+            "right": 297,
+            "bottom": 398.06,
+            "width": 133,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "normal",
+          "fontSize": "13.5px",
+          "padding": "6px 8px",
+          "flex": "0 1 auto",
+          "minWidth": "0px",
+          "width": "133px"
+        }
+      ],
+      "rows": 2,
+      "allTabsSingleLine": true,
+      "pageOverflowX": false,
+      "scrollWidth": 320,
+      "ticketCount": 6,
+      "pageTitle": "ข้อความถึงทีมงาน",
+      "listRect": {
+        "left": 18,
+        "top": 422.06,
+        "right": 302,
+        "bottom": 1761.59,
+        "width": 284,
+        "height": 1339.53
+      },
+      "filterClick": {
+        "waitingStaffVisibleTickets": 2,
+        "allVisibleTickets": 6,
+        "selectedAfterReturn": "true"
+      }
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-222",
+    "phase": "after",
+    "sha": "72db5012faa353d568ded089f6e30da1a34ad3b4",
+    "mode": "support-inbox",
+    "slug": "messages-filter",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc222-after-messages-filter-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4496/messages",
+      "tabListCount": 1,
+      "tabBar": {
+        "rect": {
+          "left": 300,
+          "top": 165.31,
+          "right": 1392,
+          "bottom": 219.31,
+          "width": 1092,
+          "height": 54
+        },
+        "display": "flex",
+        "flexWrap": "wrap",
+        "gridTemplateColumns": "none",
+        "gap": "4px",
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "borderRadius": "999px",
+        "scrollWidth": 1090,
+        "clientWidth": 1090,
+        "scrollable": false,
+        "scrollbarWidth": "auto"
+      },
+      "tabCount": 4,
+      "tabs": [
+        {
+          "text": "ทั้งหมด 6",
+          "selected": "true",
+          "rect": {
+            "left": 305,
+            "top": 170.31,
+            "right": 393.42,
+            "bottom": 214.31,
+            "width": 88.42,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "88.4219px"
+        },
+        {
+          "text": "รอทีมงานตอบ 2",
+          "selected": "false",
+          "rect": {
+            "left": 397.42,
+            "top": 170.31,
+            "right": 527.66,
+            "bottom": 214.31,
+            "width": 130.23,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "130.234px"
+        },
+        {
+          "text": "รอคุณตอบกลับ 2",
+          "selected": "false",
+          "rect": {
+            "left": 531.66,
+            "top": 170.31,
+            "right": 669.83,
+            "bottom": 214.31,
+            "width": 138.17,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "138.172px"
+        },
+        {
+          "text": "ปิดแล้ว 2",
+          "selected": "false",
+          "rect": {
+            "left": 673.83,
+            "top": 170.31,
+            "right": 761.08,
+            "bottom": 214.31,
+            "width": 87.25,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "14.5px",
+          "padding": "6px 16px",
+          "flex": "0 1 auto",
+          "minWidth": "auto",
+          "width": "87.25px"
+        }
+      ],
+      "rows": 1,
+      "allTabsSingleLine": true,
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "ticketCount": 6,
+      "pageTitle": "ข้อความถึงทีมงาน",
+      "listRect": {
+        "left": 300,
+        "top": 243.31,
+        "right": 1392,
+        "bottom": 1425.06,
+        "width": 1092,
+        "height": 1181.75
+      },
+      "filterClick": {
+        "waitingStaffVisibleTickets": 2,
+        "allVisibleTickets": 6,
+        "selectedAfterReturn": "true"
+      }
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-222",
+    "phase": "after",
+    "sha": "72db5012faa353d568ded089f6e30da1a34ad3b4",
+    "mode": "support-inbox",
+    "slug": "messages-filter",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc222-after-messages-filter-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4496/messages",
+      "tabListCount": 1,
+      "tabBar": {
+        "rect": {
+          "left": 18,
+          "top": 298.06,
+          "right": 372,
+          "bottom": 352.06,
+          "width": 354,
+          "height": 54
+        },
+        "display": "flex",
+        "flexWrap": "nowrap",
+        "gridTemplateColumns": "none",
+        "gap": "2px",
+        "overflowX": "auto",
+        "whiteSpace": "normal",
+        "borderRadius": "999px",
+        "scrollWidth": 352,
+        "clientWidth": 352,
+        "scrollable": false,
+        "scrollbarWidth": "none"
+      },
+      "tabCount": 4,
+      "tabs": [
+        {
+          "text": "ทั้งหมด 6",
+          "selected": "true",
+          "rect": {
+            "left": 23,
+            "top": 303.06,
+            "right": 88.02,
+            "bottom": 347.06,
+            "width": 65.02,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "65.0156px"
+        },
+        {
+          "text": "รอทีมงานตอบ 2",
+          "selected": "false",
+          "rect": {
+            "left": 90.02,
+            "top": 303.06,
+            "right": 191.09,
+            "bottom": 347.06,
+            "width": 101.08,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "101.078px"
+        },
+        {
+          "text": "รอคุณตอบกลับ 2",
+          "selected": "false",
+          "rect": {
+            "left": 193.09,
+            "top": 303.06,
+            "right": 301,
+            "bottom": 347.06,
+            "width": 107.91,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "107.906px"
+        },
+        {
+          "text": "ปิดแล้ว 2",
+          "selected": "false",
+          "rect": {
+            "left": 303,
+            "top": 303.06,
+            "right": 367,
+            "bottom": 347.06,
+            "width": 64,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "64px"
+        }
+      ],
+      "rows": 1,
+      "allTabsSingleLine": true,
+      "pageOverflowX": false,
+      "scrollWidth": 390,
+      "ticketCount": 6,
+      "pageTitle": "ข้อความถึงทีมงาน",
+      "listRect": {
+        "left": 18,
+        "top": 372.06,
+        "right": 372,
+        "bottom": 1574.2,
+        "width": 354,
+        "height": 1202.14
+      },
+      "filterClick": {
+        "waitingStaffVisibleTickets": 2,
+        "allVisibleTickets": 6,
+        "selectedAfterReturn": "true"
+      }
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-222",
+    "phase": "after",
+    "sha": "72db5012faa353d568ded089f6e30da1a34ad3b4",
+    "mode": "support-inbox",
+    "slug": "messages-filter",
+    "viewport": {
+      "w": 320,
+      "h": 700
+    },
+    "file": "thyc222-after-messages-filter-320x700.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4496/messages",
+      "tabListCount": 1,
+      "tabBar": {
+        "rect": {
+          "left": 18,
+          "top": 298.06,
+          "right": 302,
+          "bottom": 352.06,
+          "width": 284,
+          "height": 54
+        },
+        "display": "flex",
+        "flexWrap": "nowrap",
+        "gridTemplateColumns": "none",
+        "gap": "2px",
+        "overflowX": "auto",
+        "whiteSpace": "normal",
+        "borderRadius": "999px",
+        "scrollWidth": 326,
+        "clientWidth": 282,
+        "scrollable": true,
+        "scrollbarWidth": "none"
+      },
+      "tabCount": 4,
+      "tabs": [
+        {
+          "text": "ทั้งหมด 6",
+          "selected": "true",
+          "rect": {
+            "left": 23,
+            "top": 303.06,
+            "right": 81.64,
+            "bottom": 347.06,
+            "width": 58.64,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "58.6406px"
+        },
+        {
+          "text": "รอทีมงานตอบ 2",
+          "selected": "false",
+          "rect": {
+            "left": 83.64,
+            "top": 303.06,
+            "right": 178.33,
+            "bottom": 347.06,
+            "width": 94.69,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "94.6875px"
+        },
+        {
+          "text": "รอคุณตอบกลับ 2",
+          "selected": "false",
+          "rect": {
+            "left": 180.33,
+            "top": 303.06,
+            "right": 281.86,
+            "bottom": 347.06,
+            "width": 101.53,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "101.531px"
+        },
+        {
+          "text": "ปิดแล้ว 2",
+          "selected": "false",
+          "rect": {
+            "left": 283.86,
+            "top": 303.06,
+            "right": 341.48,
+            "bottom": 347.06,
+            "width": 57.63,
+            "height": 44
+          },
+          "lines": 1,
+          "whiteSpace": "nowrap",
+          "fontSize": "12.5px",
+          "padding": "6px 5px",
+          "flex": "1 1 auto",
+          "minWidth": "max-content",
+          "width": "57.625px"
+        }
+      ],
+      "rows": 1,
+      "allTabsSingleLine": true,
+      "pageOverflowX": false,
+      "scrollWidth": 320,
+      "ticketCount": 6,
+      "pageTitle": "ข้อความถึงทีมงาน",
+      "listRect": {
+        "left": 18,
+        "top": 372.06,
+        "right": 302,
+        "bottom": 1711.59,
+        "width": 284,
+        "height": 1339.53
+      },
+      "filterClick": {
+        "waitingStaffVisibleTickets": 2,
+        "allVisibleTickets": 6,
+        "selectedAfterReturn": "true"
+      }
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/tickets?status=all&page=1&pageSize=100",
+        "status": 200
+      }
+    ]
+  }
+]

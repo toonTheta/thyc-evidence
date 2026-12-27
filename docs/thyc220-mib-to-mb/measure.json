@@ -1,0 +1,498 @@
+[
+  {
+    "card": "THYC-220",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "receipt",
+    "slug": "receipt-upload",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc220-before-receipt-upload-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/",
+      "stepHeading": "ใบเสร็จสมัครค่าย",
+      "metaText": "PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์",
+      "metaRect": {
+        "left": 426,
+        "top": 325.41,
+        "width": 773.38,
+        "height": 20.14
+      },
+      "dropRect": {
+        "left": 340,
+        "top": 256.08,
+        "width": 1012,
+        "height": 111.47
+      },
+      "mibCount": 1,
+      "mbCount": 0,
+      "metaMib": true,
+      "metaMb": false,
+      "dropText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์",
+      "bodyTextExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant219@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หร"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-220",
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "mode": "receipt",
+    "slug": "receipt-upload",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc220-before-receipt-upload-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4492/",
+      "stepHeading": "ใบเสร็จสมัครค่าย",
+      "metaText": "PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์",
+      "metaRect": {
+        "left": 58,
+        "top": 405.83,
+        "width": 274,
+        "height": 20.14
+      },
+      "dropRect": {
+        "left": 40,
+        "top": 281.94,
+        "width": 310,
+        "height": 220.03
+      },
+      "mibCount": 1,
+      "mbCount": 0,
+      "metaMib": true,
+      "metaMb": false,
+      "dropText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์",
+      "bodyTextExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MiB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน ยังส่งใบ"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-220",
+    "phase": "after",
+    "sha": "fe3d0c001661daa24dfda043d48936a42a005618",
+    "mode": "receipt",
+    "slug": "receipt-upload",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc220-after-receipt-upload-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4494/",
+      "stepHeading": "ใบเสร็จสมัครค่าย",
+      "metaText": "PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์",
+      "metaRect": {
+        "left": 426,
+        "top": 325.41,
+        "width": 773.38,
+        "height": 20.14
+      },
+      "dropRect": {
+        "left": 340,
+        "top": 256.08,
+        "width": 1012,
+        "height": 111.47
+      },
+      "mibCount": 0,
+      "mbCount": 1,
+      "metaMib": false,
+      "metaMb": true,
+      "dropText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์",
+      "bodyTextExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant219@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หร"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "card": "THYC-220",
+    "phase": "after",
+    "sha": "fe3d0c001661daa24dfda043d48936a42a005618",
+    "mode": "receipt",
+    "slug": "receipt-upload",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc220-after-receipt-upload-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4494/",
+      "stepHeading": "ใบเสร็จสมัครค่าย",
+      "metaText": "PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์",
+      "metaRect": {
+        "left": 58,
+        "top": 405.83,
+        "width": 274,
+        "height": 20.14
+      },
+      "dropRect": {
+        "left": 40,
+        "top": 281.94,
+        "width": 310,
+        "height": 220.03
+      },
+      "mibCount": 0,
+      "mbCount": 1,
+      "metaMib": false,
+      "metaMb": true,
+      "dropText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์",
+      "bodyTextExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน ยังส่งใบส"
+    },
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  }
+]
