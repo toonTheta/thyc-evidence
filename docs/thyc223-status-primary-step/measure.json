@@ -1,0 +1,4870 @@
+[
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "profile-missing",
+    "slug": "profile-missing",
+    "label": "ข้อมูลทั่วไปยังไม่ครบ",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-before-profile-missing-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 198.73,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "missing",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "ยังไม่พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่าน",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ ",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "profile-missing",
+    "slug": "profile-missing",
+    "label": "ข้อมูลทั่วไปยังไม่ครบ",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-before-profile-missing-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "missing",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "ยังไม่พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบ",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "profile-missing",
+    "slug": "profile-missing",
+    "label": "ข้อมูลทั่วไปยังไม่ครบ",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-after-profile-missing-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/?step=1",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 198.73,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/?step=1",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "missing",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "ยังไม่พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะ",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=1",
+      "pathname": "/",
+      "search": "?step=1",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ ",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-profile-missing-1440x900.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 3,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "profile-missing",
+    "slug": "profile-missing",
+    "label": "ข้อมูลทั่วไปยังไม่ครบ",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-after-profile-missing-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/?step=1",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/?step=1",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "missing",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "ยังไม่พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ ยังไม่พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=1",
+      "pathname": "/",
+      "search": "?step=1",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบ",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-profile-missing-390x844.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "workshop-missing",
+    "slug": "workshop-missing",
+    "label": "ข้อมูลทั่วไปครบ แต่ Workshop ยังไม่ครบ/ยังไม่ Hold",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-before-workshop-missing-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 198.73,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ ",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "workshop-missing",
+    "slug": "workshop-missing",
+    "label": "ข้อมูลทั่วไปครบ แต่ Workshop ยังไม่ครบ/ยังไม่ Hold",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-before-workshop-missing-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * เขต / อำเภอ * ยังไม่มีตัวเลือกในพื้นที่นี้ แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุค",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "workshop-missing",
+    "slug": "workshop-missing",
+    "label": "ข้อมูลทั่วไปครบ แต่ Workshop ยังไม่ครบ/ยังไม่ Hold",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-after-workshop-missing-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: เลือก Workshop",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "เลือก Workshop",
+        "href": "/?step=2",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 187.47,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "เลือก Workshop",
+          "href": "/?step=2",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: เลือก Workshop เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน เลือก Workshop ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีก",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=2",
+      "pathname": "/",
+      "search": "?step=2",
+      "dataStep": "1",
+      "activeStepLabel": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "เลือก Workshop",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": false,
+      "workshopHeadingPresent": true,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว 2 เลือก Workshop กำลังทำขั้นตอนนี้ 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ยังไม่มีรอบ Workshop ที่เปิดให้เลือก กลับไปข้อมูลทั่วไป โหลดข้อมูลล่าสุด บันทึก Workshop และถัดไป Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจะเปลี่ยนเป็น Confirmed ทันที Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-workshop-missing-1440x900.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "workshop-missing",
+    "slug": "workshop-missing",
+    "label": "ข้อมูลทั่วไปครบ แต่ Workshop ยังไม่ครบ/ยังไม่ Hold",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-after-workshop-missing-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: เลือก Workshop",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "เลือก Workshop",
+        "href": "/?step=2",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "เลือก Workshop",
+          "href": "/?step=2",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "เลือก Workshop",
+          "value": "ยังไม่พร้อม",
+          "text": "เลือก Workshop ยังไม่พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: เลือก Workshop เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน เลือก Workshop ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop ยังไม่พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=2",
+      "pathname": "/",
+      "search": "?step=2",
+      "dataStep": "1",
+      "activeStepLabel": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "เลือก Workshop",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": false,
+      "workshopHeadingPresent": true,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ยังไม่มีรอบ Workshop ที่เปิดให้เลือก โหลดข้อมูลล่าสุด บันทึก Workshop และถัดไป Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจะเปลี่ยนเป็น Confirmed ทันที สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-workshop-missing-390x844.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 3,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "receipt-missing",
+    "slug": "receipt-missing",
+    "label": "เจ้าของ: ข้อมูลทั่วไป + Workshop พร้อม แต่ receipt ยังไม่พร้อม",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-before-receipt-missing-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 198.73,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะ",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "receipt-missing",
+    "slug": "receipt-missing",
+    "label": "เจ้าของ: ข้อมูลทั่วไป + Workshop พร้อม แต่ receipt ยังไม่พร้อม",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-before-receipt-missing-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * เขต / อำเภอ * ยังไม่มีตัวเลือกในพื้นที่นี้ แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุค",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "receipt-missing",
+    "slug": "receipt-missing",
+    "label": "เจ้าของ: ข้อมูลทั่วไป + Workshop พร้อม แต่ receipt ยังไม่พร้อม",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-after-receipt-missing-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: แนบหลักฐานการชำระเงิน",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "แนบหลักฐานการชำระเงิน",
+        "href": "/?step=3",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 244.7,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "แนบหลักฐานการชำระเงิน",
+          "href": "/?step=3",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: แนบหลักฐานการชำระเงิน เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน แนบหลักฐานการชำระเงิน ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ย",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=3",
+      "pathname": "/",
+      "search": "?step=3",
+      "dataStep": "2",
+      "activeStepLabel": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        }
+      ],
+      "heading": "ใบเสร็จสมัครค่าย",
+      "receiptHeading": "ใบเสร็จสมัครค่าย",
+      "receiptSubtitle": "แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ",
+      "receiptStepPresent": true,
+      "receiptUploaderPresent": true,
+      "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์",
+      "receiptUploaderRect": {
+        "left": 340,
+        "top": 256.08,
+        "width": 1012,
+        "height": 111.47
+      },
+      "profileFormPresent": false,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน ยังส่งใบสมัครไม่ได้ อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร ตรวจข้อมูลล่าสุด ส่งใบสมัคร Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-receipt-missing-1440x900.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "receipt-missing",
+    "slug": "receipt-missing",
+    "label": "เจ้าของ: ข้อมูลทั่วไป + Workshop พร้อม แต่ receipt ยังไม่พร้อม",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-after-receipt-missing-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: แนบหลักฐานการชำระเงิน",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 392.63
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "แนบหลักฐานการชำระเงิน",
+        "href": "/?step=3",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 435,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "แนบหลักฐานการชำระเงิน",
+          "href": "/?step=3",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "missing",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "ยังไม่พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน ยังไม่พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: แนบหลักฐานการชำระเงิน เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน แนบหลักฐานการชำระเงิน ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน ยังไม่พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=3",
+      "pathname": "/",
+      "search": "?step=3",
+      "dataStep": "2",
+      "activeStepLabel": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        }
+      ],
+      "heading": "ใบเสร็จสมัครค่าย",
+      "receiptHeading": "ใบเสร็จสมัครค่าย",
+      "receiptSubtitle": "แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ",
+      "receiptStepPresent": true,
+      "receiptUploaderPresent": true,
+      "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์",
+      "receiptUploaderRect": {
+        "left": 40,
+        "top": 281.94,
+        "width": 310,
+        "height": 220.03
+      },
+      "profileFormPresent": false,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน ยังส่งใบสมัครไม่ได้ อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร ตรวจข้อมูลล่าสุด ส่งใบสมัคร สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-receipt-missing-390x844.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "all-ready",
+    "slug": "all-ready",
+    "label": "ครบทุกขั้น (receipt ผ่านแล้ว)",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-before-all-ready-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 198.73,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ สถานะการชำระเงิน ได้รับการชำระเงินแล้ว ฝ่ายการเงินตรวจหลักฐานการชำระเงินผ่านแล้ว รอบนี้หยุดนับเวลา 14 วัน รอ Admissions ตรวจโดยไม่หมดอายุ ขณะนี้ยังไม่มีการแจ้งผล",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ ✓ เลือก Workshop บันทึกครบแล้ว ✓ ใบเสร็จสมัครค่าย บันทึกครบแล้ว ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลข",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "all-ready",
+    "slug": "all-ready",
+    "label": "ครบทุกขั้น (receipt ผ่านแล้ว)",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-before-all-ready-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ สถานะการชำระเงิน ได้รับการชำระเงินแล้ว ฝ่ายการเงินตรวจหลักฐานการชำระเงินผ่านแล้ว รอบนี้หยุดนับเวลา 14 วัน รอ Admissions ตรวจโดยไม่หมดอายุ ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป ✓ เลือก Workshop ✓ ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * เขต / อำเภอ * ยังไม่มีตัวเลือกในพื้นที่นี้ แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุค",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "all-ready",
+    "slug": "all-ready",
+    "label": "ครบทุกขั้น (receipt ผ่านแล้ว)",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-after-all-ready-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร",
+      "overviewMessage": "รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ตรวจสอบและส่งใบสมัคร",
+        "href": "/?step=3",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 239.66,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ตรวจสอบและส่งใบสมัคร",
+          "href": "/?step=3",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม ตรวจสอบและส่งใบสมัคร ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ สถานะการชำระเงิน ได้รับการชำระเงินแล้ว ฝ่ายการเงินตรวจหลักฐานการชำระเงินผ่านแล้ว รอบนี้หยุดนับเวลา 14 วัน รอ Admissions ตรวจโดยไม่หมดอายุ ขณะนี้ยังไม่มีการแจ้งผลทางอีเ",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=3",
+      "pathname": "/",
+      "search": "?step=3",
+      "dataStep": "2",
+      "activeStepLabel": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        }
+      ],
+      "heading": "ใบเสร็จสมัครค่าย",
+      "receiptHeading": "ใบเสร็จสมัครค่าย",
+      "receiptSubtitle": "แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ",
+      "receiptStepPresent": true,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": false,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ หลักฐานการชำระเงิน synthetic-receipt.pdf 12 KB · เวอร์ชัน 1 ฝ่ายการเงินตรวจผ่าน เปิดดู ดาวน์โหลด ไฟล์พร้อมใช้งาน เปิดดูหรือดาวน์โหลดได้แล้ว · ฝ่ายการเงินตรวจผ่านแล้ว เปลี่ยนไฟล์ พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง ตรวจข้อมูลล่าสุด ส่งใบสมัคร การอัปโหลดหลักฐานครบยังไม่ถือว่าส่งใบสมัคร จนกว่าจะกด “ส่งใบสมัคร” Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-all-ready-1440x900.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "all-ready",
+    "slug": "all-ready",
+    "label": "ครบทุกขั้น (receipt ผ่านแล้ว)",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-after-all-ready-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร",
+      "overviewMessage": "รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 392.63
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ตรวจสอบและส่งใบสมัคร",
+        "href": "/?step=3",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 435,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ตรวจสอบและส่งใบสมัคร",
+          "href": "/?step=3",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "แนบหลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร รอบนี้หยุดนับเวลา 14 วันแล้ว ส่งใบสมัครได้ตามเงื่อนไขเดิม ตรวจสอบและส่งใบสมัคร ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน พร้อม หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ สถานะการชำระเงิน ได้รับการชำระเงินแล้ว ฝ่ายการเงินตรวจหลักฐานการชำระเงินผ่านแล้ว รอบนี้หยุดนับเวลา 14 วัน รอ Admissions ตรวจโดยไม่หมดอายุ ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=3",
+      "pathname": "/",
+      "search": "?step=3",
+      "dataStep": "2",
+      "activeStepLabel": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        }
+      ],
+      "heading": "ใบเสร็จสมัครค่าย",
+      "receiptHeading": "ใบเสร็จสมัครค่าย",
+      "receiptSubtitle": "แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ",
+      "receiptStepPresent": true,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": false,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ หลักฐานการชำระเงิน synthetic-receipt.pdf 12 KB · เวอร์ชัน 1 ฝ่ายการเงินตรวจผ่าน เปิดดู ดาวน์โหลด ไฟล์พร้อมใช้งาน เปิดดูหรือดาวน์โหลดได้แล้ว · ฝ่ายการเงินตรวจผ่านแล้ว เปลี่ยนไฟล์ พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง ตรวจข้อมูลล่าสุด ส่งใบสมัคร การอัปโหลดหลักฐานครบยังไม่ถือว่าส่งใบสมัคร จนกว่าจะกด “ส่งใบสมัคร” สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-all-ready-390x844.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "submitted",
+    "slug": "submitted",
+    "label": "ส่งใบสมัครแล้ว (Submitted)",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-before-submitted-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ส่งแล้ว รอ Staff ตรวจ",
+      "statusAttr": "Submitted",
+      "nextHeading": null,
+      "overviewMessage": "ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ",
+      "overviewRect": {
+        "left": 300,
+        "top": 67.8,
+        "width": 728,
+        "height": 161.59
+      },
+      "primaryAction": null,
+      "actionItems": [],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": {
+        "items": [
+          {
+            "tag": "a",
+            "text": "กลับไปหน้าใบสมัคร",
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "ดูคำถามที่พบบ่อย",
+            "href": "/help"
+          },
+          {
+            "tag": "button",
+            "text": "อัปเดตสถานะ",
+            "href": null
+          }
+        ],
+        "rect": {
+          "left": 1075,
+          "top": 362.63,
+          "width": 294,
+          "height": 174
+        }
+      },
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "ข้อมูลทั่วไป",
+          "value": "พร้อม",
+          "text": "ข้อมูลทั่วไป พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "Workshop",
+          "value": "พร้อม",
+          "text": "Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "หลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "หลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ส่งแล้ว รอ Staff ตรวจ ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ผลการตรวจเอกสารและหลักฐาน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง รอตรวจ ฝ่ายการเงิน หลักฐานการชำระเงิน รอตรวจ ความพร้อมของข้อมูลและเอกสาร ข้อมูลและเอกสารที่ต้องเตรียมให้พร้อมก่อนส่ง · ยังไม่ใช่การอนุมัติใบสมัคร ข้อมูลทั่วไป พร้อม Workshop พร้อม หลักฐานการชำระเงิน พร้อม สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ รายการเหล่านี้เป็นงานของ YL · Staff ตรวจเงื่อนไขกลุ่มและจดหมายก่อนอนุมัติ กลุ่มและการยืนยันกลุ่ม พร้อมแล้ว จดหมายรับรองจาก YL ของกลุ่ม ยังไม่มีจดหมายรับรอง สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจ",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": null,
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 1,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "submitted",
+    "slug": "submitted",
+    "label": "ส่งใบสมัครแล้ว (Submitted)",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-before-submitted-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ส่งแล้ว รอ Staff ตรวจ",
+      "statusAttr": "Submitted",
+      "nextHeading": null,
+      "overviewMessage": "ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ",
+      "overviewRect": {
+        "left": 18,
+        "top": -1160.37,
+        "width": 354,
+        "height": 216.25
+      },
+      "primaryAction": null,
+      "actionItems": [],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": {
+        "items": [
+          {
+            "tag": "a",
+            "text": "กลับไปหน้าใบสมัคร",
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "ดูคำถามที่พบบ่อย",
+            "href": "/help"
+          },
+          {
+            "tag": "button",
+            "text": "อัปเดตสถานะ",
+            "href": null
+          }
+        ],
+        "rect": {
+          "left": 35,
+          "top": 495.27,
+          "width": 320,
+          "height": 182
+        }
+      },
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "ข้อมูลทั่วไป",
+          "value": "พร้อม",
+          "text": "ข้อมูลทั่วไป พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "Workshop",
+          "value": "พร้อม",
+          "text": "Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "หลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "หลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ส่งแล้ว รอ Staff ตรวจ ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ผลการตรวจเอกสารและหลักฐาน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง รอตรวจ ฝ่ายการเงิน หลักฐานการชำระเงิน รอตรวจ ความพร้อมของข้อมูลและเอกสาร ข้อมูลและเอกสารที่ต้องเตรียมให้พร้อมก่อนส่ง · ยังไม่ใช่การอนุมัติใบสมัคร ข้อมูลทั่วไป พร้อม Workshop พร้อม หลักฐานการชำระเงิน พร้อม สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ รายการเหล่านี้เป็นงานของ YL · Staff ตรวจเงื่อนไขกลุ่มและจดหมายก่อนอนุมัติ กลุ่มและการยืนยันกลุ่ม พร้อมแล้ว จดหมายรับรองจาก YL ของกลุ่ม ยังไม่มีจดหมายรับรอง สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ กลับไปหน้าใบสม",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": null,
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 1,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "submitted",
+    "slug": "submitted",
+    "label": "ส่งใบสมัครแล้ว (Submitted)",
+    "core": true,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-after-submitted-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ส่งแล้ว รอ Staff ตรวจ",
+      "statusAttr": "Submitted",
+      "nextHeading": null,
+      "overviewMessage": "ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ",
+      "overviewRect": {
+        "left": 300,
+        "top": 97.8,
+        "width": 728,
+        "height": 161.59
+      },
+      "primaryAction": null,
+      "actionItems": [],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": {
+        "items": [
+          {
+            "tag": "a",
+            "text": "กลับไปหน้าใบสมัคร",
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "ดูคำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "rect": {
+          "left": 1075,
+          "top": 392.63,
+          "width": 294,
+          "height": 114
+        }
+      },
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "ข้อมูลทั่วไป",
+          "value": "พร้อม",
+          "text": "ข้อมูลทั่วไป พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "Workshop",
+          "value": "พร้อม",
+          "text": "Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "หลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "หลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ส่งแล้ว รอ Staff ตรวจ ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ผลการตรวจเอกสารและหลักฐาน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง รอตรวจ ฝ่ายการเงิน หลักฐานการชำระเงิน รอตรวจ ความพร้อมของข้อมูลและเอกสาร ข้อมูลและเอกสารที่ต้องเตรียมให้พร้อมก่อนส่ง · ยังไม่ใช่การอนุมัติใบสมัคร ข้อมูลทั่วไป พร้อม Workshop พร้อม หลักฐานการชำระเงิน พร้อม สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ รายการเหล่านี้เป็นงานของ YL · Staff ตรวจเงื่อนไขกลุ่มและจดหมายก่อนอนุมัติ กลุ่มและการยืนยันกลุ่ม พร้อมแล้ว จดหมายรับรองจาก YL ของกลุ่ม ยังไม่มีจดหมายรับรอง สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจ",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": null,
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 1,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "submitted",
+    "slug": "submitted",
+    "label": "ส่งใบสมัครแล้ว (Submitted)",
+    "core": true,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-after-submitted-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ส่งแล้ว รอ Staff ตรวจ",
+      "statusAttr": "Submitted",
+      "nextHeading": null,
+      "overviewMessage": "ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ",
+      "overviewRect": {
+        "left": 18,
+        "top": -1096.37,
+        "width": 354,
+        "height": 216.25
+      },
+      "primaryAction": null,
+      "actionItems": [],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": {
+        "items": [
+          {
+            "tag": "a",
+            "text": "กลับไปหน้าใบสมัคร",
+            "href": "/"
+          },
+          {
+            "tag": "a",
+            "text": "ดูคำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "rect": {
+          "left": 35,
+          "top": 559.27,
+          "width": 320,
+          "height": 118
+        }
+      },
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "ข้อมูลทั่วไป",
+          "value": "พร้อม",
+          "text": "ข้อมูลทั่วไป พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "Workshop",
+          "value": "พร้อม",
+          "text": "Workshop พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "หลักฐานการชำระเงิน",
+          "value": "พร้อม",
+          "text": "หลักฐานการชำระเงิน พร้อม"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ส่งแล้ว รอ Staff ตรวจ ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ผลการตรวจเอกสารและหลักฐาน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง รอตรวจ ฝ่ายการเงิน หลักฐานการชำระเงิน รอตรวจ ความพร้อมของข้อมูลและเอกสาร ข้อมูลและเอกสารที่ต้องเตรียมให้พร้อมก่อนส่ง · ยังไม่ใช่การอนุมัติใบสมัคร ข้อมูลทั่วไป พร้อม Workshop พร้อม หลักฐานการชำระเงิน พร้อม สิ่งที่ผู้นำกลุ่ม (YL) ยังต้องดำเนินการ รายการเหล่านี้เป็นงานของ YL · Staff ตรวจเงื่อนไขกลุ่มและจดหมายก่อนอนุมัติ กลุ่มและการยืนยันกลุ่ม พร้อมแล้ว จดหมายรับรองจาก YL ของกลุ่ม ยังไม่มีจดหมายรับรอง สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ กลับไปหน้าใบสม",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": null,
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 1,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "receipt-pending-scan",
+    "slug": "receipt-pending-scan",
+    "label": "receipt อัปโหลดแล้วรอตรวจไฟล์ (receiptPendingScan)",
+    "core": false,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-before-receipt-pending-scan-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 198.73,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "pending",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "รอตรวจไฟล์",
+          "text": "แนบหลักฐานการชำระเงิน รอตรวจไฟล์"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน รอตรวจไฟล์ ไฟล์ที่อัปโหลดไว้กำลังรอตรวจความปลอดภัย ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจเท่านั้น หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไ",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "mode": "receipt-pending-scan",
+    "slug": "receipt-pending-scan",
+    "label": "receipt อัปโหลดแล้วรอตรวจไฟล์ (receiptPendingScan)",
+    "core": false,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-before-receipt-pending-scan-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: กรอกข้อมูลทั่วไป",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 362.94
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ไปกรอกข้อมูลทั่วไป",
+        "href": "/",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 405.31,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ไปกรอกข้อมูลทั่วไป",
+          "href": "/",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "text": "อัปเดตสถานะ",
+          "href": null,
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 1,
+      "updateStatusTextCount": 1,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "pending",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "รอตรวจไฟล์",
+          "text": "แนบหลักฐานการชำระเงิน รอตรวจไฟล์"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: กรอกข้อมูลทั่วไป เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ไปกรอกข้อมูลทั่วไป ดูคำถามที่พบบ่อย อัปเดตสถานะ อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน รอตรวจไฟล์ ไฟล์ที่อัปโหลดไว้กำลังรอตรวจความปลอดภัย ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจเท่านั้น หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "dataStep": "0",
+      "activeStepLabel": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · ยังไม่เริ่ม",
+          "current": null,
+          "disabled": false
+        }
+      ],
+      "heading": "มารู้จักกันอีกนิดนะ",
+      "receiptHeading": null,
+      "receiptSubtitle": null,
+      "receiptStepPresent": false,
+      "receiptUploaderPresent": false,
+      "receiptUploaderText": null,
+      "receiptUploaderRect": null,
+      "profileFormPresent": true,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0223 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * เขต / อำเภอ * ยังไม่มีตัวเลือกในพื้นที่นี้ แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุค",
+      "overflowX": false,
+      "screenshot": null
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "receipt-pending-scan",
+    "slug": "receipt-pending-scan",
+    "label": "receipt อัปโหลดแล้วรอตรวจไฟล์ (receiptPendingScan)",
+    "core": false,
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc223-after-receipt-pending-scan-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 300,
+        "top": 208.8,
+        "width": 728,
+        "height": 246.59
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ตรวจสอบและส่งใบสมัคร",
+        "href": "/?step=3",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 328,
+          "top": 379.39,
+          "width": 239.66,
+          "height": 52
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ตรวจสอบและส่งใบสมัคร",
+          "href": "/?step=3",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "pending",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "รอตรวจไฟล์",
+          "text": "แนบหลักฐานการชำระเงิน รอตรวจไฟล์"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ตรวจสอบและส่งใบสมัคร ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน รอตรวจไฟล์ ไฟล์ที่อัปโหลดไว้กำลังรอตรวจความปลอดภัย ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจเท่านั้น หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้",
+      "overflowX": false,
+      "scrollWidth": 1440
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=3",
+      "pathname": "/",
+      "search": "?step=3",
+      "dataStep": "2",
+      "activeStepLabel": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        }
+      ],
+      "heading": "ใบเสร็จสมัครค่าย",
+      "receiptHeading": "ใบเสร็จสมัครค่าย",
+      "receiptSubtitle": "แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ",
+      "receiptStepPresent": true,
+      "receiptUploaderPresent": true,
+      "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์",
+      "receiptUploaderRect": {
+        "left": 340,
+        "top": 256.08,
+        "width": 1012,
+        "height": 111.47
+      },
+      "profileFormPresent": false,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant223@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง ตรวจข้อมูลล่าสุด ส่งใบสมัคร ใบเสร็จสมัครค่ายกำลังตรวจไฟล์ ส่งใบสมัครได้ทันทีระหว่างรอตรวจ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น การอัปโหลดหลักฐานครบยังไม",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-receipt-pending-scan-1440x900.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  },
+  {
+    "card": "THYC-223",
+    "phase": "after",
+    "sha": "4820f984003c173694772c39b60e3b3dc99b9361",
+    "mode": "receipt-pending-scan",
+    "slug": "receipt-pending-scan",
+    "label": "receipt อัปโหลดแล้วรอตรวจไฟล์ (receiptPendingScan)",
+    "core": false,
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc223-after-receipt-pending-scan-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/status",
+      "pathname": "/status",
+      "pageTitle": "สถานะใบสมัคร",
+      "statusBadge": "ยังไม่ส่งใบสมัคร",
+      "statusAttr": "Draft",
+      "nextHeading": "ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร",
+      "overviewMessage": "เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน",
+      "overviewRect": {
+        "left": 18,
+        "top": 219.63,
+        "width": 354,
+        "height": 392.63
+      },
+      "primaryAction": {
+        "tag": "a",
+        "text": "ตรวจสอบและส่งใบสมัคร",
+        "href": "/?step=3",
+        "variant": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_primary",
+        "rect": {
+          "left": 38,
+          "top": 435,
+          "width": 314,
+          "height": 54
+        }
+      },
+      "actionItems": [
+        {
+          "tag": "a",
+          "text": "ตรวจสอบและส่งใบสมัคร",
+          "href": "/?step=3",
+          "variant": null,
+          "disabled": false
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "variant": null,
+          "disabled": false
+        }
+      ],
+      "helpLinks": 2,
+      "updateStatusButtons": 0,
+      "updateStatusTextCount": 0,
+      "refreshIconButtons": 0,
+      "shortcuts": null,
+      "requirements": [
+        {
+          "state": "complete",
+          "label": "กรอกข้อมูลทั่วไปให้ครบ",
+          "value": "พร้อม",
+          "text": "กรอกข้อมูลทั่วไปให้ครบ พร้อม"
+        },
+        {
+          "state": "complete",
+          "label": "เลือก Workshop",
+          "value": "พร้อม",
+          "text": "เลือก Workshop พร้อม"
+        },
+        {
+          "state": "pending",
+          "label": "แนบหลักฐานการชำระเงิน",
+          "value": "รอตรวจไฟล์",
+          "text": "แนบหลักฐานการชำระเงิน รอตรวจไฟล์"
+        }
+      ],
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: ตรวจสอบและส่งใบสมัคร เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน ตรวจสอบและส่งใบสมัคร ดูคำถามที่พบบ่อย อัปเดตล่าสุด 27 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัครได้โดยไม่ต้องรอ YL · ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก สิ่งที่ต้องทำต่อ เตรียมให้ครบก่อนส่งใบสมัคร กรอกข้อมูลทั่วไปให้ครบ พร้อม เลือก Workshop พร้อม แนบหลักฐานการชำระเงิน รอตรวจไฟล์ ไฟล์ที่อัปโหลดไว้กำลังรอตรวจความปลอดภัย ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจเท่านั้น หลังส่งใบสมัคร ฝ่ายรับสมัครและฝ่ายการเงินจะตรวจข้อมูลและหลักฐานการชำระเงิน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง ฝ่ายการเงิน หลักฐานการชำระเงิน ผลการตรวจจะแสดงที่นี่หลังส่งใบสมัคร สถานะที่นั่ง Workshop รอบที่ 1 Workshop ตัวอย่าง synthetic กันที่นั่งไว้ระหว่างรอการอนุมัติ (Pending verification) ข้อมูลสังเคราะห์เพื่อทดสอบหน้าสถานะ เส้นตายของรอบนี้: 31 ธ.ค. 2570 23:59 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ",
+      "overflowX": false,
+      "scrollWidth": 390
+    },
+    "afterClick": {
+      "url": "http://127.0.0.1:4482/?step=3",
+      "pathname": "/",
+      "search": "?step=3",
+      "dataStep": "2",
+      "activeStepLabel": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+      "stepperButtons": [
+        {
+          "label": "ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 2 จาก 3: เลือก Workshop · บันทึกครบแล้ว",
+          "current": null,
+          "disabled": false
+        },
+        {
+          "label": "ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้",
+          "current": "step",
+          "disabled": false
+        }
+      ],
+      "heading": "ใบเสร็จสมัครค่าย",
+      "receiptHeading": "ใบเสร็จสมัครค่าย",
+      "receiptSubtitle": "แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ",
+      "receiptStepPresent": true,
+      "receiptUploaderPresent": true,
+      "receiptUploaderText": "อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์",
+      "receiptUploaderRect": {
+        "left": 40,
+        "top": 281.94,
+        "width": 310,
+        "height": 220.03
+      },
+      "profileFormPresent": false,
+      "workshopHeadingPresent": false,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่มีหลักฐานการชำระเงิน · อัปโหลดแล้วรอระบบตรวจไฟล์ก่อน ฝ่ายการเงินจึงจะตรวจหลักฐานการชำระเงิน พร้อมส่งใบสมัครแล้ว · ตรวจสอบข้อมูลอีกครั้งก่อนกดส่ง ตรวจข้อมูลล่าสุด ส่งใบสมัคร ใบเสร็จสมัครค่ายกำลังตรวจไฟล์ ส่งใบสมัครได้ทันทีระหว่างรอตรวจ ฝ่ายการเงินจะตรวจหลักฐานหลังไฟล์ผ่านการตรวจความปลอดภัยเท่านั้น การอัปโหลดหลักฐานครบยังไม่ถือว่าส่งใบสมัคร จนกว่าจะกด “ส่งใบสมัคร” สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+      "overflowX": false,
+      "screenshot": "thyc223-after-click-receipt-pending-scan-390x844.png"
+    },
+    "statusPageRequests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "statusPageGetCount": 1,
+    "statusGetCount": 4,
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ],
+    "consoleErrors": []
+  }
+]
