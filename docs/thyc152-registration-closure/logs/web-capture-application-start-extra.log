@@ -1,0 +1,17 @@
+status-unavailable-503 1440x900 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=2
+status-unavailable-malformed 1440x900 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=1
+status-unavailable-timeout 1440x900 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=1
+status-unavailable-network 1440x900 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=2
+status-existing-submitted 1440x900 availReq=0 full=false empty=false editor=false alert="" signout=1 errors=0
+guard-409-other 1440x900 availReq=0 full=false empty=false editor=true alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=3
+guard-code-only 1440x900 availReq=0 full=false empty=false editor=true alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=3
+guard-network 1440x900 availReq=0 full=false empty=false editor=true alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=4
+status-unavailable-503 390x844 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=2
+status-unavailable-malformed 390x844 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=1
+status-unavailable-timeout 390x844 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=1
+status-unavailable-network 390x844 availReq=1 full=false empty=true editor=false alert="" signout=1 errors=2
+status-existing-submitted 390x844 availReq=0 full=false empty=false editor=false alert="" signout=1 errors=0
+guard-409-other 390x844 availReq=0 full=false empty=false editor=true alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=4
+guard-code-only 390x844 availReq=0 full=false empty=false editor=true alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=4
+guard-network 390x844 availReq=0 full=false empty=false editor=true alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=4
+application-start extra capture done 16

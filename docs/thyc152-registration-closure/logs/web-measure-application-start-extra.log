@@ -1,0 +1,13 @@
+{
+  "captures": 16,
+  "all_contrast_pass_aa": true,
+  "all_touch_pass_44": true,
+  "overflow_views": [],
+  "status_existing_availability_requests": [
+    0,
+    0
+  ],
+  "guard_states_no_full": true,
+  "unavailable_states_no_full_keep_empty": true
+}
+editor availabilityRequests: {'before-editor-1440': 0, 'before-editor-390': 0, 'after-editor-1440': 0, 'after-editor-390': 0}

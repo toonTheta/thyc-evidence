@@ -3,7 +3,7 @@
 - **Card:** [THYC-152](https://thaiyc.atlassian.net/browse/THYC-152) · **Status:** Round 2 implemented and pushed for review · **not merged / not deployed / Jira not edited**
 - **Web repo:** `Thai-YC/registration-web` · branch `fix/thyc-152-registration-closure-web` · **Before (main)** `c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d` → **After (tested head)** `474d02618d603af32bada15dca89c0ee0da7e55e` · **PR:** https://github.com/Thai-YC/registration-web/pull/153 (login delta reviewed at `c2c66315`; application-start delta added on top)
 - **Public repo:** `Thai-YC/thaiyc-website` · branch `fix/thyc-152-registration-closure-public` · **Before (main)** `09d768c3207303a113e0b87e9ed0c812400b30ee` → **After (tested head)** `395c6dea0ac1b566ba6a269ca74f1df3022e73e6` · **PR:** https://github.com/Thai-YC/thaiyc-website/pull/16
-- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at `11424359e26d271e92e6c9f0738d01bc9d8fc49c` (PNG URLs pinned) · **Shared evidence:** `Shared/THYC-152/web-evidence/`
+- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at PENDING_MIRROR · **Shared evidence:** `Shared/THYC-152/web-evidence/`
 - **Design source:** frozen owner-approved package `Shared/THYC-152/design/owner-review-20261227/` (27 Dec 2026; Vera PASS). No copy or counts from the retired 19 Dec / `700` files.
 - **Scope:** real production builds + local synthetic API stub only. No production API/DB/email, no deploy, no Jira edits, no unrelated PRs, no changes to THYC-224/PR #152 or THYC-223/PR #151 worktrees.
 
@@ -183,11 +183,37 @@ GitHub Actions CI is billing-blocked and is **not** claimed green. Live email de
 | error | [before png](shots/application-start/thyc152-appstart-before-error-390x844.png) — Before · error · 390×844 · head c2c66315 · alert 7.15:1 · no full card | [after png](shots/application-start/thyc152-appstart-after-error-390x844.png) — After · error · 390×844 · head 474d0261 · alert 7.15:1 · no full card |
 | draft-existing | [before png](shots/application-start/thyc152-appstart-before-draft-existing-390x844.png) — Before · draft-existing · 390×844 · head c2c66315 · existing editor · no full card | [after png](shots/application-start/thyc152-appstart-after-draft-existing-390x844.png) — After · draft-existing · 390×844 · head 474d0261 · existing editor · no full card |
 
-- Jira-ready captions for all 20 new images: `application-start-captions.md`.
+- Jira-ready captions for all 20 new images: `application-start-captions.md`; Vera checklist extra captions: `application-start-extra-captions.md`.
+
+### Vera checklist extra real-app evidence (After `474d0261`, 390/1440)
+
+- **Availability unreadable:** `/status` noApplication with HTTP 503, malformed JSON, 5s timeout/abort and network failure each stays on the existing empty card (`ยังไม่มีข้อมูลใบสมัคร`) with `กลับไปหน้าใบสมัคร` + FAQ links, no `ผู้สมัครเต็มแล้ว`/full card, header sign-out visible, availability request count 1, no 700.
+- **Existing application:** `/status` with Submitted application renders existing status page and makes **availability requests = 0**; normal editor captures (Before/After, 390/1440) also make **availability requests = 0** (`application-start-request-audit.json`).
+- **Strict guard:** POST profile `409 + version_conflict`, `400 + code registration_full` (no 409) and network failure all keep the existing editor/form + generic alert `บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่`, no full card, availability requests 0; 500 generic already captured in `error` state Before/After.
+- All 16 extra captures: After tested head `474d0261`, contrast passes AA, touch ≥44px, zero overflow; captions in `application-start-extra-captions.md`.
+
+| Scenario | Viewport | Result | Availability requests |
+|---|---:|---|---:|
+| status-unavailable-503 | 1440×900 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 52px | 1 |
+| status-unavailable-malformed | 1440×900 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 52px | 1 |
+| status-unavailable-timeout | 1440×900 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 52px | 1 |
+| status-unavailable-network | 1440×900 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 52px | 1 |
+| status-existing-submitted | 1440×900 | existing Submitted status page · no full card · min contrast None:1 · touch Nonepx | 0 |
+| guard-409-other | 1440×900 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
+| guard-code-only | 1440×900 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
+| guard-network | 1440×900 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
+| status-unavailable-503 | 390×844 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 54px | 1 |
+| status-unavailable-malformed | 390×844 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 54px | 1 |
+| status-unavailable-timeout | 390×844 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 54px | 1 |
+| status-unavailable-network | 390×844 | existing empty card + back/FAQ links · no full card · sign-out visible · min contrast 5.58:1 · touch 54px | 1 |
+| status-existing-submitted | 390×844 | existing Submitted status page · no full card · min contrast None:1 · touch Nonepx | 0 |
+| guard-409-other | 390×844 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
+| guard-code-only | 390×844 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
+| guard-network | 390×844 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
 
 ## Files and integrity
 
-- 72 screenshots (20 register + 32 public + 20 application-start; PNGs in `shots/`), `register-metrics.json`, `public-metrics.json`, `measurements.json`, `application-start-metrics.json`, `application-start-measurements.json`, `application-start-captions.md`, scripts (`capture-register.mjs`, `capture-public.mjs`, `capture-application-start.mjs`, `measure.py`, `measure-application-start.py`), logs in `logs/`, `SHA256SUMS`.
+- 88 screenshots (20 register + 32 public + 20 application-start + 16 Vera-checklist extra; PNGs in `shots/`), `register-metrics.json`, `public-metrics.json`, `measurements.json`, `application-start-metrics.json`, `application-start-measurements.json`, `application-start-extra-metrics.json`, `application-start-extra-measurements.json`, `application-start-request-audit.json`, `application-start-captions.md`, `application-start-extra-captions.md`, scripts (`capture-register.mjs`, `capture-public.mjs`, `capture-application-start.mjs`, `capture-application-start-extra.mjs`, `measure.py`, `measure-application-start.py`, `measure-application-start-extra.py`), logs in `logs/`, `SHA256SUMS`.
 - SHA-256 manifest covers all evidence files (verify `shasum -a 256 -c SHA256SUMS`).
 
 ## Deploy / merge notes

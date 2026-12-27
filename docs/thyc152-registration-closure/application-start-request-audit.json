@@ -1,0 +1,375 @@
+{
+  "method": "availability request counts recorded by Playwright request log during real production build captures; synthetic stubs only.",
+  "captures": {
+    "before-editor-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ]
+    },
+    "before-application-full-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "before-status-closed-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status"
+      ]
+    },
+    "before-error-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "before-draft-existing-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ]
+    },
+    "before-editor-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ]
+    },
+    "before-application-full-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "before-status-closed-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status"
+      ]
+    },
+    "before-error-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "before-draft-existing-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ]
+    },
+    "after-editor-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ]
+    },
+    "after-application-full-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "after-status-closed-1440": {
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ]
+    },
+    "after-error-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "after-draft-existing-1440": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ]
+    },
+    "after-editor-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ]
+    },
+    "after-application-full-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "after-status-closed-390": {
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ]
+    },
+    "after-error-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ]
+    },
+    "after-draft-existing-390": {
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ]
+    }
+  }
+}

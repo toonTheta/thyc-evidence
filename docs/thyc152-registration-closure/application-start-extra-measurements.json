@@ -1,0 +1,1369 @@
+{
+  "method": "Real production After build 474d0261, 390/844 and 1440/900, DPR2; contrast from PNG pixels; touch from rendered DOM rect. Synthetic stubs only.",
+  "captures": {
+    "status-unavailable-503-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-503",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-503-1440x900.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "503 GET /v1/registration/availability"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 5566,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2636,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1858,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 200.797,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 189.047,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 52,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-malformed-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-malformed",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-malformed-1440x900.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 5566,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2636,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1858,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 200.797,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 189.047,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 52,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-timeout-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-timeout",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-timeout-1440x900.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 5566,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2636,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1858,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 200.797,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 189.047,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 52,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-network-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-network",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-network-1440x900.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 5566,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2636,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1858,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 200.797,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 189.047,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 52,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-existing-submitted-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-existing-submitted",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-existing-submitted-1440x900.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status"
+      ],
+      "failedResponses": [],
+      "consoleErrors": [],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ส่งแล้ว รอ Staff ตรวจ ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ผลการตรวจเอกสารและหลักฐาน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง รอตรวจ ฝ่ายการเงิน หลักฐานการชำระเงิน รอตรวจ ความพร้อมของข้อมูลและเอกสาร ข้อมูลและเอกสารที่ต้องเตรียมให้พร้อมก่อนส่ง · ยังไม่ใช่การอนุมัติใบสมัคร ข้อมูลทั่วไป พร้อม Workshop พร้อม หลักฐานการชำระเงิน พร้อม สถานะที่นั่ง Workshop มีที่นั่งที่กันไว้ ตรวจรายละเอียดล่าสุดที่หน้าใบสมัคร เส้นตายของรอบนี้: 10 ม.ค. 2570 10:00 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย อัปเดตสถานะ",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [],
+      "touch_targets": [],
+      "min_contrast": null,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "guard-409-other-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "guard-409-other",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-guard-409-other-1440x900.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "409 POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "error-alert",
+          "label": "Editor generic error alert",
+          "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "css_color": "#96241B",
+          "background_hex": "#FDECE9",
+          "foreground_hex": "#96241B",
+          "contrast_ratio": 7.15,
+          "foreground_pixel_count": 1535,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [],
+      "min_contrast": 7.15,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "guard-code-only-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "guard-code-only",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-guard-code-only-1440x900.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "400 POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "error-alert",
+          "label": "Editor generic error alert",
+          "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "css_color": "#96241B",
+          "background_hex": "#FDECE9",
+          "foreground_hex": "#96241B",
+          "contrast_ratio": 7.15,
+          "foreground_pixel_count": 1535,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [],
+      "min_contrast": 7.15,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "guard-network-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "guard-network",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-guard-network-1440x900.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        2880,
+        1800
+      ],
+      "contrasts": [
+        {
+          "id": "error-alert",
+          "label": "Editor generic error alert",
+          "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "css_color": "#96241B",
+          "background_hex": "#FDECE9",
+          "foreground_hex": "#96241B",
+          "contrast_ratio": 7.15,
+          "foreground_pixel_count": 1535,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [],
+      "min_contrast": 7.15,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-503-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-503",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-503-390x844.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "503 GET /v1/registration/availability"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 4135,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2427,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1899,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 54,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-malformed-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-malformed",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-malformed-390x844.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 4135,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2427,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1899,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 54,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-timeout-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-timeout",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-timeout-390x844.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 4135,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2427,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1899,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 54,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-unavailable-network-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-unavailable-network",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-unavailable-network-390x844.png",
+      "availabilityRequests": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 4135,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2427,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1899,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        }
+      ],
+      "min_contrast": 5.58,
+      "min_touch_height_css": 54,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "status-existing-submitted-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "status-existing-submitted",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-existing-submitted-390x844.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status"
+      ],
+      "failedResponses": [],
+      "consoleErrors": [],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ส่งแล้ว รอ Staff ตรวจ ส่งใบสมัครแล้ว รอ Staff ตรวจทั้งสองฝ่าย โดยยังนับเวลาถึงเส้นตายเดิม เมื่อผ่านครบระบบจะอนุมัติและยืนยันที่นั่งให้อัตโนมัติ ผลการตรวจเอกสารและหลักฐาน ฝ่ายรับสมัคร ข้อมูลทั่วไปและจดหมายรับรอง รอตรวจ ฝ่ายการเงิน หลักฐานการชำระเงิน รอตรวจ ความพร้อมของข้อมูลและเอกสาร ข้อมูลและเอกสารที่ต้องเตรียมให้พร้อมก่อนส่ง · ยังไม่ใช่การอนุมัติใบสมัคร ข้อมูลทั่วไป พร้อม Workshop พร้อม หลักฐานการชำระเงิน พร้อม สถานะที่นั่ง Workshop มีที่นั่งที่กันไว้ ตรวจรายละเอียดล่าสุดที่หน้าใบสมัคร เส้นตายของรอบนี้: 10 ม.ค. 2570 10:00 (เวลาไทย) ต้องได้รับอนุมัติภายใน 14 วันนับจากจองครั้งแรก แม้ส่งใบสมัครหรือใบเสร็จผ่านสแกนแล้ว ขณะนี้ยังไม่มีการแจ้งผลทางอีเมล กรุณาตรวจสอบสถานะผ่านเว็บไซต์เป็นระยะ กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย อัปเดตสถานะ",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [],
+      "touch_targets": [],
+      "min_contrast": null,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "guard-409-other-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "guard-409-other",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-guard-409-other-390x844.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "409 POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "error-alert",
+          "label": "Editor generic error alert",
+          "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "css_color": "#96241B",
+          "background_hex": "#FDECE9",
+          "foreground_hex": "#96241B",
+          "contrast_ratio": 7.15,
+          "foreground_pixel_count": 1535,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [],
+      "min_contrast": 7.15,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "guard-code-only-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "guard-code-only",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-guard-code-only-390x844.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "400 POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "error-alert",
+          "label": "Editor generic error alert",
+          "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "css_color": "#96241B",
+          "background_hex": "#FDECE9",
+          "foreground_hex": "#96241B",
+          "contrast_ratio": 7.15,
+          "foreground_pixel_count": 1535,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [],
+      "min_contrast": 7.15,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    },
+    "guard-network-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "scenario": "guard-network",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "screenshot": "shots/application-start/thyc152-appstart-after-guard-network-390x844.png",
+      "availabilityRequests": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status",
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "textChecks": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "screenshot_px": [
+        780,
+        1688
+      ],
+      "contrasts": [
+        {
+          "id": "error-alert",
+          "label": "Editor generic error alert",
+          "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "css_color": "#96241B",
+          "background_hex": "#FDECE9",
+          "foreground_hex": "#96241B",
+          "contrast_ratio": 7.15,
+          "foreground_pixel_count": 1535,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touch_targets": [],
+      "min_contrast": 7.15,
+      "min_touch_height_css": null,
+      "all_contrast_pass_aa": true,
+      "all_touch_pass_44": true,
+      "horizontal_overflow": false
+    }
+  },
+  "summary": {
+    "captures": 16,
+    "all_contrast_pass_aa": true,
+    "all_touch_pass_44": true,
+    "overflow_views": [],
+    "status_existing_availability_requests": [
+      0,
+      0
+    ],
+    "guard_states_no_full": true,
+    "unavailable_states_no_full_keep_empty": true
+  }
+}
