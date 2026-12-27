@@ -1,0 +1,9 @@
+before saved-consent 1440x900 | oldLocked= 2 | hint= 1 "บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้" | preHint= false | checked= true | disabled= true | describedby= "nationalIdConsent-hint" | cardH= 337.3 | overflow= false | errors= 0
+before pre-consent 1440x900 | oldLocked= 0 | hint= 1 "ต้องยินยอมก่อนบันทึกและถัดไป" | preHint= true | checked= false | disabled= false | describedby= "nationalIdConsent-hint" | cardH= 337.3 | overflow= false | errors= 0
+before saved-consent 390x844 | oldLocked= 2 | hint= 1 "บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้" | preHint= false | checked= true | disabled= true | describedby= "nationalIdConsent-hint" | cardH= 331.39 | overflow= false | errors= 0
+before pre-consent 390x844 | oldLocked= 0 | hint= 1 "ต้องยินยอมก่อนบันทึกและถัดไป" | preHint= true | checked= false | disabled= false | describedby= "nationalIdConsent-hint" | cardH= 331.39 | overflow= false | errors= 0
+after saved-consent 1440x900 | oldLocked= 0 | hint= 0 null | preHint= false | checked= true | disabled= true | describedby= null | cardH= 311.3 | overflow= false | errors= 0
+after pre-consent 1440x900 | oldLocked= 0 | hint= 1 "ต้องยินยอมก่อนบันทึกและถัดไป" | preHint= true | checked= false | disabled= false | describedby= "nationalIdConsent-hint" | cardH= 337.3 | overflow= false | errors= 0
+after saved-consent 390x844 | oldLocked= 0 | hint= 0 null | preHint= false | checked= true | disabled= true | describedby= null | cardH= 305.39 | overflow= false | errors= 0
+after pre-consent 390x844 | oldLocked= 0 | hint= 1 "ต้องยินยอมก่อนบันทึกและถัดไป" | preHint= true | checked= false | disabled= false | describedby= "nationalIdConsent-hint" | cardH= 331.39 | overflow= false | errors= 0
+done 8

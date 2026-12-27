@@ -1,0 +1,1191 @@
+[
+  {
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "state": "saved-consent",
+    "file": "before-saved-consent-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scrollY": 1673,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "card04": {
+      "left": 300,
+      "top": 402.17,
+      "right": 1392,
+      "bottom": 739.47,
+      "width": 1092,
+      "height": 337.3
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": true,
+      "disabled": true,
+      "ariaDescribedby": "nationalIdConsent-hint",
+      "ariaInvalid": null,
+      "rect": {
+        "left": 335,
+        "top": 646.47,
+        "right": 357,
+        "bottom": 668.47,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้",
+      "rect": {
+        "left": 333,
+        "top": 636.47,
+        "right": 953,
+        "bottom": 706.47,
+        "width": 620,
+        "height": 70
+      }
+    },
+    "consentHint": {
+      "count": 1,
+      "text": "บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้",
+      "visible": true,
+      "rect": {
+        "left": 333,
+        "top": 686.47,
+        "right": 953,
+        "bottom": 706.47,
+        "width": 620,
+        "height": 20
+      }
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": true,
+      "count": 2
+    },
+    "preConsentHintPresent": false,
+    "nationalIdSavedHint": true,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * บันทึกแล้ว (ลงท้าย 1234) · หากแก้ไขให้กรอกใหม่ทั้ง 13 หลัก ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "state": "pre-consent",
+    "file": "before-pre-consent-1440x900.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scrollY": 1673,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "card04": {
+      "left": 300,
+      "top": 402.17,
+      "right": 1392,
+      "bottom": 739.47,
+      "width": 1092,
+      "height": 337.3
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": false,
+      "disabled": false,
+      "ariaDescribedby": "nationalIdConsent-hint",
+      "ariaInvalid": null,
+      "rect": {
+        "left": 335,
+        "top": 646.47,
+        "right": 357,
+        "bottom": 668.47,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+      "rect": {
+        "left": 333,
+        "top": 636.47,
+        "right": 953,
+        "bottom": 706.47,
+        "width": 620,
+        "height": 70
+      }
+    },
+    "consentHint": {
+      "count": 1,
+      "text": "ต้องยินยอมก่อนบันทึกและถัดไป",
+      "visible": true,
+      "rect": {
+        "left": 333,
+        "top": 686.47,
+        "right": 953,
+        "bottom": 706.47,
+        "width": 620,
+        "height": 20
+      }
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": false,
+      "count": 0
+    },
+    "preConsentHintPresent": true,
+    "nationalIdSavedHint": false,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "state": "saved-consent",
+    "file": "before-saved-consent-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 2367,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "card04": {
+      "left": 16,
+      "top": 384.09,
+      "right": 374,
+      "bottom": 715.48,
+      "width": 358,
+      "height": 331.39
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": true,
+      "disabled": true,
+      "ariaDescribedby": "nationalIdConsent-hint",
+      "ariaInvalid": null,
+      "rect": {
+        "left": 37,
+        "top": 613.48,
+        "right": 59,
+        "bottom": 635.48,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้",
+      "rect": {
+        "left": 35,
+        "top": 603.48,
+        "right": 355,
+        "bottom": 690.48,
+        "width": 320,
+        "height": 87
+      }
+    },
+    "consentHint": {
+      "count": 1,
+      "text": "บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้",
+      "visible": true,
+      "rect": {
+        "left": 35,
+        "top": 670.48,
+        "right": 355,
+        "bottom": 690.48,
+        "width": 320,
+        "height": 20
+      }
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": true,
+      "count": 2
+    },
+    "preConsentHintPresent": false,
+    "nationalIdSavedHint": true,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * บันทึกแล้ว (ลงท้าย 1234) · หากแก้ไขให้กรอกใหม่ทั้ง 13 หลัก ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 บันทึกความยินยอมแล้ว · ไม่สามารถยกเลิกได้",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha": "e41ae3c0b797064aaad2002a7bc559669d5df5a7",
+    "state": "pre-consent",
+    "file": "before-pre-consent-390x844.png",
+    "url": "http://127.0.0.1:4492/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 2367,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "card04": {
+      "left": 16,
+      "top": 384.09,
+      "right": 374,
+      "bottom": 715.48,
+      "width": 358,
+      "height": 331.39
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": false,
+      "disabled": false,
+      "ariaDescribedby": "nationalIdConsent-hint",
+      "ariaInvalid": null,
+      "rect": {
+        "left": 37,
+        "top": 613.48,
+        "right": 59,
+        "bottom": 635.48,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+      "rect": {
+        "left": 35,
+        "top": 603.48,
+        "right": 355,
+        "bottom": 690.48,
+        "width": 320,
+        "height": 87
+      }
+    },
+    "consentHint": {
+      "count": 1,
+      "text": "ต้องยินยอมก่อนบันทึกและถัดไป",
+      "visible": true,
+      "rect": {
+        "left": 35,
+        "top": 670.48,
+        "right": 355,
+        "bottom": 690.48,
+        "width": 320,
+        "height": 20
+      }
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": false,
+      "count": 0
+    },
+    "preConsentHintPresent": true,
+    "nationalIdSavedHint": false,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "3314f18e41364cd132cd09fd7590fee7a32d0983",
+    "state": "saved-consent",
+    "file": "after-saved-consent-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scrollY": 1673,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "card04": {
+      "left": 300,
+      "top": 402.17,
+      "right": 1392,
+      "bottom": 713.47,
+      "width": 1092,
+      "height": 311.3
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": true,
+      "disabled": true,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "rect": {
+        "left": 335,
+        "top": 646.47,
+        "right": 357,
+        "bottom": 668.47,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27",
+      "rect": {
+        "left": 333,
+        "top": 636.47,
+        "right": 953,
+        "bottom": 680.47,
+        "width": 620,
+        "height": 44
+      }
+    },
+    "consentHint": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "rect": null
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": false,
+      "count": 0
+    },
+    "preConsentHintPresent": false,
+    "nationalIdSavedHint": true,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * บันทึกแล้ว (ลงท้าย 1234) · หากแก้ไขให้กรอกใหม่ทั้ง 13 หลัก ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "3314f18e41364cd132cd09fd7590fee7a32d0983",
+    "state": "pre-consent",
+    "file": "after-pre-consent-1440x900.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scrollY": 1673,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "card04": {
+      "left": 300,
+      "top": 402.17,
+      "right": 1392,
+      "bottom": 739.47,
+      "width": 1092,
+      "height": 337.3
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": false,
+      "disabled": false,
+      "ariaDescribedby": "nationalIdConsent-hint",
+      "ariaInvalid": null,
+      "rect": {
+        "left": 335,
+        "top": 646.47,
+        "right": 357,
+        "bottom": 668.47,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+      "rect": {
+        "left": 333,
+        "top": 636.47,
+        "right": 953,
+        "bottom": 706.47,
+        "width": 620,
+        "height": 70
+      }
+    },
+    "consentHint": {
+      "count": 1,
+      "text": "ต้องยินยอมก่อนบันทึกและถัดไป",
+      "visible": true,
+      "rect": {
+        "left": 333,
+        "top": 686.47,
+        "right": 953,
+        "bottom": 706.47,
+        "width": 620,
+        "height": 20
+      }
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": false,
+      "count": 0
+    },
+    "preConsentHintPresent": true,
+    "nationalIdSavedHint": false,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "3314f18e41364cd132cd09fd7590fee7a32d0983",
+    "state": "saved-consent",
+    "file": "after-saved-consent-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 2367,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "card04": {
+      "left": 16,
+      "top": 384.09,
+      "right": 374,
+      "bottom": 689.48,
+      "width": 358,
+      "height": 305.39
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": true,
+      "disabled": true,
+      "ariaDescribedby": null,
+      "ariaInvalid": null,
+      "rect": {
+        "left": 37,
+        "top": 613.48,
+        "right": 59,
+        "bottom": 635.48,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27",
+      "rect": {
+        "left": 35,
+        "top": 603.48,
+        "right": 355,
+        "bottom": 664.48,
+        "width": 320,
+        "height": 61
+      }
+    },
+    "consentHint": {
+      "count": 0,
+      "text": null,
+      "visible": false,
+      "rect": null
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": false,
+      "count": 0
+    },
+    "preConsentHintPresent": false,
+    "nationalIdSavedHint": true,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * บันทึกแล้ว (ลงท้าย 1234) · หากแก้ไขให้กรอกใหม่ทั้ง 13 หลัก ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha": "3314f18e41364cd132cd09fd7590fee7a32d0983",
+    "state": "pre-consent",
+    "file": "after-pre-consent-390x844.png",
+    "url": "http://127.0.0.1:4493/",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scrollY": 2367,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "card04": {
+      "left": 16,
+      "top": 384.09,
+      "right": 374,
+      "bottom": 715.48,
+      "width": 358,
+      "height": 331.39
+    },
+    "identityHeading": "เลขบัตรประชาชน *",
+    "checkbox": {
+      "checked": false,
+      "disabled": false,
+      "ariaDescribedby": "nationalIdConsent-hint",
+      "ariaInvalid": null,
+      "rect": {
+        "left": 37,
+        "top": 613.48,
+        "right": 59,
+        "bottom": 635.48,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "choiceWrap": {
+      "text": "ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+      "rect": {
+        "left": 35,
+        "top": 603.48,
+        "right": 355,
+        "bottom": 690.48,
+        "width": 320,
+        "height": 87
+      }
+    },
+    "consentHint": {
+      "count": 1,
+      "text": "ต้องยินยอมก่อนบันทึกและถัดไป",
+      "visible": true,
+      "rect": {
+        "left": 35,
+        "top": 670.48,
+        "right": 355,
+        "bottom": 690.48,
+        "width": 320,
+        "height": 20
+      }
+    },
+    "consentError": {
+      "count": 0,
+      "text": null
+    },
+    "oldLockedHint": {
+      "textPresent": false,
+      "count": 0
+    },
+    "preConsentHintPresent": true,
+    "nationalIdSavedHint": false,
+    "bodyTextExcerpt": "04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป",
+    "consoleErrors": [],
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "body": {}
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200
+      }
+    ]
+  }
+]

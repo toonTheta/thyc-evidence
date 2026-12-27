@@ -1,0 +1,52 @@
+
+> registration-web@0.1.0 test /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc204-r1/after-src
+> vitest run && node --test tooling/eslint/*.spec.mjs && node --test tooling/ux/*.spec.mjs
+
+
+ RUN  v5.0.2 /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc204-r1/after-src
+
+
+ Test Files  112 passed (112)
+      Tests  998 passed (998)
+   Start at  08:20:58
+   Duration  22.51s (tests 58%, environment 29%, import 8%, transform 4%, worker 1%)
+
+Environment  jsdom was created 112 times · 53.48s total, 29% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+✔ rejects raw controls in app screens and allows design-system files (14.735958ms)
+✔ rejects legacy Arc* imports except listed exceptions (3.415791ms)
+✔ allows module dependencies on core/common and its own domain (10.997833ms)
+✔ rejects cross-module static and dynamic imports (2.664833ms)
+✔ rejects dependencies from core/common to business modules (1.95ms)
+✔ rejects parent-relative imports, barrels, and named unit exports (2.815208ms)
+✔ allows same-directory sidecars and checks import order (1.130708ms)
+✔ allows context hook exports and Next.js route conventions (0.89875ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 215.847583
+✔ reset discards synthetic mutation and preserves deterministic actor identity (25.769583ms)
+✔ auth stays healthy while content errors, empty and loading states remain distinct (119.109584ms)
+✔ fixture controls reject browsers and unsupported origins; allowed app origin gets credential CORS (5.607208ms)
+✔ logout cookie blocks restore until login or new fixture generation (4.152125ms)
+✔ document upload/readback stays Pending and never pretends a scanner passed it (6.021875ms)
+✔ group candidates and delegated Staff/YL read contracts match current service callers (4.34275ms)
+✔ normal check-in list does not invent eligible Approved applicants or confirmed seats (3.420542ms)
+✔ empty applicant fixture allows role selection and retains it until reset (4.169375ms)
+✔ empty-form visual runbook exposes controlled errors and conditional reference options (4.596791ms)
+✔ staff visual search and status filter preserve global counts and page parameters (3.211916ms)
+✔ applicant deletion fixture enforces admissions permission and owner-approval state (5.702542ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 248.863
