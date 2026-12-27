@@ -1,0 +1,21 @@
+app-start before editor 1440x900 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start before application-full 1440x900 full=false editor=true empty=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=1
+app-start before status-closed 1440x900 full=false editor=false empty=true alert="" signout=1 errors=1
+app-start before error 1440x900 full=false editor=true empty=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=1
+app-start before draft-existing 1440x900 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start before editor 390x844 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start before application-full 390x844 full=false editor=true empty=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=1
+app-start before status-closed 390x844 full=false editor=false empty=true alert="" signout=1 errors=1
+app-start before error 390x844 full=false editor=true empty=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=1
+app-start before draft-existing 390x844 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start after editor 1440x900 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start after application-full 1440x900 full=true editor=false empty=false alert="" signout=1 errors=1
+app-start after status-closed 1440x900 full=true editor=false empty=false alert="" signout=1 errors=1
+app-start after error 1440x900 full=false editor=true empty=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=1
+app-start after draft-existing 1440x900 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start after editor 390x844 full=false editor=true empty=false alert="" signout=1 errors=0
+app-start after application-full 390x844 full=true editor=false empty=false alert="" signout=1 errors=1
+app-start after status-closed 390x844 full=true editor=false empty=false alert="" signout=1 errors=1
+app-start after error 390x844 full=false editor=true empty=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" signout=1 errors=1
+app-start after draft-existing 390x844 full=false editor=true empty=false alert="" signout=1 errors=0
+application-start capture done 20

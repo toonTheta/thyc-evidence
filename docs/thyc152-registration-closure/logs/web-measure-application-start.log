@@ -1,0 +1,40 @@
+{
+  "captures": 20,
+  "after_full_min_contrast": 5.57,
+  "after_min_touch_height_css": 52,
+  "all_after_contrast_pass_aa": true,
+  "all_after_touch_pass_44": true,
+  "overflow_views": []
+}
+after-application-full-1440 min 5.57 touch 54
+   full-eyebrow #A84400 on #FFFFFF 6.01 #A84400 14px
+   full-title #222021 on #FFFFFF 16.2 #222021 34px
+   full-description #3A3330 on #FFFFFF 12.38 #3A3330 15px
+   full-guide-title #74460A on #FFF1D7 7.17 #74460A 14.5px
+   full-guide-body #74460A on #FFF1D7 7.17 #74460A 13.5px
+   full-cta #221F20 on #EC752E 5.57 #222021 16px
+   full-note #625D5B on #FFFFFF 6.49 #625D5B 12.5px
+after-status-closed-1440 min 5.57 touch 54
+   full-eyebrow #A84400 on #FFFFFF 6.01 #A84400 14px
+   full-title #222021 on #FFFFFF 16.2 #222021 34px
+   full-description #3A3330 on #FFFFFF 12.38 #3A3330 15px
+   full-guide-title #74460A on #FFF1D7 7.17 #74460A 14.5px
+   full-guide-body #74460A on #FFF1D7 7.17 #74460A 13.5px
+   full-cta #221F20 on #EC752E 5.57 #222021 16px
+   full-note #625D5B on #FFFFFF 6.49 #625D5B 12.5px
+after-application-full-390 min 5.57 touch 54
+   full-eyebrow #A84400 on #FFFFFF 6.01 #A84400 14px
+   full-title #222021 on #FFFFFF 16.2 #222021 30px
+   full-description #3A3330 on #FFFFFF 12.38 #3A3330 14px
+   full-guide-title #74460A on #FFF1D7 7.17 #74460A 14px
+   full-guide-body #74460A on #FFF1D7 7.17 #74460A 13px
+   full-cta #221F20 on #EC752E 5.57 #222021 16px
+   full-note #625D5B on #FFFFFF 6.49 #625D5B 12.5px
+after-status-closed-390 min 5.57 touch 54
+   full-eyebrow #A84400 on #FFFFFF 6.01 #A84400 14px
+   full-title #222021 on #FFFFFF 16.2 #222021 30px
+   full-description #3A3330 on #FFFFFF 12.38 #3A3330 14px
+   full-guide-title #74460A on #FFF1D7 7.17 #74460A 14px
+   full-guide-body #74460A on #FFF1D7 7.17 #74460A 13px
+   full-cta #221F20 on #EC752E 5.57 #222021 16px
+   full-note #625D5B on #FFFFFF 6.49 #625D5B 12.5px

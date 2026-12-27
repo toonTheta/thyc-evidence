@@ -1,20 +1,23 @@
 # THYC-152 Round 2 — registration closure Web + thaiyc.com evidence
 
 - **Card:** [THYC-152](https://thaiyc.atlassian.net/browse/THYC-152) · **Status:** Round 2 implemented and pushed for review · **not merged / not deployed / Jira not edited**
-- **Web repo:** `Thai-YC/registration-web` · branch `fix/thyc-152-registration-closure-web` · **Before (main)** `c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d` → **After (tested head)** `c2c663154a2cb11408dae466de00833c0f030362` · **PR:** https://github.com/Thai-YC/registration-web/pull/153
+- **Web repo:** `Thai-YC/registration-web` · branch `fix/thyc-152-registration-closure-web` · **Before (main)** `c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d` → **After (tested head)** `474d02618d603af32bada15dca89c0ee0da7e55e` · **PR:** https://github.com/Thai-YC/registration-web/pull/153 (login delta reviewed at `c2c66315`; application-start delta added on top)
 - **Public repo:** `Thai-YC/thaiyc-website` · branch `fix/thyc-152-registration-closure-public` · **Before (main)** `09d768c3207303a113e0b87e9ed0c812400b30ee` → **After (tested head)** `395c6dea0ac1b566ba6a269ca74f1df3022e73e6` · **PR:** https://github.com/Thai-YC/thaiyc-website/pull/16
-- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at `6811bcdb1d65bd896f809bf287a5547c9c6e0f07` (PNG URLs pinned) · **Shared evidence:** `Shared/THYC-152/web-evidence/`
+- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at PENDING_MIRROR · **Shared evidence:** `Shared/THYC-152/web-evidence/`
 - **Design source:** frozen owner-approved package `Shared/THYC-152/design/owner-review-20261227/` (27 Dec 2026; Vera PASS). No copy or counts from the retired 19 Dec / `700` files.
 - **Scope:** real production builds + local synthetic API stub only. No production API/DB/email, no deploy, no Jira edits, no unrelated PRs, no changes to THYC-224/PR #152 or THYC-223/PR #151 worktrees.
 
 ## Implemented
 
-### `registration-web` (7 files, +443/−11)
+### `registration-web` (38 files, +1163/−36 vs main; +720/−25 since login delta `c2c66315`)
 - `useAuthFlow`: maps **only** `ApiError.code === "registration_full"` from request-OTP to `registrationFull = "request"` and from verify-OTP to `"verify"`; clears error/OTP/challenge state, stops pending via existing action finally, resets Turnstile, keeps the actual typed email (new ref restores it after OTP normalization). Resend OTP (`POST /v1/auth/otp/request` from the OTP screen) also maps `registration_full` to the full card **without** the pre-OTP note because an earlier OTP was already sent. Other 4xx/5xx/rate-limit/network errors keep the existing error path and never imply full. Signed-out/session-expired reset full state.
 - `LoginPage`: renders the approved full card in the email card slot (`full`) or OTP card frame (`full-verify`) with exact owner copy (eyebrow `สถานะการรับสมัคร`, headline `ผู้สมัครเต็มแล้ว`, body `ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้`, guide `ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว` / `ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ`, single CTA `ใช้อีเมลอื่น`), no email input/Turnstile/OTP input/resend, no personal email in the card. OTP note `ยังไม่มีการส่งรหัส OTP ไปยังอีเมลนี้` exists only on `full` and is absent on `full-verify`.
 - Focus/CTA: full card heading is `<h2 tabindex="-1" aria-describedby=...>` and receives focus on both gates; CTA returns to normal without an OTP request, keeps the actual typed email, focuses and selects the whole value, clears errors, resets Turnstile. Icons decorative (`aria-hidden`).
 - Loading AA fix: `.page .primaryButton[data-loading] { opacity: 1; }` over the shared `.button[data-loading] { opacity: .88; }`; real PNG loading label contrast **4.45:1 (Before, FAIL AA) → 5.87:1 (After, PASS)**. Normal screen, existing error/retry, returning-user OTP flow, `/staff/login` untouched.
-- Tests: new `useAuthFlow/index.spec.ts` (10 tests across request/verify/resend gates, non-full errors, typed-email CTA, returning-user path) + LoginPage tests for exact copy, OTP-note presence/absence, heading focus, CTA email retention/focus/select, no full on normal, style guard; 114 Vitest files / 1017 tests + 8 + 11 Node tests PASS.
+- **Gate 3 application-start full (new delta, design `application-start-20261227`, Vera PASS):** `ApiError` now carries HTTP `status` from `apiClient`; `isRegistrationFullError` requires **both** `status === 409` and `code === "registration_full"`. `useRegistrationForm` returns `"full"`, and `RegistrationEditor` replaces the entire editor with `RegistrationFullCard` (exact approved copy: eyebrow `สถานะการรับสมัคร`, title `ผู้สมัครเต็มแล้ว`, body `ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้`, guide `ใบสมัครเดิมยังทำต่อได้ตามปกติ` / `ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น`, single CTA `ออกจากระบบ`, note `ยังไม่มีการบันทึกข้อมูลหรือสร้างใบสมัครจากครั้งนี้`; heading focus; header sign-out hidden via `ApplicantChrome` context). Same full handler is wired into applicant shortcut creation paths (`useWorkshops`, `useDocumentUpload`, `useSubmission`) and only for 409 + `registration_full`; 409 other code, code without 409, 500/network keep existing generic error/editor.
+- **`/status` noApplication delta:** only when status is `not_found`/`noApplication`, fetch status-only availability with 5s timeout; explicit `closed` renders `RegistrationFullCard` with note `ยังไม่มีใบสมัครที่เชื่อมกับบัญชีนี้`, single `ออกจากระบบ`, heading focus, header sign-out hidden; `open`/HTTP error/timeout/malformed keeps existing empty card with `กลับไปหน้าใบสมัคร`/FAQ links; pending availability keeps existing loading; existing applications make no availability request. No capacity/count/700 copy. `StatusApp` passes `onSignOut`.
+- Existing draft/application users unchanged (draft save 200 at full, no full card); generic errors never imply full. Added component/style/helper/hook/editor/status tests.
+- Tests: existing and new auth/login tests + application-start/status/full-card/shortcut tests; **118 Vitest files / 1039 tests** + Node tooling 8 + 11 tests PASS.
 
 ### `thaiyc-website` (14 files, +441/−53)
 - `src/utils/registrationAvailability.ts`: `GET {PUBLIC_REGISTRATION_API_URL}/v1/registration/availability` with `cache: "no-store"`, `credentials: "omit"`, 5s abort timeout; accepts only `status: "open" | "closed"`; invalid/extra-only/500/network/timeout → `unknown`. Applies state via `html[data-registration-state]` + hidden panels. Static HTML starts on neutral `unknown`; open/closed are hidden until status is known.
@@ -26,10 +29,10 @@
 
 | Check | Result | Log |
 |---|---|---|
-| Web `pnpm test` (After `c2c66315`) | **PASS** — Vitest **114 files / 1017 tests** + Node tooling **8 + 11** tests; 0 fail | `logs/web-test.log` |
+| Web `pnpm test` (After `474d0261`) | **PASS** — Vitest **118 files / 1039 tests** + Node tooling **8 + 11** tests; 0 fail (one unrelated `Workspace` timing flake passed on targeted rerun then full rerun) | `logs/web-test.log` |
 | Web `pnpm typecheck` | **PASS** (exit 0) | `logs/web-typecheck.log` |
 | Web `pnpm lint` | **PASS** — 0 errors, 1 pre-existing warning `src/modules/staff/services/operations/index.ts` | `logs/web-lint.log` |
-| Web production build (Before + After, `NEXT_PUBLIC_API_URL=https://api.thaiyc.com`, real Turnstile site key) | **PASS** | `logs/web-before-build.log`, `logs/web-after-build-final.log` |
+| Web production builds (login baseline main `c0e684e2`, delta baseline `c2c66315`, After `474d0261`; `NEXT_PUBLIC_API_URL=https://api.thaiyc.com`, real Turnstile site key) | **PASS** | `logs/web-before-build.log`, `logs/web-after-build-final.log` |
 | Public `npm run test:unit` | **PASS** — 4 files / 13 tests | `logs/public-unit.log` |
 | Public `npm run test:e2e` | **PASS** — 16/16 | `logs/public-e2e.log` |
 | Public `npm run check` | **PASS** — 0 errors, 0 warnings, 0 hints | `logs/public-check.log` |
@@ -44,7 +47,8 @@ GitHub Actions CI is billing-blocked and is **not** claimed green. Live email de
 - **Synthetic stub only:** Playwright routes fulfilled `https://api.thaiyc.com/v1/auth/refresh` (401 unauthenticated), `/v1/auth/otp/request` (409 `registration_full`, 429 `rate_limited`, 200 synthetic challenge, or held for loading), `/v1/auth/otp/verify` (409 `registration_full`), `challenges.cloudflare.com` fake Turnstile callback, and `**/v1/registration/availability` (`{"status":"closed"}` or 503). Synthetic emails: `synthetic.new152@example.test`, `synthetic.loading152@example.test`, `synthetic.error152@example.test`, `synthetic.verify152@example.test`. **No production API, DB, session, email or real applicant data touched.**
 - Chromium headless (Playwright 1.65.1), viewport **390×844** and **1440×900** CSS px, **DPR 2**, `th-TH`, `Asia/Bangkok`, reduced motion. Register PNGs full-page; public P1/P3 viewport PNGs, P2 full-page (plus `-section` viewport PNGs scrolled to `#register` for readable comparison).
 - **Contrast** was measured from the actual PNG pixels inside each rendered element rect (background = mode colour, foreground = highest-contrast repeated opaque colour ≥5 px, WCAG 2.x). **Touch targets** are rendered DOM rects in CSS px (filled buttons also checked with solid-fill pixel bbox + authored border); threshold **44 px**. Raw metrics: `register-metrics.json`, `public-metrics.json`, `measurements.json`.
-- Console output in captures contains only expected browser resource messages for the deliberately synthetic 401/409/429/503 responses (0 JS page errors); see per-capture `consoleErrors` in the JSON. Before full/full-verify screenshots honestly show the old generic error (no full state existed). Before public screenshots honestly show the old static upcoming/recruiting state because baseline never calls availability (0 requests).
+- **Application-start delta captures** (`shots/application-start/`, 20 PNGs): logged-in synthetic user `synthetic.applicant152@example.test`, local stub GET profile/status/role/workshops/documents, POST profile returns 409 `registration_full` for `application-full`, 500 generic for `error`, 404 `not_found` + availability `{"status":"closed"}` for `status-closed`, and 200 existing draft save for `draft-existing`; web Before `c2c66315` at `4491` vs After `474d0261` at `4492`. Viewport PNGs for editor/error/draft states; full-page PNGs for full-card states.
+- Console output in captures contains only expected browser resource messages for the deliberately synthetic 404/409/500 responses (0 JS page errors); see per-capture `consoleErrors`/`failedResponses` in the JSON. Before full/full-verify/login/application-full screenshots honestly show the old generic error or empty state (no full state existed). Before public screenshots honestly show the old static upcoming/recruiting state because baseline never calls availability (0 requests).
 
 ## Measured results — Register (After `c2c66315`)
 
@@ -140,9 +144,50 @@ GitHub Actions CI is billing-blocked and is **not** claimed green. Live email de
 - `shots/public/thyc152-pub-after-P2-fallback-1440x900.png` — 2880×12528 px — P2 public information · fallback · After · 1440×900 · head 395c6dea · synthetic 503 unreadable → neutral fallback · min contrast 6.49:1 (#625D5B on #FFFFFF) · member login 48px · FAQ link 44px · no full/closed claim; no apply CTA; member login link present; overflow none
 - `shots/public/thyc152-pub-after-P2-fallback-390x844.png` — 780×17616 px — P2 public information · fallback · After · 390×844 · head 395c6dea · synthetic 503 unreadable → neutral fallback · min contrast 6.49:1 (#625D5B on #FFFFFF) · member login 48px · FAQ link 44px · no full/closed claim; no apply CTA; member login link present; overflow none
 
+## Application-start full & `/status` noApplication delta (Before `c2c66315` → After `474d0261`)
+
+- Design source: Mise `Shared/THYC-152/design/application-start-20261227/` (Vera design QA PASS, 0/0/0/0) · synthetic logged-in user only · no production data.
+- **After full card worst contrast 5.57:1** (`#221F20` on `#EC752E` CTA); eyebrow 6.01:1, title 16.20:1, body 12.38:1, guide 7.17:1, note 6.49:1. **After CTA 54px** (PNG fill + border), heading `<h2 id="registration-full-title" tabindex="-1">` focused, exactly 1 visible `ออกจากระบบ` button, no form/buttons after full, overflow none. Before 409 showed existing generic alert 7.15:1 and editor remained; Before status closed showed existing empty card.
+- Interaction checks (After, both viewports): heading focused = true; 1 primary sign-out button; clicking CTA returns to login (full card gone, email input visible); 1 logout request; no 700/capacity/remaining text; editor/error/draft-existing states keep no full card.
+
+| State | Viewport | Before | After |
+|---|---:|---|---|
+| application-full (409 registration_full) | 1440×900 | **Before** head c2c66315 · generic alert 7.15:1 (#96241B on #FDECE9) · save 52px · no full card | **After** head 474d0261 · full card · min 5.57:1 (#221F20 on #EC752E CTA) · CTA 54px PNG · focused · single signout · no 700 |
+| application-full (409 registration_full) | 390×844 | **Before** head c2c66315 · generic alert 7.15:1 (#96241B on #FDECE9) · save 52px · no full card | **After** head 474d0261 · full card · min 5.57:1 (#221F20 on #EC752E CTA) · CTA 54px PNG · focused · single signout · no 700 |
+| status closed (noApplication + availability closed) | 1440×900 | **Before** head c2c66315 · existing empty card · no full card | **After** head 474d0261 · full card · min 5.57:1 (#221F20 on #EC752E CTA) · CTA 54px PNG · focused · single signout · no 700 |
+| status closed (noApplication + availability closed) | 390×844 | **Before** head c2c66315 · existing empty card · no full card | **After** head 474d0261 · full card · min 5.57:1 (#221F20 on #EC752E CTA) · CTA 54px PNG · focused · single signout · no 700 |
+| editor (normal pre-attempt) | 1440×900 | **Before** head c2c66315 · existing editor · no full card | **After** head 474d0261 · existing editor · no full card |
+| editor (normal pre-attempt) | 390×844 | **Before** head c2c66315 · existing editor · no full card | **After** head 474d0261 · existing editor · no full card |
+| error (500 generic) | 1440×900 | **Before** head c2c66315 · generic alert 7.15:1 (#96241B on #FDECE9) · save 52px · no full card | **After** head 474d0261 · generic alert 7.15:1 (#96241B on #FDECE9) · save 52px · no full card |
+| error (500 generic) | 390×844 | **Before** head c2c66315 · generic alert 7.15:1 (#96241B on #FDECE9) · save 52px · no full card | **After** head 474d0261 · generic alert 7.15:1 (#96241B on #FDECE9) · save 52px · no full card |
+| existing Draft save 200 | 1440×900 | **Before** head c2c66315 · existing editor · no full card | **After** head 474d0261 · existing editor · no full card |
+| existing Draft save 200 | 390×844 | **Before** head c2c66315 · existing editor · no full card | **After** head 474d0261 · existing editor · no full card |
+
+### Application-start screenshots — 1440×900 (Before `c2c66315` → After `474d0261`)
+
+| State | BEFORE | AFTER |
+|---|---|---|
+| application-full | [before png](shots/application-start/thyc152-appstart-before-application-full-1440x900.png) — Before · application-full · 1440×900 · head c2c66315 · alert 7.15:1 · no full card | [after png](shots/application-start/thyc152-appstart-after-application-full-1440x900.png) — After · application-full · 1440×900 · head 474d0261 · CTA 54px PNG · min 5.57:1 · heading focused · single signout · no 700 |
+| status-closed | [before png](shots/application-start/thyc152-appstart-before-status-closed-1440x900.png) — Before · status-closed · 1440×900 · head c2c66315 · existing empty card · no full card | [after png](shots/application-start/thyc152-appstart-after-status-closed-1440x900.png) — After · status-closed · 1440×900 · head 474d0261 · CTA 54px PNG · min 5.57:1 · heading focused · single signout · no 700 |
+| editor | [before png](shots/application-start/thyc152-appstart-before-editor-1440x900.png) — Before · editor · 1440×900 · head c2c66315 · existing editor · no full card | [after png](shots/application-start/thyc152-appstart-after-editor-1440x900.png) — After · editor · 1440×900 · head 474d0261 · existing editor · no full card |
+| error | [before png](shots/application-start/thyc152-appstart-before-error-1440x900.png) — Before · error · 1440×900 · head c2c66315 · alert 7.15:1 · no full card | [after png](shots/application-start/thyc152-appstart-after-error-1440x900.png) — After · error · 1440×900 · head 474d0261 · alert 7.15:1 · no full card |
+| draft-existing | [before png](shots/application-start/thyc152-appstart-before-draft-existing-1440x900.png) — Before · draft-existing · 1440×900 · head c2c66315 · existing editor · no full card | [after png](shots/application-start/thyc152-appstart-after-draft-existing-1440x900.png) — After · draft-existing · 1440×900 · head 474d0261 · existing editor · no full card |
+
+### Application-start screenshots — 390×844 (Before `c2c66315` → After `474d0261`)
+
+| State | BEFORE | AFTER |
+|---|---|---|
+| application-full | [before png](shots/application-start/thyc152-appstart-before-application-full-390x844.png) — Before · application-full · 390×844 · head c2c66315 · alert 7.15:1 · no full card | [after png](shots/application-start/thyc152-appstart-after-application-full-390x844.png) — After · application-full · 390×844 · head 474d0261 · CTA 54px PNG · min 5.57:1 · heading focused · single signout · no 700 |
+| status-closed | [before png](shots/application-start/thyc152-appstart-before-status-closed-390x844.png) — Before · status-closed · 390×844 · head c2c66315 · existing empty card · no full card | [after png](shots/application-start/thyc152-appstart-after-status-closed-390x844.png) — After · status-closed · 390×844 · head 474d0261 · CTA 54px PNG · min 5.57:1 · heading focused · single signout · no 700 |
+| editor | [before png](shots/application-start/thyc152-appstart-before-editor-390x844.png) — Before · editor · 390×844 · head c2c66315 · existing editor · no full card | [after png](shots/application-start/thyc152-appstart-after-editor-390x844.png) — After · editor · 390×844 · head 474d0261 · existing editor · no full card |
+| error | [before png](shots/application-start/thyc152-appstart-before-error-390x844.png) — Before · error · 390×844 · head c2c66315 · alert 7.15:1 · no full card | [after png](shots/application-start/thyc152-appstart-after-error-390x844.png) — After · error · 390×844 · head 474d0261 · alert 7.15:1 · no full card |
+| draft-existing | [before png](shots/application-start/thyc152-appstart-before-draft-existing-390x844.png) — Before · draft-existing · 390×844 · head c2c66315 · existing editor · no full card | [after png](shots/application-start/thyc152-appstart-after-draft-existing-390x844.png) — After · draft-existing · 390×844 · head 474d0261 · existing editor · no full card |
+
+- Jira-ready captions for all 20 new images: `application-start-captions.md`.
+
 ## Files and integrity
 
-- 52 screenshots (20 register + 32 public; PNGs in `shots/`), `register-metrics.json`, `public-metrics.json`, `measurements.json`, `scripts/capture-register.mjs`, `scripts/capture-public.mjs`, `scripts/measure.py`, logs in `logs/`, `SHA256SUMS`.
+- 72 screenshots (20 register + 32 public + 20 application-start; PNGs in `shots/`), `register-metrics.json`, `public-metrics.json`, `measurements.json`, `application-start-metrics.json`, `application-start-measurements.json`, `application-start-captions.md`, scripts (`capture-register.mjs`, `capture-public.mjs`, `capture-application-start.mjs`, `measure.py`, `measure-application-start.py`), logs in `logs/`, `SHA256SUMS`.
 - SHA-256 manifest covers all evidence files (verify `shasum -a 256 -c SHA256SUMS`).
 
 ## Deploy / merge notes

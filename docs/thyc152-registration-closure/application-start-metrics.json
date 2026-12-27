@@ -1,0 +1,2611 @@
+{
+  "generatedAt": "2026-12-27T09:08:09.053Z",
+  "captures": [
+    {
+      "page": "application-start",
+      "scenario": "editor",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-editor-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "editor",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2870,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 2645,
+              "top": 2645,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 2697
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "application-full",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-application-full-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "failedResponses": [
+        "409 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "application-full",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2948,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [
+          {
+            "id": "error-alert",
+            "label": "Editor error alert",
+            "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+            "rect": {
+              "x": 300,
+              "y": 512,
+              "top": 512,
+              "left": 300,
+              "width": 1092,
+              "height": 58.641,
+              "right": 1392,
+              "bottom": 570.641
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 675.641,
+              "top": 675.641,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 727.641
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "status-closed",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-status-closed-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "metrics": {
+        "state": "status-closed",
+        "url": "http://127.0.0.1:4491/status",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": false,
+          "emptyCardPresent": true,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 0
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": []
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "error",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-error-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "failedResponses": [
+        "500 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "error",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2948,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [
+          {
+            "id": "error-alert",
+            "label": "Editor error alert",
+            "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+            "rect": {
+              "x": 300,
+              "y": 512,
+              "top": 512,
+              "left": 300,
+              "width": 1092,
+              "height": 58.641,
+              "right": 1392,
+              "bottom": 570.641
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 675.641,
+              "top": 675.641,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 727.641
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "draft-existing",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-draft-existing-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "draft-existing",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2844,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกข้อมูลแล้ว บันทึกล่าสุด 27 ธ.ค. 2569 15:15 บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027 บันทึกร่างแล้ว",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 675,
+              "top": 675,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 727
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "editor",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-editor-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "editor",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3898,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 3438.484,
+              "top": 3438.484,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 3490.484
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "application-full",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-application-full-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "failedResponses": [
+        "409 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "application-full",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3977,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [
+          {
+            "id": "error-alert",
+            "label": "Editor error alert",
+            "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+            "rect": {
+              "x": 16,
+              "y": 392.484,
+              "top": 392.484,
+              "left": 16,
+              "width": 358,
+              "height": 58.641,
+              "right": 374,
+              "bottom": 451.125
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 610.125,
+              "top": 610.125,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 662.125
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "status-closed",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-status-closed-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "metrics": {
+        "state": "status-closed",
+        "url": "http://127.0.0.1:4491/status",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 844,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": false,
+          "emptyCardPresent": true,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 0
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": []
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "error",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-error-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "failedResponses": [
+        "500 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "error",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3977,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [
+          {
+            "id": "error-alert",
+            "label": "Editor error alert",
+            "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+            "rect": {
+              "x": 16,
+              "y": 392.484,
+              "top": 392.484,
+              "left": 16,
+              "width": 358,
+              "height": 58.641,
+              "right": 374,
+              "bottom": 451.125
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 610.125,
+              "top": 610.125,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 662.125
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "draft-existing",
+      "phase": "before",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-before-draft-existing-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "draft-existing",
+        "url": "http://127.0.0.1:4491/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3872,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกข้อมูลแล้ว บันทึกล่าสุด 27 ธ.ค. 2569 15:15 บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027 บันทึกร่างแล้ว",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 518.484,
+              "top": 518.484,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 570.484
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "editor",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-editor-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "editor",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2870,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 2645,
+              "top": 2645,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 2697
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "application-full",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-application-full-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "failedResponses": [
+        "409 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "application-full",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ใบสมัครเดิมยังทำต่อได้ตามปกติ ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น ออกจากระบบ ยังไม่มีการบันทึกข้อมูลหรือสร้างใบสมัครจากครั้งนี้",
+          "fullCardPresent": true,
+          "fullContext": "application-start",
+          "editorHeadingPresent": false,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": true,
+          "startNotePresent": true,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 0
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description",
+          "tabIndex": "-1"
+        },
+        "textTargets": [
+          {
+            "id": "full-eyebrow",
+            "label": "Full card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 672,
+              "y": 207.953,
+              "top": 207.953,
+              "left": 672,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 786.609,
+              "bottom": 230.344
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-title",
+            "label": "Full card headline",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 606,
+              "y": 260.156,
+              "top": 260.156,
+              "left": 606,
+              "width": 480,
+              "height": 45.891,
+              "right": 1086,
+              "bottom": 306.047
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-description",
+            "label": "Full card body",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 606,
+              "y": 314.047,
+              "top": 314.047,
+              "left": 606,
+              "width": 432,
+              "height": 27,
+              "right": 1038,
+              "bottom": 341.047
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full card guide title",
+            "text": "ใบสมัครเดิมยังทำต่อได้ตามปกติ",
+            "rect": {
+              "x": 655,
+              "y": 376.047,
+              "top": 376.047,
+              "left": 655,
+              "width": 414,
+              "height": 23.922,
+              "right": 1069,
+              "bottom": 399.969
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full card guide body",
+            "text": "ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น",
+            "rect": {
+              "x": 655,
+              "y": 401.969,
+              "top": 401.969,
+              "left": 655,
+              "width": 414,
+              "height": 45.875,
+              "right": 1069,
+              "bottom": 447.844
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-cta",
+            "label": "Full card CTA label",
+            "text": "ออกจากระบบ",
+            "rect": {
+              "x": 814.484,
+              "y": 498.641,
+              "top": 498.641,
+              "left": 814.484,
+              "width": 92.031,
+              "height": 22.391,
+              "right": 906.516,
+              "bottom": 521.031
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-note",
+            "label": "Full card note",
+            "text": "ยังไม่มีการบันทึกข้อมูลหรือสร้างใบสมัครจากครั้งนี้",
+            "rect": {
+              "x": 630,
+              "y": 558.219,
+              "top": 558.219,
+              "left": 630,
+              "width": 252.469,
+              "height": 21.25,
+              "right": 882.469,
+              "bottom": 579.469
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "ออกจากระบบ",
+            "href": null,
+            "rect": {
+              "x": 606,
+              "y": 480.844,
+              "top": 480.844,
+              "left": 606,
+              "width": 480,
+              "height": 54,
+              "right": 1086,
+              "bottom": 534.844
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "primaryButtons": 1,
+        "signOut": {
+          "emailVisible": true,
+          "loginHeading": false,
+          "fullGone": true
+        },
+        "signOutRequestsDelta": 1
+      }
+    },
+    {
+      "page": "application-start",
+      "scenario": "status-closed",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-closed-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "metrics": {
+        "state": "status-closed",
+        "url": "http://127.0.0.1:4492/status",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ใบสมัครเดิมยังทำต่อได้ตามปกติ ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น ออกจากระบบ ยังไม่มีใบสมัครที่เชื่อมกับบัญชีนี้",
+          "fullCardPresent": true,
+          "fullContext": "status",
+          "editorHeadingPresent": false,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": true,
+          "startNotePresent": false,
+          "statusNotePresent": true,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 0
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description",
+          "tabIndex": "-1"
+        },
+        "textTargets": [
+          {
+            "id": "full-eyebrow",
+            "label": "Full card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 672,
+              "y": 268.594,
+              "top": 268.594,
+              "left": 672,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 786.609,
+              "bottom": 290.984
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-title",
+            "label": "Full card headline",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 606,
+              "y": 320.797,
+              "top": 320.797,
+              "left": 606,
+              "width": 480,
+              "height": 45.891,
+              "right": 1086,
+              "bottom": 366.688
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-description",
+            "label": "Full card body",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 606,
+              "y": 374.688,
+              "top": 374.688,
+              "left": 606,
+              "width": 432,
+              "height": 27,
+              "right": 1038,
+              "bottom": 401.688
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full card guide title",
+            "text": "ใบสมัครเดิมยังทำต่อได้ตามปกติ",
+            "rect": {
+              "x": 655,
+              "y": 436.688,
+              "top": 436.688,
+              "left": 655,
+              "width": 414,
+              "height": 23.922,
+              "right": 1069,
+              "bottom": 460.609
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full card guide body",
+            "text": "ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น",
+            "rect": {
+              "x": 655,
+              "y": 462.609,
+              "top": 462.609,
+              "left": 655,
+              "width": 414,
+              "height": 45.875,
+              "right": 1069,
+              "bottom": 508.484
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-cta",
+            "label": "Full card CTA label",
+            "text": "ออกจากระบบ",
+            "rect": {
+              "x": 814.484,
+              "y": 559.281,
+              "top": 559.281,
+              "left": 814.484,
+              "width": 92.031,
+              "height": 22.391,
+              "right": 906.516,
+              "bottom": 581.672
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-note",
+            "label": "Full card note",
+            "text": "ยังไม่มีใบสมัครที่เชื่อมกับบัญชีนี้",
+            "rect": {
+              "x": 630,
+              "y": 618.859,
+              "top": 618.859,
+              "left": 630,
+              "width": 157.156,
+              "height": 21.25,
+              "right": 787.156,
+              "bottom": 640.109
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "ออกจากระบบ",
+            "href": null,
+            "rect": {
+              "x": 606,
+              "y": 541.484,
+              "top": 541.484,
+              "left": 606,
+              "width": 480,
+              "height": 54,
+              "right": 1086,
+              "bottom": 595.484
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "primaryButtons": 1,
+        "signOut": {
+          "emailVisible": true,
+          "loginHeading": false,
+          "fullGone": true
+        },
+        "signOutRequestsDelta": 1
+      }
+    },
+    {
+      "page": "application-start",
+      "scenario": "error",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-error-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "failedResponses": [
+        "500 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "error",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2948,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [
+          {
+            "id": "error-alert",
+            "label": "Editor error alert",
+            "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+            "rect": {
+              "x": 300,
+              "y": 512,
+              "top": 512,
+              "left": 300,
+              "width": 1092,
+              "height": 58.641,
+              "right": 1392,
+              "bottom": 570.641
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 675.641,
+              "top": 675.641,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 727.641
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "draft-existing",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-draft-existing-1440x900.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "draft-existing",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2844,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกข้อมูลแล้ว บันทึกล่าสุด 27 ธ.ค. 2569 15:15 บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027 บันทึกร่างแล้ว",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 1186.375,
+              "y": 675,
+              "top": 675,
+              "left": 1186.375,
+              "width": 172.625,
+              "height": 52,
+              "right": 1359,
+              "bottom": 727
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "editor",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-editor-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "editor",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3898,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 3438.484,
+              "top": 3438.484,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 3490.484
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "application-full",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-application-full-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "failedResponses": [
+        "409 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "application-full",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 928,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ใบสมัครเดิมยังทำต่อได้ตามปกติ ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น ออกจากระบบ ยังไม่มีการบันทึกข้อมูลหรือสร้างใบสมัครจากครั้งนี้",
+          "fullCardPresent": true,
+          "fullContext": "application-start",
+          "editorHeadingPresent": false,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": true,
+          "startNotePresent": true,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 0
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description",
+          "tabIndex": "-1"
+        },
+        "textTargets": [
+          {
+            "id": "full-eyebrow",
+            "label": "Full card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 102,
+              "y": 134.797,
+              "top": 134.797,
+              "left": 102,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 216.609,
+              "bottom": 157.188
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-title",
+            "label": "Full card headline",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 40,
+              "y": 183,
+              "top": 183,
+              "left": 40,
+              "width": 310,
+              "height": 40.5,
+              "right": 350,
+              "bottom": 223.5
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-description",
+            "label": "Full card body",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 40,
+              "y": 231.5,
+              "top": 231.5,
+              "left": 40,
+              "width": 310,
+              "height": 50.375,
+              "right": 350,
+              "bottom": 281.875
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full card guide title",
+            "text": "ใบสมัครเดิมยังทำต่อได้ตามปกติ",
+            "rect": {
+              "x": 85,
+              "y": 313.875,
+              "top": 313.875,
+              "left": 85,
+              "width": 250,
+              "height": 23.094,
+              "right": 335,
+              "bottom": 336.969
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full card guide body",
+            "text": "ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น",
+            "rect": {
+              "x": 85,
+              "y": 338.969,
+              "top": 338.969,
+              "left": 85,
+              "width": 250,
+              "height": 44.188,
+              "right": 335,
+              "bottom": 383.156
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-cta",
+            "label": "Full card CTA label",
+            "text": "ออกจากระบบ",
+            "rect": {
+              "x": 163.484,
+              "y": 428.953,
+              "top": 428.953,
+              "left": 163.484,
+              "width": 92.031,
+              "height": 22.391,
+              "right": 255.516,
+              "bottom": 451.344
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-note",
+            "label": "Full card note",
+            "text": "ยังไม่มีการบันทึกข้อมูลหรือสร้างใบสมัครจากครั้งนี้",
+            "rect": {
+              "x": 64,
+              "y": 473.156,
+              "top": 473.156,
+              "left": 64,
+              "width": 252.469,
+              "height": 21.25,
+              "right": 316.469,
+              "bottom": 494.406
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "ออกจากระบบ",
+            "href": null,
+            "rect": {
+              "x": 40,
+              "y": 411.156,
+              "top": 411.156,
+              "left": 40,
+              "width": 310,
+              "height": 54,
+              "right": 350,
+              "bottom": 465.156
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "primaryButtons": 1,
+        "signOut": {
+          "emailVisible": true,
+          "loginHeading": false,
+          "fullGone": true
+        },
+        "signOutRequestsDelta": 1
+      }
+    },
+    {
+      "page": "application-start",
+      "scenario": "status-closed",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-status-closed-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 0,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "metrics": {
+        "state": "status-closed",
+        "url": "http://127.0.0.1:4492/status",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1135,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ใบสมัครเดิมยังทำต่อได้ตามปกติ ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น ออกจากระบบ ยังไม่มีใบสมัครที่เชื่อมกับบัญชีนี้",
+          "fullCardPresent": true,
+          "fullContext": "status",
+          "editorHeadingPresent": false,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": true,
+          "startNotePresent": false,
+          "statusNotePresent": true,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 0
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description",
+          "tabIndex": "-1"
+        },
+        "textTargets": [
+          {
+            "id": "full-eyebrow",
+            "label": "Full card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 120,
+              "y": 293.422,
+              "top": 293.422,
+              "left": 120,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 234.609,
+              "bottom": 315.813
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-title",
+            "label": "Full card headline",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 58,
+              "y": 341.625,
+              "top": 341.625,
+              "left": 58,
+              "width": 274,
+              "height": 40.5,
+              "right": 332,
+              "bottom": 382.125
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-description",
+            "label": "Full card body",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 58,
+              "y": 390.125,
+              "top": 390.125,
+              "left": 58,
+              "width": 274,
+              "height": 50.375,
+              "right": 332,
+              "bottom": 440.5
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full card guide title",
+            "text": "ใบสมัครเดิมยังทำต่อได้ตามปกติ",
+            "rect": {
+              "x": 103,
+              "y": 472.5,
+              "top": 472.5,
+              "left": 103,
+              "width": 214,
+              "height": 23.094,
+              "right": 317,
+              "bottom": 495.594
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full card guide body",
+            "text": "ถ้าเคยเริ่มใบสมัครไว้ด้วยอีเมลอื่น ให้ออกจากระบบแล้วเข้าสู่ระบบด้วยอีเมลนั้น",
+            "rect": {
+              "x": 103,
+              "y": 497.594,
+              "top": 497.594,
+              "left": 103,
+              "width": 214,
+              "height": 44.188,
+              "right": 317,
+              "bottom": 541.781
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-cta",
+            "label": "Full card CTA label",
+            "text": "ออกจากระบบ",
+            "rect": {
+              "x": 163.484,
+              "y": 587.578,
+              "top": 587.578,
+              "left": 163.484,
+              "width": 92.031,
+              "height": 22.391,
+              "right": 255.516,
+              "bottom": 609.969
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-note",
+            "label": "Full card note",
+            "text": "ยังไม่มีใบสมัครที่เชื่อมกับบัญชีนี้",
+            "rect": {
+              "x": 82,
+              "y": 631.781,
+              "top": 631.781,
+              "left": 82,
+              "width": 157.156,
+              "height": 21.25,
+              "right": 239.156,
+              "bottom": 653.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "ออกจากระบบ",
+            "href": null,
+            "rect": {
+              "x": 58,
+              "y": 569.781,
+              "top": 569.781,
+              "left": 58,
+              "width": 274,
+              "height": 54,
+              "right": 332,
+              "bottom": 623.781
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "primaryButtons": 1,
+        "signOut": {
+          "emailVisible": true,
+          "loginHeading": false,
+          "fullGone": true
+        },
+        "signOutRequestsDelta": 1
+      }
+    },
+    {
+      "page": "application-start",
+      "scenario": "error",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-error-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "failedResponses": [
+        "500 POST /v1/registration/profile"
+      ],
+      "metrics": {
+        "state": "error",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3977,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ ยังไม่มีข้อมูลที่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [
+          {
+            "id": "error-alert",
+            "label": "Editor error alert",
+            "text": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+            "rect": {
+              "x": 16,
+              "y": 392.484,
+              "top": 392.484,
+              "left": 16,
+              "width": 358,
+              "height": 58.641,
+              "right": 374,
+              "bottom": 451.125
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          }
+        ],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 610.125,
+              "top": 610.125,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 662.125
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "application-start",
+      "scenario": "draft-existing",
+      "phase": "after",
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/application-start/thyc152-appstart-after-draft-existing-390x844.png",
+      "syntheticEmail": "synthetic.applicant152@example.test",
+      "profilePosts": 1,
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "POST /v1/registration/profile",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/status"
+      ],
+      "consoleErrors": [],
+      "failedResponses": [],
+      "metrics": {
+        "state": "draft-existing",
+        "url": "http://127.0.0.1:4492/",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3872,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "thai": true
+        },
+        "text": {
+          "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ยังไม่มีตัวเลือกในพื้นที่นี้ ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกข้อมูลแล้ว บันทึกล่าสุด 27 ธ.ค. 2569 15:15 บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027 บันทึกร่างแล้ว",
+          "fullCardPresent": false,
+          "fullContext": null,
+          "editorHeadingPresent": true,
+          "emptyCardPresent": false,
+          "errorAlertText": "",
+          "capacityNumberPresent": false,
+          "fullCopyPresent": false,
+          "startNotePresent": false,
+          "statusNotePresent": false,
+          "signOutVisibleCount": 1,
+          "editorSaveButtonsVisible": 2
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "ข้ามไปยังเนื้อหาYouth Challenge 2027ผู้สมัคร YC Camp 2027ผู้สมัคร YC Camp 2027ผู",
+          "describedBy": null,
+          "tabIndex": null
+        },
+        "textTargets": [],
+        "supports": [
+          {
+            "tag": "button",
+            "text": "บันทึกและถัดไป",
+            "href": null,
+            "rect": {
+              "x": 35,
+              "y": 518.484,
+              "top": 518.484,
+              "left": 35,
+              "width": 320,
+              "height": 52,
+              "right": 355,
+              "bottom": 570.484
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px"
+          }
+        ]
+      },
+      "interaction": {}
+    }
+  ]
+}
