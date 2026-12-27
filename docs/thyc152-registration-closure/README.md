@@ -1,9 +1,9 @@
 # THYC-152 Round 2 — registration closure Web + thaiyc.com evidence
 
 - **Card:** [THYC-152](https://thaiyc.atlassian.net/browse/THYC-152) · **Status:** Round 2 implemented and pushed for review · **not merged / not deployed / Jira not edited**
-- **Web repo:** `Thai-YC/registration-web` · branch `fix/thyc-152-registration-closure-web` · **Before (main)** `c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d` → **After (tested head)** `c2c663154a2cb11408dae466de00833c0f030362` · **PR:** {{PR_WEB}}
-- **Public repo:** `Thai-YC/thaiyc-website` · branch `fix/thyc-152-registration-closure-public` · **Before (main)** `09d768c3207303a113e0b87e9ed0c812400b30ee` → **After (tested head)** `e595392a0daee7bf758a659165634618bd869031` · **PR:** {{PR_PUBLIC}}
-- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at {{MIRROR_SHA}} · **Shared evidence:** `Shared/THYC-152/web-evidence/`
+- **Web repo:** `Thai-YC/registration-web` · branch `fix/thyc-152-registration-closure-web` · **Before (main)** `c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d` → **After (tested head)** `c2c663154a2cb11408dae466de00833c0f030362` · **PR:** https://github.com/Thai-YC/registration-web/pull/153
+- **Public repo:** `Thai-YC/thaiyc-website` · branch `fix/thyc-152-registration-closure-public` · **Before (main)** `09d768c3207303a113e0b87e9ed0c812400b30ee` → **After (tested head)** `e595392a0daee7bf758a659165634618bd869031` · **PR:** https://github.com/Thai-YC/thaiyc-website/pull/16
+- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at  (PNG URLs pinned) · **Shared evidence:** `Shared/THYC-152/web-evidence/`
 - **Design source:** frozen owner-approved package `Shared/THYC-152/design/owner-review-20261227/` (27 Dec 2026; Vera PASS). No copy or counts from the retired 19 Dec / `700` files.
 - **Scope:** real production builds + local synthetic API stub only. No production API/DB/email, no deploy, no Jira edits, no unrelated PRs, no changes to THYC-224/PR #152 or THYC-223/PR #151 worktrees.
 
