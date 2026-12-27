@@ -2135,7 +2135,7 @@
   },
   {
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "group": "core",
     "viewport": {
       "w": 1440,
@@ -2549,7 +2549,7 @@
   },
   {
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "group": "core",
     "viewport": {
       "w": 390,
@@ -2963,7 +2963,7 @@
   },
   {
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "group": "states-a",
     "viewport": {
       "w": 1440,
@@ -3291,7 +3291,7 @@
   },
   {
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "group": "states-a",
     "viewport": {
       "w": 390,
@@ -3619,7 +3619,7 @@
   },
   {
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "group": "states-b",
     "viewport": {
       "w": 1440,
@@ -3781,16 +3781,16 @@
           "text": "ออกจากระบบ",
           "rect": {
             "left": 63,
-            "top": 168,
+            "top": 166,
             "width": 92.03125,
             "height": 22.390625,
             "right": 155.03125,
-            "bottom": 190.390625
+            "bottom": 188.390625
           },
           "labelWrapperText": "ออกจากระบบ",
           "wrapperClassMatches": true,
           "wrapperDisplay": "flex",
-          "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+          "wrapperTransform": "none",
           "lineCount": 1
         },
         "icon": {
@@ -3804,7 +3804,7 @@
             "right": 55,
             "bottom": 186.6875
           },
-          "computedTransform": "matrix(1, 0, 0, 1, 0, -2)"
+          "computedTransform": "none"
         },
         "wrapperPresent": true,
         "wrapperTextEmpty": false,
@@ -3944,7 +3944,7 @@
   },
   {
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "group": "states-b",
     "viewport": {
       "w": 390,
@@ -4106,16 +4106,16 @@
           "text": "ออกจากระบบ",
           "rect": {
             "left": 63,
-            "top": 177.796875,
+            "top": 175.796875,
             "width": 92.03125,
             "height": 22.390625,
             "right": 155.03125,
-            "bottom": 200.1875
+            "bottom": 198.1875
           },
           "labelWrapperText": "ออกจากระบบ",
           "wrapperClassMatches": true,
           "wrapperDisplay": "flex",
-          "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+          "wrapperTransform": "none",
           "lineCount": 1
         },
         "icon": {
@@ -4129,7 +4129,7 @@
             "right": 55,
             "bottom": 196.484375
           },
-          "computedTransform": "matrix(1, 0, 0, 1, 0, -2)"
+          "computedTransform": "none"
         },
         "wrapperPresent": true,
         "wrapperTextEmpty": false,

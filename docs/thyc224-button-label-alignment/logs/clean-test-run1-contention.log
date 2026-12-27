@@ -1,0 +1,266 @@
+
+> registration-web@0.1.0 test /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2/clean-src
+> vitest run && node --test tooling/eslint/*.spec.mjs && node --test tooling/ux/*.spec.mjs
+
+
+ RUN  v5.0.2 /private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2/clean-src
+
+ ❯ src/modules/support/pages/ApplicantInboxPage/index.spec.tsx (4 tests | 1 failed) 1069ms
+   ❯ ApplicantInboxPage editorial (4)
+     × opens the modal from ?new=1 and keeps the draft when cancelled 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/modules/support/pages/ApplicantInboxPage/index.spec.tsx > ApplicantInboxPage editorial > opens the modal from ?new=1 and keeps the draft when cancelled
+AssertionError: expected <div role="dialog" …(5)>…(4)</div> to be null
+
+- Expected:
+null
+
++ Received:
+<div
+  aria-describedby="_r_b_"
+  aria-labelledby="_r_a_"
+  aria-modal="true"
+  class="_dialogPanel_339145 _dialog_lg_339145"
+  role="dialog"
+  tabindex="-1"
+>
+  <div
+    class="_dialogHeader_339145"
+  >
+    <h2
+      class="_dialogTitle_339145"
+      id="_r_a_"
+    >
+      เปิดคำถามใหม่
+    </h2>
+    <button
+      aria-label="ปิด"
+      class="_dialogClose_339145"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-x"
+        fill="none"
+        height="20"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="20"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M18 6 6 18"
+        />
+        <path
+          d="m6 6 12 12"
+        />
+      </svg>
+    </button>
+  </div>
+  <p
+    class="_dialogDescription_339145"
+    id="_r_b_"
+  >
+    เล่าเรื่องที่อยากถามให้ทีมงานทราบ รายละเอียดยิ่งชัด ทีมจะช่วยได้ไวขึ้น
+  </p>
+  <div
+    class="_dialogBody_339145"
+    data-dialog-body="true"
+  >
+    <form
+      class="_form_585b69"
+      novalidate=""
+    >
+      <div
+        class="_field_339145"
+      >
+        <label
+          class="_fieldLabel_339145"
+          for="support-subject"
+        >
+          หัวข้อคำถาม
+        </label>
+        <input
+          aria-describedby="support-subject-hint"
+          autocomplete="off"
+          class="_control_339145"
+          id="support-subject"
+          maxlength="300"
+          name="subject"
+          value=""
+        />
+        <p
+          class="_fieldHint_339145"
+          id="support-subject-hint"
+        >
+          5–100 ตัวอักษร · 0 / 100
+        </p>
+      </div>
+      <fieldset
+        class="_choiceCardGroup_6a876a"
+      >
+        <legend
+          class="_choiceCardLegend_6a876a"
+        >
+          เรื่องที่ถาม
+        </legend>
+        <div
+          class="_choiceCardGrid_6a876a"
+        >
+          <label
+            class="_choiceCard_6a876a"
+          >
+            <input
+              class="_choiceCardInput_6a876a"
+              name="support-category"
+              type="radio"
+              value="application"
+            />
+            <span
+              class="_choiceCardText_6a876a"
+            >
+              <span
+                class="_choiceCardTitle_6a876a"
+              >
+                การสมัคร
+              </span>
+            </span>
+          </label>
+          <label
+            class="_choiceCard_6a876a"
+          >
+            <input
+              class="_choiceCardInput_6a876a"
+              name="support-category"
+              type="radio"
+              value="payment"
+            />
+            <span
+              class="_choiceCardText_6a876a"
+            >
+              <span
+                class="_choiceCardTitle_6a876a"
+              >
+                การเงิน
+              </span>
+            </span>
+          </label>
+          <label
+            class="_choiceCard_6a876a"
+          >
+            <input
+              class="_choiceCardInput_6a876a"
+              name="support-category"
+              type="radio"
+              value="workshop"
+            />
+            <span
+              class="_choiceCardText_6a876a"
+            >
+              <span
+                class="_choiceCardTitle_6a876a"
+              >
+                Workshop
+              </span>
+            </span>
+          </label>
+          <label
+            class="_choiceCard_6a876a"
+          >
+            <input
+              class="_choiceCardInput_6a876a"
+              name="support-category"
+              type="radio"
+              value="general"
+            />
+            <span
+              class="_choiceCardText_6a876a"
+            >
+              <span
+                class="_choiceCardTitle_6a876a"
+              >
+                ทั่วไป
+              </span>
+            </span>
+          </label>
+        </div>
+      </fieldset>
+      <div
+        class="_field_339145"
+      >
+        <label
+          class="_fieldLabel_339145"
+          for="support-body"
+        >
+          รายละเอียด
+        </label>
+        <textarea
+          aria-describedby="support-body-hint"
+          class="_control_339145 _textarea_339145"
+          id="support-body"
+          maxlength="5000"
+          name="body"
+          placeholder="อธิบายรายละเอียดที่อยากถามทีมงาน"
+          rows="5"
+        />
+        <p
+          class="_fieldHint_339145"
+          id="support-body-hint"
+        >
+          1–2,000 ตัวอักษร · 0 / 2,000
+        </p>
+      </div>
+    </form>
+  </div>
+  <div
+    class="_dialogFooter_339145"
+  >
+    <button
+      class="_button_339145 _button_secondary_339145"
+      type="button"
+    >
+      <span
+        class="_buttonLabel_339145"
+      >
+        ยกเลิก
+      </span>
+    </button>
+    <button
+      class="_button_339145 _button_primary_339145"
+      type="button"
+    >
+      <span
+        class="_buttonLabel_339145"
+      >
+        ส่งคำถาม
+      </span>
+    </button>
+  </div>
+</div>
+
+ ❯ src/modules/support/pages/ApplicantInboxPage/index.spec.tsx:137:42
+    135|     expect(dialog).toBeTruthy();
+    136|     fireEvent.keyDown(document, { key: "Escape" });
+    137|     expect(screen.queryByRole("dialog")).toBeNull();
+       |                                          ^
+    138|     window.history.replaceState({}, "", "/messages");
+    139|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 112 passed (113)
+      Tests  1 failed | 1001 passed (1002)
+   Start at  11:51:06
+   Duration  24.12s (tests 55%, environment 31%, import 8%, transform 4%, worker 1%, setup 1%)
+
+Environment  jsdom was created 113 times · 62.14s total, 31% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+ ELIFECYCLE  Test failed. See above for more details.

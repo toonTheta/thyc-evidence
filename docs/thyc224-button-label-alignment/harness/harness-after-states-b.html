@@ -478,9 +478,11 @@
 .button[data-loading] { opacity: .88; }
 .buttonBlock { width: 100%; }
 .buttonLabel { display: inline-flex; align-items: center; gap: 8px; }
-/* Keep the legacy inline-flex layout for icon-in-children buttons; only the text moves. */
-.button .buttonLabel { transform: translateY(2px); }
-.button .buttonLabel > svg { transform: translateY(-2px); }
+/* Keep the legacy inline-flex layout for icon-in-children buttons; only primary/secondary text moves. */
+.button.button_primary .buttonLabel,
+.button.button_secondary .buttonLabel { transform: translateY(2px); }
+.button.button_primary .buttonLabel > svg,
+.button.button_secondary .buttonLabel > svg { transform: translateY(-2px); }
 .button svg { width: 19px; height: 19px; flex: 0 0 auto; }
 
 .spinner {
@@ -880,8 +882,10 @@
 .buttonLink:focus-visible { outline: var(--yc-component-focus-ring-width) solid var(--yc-component-focus-ring-color); outline-offset: var(--yc-component-focus-ring-offset); }
 .buttonLink svg { width: 19px; height: 19px; }
 .buttonLinkIcon { display: inline-flex; }
-.buttonLink .buttonLabel { display: inline-block; transform: translateY(2px); }
-.buttonLink .buttonLabel > svg { transform: translateY(-2px); }
+.buttonLink.buttonLink_primary .buttonLabel,
+.buttonLink.buttonLink_secondary .buttonLabel { display: inline-block; transform: translateY(2px); }
+.buttonLink.buttonLink_primary .buttonLabel > svg,
+.buttonLink.buttonLink_secondary .buttonLabel > svg { transform: translateY(-2px); }
 .buttonLink_primary { background: var(--yc-component-button-primary-bg); color: var(--yc-component-button-primary-ink); border-color: var(--yc-component-button-primary-border); box-shadow: var(--yc-component-button-primary-shadow); }
 .buttonLink_primary:hover { background: var(--yc-component-button-primary-bg-hover); box-shadow: var(--yc-component-button-primary-shadow-hover); transform: translate(-1px, -1px); }
 .buttonLink_primary:active { box-shadow: var(--yc-component-button-primary-shadow-active); transform: translate(2px, 2px); }

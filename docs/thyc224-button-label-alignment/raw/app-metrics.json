@@ -10,7 +10,7 @@
     "file": "thyc224-app-before-status-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4485/status",
+      "url": "http://127.0.0.1:4487/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -197,7 +197,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4485/status",
+      "url": "http://127.0.0.1:4487/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -393,7 +393,7 @@
     "file": "thyc224-app-before-editor-reference-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4485/",
+      "url": "http://127.0.0.1:4487/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -812,7 +812,7 @@
     "file": "thyc224-app-before-editor-actions-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4485/",
+      "url": "http://127.0.0.1:4487/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -1231,7 +1231,7 @@
     "file": "thyc224-app-before-status-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4485/status",
+      "url": "http://127.0.0.1:4487/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -1418,7 +1418,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4485/status",
+      "url": "http://127.0.0.1:4487/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -1614,7 +1614,7 @@
     "file": "thyc224-app-before-editor-reference-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4485/",
+      "url": "http://127.0.0.1:4487/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -2033,7 +2033,7 @@
     "file": "thyc224-app-before-editor-actions-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4485/",
+      "url": "http://127.0.0.1:4487/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -2444,7 +2444,7 @@
   {
     "scenario": "status",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -2452,7 +2452,7 @@
     "file": "thyc224-app-after-status-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4486/status",
+      "url": "http://127.0.0.1:4488/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2630,7 +2630,7 @@
   {
     "scenario": "status-loading",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -2639,7 +2639,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4486/status",
+      "url": "http://127.0.0.1:4488/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2827,7 +2827,7 @@
   {
     "scenario": "editor-reference",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -2835,7 +2835,7 @@
     "file": "thyc224-app-after-editor-reference-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4486/",
+      "url": "http://127.0.0.1:4488/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2883,15 +2883,15 @@
             "text": "ออกจากระบบ",
             "rect": {
               "left": 35,
-              "top": 838.25,
+              "top": 836.25,
               "width": 95.266,
               "height": 17.5,
               "right": 130.266,
-              "bottom": 855.75
+              "bottom": 853.75
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -2904,7 +2904,7 @@
               "bottom": 853
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
           }
         },
         {
@@ -2944,15 +2944,15 @@
             "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
             "rect": {
               "left": 313,
-              "top": 169.203,
+              "top": 167.203,
               "width": 122.328,
               "height": 36.391,
               "right": 435.328,
-              "bottom": 205.594
+              "bottom": 203.594
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -2994,15 +2994,15 @@
             "text": "2เลือก Workshopยังไม่เริ่ม",
             "rect": {
               "left": 776.469,
-              "top": 169.203,
+              "top": 167.203,
               "width": 136.953,
               "height": 36.391,
               "right": 913.422,
-              "bottom": 205.594
+              "bottom": 203.594
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -3044,15 +3044,15 @@
             "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
             "rect": {
               "left": 1239.938,
-              "top": 169.203,
+              "top": 167.203,
               "width": 139.063,
               "height": 36.391,
               "right": 1379,
-              "bottom": 205.594
+              "bottom": 203.594
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -3246,7 +3246,7 @@
   {
     "scenario": "editor-actions",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -3254,7 +3254,7 @@
     "file": "thyc224-app-after-editor-actions-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4486/",
+      "url": "http://127.0.0.1:4488/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -3302,15 +3302,15 @@
             "text": "ออกจากระบบ",
             "rect": {
               "left": 35,
-              "top": 838.25,
+              "top": 836.25,
               "width": 95.266,
               "height": 17.5,
               "right": 130.266,
-              "bottom": 855.75
+              "bottom": 853.75
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -3323,7 +3323,7 @@
               "bottom": 853
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
           }
         },
         {
@@ -3363,15 +3363,15 @@
             "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
             "rect": {
               "left": 313,
-              "top": -1889.797,
+              "top": -1891.797,
               "width": 122.328,
               "height": 36.391,
               "right": 435.328,
-              "bottom": -1853.406
+              "bottom": -1855.406
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -3413,15 +3413,15 @@
             "text": "2เลือก Workshopยังไม่เริ่ม",
             "rect": {
               "left": 776.469,
-              "top": -1889.797,
+              "top": -1891.797,
               "width": 136.953,
               "height": 36.391,
               "right": 913.422,
-              "bottom": -1853.406
+              "bottom": -1855.406
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -3463,15 +3463,15 @@
             "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
             "rect": {
               "left": 1239.938,
-              "top": -1889.797,
+              "top": -1891.797,
               "width": 139.063,
               "height": 36.391,
               "right": 1379,
-              "bottom": -1853.406
+              "bottom": -1855.406
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -3665,7 +3665,7 @@
   {
     "scenario": "status",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 390,
       "h": 844
@@ -3673,7 +3673,7 @@
     "file": "thyc224-app-after-status-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4486/status",
+      "url": "http://127.0.0.1:4488/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -3851,7 +3851,7 @@
   {
     "scenario": "status-loading",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 390,
       "h": 844
@@ -3860,7 +3860,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4486/status",
+      "url": "http://127.0.0.1:4488/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4048,7 +4048,7 @@
   {
     "scenario": "editor-reference",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 390,
       "h": 844
@@ -4056,7 +4056,7 @@
     "file": "thyc224-app-after-editor-reference-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4486/",
+      "url": "http://127.0.0.1:4488/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4104,15 +4104,15 @@
             "text": "ออกจากระบบ",
             "rect": {
               "left": 350,
-              "top": 22.5,
+              "top": 20.5,
               "width": 16,
               "height": 16,
               "right": 366,
-              "bottom": 38.5
+              "bottom": 36.5
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -4125,7 +4125,7 @@
               "bottom": 36.5
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
           }
         },
         {
@@ -4165,15 +4165,15 @@
             "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
             "rect": {
               "left": 28.125,
-              "top": 197.047,
+              "top": 195.047,
               "width": 89.75,
               "height": 26,
               "right": 117.875,
-              "bottom": 223.047
+              "bottom": 221.047
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -4215,15 +4215,15 @@
             "text": "2เลือก Workshopยังไม่เริ่ม",
             "rect": {
               "left": 145,
-              "top": 192.547,
+              "top": 190.547,
               "width": 100,
               "height": 35,
               "right": 245,
-              "bottom": 227.547
+              "bottom": 225.547
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -4265,15 +4265,15 @@
             "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
             "rect": {
               "left": 267,
-              "top": 192.547,
+              "top": 190.547,
               "width": 100,
               "height": 35,
               "right": 367,
-              "bottom": 227.547
+              "bottom": 225.547
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -4467,7 +4467,7 @@
   {
     "scenario": "editor-actions",
     "phase": "after",
-    "sha": "d312c6994d22cd85aa831ed46fc2d2af88ebd6f6",
+    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
     "viewport": {
       "w": 390,
       "h": 844
@@ -4475,7 +4475,7 @@
     "file": "thyc224-app-after-editor-actions-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4486/",
+      "url": "http://127.0.0.1:4488/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4523,15 +4523,15 @@
             "text": "ออกจากระบบ",
             "rect": {
               "left": 350,
-              "top": 22.5,
+              "top": 20.5,
               "width": 16,
               "height": 16,
               "right": 366,
-              "bottom": 38.5
+              "bottom": 36.5
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -4544,7 +4544,7 @@
               "bottom": 36.5
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
           }
         },
         {
@@ -4584,15 +4584,15 @@
             "text": "1ข้อมูลทั่วไปกำลังทำขั้นตอนนี้",
             "rect": {
               "left": 28.125,
-              "top": 78.5,
+              "top": 76.5,
               "width": 89.75,
               "height": 26,
               "right": 117.875,
-              "bottom": 104.5
+              "bottom": 102.5
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -4634,15 +4634,15 @@
             "text": "2เลือก Workshopยังไม่เริ่ม",
             "rect": {
               "left": 145,
-              "top": 74,
+              "top": 72,
               "width": 100,
               "height": 35,
               "right": 245,
-              "bottom": 109
+              "bottom": 107
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null
@@ -4684,15 +4684,15 @@
             "text": "3ใบเสร็จสมัครค่ายยังไม่เริ่ม",
             "rect": {
               "left": 267,
-              "top": 74,
+              "top": 72,
               "width": 100,
               "height": 35,
               "right": 367,
-              "bottom": 109
+              "bottom": 107
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": null

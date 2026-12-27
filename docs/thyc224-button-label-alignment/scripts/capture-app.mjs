@@ -1,12 +1,12 @@
 import fs from 'node:fs';
 import { chromium } from '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-web/node_modules/.pnpm/playwright@1.65.1/node_modules/playwright/index.mjs';
 
-const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r1';
-const API = 'http://127.0.0.1:18781';
-const BASE_BEFORE = 'http://127.0.0.1:4485';
-const BASE_AFTER = 'http://127.0.0.1:4486';
+const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2';
+const API = 'http://127.0.0.1:18782';
+const BASE_BEFORE = 'http://127.0.0.1:4487';
+const BASE_AFTER = 'http://127.0.0.1:4488';
 const BEFORE_SHA = '2c6137cbc1cf2a8c925a076608a09b087c734805';
-const AFTER_SHA = 'd312c6994d22cd85aa831ed46fc2d2af88ebd6f6';
+const AFTER_SHA = '960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b';
 const VIEWS = [{ w: 1440, h: 900 }, { w: 390, h: 844 }];
 
 async function control(body) {

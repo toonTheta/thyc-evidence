@@ -2,12 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-web/node_modules/.pnpm/playwright@1.65.1/node_modules/playwright/index.mjs';
 
-const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r1';
+const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2';
 const AFTER = '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-web';
 const BEFORE = '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-before';
 const FONT = `${AFTER}/public/yc27/IBMPlexSansThai-Bold.ttf`;
 const BEFORE_SHA = '2c6137cbc1cf2a8c925a076608a09b087c734805';
-const AFTER_SHA = 'd312c6994d22cd85aa831ed46fc2d2af88ebd6f6';
+const AFTER_SHA = '960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b';
 const VIEWS = [{ w: 1440, h: 700 }, { w: 390, h: 700 }];
 
 const chevron = `<svg class="measure-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`;

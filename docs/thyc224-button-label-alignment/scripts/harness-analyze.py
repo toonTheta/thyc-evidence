@@ -1,7 +1,7 @@
 import json, math, os
 from PIL import Image
 
-T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r1'
+T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2'
 raw = json.load(open(f'{T}/harness/raw-metrics.json'))
 DPR = 3
 
