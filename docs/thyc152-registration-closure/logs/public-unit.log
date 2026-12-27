@@ -1,0 +1,13 @@
+
+> thaiyc-website@0.1.0 test:unit
+> vitest run
+
+
+ RUN  v5.1.2 /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc152-public
+
+
+ Test Files  4 passed (4)
+      Tests  13 passed (13)
+   Start at  14:02:20
+   Duration  157ms (transform 38%, tests 33%, import 22%, worker 7%)
+

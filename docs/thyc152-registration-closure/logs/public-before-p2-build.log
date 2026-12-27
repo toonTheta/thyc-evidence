@@ -1,0 +1,25 @@
+
+> thaiyc-website@0.1.0 build
+> astro build
+
+14:03:26 [types] Generated 40ms
+14:03:26 [build] output: "static"
+14:03:26 [build] mode: "static"
+14:03:26 [build] directory: /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc152-before-public/dist/
+14:03:26 [build] Collecting build info...
+14:03:26 [build] ✓ Completed in 51ms.
+14:03:26 [build] Building static entrypoints...
+14:03:26 [vite] ✓ built in 174ms
+14:03:26 [vite] ✓ built in 13ms
+14:03:26 [build] Rearranging server assets...
+
+ generating static routes 
+14:03:26   ├─ /404.html (+14ms) 
+14:03:26   ├─ /register/index.html (+9ms) 
+14:03:26   ├─ /robots.txt (+2ms) 
+14:03:26   ├─ /index.html (+3ms) 
+14:03:26 ✓ Completed in 36ms.
+
+14:03:26 [build] ✓ Completed in 255ms.
+14:03:26 [build] 3 page(s) built in 310ms
+14:03:26 [build] Complete!

@@ -1,0 +1,312 @@
+{
+  "register": {
+    "captures": 20,
+    "min_contrast_ratio": 4.45,
+    "min_contrast_pair": "#75706E on #F8F4EC",
+    "min_contrast_where": "Primary button label",
+    "min_touch_height_css": 44,
+    "min_touch_text": "Youth Challenge 2027",
+    "all_contrast_pass_aa": false,
+    "all_touch_pass_44": true,
+    "horizontal_overflow_views": []
+  },
+  "public": {
+    "captures": 32,
+    "min_contrast_ratio": 5.39,
+    "min_contrast_pair": "#A84400 on #FFF1D7",
+    "min_contrast_where": "P3 status line",
+    "min_touch_height_css": 44,
+    "min_touch_text": "รู้จักค่าย YC",
+    "all_contrast_pass_aa": true,
+    "all_touch_pass_44": true,
+    "horizontal_overflow_views": []
+  }
+}
+
+Register after details:
+after-normal-1440 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 34px
+   card-description #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12.5px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 247.609 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 157.5 44 pixel None pass True
+   touch input you@example.com dom 511.203 46 pixel None pass True
+   touch button รับ OTP ทางอีเมล dom 511.203 52 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 511.0, 'height_css': 52.0} pass True
+after-loading-1440 min 5.87 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 34px
+   card-description #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12.5px
+   primary-label #625D5B on #F8F3EA = 5.87 css #625D5B size 16px
+   touch a Youth Challenge 2027 dom 247.609 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 157.5 44 pixel None pass True
+   touch input you@example.com dom 511.203 46 pixel None pass True
+   touch button Sending… dom 511.203 52 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 511.0, 'height_css': 52.0} pass True
+after-full-1440 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 34px
+   card-description #3A3330 on #FFFFFF = 12.38 css #3A3330 size 15px
+   full-guide-title #74460A on #FFF1D7 = 7.17 css #74460A size 14.5px
+   full-guide-body #74460A on #FFF1D7 = 7.17 css #74460A size 13.5px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12.5px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 247.609 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 157.5 44 pixel None pass True
+   touch button ใช้อีเมลอื่น dom 511.203 52 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 511.0, 'height_css': 52.0} pass True
+after-error-1440 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 34px
+   card-description #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12.5px
+   error-alert #96241B on #FDECE9 = 7.15 css #96241B size 14.5px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 247.609 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 157.5 44 pixel None pass True
+   touch input you@example.com dom 511.203 46 pixel None pass True
+   touch button รับ OTP ทางอีเมล dom 511.203 52 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 511.0, 'height_css': 52.0} pass True
+after-full-verify-1440 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 34px
+   card-description #3A3330 on #FFFFFF = 12.38 css #3A3330 size 15px
+   full-guide-title #74460A on #FFF1D7 = 7.17 css #74460A size 14.5px
+   full-guide-body #74460A on #FFF1D7 = 7.17 css #74460A size 13.5px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 247.609 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 157.5 44 pixel None pass True
+   touch button ใช้อีเมลอื่น dom 532 52 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 532.0, 'height_css': 52.0} pass True
+after-normal-390 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 30px
+   card-description #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 60 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 133.484 44 pixel None pass True
+   touch input you@example.com dom 326 46 pixel None pass True
+   touch button รับ OTP ทางอีเมล dom 326 54 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 326.0, 'height_css': 54.0} pass True
+after-loading-390 min 5.87 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 30px
+   card-description #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12px
+   primary-label #625D5B on #F8F3EA = 5.87 css #625D5B size 16px
+   touch a Youth Challenge 2027 dom 60 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 133.484 44 pixel None pass True
+   touch input you@example.com dom 326 46 pixel None pass True
+   touch button Sending… dom 326 54 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 326.0, 'height_css': 54.0} pass True
+after-full-390 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 30px
+   card-description #3A3330 on #FFFFFF = 12.38 css #3A3330 size 14px
+   full-guide-title #74460A on #FFF1D7 = 7.17 css #74460A size 14px
+   full-guide-body #74460A on #FFF1D7 = 7.17 css #74460A size 13px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 60 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 133.484 44 pixel None pass True
+   touch button ใช้อีเมลอื่น dom 326 54 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 326.0, 'height_css': 54.0} pass True
+after-error-390 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 30px
+   card-description #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   full-note #625D5B on #FFFFFF = 6.49 css #625D5B size 12px
+   error-alert #96241B on #FDECE9 = 7.15 css #96241B size 14.5px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 60 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 133.484 44 pixel None pass True
+   touch input you@example.com dom 326 46 pixel None pass True
+   touch button รับ OTP ทางอีเมล dom 326 54 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 326.0, 'height_css': 54.0} pass True
+after-full-verify-390 min 5.57 touch 44 aa True 44 True
+   card-eyebrow #A84400 on #FFFFFF = 6.01 css #A84400 size 14px
+   card-title #222021 on #FFFFFF = 16.2 css #222021 size 30px
+   card-description #3A3330 on #FFFFFF = 12.38 css #3A3330 size 14px
+   full-guide-title #74460A on #FFF1D7 = 7.17 css #74460A size 14px
+   full-guide-body #74460A on #FFF1D7 = 7.17 css #74460A size 13px
+   primary-label #221F20 on #EC752E = 5.57 css #222021 size 16px
+   touch a Youth Challenge 2027 dom 60 44 pixel None pass True
+   touch a คำถามที่พบบ่อย dom 133.484 44 pixel None pass True
+   touch button ใช้อีเมลอื่น dom 322 54 pixel {'method': 'solid-fill pixel bbox + authored border', 'width_css': 322.0, 'height_css': 54.0} pass True
+
+Public after details:
+after-P1-closed-1440 min 5.45 touch 44 aa True 44 True
+   p1-status #555555 on #FAF9F6 = 7.08 css #555555 size 21px
+   p1-pill #222021 on #FCA805 = 8.29 css #222021 size 17px
+   p1-cta #FFFFFF on #171717 = 17.93 css #FFFFFF size 18px
+   p1-member #211F20 on #FAF9F6 = 15.56 css #222021 size 15px
+   p1-note #666666 on #FAF9F6 = 5.45 css #666666 size 15px
+   touch a รู้จักค่าย YC dom 224 54 pass True
+   touch a สำหรับสมาชิกเดิม เข้าสู่ระบบ dom 197.344 44 pass True
+after-P1-fallback-1440 min 7.08 touch 44 aa True 44 True
+   p1-status #555555 on #FAF9F6 = 7.08 css #555555 size 21px
+   p1-pill #222021 on #FFF1D7 = 14.51 css #222021 size 17px
+   p1-cta #FFFFFF on #171717 = 17.93 css #FFFFFF size 18px
+   p1-member #211F20 on #FAF9F6 = 15.56 css #222021 size 15px
+   touch a รู้จักค่าย YC dom 224 54 pass True
+   touch a สำหรับสมาชิกเดิม เข้าสู่ระบบ dom 197.344 44 pass True
+after-P2-closed-1440 min 5.81 touch 44 aa True 44 True
+   p2-hero-pill #222021 on #FCA805 = 8.29 css #222021 size 16px
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 38px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-box-title #222021 on #FFF1D7 = 14.51 css #222021 size 14px
+   p2-box-body #625D5B on #FFF1D7 = 5.81 css #625D5B size 13px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 272 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P2-fallback-1440 min 6.49 touch 44 aa True 44 True
+   p2-hero-pill #222021 on #FFF1D7 = 14.51 css #222021 size 16px
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 38px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 272 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P2-section-closed-1440 min 5.81 touch 44 aa True 44 True
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 38px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-box-title #222021 on #FFF1D7 = 14.51 css #222021 size 14px
+   p2-box-body #625D5B on #FFF1D7 = 5.81 css #625D5B size 13px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 272 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P2-section-fallback-1440 min 6.49 touch 44 aa True 44 True
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 38px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 272 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P3-closed-1440 min 5.39 touch 44 aa True 44 True
+   p3-status #A84400 on #FFF1D7 = 5.39 css #A84400 size 16px
+   p3-heading #222021 on #FFF1D7 = 14.51 css #222021 size 54px
+   p3-description #222021 on #FFF1D7 = 14.51 css #222021 size 20px
+   p3-note #625D5B on #FFF8EC = 6.15 css #625D5B size 15px
+   p3-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p3-info-link #222021 on #FFF1D7 = 14.51 css #222021 size 18px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 240 48 pass True
+   touch a รู้จักค่าย YC dom 87.234 44 pass True
+after-P3-fallback-1440 min 5.39 touch 44 aa True 44 True
+   p3-status #A84400 on #FFF1D7 = 5.39 css #A84400 size 16px
+   p3-heading #222021 on #FFF1D7 = 14.51 css #222021 size 54px
+   p3-description #222021 on #FFF1D7 = 14.51 css #222021 size 20px
+   p3-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p3-info-link #222021 on #FFF1D7 = 14.51 css #222021 size 18px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 240 48 pass True
+   touch a รู้จักค่าย YC dom 87.234 44 pass True
+after-P1-closed-390 min 5.45 touch 44 aa True 44 True
+   p1-status #555555 on #FAF9F6 = 7.08 css #555555 size 16px
+   p1-pill #222021 on #FCA805 = 8.29 css #222021 size 17px
+   p1-cta #FFFFFF on #171717 = 17.93 css #FFFFFF size 16px
+   p1-member #222021 on #FAF9F6 = 15.38 css #222021 size 15px
+   p1-note #666666 on #FAF9F6 = 5.45 css #666666 size 13px
+   touch a รู้จักค่าย YC dom 206 52 pass True
+   touch a สำหรับสมาชิกเดิม เข้าสู่ระบบ dom 197.344 44 pass True
+after-P1-fallback-390 min 7.08 touch 44 aa True 44 True
+   p1-status #555555 on #FAF9F6 = 7.08 css #555555 size 16px
+   p1-pill #222021 on #FFF1D7 = 14.51 css #222021 size 17px
+   p1-cta #FFFFFF on #171717 = 17.93 css #FFFFFF size 16px
+   p1-member #211F20 on #FAF9F6 = 15.56 css #222021 size 15px
+   touch a รู้จักค่าย YC dom 206 52 pass True
+   touch a สำหรับสมาชิกเดิม เข้าสู่ระบบ dom 197.344 44 pass True
+after-P2-closed-390 min 5.81 touch 44 aa True 44 True
+   p2-hero-pill #222021 on #FCA805 = 8.29 css #222021 size 16px
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 29px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-box-title #222021 on #FFF1D7 = 14.51 css #222021 size 14px
+   p2-box-body #625D5B on #FFF1D7 = 5.81 css #625D5B size 13px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 350 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P2-fallback-390 min 6.49 touch 44 aa True 44 True
+   p2-hero-pill #222021 on #FFF1D7 = 14.51 css #222021 size 16px
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 29px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 350 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P2-section-closed-390 min 5.81 touch 44 aa True 44 True
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 29px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-box-title #222021 on #FFF1D7 = 14.51 css #222021 size 14px
+   p2-box-body #625D5B on #FFF1D7 = 5.81 css #625D5B size 13px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 350 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P2-section-fallback-390 min 6.49 touch 44 aa True 44 True
+   p2-heading #222021 on #FFFFFF = 16.2 css #222021 size 29px
+   p2-section-note-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-section-note-2 #625D5B on #FFFFFF = 6.49 css #625D5B size 15px
+   p2-h3-1 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-h3-2 #222021 on #FFFFFF = 16.2 css #222021 size 22px
+   p2-body-1 #625D5B on #FFFFFF = 6.49 css #625D5B size 14px
+   p2-body-3 #222021 on #FFFFFF = 16.2 css #222021 size 16px
+   p2-body-4 #222021 on #FFFFFF = 16.2 css #625D5B size 14px
+   p2-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p2-help #222021 on #FFFFFF = 16.2 css #222021 size 14px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 350 48 pass True
+   touch a มีคำถาม? ดูคำถามที่พบบ่อย dom 157.719 44 pass True
+after-P3-closed-390 min 5.39 touch 44 aa True 44 True
+   p3-status #A84400 on #FFF1D7 = 5.39 css #A84400 size 14px
+   p3-heading #222021 on #FFF1D7 = 14.51 css #222021 size 35px
+   p3-description #222021 on #FFF1D7 = 14.51 css #222021 size 17px
+   p3-note #625D5B on #FFF8EC = 6.15 css #625D5B size 14px
+   p3-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p3-info-link #222021 on #FFF1D7 = 14.51 css #222021 size 18px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 240 48 pass True
+   touch a รู้จักค่าย YC dom 87.234 44 pass True
+after-P3-fallback-390 min 5.39 touch 44 aa True 44 True
+   p3-status #A84400 on #FFF1D7 = 5.39 css #A84400 size 14px
+   p3-heading #222021 on #FFF1D7 = 14.51 css #222021 size 35px
+   p3-description #222021 on #FFF1D7 = 14.51 css #222021 size 17px
+   p3-cta #FFFFFF on #222021 = 16.2 css #FFFFFF size 15px
+   p3-info-link #222021 on #FFF1D7 = 14.51 css #222021 size 18px
+   touch a เข้าสู่ระบบสำหรับสมาชิกเดิม dom 240 48 pass True
+   touch a รู้จักค่าย YC dom 87.234 44 pass True

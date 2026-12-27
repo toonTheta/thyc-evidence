@@ -1,0 +1,11 @@
+
+> thaiyc-website@0.1.0 check
+> astro check
+
+14:02:21 [types] Generated 32ms
+14:02:21 [check] Getting diagnostics for Astro files in /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc152-public...
+Result (38 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+

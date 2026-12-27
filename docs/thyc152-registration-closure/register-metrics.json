@@ -1,0 +1,5599 @@
+{
+  "generatedAt": "2026-12-27T07:17:02.523Z",
+  "captures": [
+    {
+      "page": "register",
+      "scenario": "normal",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-normal-1440x900.png",
+      "syntheticEmail": "",
+      "requests": [
+        "POST /v1/auth/refresh"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "normal",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 195.953,
+              "top": 195.953,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 218.344
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 228.344,
+              "top": 228.344,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 320.125
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 328.125,
+              "top": 328.125,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 355.125
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 580.297,
+              "top": 580.297,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 601.547
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 1061.641,
+              "y": 523.719,
+              "top": 523.719,
+              "left": 1061.641,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 1180.141,
+              "bottom": 546.109
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "email",
+          "text": "",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 403.922,
+              "top": 403.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 449.922
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 506.922,
+              "top": 506.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 558.922
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": ""
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "loading",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-loading-1440x900.png",
+      "syntheticEmail": "synthetic.loading152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "loading",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 195.953,
+              "top": 195.953,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 218.344
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 228.344,
+              "top": 228.344,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 320.125
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 328.125,
+              "top": 328.125,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 355.125
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 580.297,
+              "top": 580.297,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 601.547
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "Sending…",
+            "rect": {
+              "x": 1082.578,
+              "y": 523.719,
+              "top": 523.719,
+              "left": 1082.578,
+              "width": 75.641,
+              "height": 22.391,
+              "right": 1158.219,
+              "bottom": 546.109
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ Sending… ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.loading152@example.test",
+          "disabled": true
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 403.922,
+              "top": 403.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 449.922
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "Sending…",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 506.922,
+              "top": 506.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 558.922
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "0.88",
+            "dataLoading": "true",
+            "disabled": true,
+            "labelText": "Sending…"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "full",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-full-1440x900.png",
+      "syntheticEmail": "synthetic.new152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "full",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 169,
+              "top": 169,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 191.391
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 201.391,
+              "top": 201.391,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 293.172
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 301.172,
+              "top": 301.172,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 328.172
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 625.984,
+              "top": 625.984,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 647.234
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง",
+            "rect": {
+              "x": 850.797,
+              "y": 479.969,
+              "top": 479.969,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 58.641,
+              "right": 1362,
+              "bottom": 538.609
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 1061.641,
+              "y": 569.406,
+              "top": 569.406,
+              "left": 1061.641,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 1180.141,
+              "bottom": 591.797
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.new152@example.test",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 376.969,
+              "top": 376.969,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 422.969
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 552.609,
+              "top": 552.609,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 604.609
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "error",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-error-1440x900.png",
+      "syntheticEmail": "synthetic.error152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "error",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 169,
+              "top": 169,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 191.391
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 201.391,
+              "top": 201.391,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 293.172
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 301.172,
+              "top": 301.172,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 328.172
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 625.984,
+              "top": 625.984,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 647.234
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+            "rect": {
+              "x": 850.797,
+              "y": 479.969,
+              "top": 479.969,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 58.641,
+              "right": 1362,
+              "bottom": 538.609
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 1061.641,
+              "y": 569.406,
+              "top": 569.406,
+              "left": 1061.641,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 1180.141,
+              "bottom": 591.797
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.error152@example.test",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 376.969,
+              "top": 376.969,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 422.969
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 552.609,
+              "top": 552.609,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 604.609
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": "synthetic.error152@example.test"
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "full-verify",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-full-verify-1440x900.png",
+      "syntheticEmail": "synthetic.verify152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request",
+        "POST /v1/auth/otp/verify"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "full-verify",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 940,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "รหัสใช้ได้ครั้งเดียวและมีเวลาหมดอายุ กรุณาอย่าแชร์รหัสให้ผู้อื่น",
+            "rect": {
+              "x": 571.516,
+              "y": 749.078,
+              "top": 749.078,
+              "left": 571.516,
+              "width": 320.969,
+              "height": 21.25,
+              "right": 892.484,
+              "bottom": 770.328
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง",
+            "rect": {
+              "x": 527,
+              "y": 461.578,
+              "top": 461.578,
+              "left": 527,
+              "width": 386,
+              "height": 20.797,
+              "right": 913,
+              "bottom": 482.375
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "ยืนยันและเข้าสู่ระบบ",
+            "rect": {
+              "x": 667.922,
+              "y": 546.109,
+              "top": 546.109,
+              "left": 667.922,
+              "width": 133.156,
+              "height": 22.391,
+              "right": 801.078,
+              "bottom": 568.5
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย ยืนยันอีเมล · ขั้นตอนเดียว กรอกรหัส OTP เราส่งรหัส 6 หลักไปที่ synthetic.verify152@example.test ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk รหัสยืนยัน เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง รหัสจะหมดอายุใน 9:56 นาที ยืนยันและเข้าสู่ระบบ ใช้อีเมลอื่น ไม่ได้รับอีเมล? ส่งรหัสอีกครั้งใน 56 วินาที รหัสใช้ได้ครั้งเดียวและมีเวลาหมดอายุ กรุณาอย่าแชร์รหัสให้ผู้อื่น Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยยืนยันอีเมล · ขั้นตอนเดียวกรอกรหัส OTPเราส่งรห",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": null,
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "otp",
+            "text": "",
+            "href": null,
+            "rect": {
+              "x": 527,
+              "y": 393.578,
+              "top": 393.578,
+              "left": 527,
+              "width": 426,
+              "height": 60,
+              "right": 953,
+              "bottom": 453.578
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ยืนยันและเข้าสู่ระบบ",
+            "href": null,
+            "rect": {
+              "x": 454,
+              "y": 529.313,
+              "top": 529.313,
+              "left": 454,
+              "width": 532,
+              "height": 52,
+              "right": 986,
+              "bottom": 581.313
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": "ยืนยันและเข้าสู่ระบบ"
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ใช้อีเมลอื่น",
+            "href": null,
+            "rect": {
+              "x": 655.656,
+              "y": 595.313,
+              "top": 595.313,
+              "left": 655.656,
+              "width": 128.688,
+              "height": 46.391,
+              "right": 784.344,
+              "bottom": 641.703
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(168, 68, 0)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "ใช้อีเมลอื่น"
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ส่งรหัสอีกครั้งใน 56 วินาที",
+            "href": null,
+            "rect": {
+              "x": 677.531,
+              "y": 683.703,
+              "top": 683.703,
+              "left": 677.531,
+              "width": 167.422,
+              "height": 44,
+              "right": 844.953,
+              "bottom": 727.703
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": "ส่งรหัสอีกครั้งใน 56 วินาที"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "normal",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-normal-390x844.png",
+      "syntheticEmail": "",
+      "requests": [
+        "POST /v1/auth/refresh"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "normal",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1015,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 844.828,
+              "top": 844.828,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 865.219
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 150.25,
+              "y": 798.625,
+              "top": 798.625,
+              "left": 150.25,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 268.75,
+              "bottom": 821.016
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "email",
+          "text": "",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 834.828
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": ""
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "loading",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-loading-390x844.png",
+      "syntheticEmail": "synthetic.loading152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "loading",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1015,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 844.828,
+              "top": 844.828,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 865.219
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "Sending…",
+            "rect": {
+              "x": 171.172,
+              "y": 798.625,
+              "top": 798.625,
+              "left": 171.172,
+              "width": 75.641,
+              "height": 22.391,
+              "right": 246.813,
+              "bottom": 821.016
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ Sending… ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.loading152@example.test",
+          "disabled": true
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "Sending…",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 834.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "0.88",
+            "dataLoading": "true",
+            "disabled": true,
+            "labelText": "Sending…"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "full",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-full-390x844.png",
+      "syntheticEmail": "synthetic.new152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "full",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1087,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 917.469,
+              "top": 917.469,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 937.859
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง",
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 58.641,
+              "right": 358,
+              "bottom": 839.469
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 150.25,
+              "y": 871.266,
+              "top": 871.266,
+              "left": 150.25,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 268.75,
+              "bottom": 893.656
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.new152@example.test",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 853.469,
+              "top": 853.469,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 907.469
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "error",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-error-390x844.png",
+      "syntheticEmail": "synthetic.error152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "error",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1087,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 917.469,
+              "top": 917.469,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 937.859
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 58.641,
+              "right": 358,
+              "bottom": 839.469
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 150.25,
+              "y": 871.266,
+              "top": 871.266,
+              "left": 150.25,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 268.75,
+              "bottom": 893.656
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.error152@example.test",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 853.469,
+              "top": 853.469,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 907.469
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": "synthetic.error152@example.test"
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "full-verify",
+      "phase": "before",
+      "sha": "c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-before-full-verify-390x844.png",
+      "syntheticEmail": "synthetic.verify152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request",
+        "POST /v1/auth/otp/verify"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "state": "full-verify",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 874,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "รหัสใช้ได้ครั้งเดียวและมีเวลาหมดอายุ กรุณาอย่าแชร์รหัสให้ผู้อื่น",
+            "rect": {
+              "x": 58,
+              "y": 703.609,
+              "top": 703.609,
+              "left": 58,
+              "width": 298,
+              "height": 40.781,
+              "right": 356,
+              "bottom": 744.391
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง",
+            "rect": {
+              "x": 48,
+              "y": 407.875,
+              "top": 407.875,
+              "left": 48,
+              "width": 294,
+              "height": 20.797,
+              "right": 342,
+              "bottom": 428.672
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "ยืนยันและเข้าสู่ระบบ",
+            "rect": {
+              "x": 142.922,
+              "y": 493.406,
+              "top": 493.406,
+              "left": 142.922,
+              "width": 133.156,
+              "height": 22.391,
+              "right": 276.078,
+              "bottom": 515.797
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย ยืนยันอีเมล · ขั้นตอนเดียว กรอกรหัส OTP เราส่งรหัส 6 หลักไปที่ synthetic.verify152@example.test ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk รหัสยืนยัน เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง รหัสจะหมดอายุใน 9:56 นาที ยืนยันและเข้าสู่ระบบ ใช้อีเมลอื่น ไม่ได้รับอีเมล? ส่งรหัสอีกครั้งใน 56 วินาที รหัสใช้ได้ครั้งเดียวและมีเวลาหมดอายุ กรุณาอย่าแชร์รหัสให้ผู้อื่น Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยยืนยันอีเมล · ขั้นตอนเดียวกรอกรหัส OTPเราส่งรห",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": null,
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "otp",
+            "text": "",
+            "href": null,
+            "rect": {
+              "x": 48,
+              "y": 349.875,
+              "top": 349.875,
+              "left": 48,
+              "width": 334,
+              "height": 50,
+              "right": 382,
+              "bottom": 399.875
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ยืนยันและเข้าสู่ระบบ",
+            "href": null,
+            "rect": {
+              "x": 34,
+              "y": 475.609,
+              "top": 475.609,
+              "left": 34,
+              "width": 322,
+              "height": 54,
+              "right": 356,
+              "bottom": 529.609
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": "ยืนยันและเข้าสู่ระบบ"
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ใช้อีเมลอื่น",
+            "href": null,
+            "rect": {
+              "x": 130.656,
+              "y": 543.609,
+              "top": 543.609,
+              "left": 130.656,
+              "width": 128.688,
+              "height": 54,
+              "right": 259.344,
+              "bottom": 597.609
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(168, 68, 0)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "ใช้อีเมลอื่น"
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ส่งรหัสอีกครั้งใน 56 วินาที",
+            "href": null,
+            "rect": {
+              "x": 152.531,
+              "y": 639.609,
+              "top": 639.609,
+              "left": 152.531,
+              "width": 167.422,
+              "height": 54,
+              "right": 319.953,
+              "bottom": 693.609
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": "ส่งรหัสอีกครั้งใน 56 วินาที"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "normal",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-normal-1440x900.png",
+      "syntheticEmail": "",
+      "requests": [
+        "POST /v1/auth/refresh"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "normal",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 195.953,
+              "top": 195.953,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 218.344
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 228.344,
+              "top": 228.344,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 320.125
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 328.125,
+              "top": 328.125,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 355.125
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 580.297,
+              "top": 580.297,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 601.547
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 1061.641,
+              "y": 523.719,
+              "top": 523.719,
+              "left": 1061.641,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 1180.141,
+              "bottom": 546.109
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "email",
+          "text": "",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 403.922,
+              "top": 403.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 449.922
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 506.922,
+              "top": 506.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 558.922
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": ""
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "loading",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-loading-1440x900.png",
+      "syntheticEmail": "synthetic.loading152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "loading",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 195.953,
+              "top": 195.953,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 218.344
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 228.344,
+              "top": 228.344,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 320.125
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 328.125,
+              "top": 328.125,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 355.125
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 580.297,
+              "top": 580.297,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 601.547
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "Sending…",
+            "rect": {
+              "x": 1082.578,
+              "y": 523.719,
+              "top": 523.719,
+              "left": 1082.578,
+              "width": 75.641,
+              "height": 22.391,
+              "right": 1158.219,
+              "bottom": 546.109
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ Sending… ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.loading152@example.test",
+          "disabled": true
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 403.922,
+              "top": 403.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 449.922
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "Sending…",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 506.922,
+              "top": 506.922,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 558.922
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": "true",
+            "disabled": true,
+            "labelText": "Sending…"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "full",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-full-1440x900.png",
+      "syntheticEmail": "synthetic.new152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "full",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 916.797,
+              "y": 235.359,
+              "top": 235.359,
+              "left": 916.797,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 1031.406,
+              "bottom": 257.75
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 850.797,
+              "y": 287.563,
+              "top": 287.563,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 45.891,
+              "right": 1362,
+              "bottom": 333.453
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 850.797,
+              "y": 341.453,
+              "top": 341.453,
+              "left": 850.797,
+              "width": 432,
+              "height": 27,
+              "right": 1282.797,
+              "bottom": 368.453
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full guide title",
+            "text": "ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว",
+            "rect": {
+              "x": 899.797,
+              "y": 403.453,
+              "top": 403.453,
+              "left": 899.797,
+              "width": 223.766,
+              "height": 23.922,
+              "right": 1123.563,
+              "bottom": 427.375
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full guide body",
+            "text": "ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ",
+            "rect": {
+              "x": 899.797,
+              "y": 429.375,
+              "top": 429.375,
+              "left": 899.797,
+              "width": 223.766,
+              "height": 22.938,
+              "right": 1123.563,
+              "bottom": 452.313
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ยังไม่มีการส่งรหัส OTP ไปยังอีเมลนี้",
+            "rect": {
+              "x": 874.797,
+              "y": 556.688,
+              "top": 556.688,
+              "left": 874.797,
+              "width": 178.344,
+              "height": 21.25,
+              "right": 1053.141,
+              "bottom": 577.938
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "ใช้อีเมลอื่น",
+            "rect": {
+              "x": 1086.844,
+              "y": 500.109,
+              "top": 500.109,
+              "left": 1086.844,
+              "width": 68.109,
+              "height": 22.391,
+              "right": 1154.953,
+              "bottom": 522.5
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ ใช้อีเมลอื่น ยังไม่มีการส่งรหัส OTP ไปยังอีเมลนี้ Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": true,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": true,
+          "otpNotePresent": true,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title-default",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description-default",
+          "headingId": "registration-full-title-default",
+          "headingTabIndex": "-1"
+        },
+        "email": null,
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ใช้อีเมลอื่น",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 483.313,
+              "top": 483.313,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 535.313
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "ใช้อีเมลอื่น"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "cta": {
+          "emailVisible": true,
+          "value": "synthetic.new152@example.test",
+          "focused": true,
+          "fullGone": true,
+          "visibleError": false,
+          "afterTypingX": "x",
+          "fullValueSelected": true
+        },
+        "ctaRequestsDelta": 0
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "error",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-error-1440x900.png",
+      "syntheticEmail": "synthetic.error152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "error",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 876.797,
+              "y": 169,
+              "top": 169,
+              "left": 876.797,
+              "width": 185,
+              "height": 22.391,
+              "right": 1061.797,
+              "bottom": 191.391
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 850.797,
+              "y": 201.391,
+              "top": 201.391,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 91.781,
+              "right": 1362,
+              "bottom": 293.172
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 850.797,
+              "y": 301.172,
+              "top": 301.172,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 27,
+              "right": 1362,
+              "bottom": 328.172
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 1030.578,
+              "y": 625.984,
+              "top": 625.984,
+              "left": 1030.578,
+              "width": 175.625,
+              "height": 21.25,
+              "right": 1206.203,
+              "bottom": 647.234
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+            "rect": {
+              "x": 850.797,
+              "y": 479.969,
+              "top": 479.969,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 58.641,
+              "right": 1362,
+              "bottom": 538.609
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 1061.641,
+              "y": 569.406,
+              "top": 569.406,
+              "left": 1061.641,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 1180.141,
+              "bottom": 591.797
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.error152@example.test",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 376.969,
+              "top": 376.969,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 46,
+              "right": 1362,
+              "bottom": 422.969
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 850.797,
+              "y": 552.609,
+              "top": 552.609,
+              "left": 850.797,
+              "width": 511.203,
+              "height": 52,
+              "right": 1362,
+              "bottom": 604.609
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": "synthetic.error152@example.test"
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "full-verify",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-full-verify-1440x900.png",
+      "syntheticEmail": "synthetic.verify152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request",
+        "POST /v1/auth/otp/verify"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "full-verify",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 900,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 520,
+              "y": 198.797,
+              "top": 198.797,
+              "left": 520,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 634.609,
+              "bottom": 221.188
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 454,
+              "y": 251,
+              "top": 251,
+              "left": 454,
+              "width": 532,
+              "height": 45.891,
+              "right": 986,
+              "bottom": 296.891
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "34px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 454,
+              "y": 304.891,
+              "top": 304.891,
+              "left": 454,
+              "width": 432,
+              "height": 27,
+              "right": 886,
+              "bottom": 331.891
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "15px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full guide title",
+            "text": "ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว",
+            "rect": {
+              "x": 503,
+              "y": 366.891,
+              "top": 366.891,
+              "left": 503,
+              "width": 223.766,
+              "height": 23.922,
+              "right": 726.766,
+              "bottom": 390.813
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full guide body",
+            "text": "ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ",
+            "rect": {
+              "x": 503,
+              "y": 392.813,
+              "top": 392.813,
+              "left": 503,
+              "width": 223.766,
+              "height": 22.938,
+              "right": 726.766,
+              "bottom": 415.75
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "ใช้อีเมลอื่น",
+            "rect": {
+              "x": 700.438,
+              "y": 463.547,
+              "top": 463.547,
+              "left": 700.438,
+              "width": 68.109,
+              "height": 22.391,
+              "right": 768.547,
+              "bottom": 485.938
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "Youth Challenge 2027 คำถามที่พบบ่อย สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ ใช้อีเมลอื่น Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27",
+          "fullCard": false,
+          "fullVerifyCard": true,
+          "fullHeadlinePresent": true,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title-otp",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description-otp",
+          "headingId": "registration-full-title-otp",
+          "headingTabIndex": "-1"
+        },
+        "email": null,
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 52,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 52,
+              "width": 247.609,
+              "height": 44,
+              "right": 299.609,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 1230.5,
+              "y": 28.5,
+              "top": 28.5,
+              "left": 1230.5,
+              "width": 157.5,
+              "height": 44,
+              "right": 1388,
+              "bottom": 72.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ใช้อีเมลอื่น",
+            "href": null,
+            "rect": {
+              "x": 454,
+              "y": 446.75,
+              "top": 446.75,
+              "left": 454,
+              "width": 532,
+              "height": 52,
+              "right": 986,
+              "bottom": 498.75
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "ใช้อีเมลอื่น"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "cta": {
+          "emailVisible": true,
+          "value": "synthetic.verify152@example.test",
+          "focused": true,
+          "fullGone": true,
+          "visibleError": false,
+          "afterTypingX": "x",
+          "fullValueSelected": true
+        },
+        "ctaRequestsDelta": 0
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "normal",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-normal-390x844.png",
+      "syntheticEmail": "",
+      "requests": [
+        "POST /v1/auth/refresh"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "normal",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1015,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 844.828,
+              "top": 844.828,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 865.219
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 150.25,
+              "y": 798.625,
+              "top": 798.625,
+              "left": 150.25,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 268.75,
+              "bottom": 821.016
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "email",
+          "text": "",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 834.828
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": ""
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "loading",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-loading-390x844.png",
+      "syntheticEmail": "synthetic.loading152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "loading",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1015,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 844.828,
+              "top": 844.828,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 865.219
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "Sending…",
+            "rect": {
+              "x": 171.172,
+              "y": 798.625,
+              "top": 798.625,
+              "left": 171.172,
+              "width": 75.641,
+              "height": 22.391,
+              "right": 246.813,
+              "bottom": 821.016
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ Sending… ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.loading152@example.test",
+          "disabled": true
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": true,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "Sending…",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 834.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(98, 93, 91)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": "true",
+            "disabled": true,
+            "labelText": "Sending…"
+          }
+        ]
+      },
+      "interaction": {}
+    },
+    {
+      "page": "register",
+      "scenario": "full",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-full-390x844.png",
+      "syntheticEmail": "synthetic.new152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "full",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 989,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 94,
+              "y": 500.25,
+              "top": 500.25,
+              "left": 94,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 208.609,
+              "bottom": 522.641
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 32,
+              "y": 548.453,
+              "top": 548.453,
+              "left": 32,
+              "width": 326,
+              "height": 40.5,
+              "right": 358,
+              "bottom": 588.953
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 32,
+              "y": 596.953,
+              "top": 596.953,
+              "left": 32,
+              "width": 326,
+              "height": 50.375,
+              "right": 358,
+              "bottom": 647.328
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full guide title",
+            "text": "ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว",
+            "rect": {
+              "x": 77,
+              "y": 679.328,
+              "top": 679.328,
+              "left": 77,
+              "width": 216.063,
+              "height": 23.094,
+              "right": 293.063,
+              "bottom": 702.422
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full guide body",
+            "text": "ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ",
+            "rect": {
+              "x": 77,
+              "y": 704.422,
+              "top": 704.422,
+              "left": 77,
+              "width": 216.063,
+              "height": 22.094,
+              "right": 293.063,
+              "bottom": 726.516
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ยังไม่มีการส่งรหัส OTP ไปยังอีเมลนี้",
+            "rect": {
+              "x": 56,
+              "y": 818.516,
+              "top": 818.516,
+              "left": 56,
+              "width": 171.219,
+              "height": 20.391,
+              "right": 227.219,
+              "bottom": 838.906
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "ใช้อีเมลอื่น",
+            "rect": {
+              "x": 175.438,
+              "y": 772.313,
+              "top": 772.313,
+              "left": 175.438,
+              "width": 68.109,
+              "height": 22.391,
+              "right": 243.547,
+              "bottom": 794.703
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ ใช้อีเมลอื่น ยังไม่มีการส่งรหัส OTP ไปยังอีเมลนี้ Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": true,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": true,
+          "otpNotePresent": true,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title-default",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description-default",
+          "headingId": "registration-full-title-default",
+          "headingTabIndex": "-1"
+        },
+        "email": null,
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ใช้อีเมลอื่น",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 754.516,
+              "top": 754.516,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 808.516
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "ใช้อีเมลอื่น"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "cta": {
+          "emailVisible": true,
+          "value": "synthetic.new152@example.test",
+          "focused": true,
+          "fullGone": true,
+          "visibleError": false,
+          "afterTypingX": "x",
+          "fullValueSelected": true
+        },
+        "ctaRequestsDelta": 0
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "error",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-error-390x844.png",
+      "syntheticEmail": "synthetic.error152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "error",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 1087,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "พร้อมตอบรับเสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 58,
+              "y": 486.453,
+              "top": 486.453,
+              "left": 58,
+              "width": 185,
+              "height": 22.391,
+              "right": 243,
+              "bottom": 508.844
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "พร้อมตอบรับ เสียงเรียกหรือยัง?",
+            "rect": {
+              "x": 32,
+              "y": 518.844,
+              "top": 518.844,
+              "left": 32,
+              "width": 326,
+              "height": 81,
+              "right": 358,
+              "bottom": 599.844
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "กรอก Email เพื่อเริ่มสมัครค่าย",
+            "rect": {
+              "x": 32,
+              "y": 607.844,
+              "top": 607.844,
+              "left": 32,
+              "width": 326,
+              "height": 25.188,
+              "right": 358,
+              "bottom": 633.031
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-note",
+            "label": "Full OTP note",
+            "text": "ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน",
+            "rect": {
+              "x": 122.688,
+              "y": 917.469,
+              "top": 917.469,
+              "left": 122.688,
+              "width": 168.609,
+              "height": 20.391,
+              "right": 291.297,
+              "bottom": 937.859
+            },
+            "computedColor": "rgb(98, 93, 91)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "12px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "error-alert",
+            "label": "Error alert",
+            "text": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+            "rect": {
+              "x": 32,
+              "y": 780.828,
+              "top": 780.828,
+              "left": 32,
+              "width": 326,
+              "height": 58.641,
+              "right": 358,
+              "bottom": 839.469
+            },
+            "computedColor": "rgb(150, 36, 27)",
+            "computedBackground": "rgb(253, 236, 233)",
+            "computedFontSize": "14.5px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "รับ OTP ทางอีเมล",
+            "rect": {
+              "x": 150.25,
+              "y": 871.266,
+              "top": 871.266,
+              "left": 150.25,
+              "width": 118.5,
+              "height": 22.391,
+              "right": 268.75,
+              "bottom": 893.656
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": false,
+          "fullHeadlinePresent": false,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง"
+        },
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "text": "Youth Challenge 2027คำถามที่พบบ่อยYouth Challenge 2027 · รับสมัครค่ายเสียงเรียกค",
+          "describedBy": null,
+          "headingId": null,
+          "headingTabIndex": null
+        },
+        "email": {
+          "value": "synthetic.error152@example.test",
+          "disabled": false
+        },
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "input",
+            "id": "email",
+            "text": "you@example.com",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 677.828,
+              "top": 677.828,
+              "left": 32,
+              "width": 326,
+              "height": 46,
+              "right": 358,
+              "bottom": 723.828
+            },
+            "backgroundColor": "rgb(248, 243, 234)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "รับ OTP ทางอีเมล",
+            "href": null,
+            "rect": {
+              "x": 32,
+              "y": 853.469,
+              "top": 853.469,
+              "left": 32,
+              "width": 326,
+              "height": 54,
+              "right": 358,
+              "bottom": 907.469
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "รับ OTP ทางอีเมล"
+          }
+        ]
+      },
+      "interaction": {
+        "typedEmailRetained": "synthetic.error152@example.test"
+      }
+    },
+    {
+      "page": "register",
+      "scenario": "full-verify",
+      "phase": "after",
+      "sha": "c2c663154a2cb11408dae466de00833c0f030362",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "dpr": 2,
+      "screenshot": "shots/register/thyc152-reg-after-full-verify-390x844.png",
+      "syntheticEmail": "synthetic.verify152@example.test",
+      "requests": [
+        "POST /v1/auth/refresh",
+        "POST /v1/auth/otp/request",
+        "POST /v1/auth/otp/verify"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 409 (Conflict)"
+      ],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "state": "full-verify",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "scroll": {
+          "x": 0,
+          "y": 0
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 844,
+          "horizontalOverflow": false
+        },
+        "fonts": {
+          "status": "loaded",
+          "body": "\"YC27 Body\", Tahoma, sans-serif",
+          "thaiIBM": true,
+          "thaiGlyph": true
+        },
+        "textTargets": [
+          {
+            "id": "card-eyebrow",
+            "label": "Card eyebrow",
+            "text": "สถานะการรับสมัคร",
+            "rect": {
+              "x": 96,
+              "y": 142.797,
+              "top": 142.797,
+              "left": 96,
+              "width": 114.609,
+              "height": 22.391,
+              "right": 210.609,
+              "bottom": 165.188
+            },
+            "computedColor": "rgb(168, 68, 0)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-title",
+            "label": "Card title",
+            "text": "ผู้สมัครเต็มแล้ว",
+            "rect": {
+              "x": 34,
+              "y": 191,
+              "top": 191,
+              "left": 34,
+              "width": 322,
+              "height": 40.5,
+              "right": 356,
+              "bottom": 231.5
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "30px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "card-description",
+            "label": "Card description",
+            "text": "ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้",
+            "rect": {
+              "x": 34,
+              "y": 239.5,
+              "top": 239.5,
+              "left": 34,
+              "width": 322,
+              "height": 50.375,
+              "right": 356,
+              "bottom": 289.875
+            },
+            "computedColor": "rgb(58, 51, 48)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "full-guide-title",
+            "label": "Full guide title",
+            "text": "ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว",
+            "rect": {
+              "x": 79,
+              "y": 321.875,
+              "top": 321.875,
+              "left": 79,
+              "width": 216.063,
+              "height": 23.094,
+              "right": 295.063,
+              "bottom": 344.969
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "14px",
+            "computedFontWeight": "700"
+          },
+          {
+            "id": "full-guide-body",
+            "label": "Full guide body",
+            "text": "ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ",
+            "rect": {
+              "x": 79,
+              "y": 346.969,
+              "top": 346.969,
+              "left": 79,
+              "width": 216.063,
+              "height": 22.094,
+              "right": 295.063,
+              "bottom": 369.063
+            },
+            "computedColor": "rgb(116, 70, 10)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "13px",
+            "computedFontWeight": "400"
+          },
+          {
+            "id": "primary-label",
+            "label": "Primary button label",
+            "text": "ใช้อีเมลอื่น",
+            "rect": {
+              "x": 175.438,
+              "y": 414.859,
+              "top": 414.859,
+              "left": 175.438,
+              "width": 68.109,
+              "height": 22.391,
+              "right": 243.547,
+              "bottom": 437.25
+            },
+            "computedColor": "rgb(34, 32, 33)",
+            "computedBackground": "rgba(0, 0, 0, 0)",
+            "computedFontSize": "16px",
+            "computedFontWeight": "700"
+          }
+        ],
+        "text": {
+          "visibleText": "คำถามที่พบบ่อย สถานะการรับสมัคร ผู้สมัครเต็มแล้ว ขณะนี้ผู้สมัครครบตามจำนวนที่รับไว้แล้ว จึงไม่เปิดรับสมัครเพิ่มในรอบนี้ ถ้าเคยสมัครหรือเคยเข้าสู่ระบบไว้แล้ว ใช้อีเมลเดิมเพื่อเข้าสู่ระบบได้ตามปกติ ใช้อีเมลอื่น Youth Challenge 2027 สมัครค่าย Youth Challenge 2027",
+          "fullCard": false,
+          "fullVerifyCard": true,
+          "fullHeadlinePresent": true,
+          "otpNotePresent": false,
+          "capacityNumberPresent": false,
+          "errorAlertText": ""
+        },
+        "focus": {
+          "tag": "H2",
+          "id": "registration-full-title-otp",
+          "text": "ผู้สมัครเต็มแล้ว",
+          "describedBy": "registration-full-description-otp",
+          "headingId": "registration-full-title-otp",
+          "headingTabIndex": "-1"
+        },
+        "email": null,
+        "supports": [
+          {
+            "tag": "a",
+            "id": null,
+            "text": "Youth Challenge 2027",
+            "href": "/",
+            "rect": {
+              "x": 14,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 14,
+              "width": 60,
+              "height": 44,
+              "right": 74,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderLeftWidth": "0px",
+            "borderRightWidth": "0px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "a",
+            "id": null,
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "rect": {
+              "x": 242.516,
+              "y": 22.5,
+              "top": 22.5,
+              "left": 242.516,
+              "width": 133.484,
+              "height": 44,
+              "right": 376,
+              "bottom": 66.5
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderLeftWidth": "1px",
+            "borderRightWidth": "1px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": ""
+          },
+          {
+            "tag": "button",
+            "id": null,
+            "text": "ใช้อีเมลอื่น",
+            "href": null,
+            "rect": {
+              "x": 34,
+              "y": 397.063,
+              "top": 397.063,
+              "left": 34,
+              "width": 322,
+              "height": 54,
+              "right": 356,
+              "bottom": 451.063
+            },
+            "backgroundColor": "rgb(236, 117, 46)",
+            "color": "rgb(34, 32, 33)",
+            "borderTopWidth": "2px",
+            "borderBottomWidth": "2px",
+            "borderLeftWidth": "2px",
+            "borderRightWidth": "2px",
+            "opacity": "1",
+            "dataLoading": null,
+            "disabled": false,
+            "labelText": "ใช้อีเมลอื่น"
+          }
+        ]
+      },
+      "interaction": {
+        "headingFocused": true,
+        "cta": {
+          "emailVisible": true,
+          "value": "synthetic.verify152@example.test",
+          "focused": true,
+          "fullGone": true,
+          "visibleError": false,
+          "afterTypingX": "x",
+          "fullValueSelected": true
+        },
+        "ctaRequestsDelta": 0
+      }
+    }
+  ]
+}
