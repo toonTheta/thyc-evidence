@@ -1,11 +1,11 @@
 {
   "card": "THYC-224",
   "beforeSha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
-  "afterSha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
-  "generatedAt": "2026-12-27T04:54:50.531Z",
+  "afterSha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+  "generatedAt": "2026-12-27T05:06:50.997Z",
   "method": {
-    "harness": "Exact CSS from each branch (editorial/tokens.css + editorial/components.module.css + yc/yc.module.css) with IBM Plex Sans Thai Bold 700 from public/yc27, headless Chromium DPR3, 390x700 and 1440x700; ink bbox from screenshot pixels vs button background (RGB Euclidean diff > 95 for labels; > 60 for icon ink), label offsets = ink center - button border-box center.",
-    "realApp": "Production standalone builds: Before main 2c6137cb on 127.0.0.1:4487, After head 960ef5d7 on 127.0.0.1:4488, synthetic local API stub 127.0.0.1:18782, synthetic applicant224@example.test only, Playwright Chromium DPR1, reducedMotion reduce, locale th-TH. Real-app pixel offsets are supplemental (1 CSS px raster grid); harness is primary DPR3 measurement."
+    "harness": "Exact CSS from each branch (editorial/tokens.css + editorial/components.module.css + yc/yc.module.css) with IBM Plex Sans Thai Bold 700 from public/yc27, headless Chromium DPR3, 390x700 and 1440x700; editorial .buttonLabel is isolated as .ed-buttonLabel in the harness to mirror CSS Modules class hashing; ink bbox from screenshot pixels vs button background (RGB Euclidean diff > 95 for labels; > 60 for icon ink), label offsets = ink center - button border-box center.",
+    "realApp": "Production standalone builds: Before main 2c6137cb on 127.0.0.1:4489, After head 511de0b9 on 127.0.0.1:4490, synthetic local API stub 127.0.0.1:18783, synthetic applicant224@example.test only (including synthetic YL manageGroups for YlShortcut), Playwright Chromium DPR1, reducedMotion reduce, locale th-TH. Real-app pixel offsets are supplemental (1 CSS px raster grid); harness is primary DPR3 measurement."
   },
   "harness": {
     "measurements": [
@@ -2762,6 +2762,129 @@
           "w": 1440,
           "h": 700
         },
+        "id": "button-primary-trailing-icon-children",
+        "group": "states-b",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 284.391,
+          "width": 172.625,
+          "height": 52,
+          "right": 192.625,
+          "bottom": 336.391
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "52px",
+          "height": "52px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 48,
+          "clientHeight": 48,
+          "overflowX": false
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "labelText": "บันทึกและถัดไป",
+        "wrapperClassMatches": true,
+        "wrapperDisplay": "flex",
+        "wrapperTransform": "none",
+        "lineCount": 1,
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 300.875,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 319.875
+          },
+          "computedTransform": "none"
+        },
+        "screenshot": "thyc224-harness-before-states-b-1440x700.png",
+        "buttonCenterY": 310.391,
+        "height": 52,
+        "width": 172.625,
+        "top": 284.391,
+        "labelRect": {
+          "left": 42,
+          "top": 299.188,
+          "width": 101.625,
+          "height": 22.391,
+          "right": 143.625,
+          "bottom": 321.578
+        },
+        "labelInk": {
+          "xMinDev": 129,
+          "xMaxDev": 427,
+          "yMinDev": 898,
+          "yMaxDev": 942,
+          "xMinCss": 43,
+          "xMaxCss": 142.66666666666666,
+          "yMinCss": 299.3333333333333,
+          "yMaxCss": 314.3333333333333,
+          "centerXCss": 92.83333333333333,
+          "centerYCss": 306.8333333333333,
+          "widthCss": 99.66666666666667,
+          "heightCss": 15
+        },
+        "offsetYCss": -3.56,
+        "topGapCss": 14.94,
+        "bottomGapCss": 22.06,
+        "gapDiffCss": 7.11,
+        "offsetPass15": false,
+        "gapPass30": false,
+        "iconMeasuredBy": "pixel-ink",
+        "iconRect": {
+          "left": 151.625,
+          "top": 300.875,
+          "width": 19,
+          "height": 19,
+          "right": 170.625,
+          "bottom": 319.875
+        },
+        "iconInk": {
+          "xMinDev": 466,
+          "xMaxDev": 503,
+          "yMinDev": 913,
+          "yMaxDev": 949,
+          "xMinCss": 155.33333333333334,
+          "xMaxCss": 168,
+          "yMinCss": 304.3333333333333,
+          "yMaxCss": 316.6666666666667,
+          "centerXCss": 161.66666666666666,
+          "centerYCss": 310.5,
+          "widthCss": 12.666666666666666,
+          "heightCss": 12.333333333333334
+        },
+        "iconOffsetYCss": 0.11
+      },
+      {
+        "phase": "before",
+        "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+        "viewport": {
+          "w": 1440,
+          "h": 700
+        },
         "id": "multiline-secondary",
         "group": "states-b",
         "tag": "button",
@@ -2769,11 +2892,11 @@
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 284.391,
+          "top": 352.391,
           "width": 190,
           "height": 89.172,
           "right": 210,
-          "bottom": 373.562
+          "bottom": 441.562
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -2809,29 +2932,29 @@
         "lineCount": 3,
         "icon": null,
         "screenshot": "thyc224-harness-before-states-b-1440x700.png",
-        "buttonCenterY": 328.977,
+        "buttonCenterY": 396.977,
         "height": 89.172,
         "width": 190,
-        "top": 284.391,
+        "top": 352.391,
         "labelRect": {
           "left": 41,
-          "top": 295.391,
+          "top": 363.391,
           "width": 148,
           "height": 67.172,
           "right": 189,
-          "bottom": 362.562
+          "bottom": 430.562
         },
         "labelInk": {
           "xMinDev": 156,
           "xMaxDev": 532,
-          "yMinDev": 885,
-          "yMaxDev": 1081,
+          "yMinDev": 1089,
+          "yMaxDev": 1285,
           "xMinCss": 52,
           "xMaxCss": 177.66666666666666,
-          "yMinCss": 295,
-          "yMaxCss": 360.6666666666667,
+          "yMinCss": 363,
+          "yMaxCss": 428.6666666666667,
           "centerXCss": 114.83333333333333,
-          "centerYCss": 327.8333333333333,
+          "centerYCss": 395.8333333333333,
           "widthCss": 125.66666666666667,
           "heightCss": 65.66666666666667
         },
@@ -3285,6 +3408,129 @@
           "w": 390,
           "h": 700
         },
+        "id": "button-primary-trailing-icon-children",
+        "group": "states-b",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 300,
+          "width": 172.625,
+          "height": 54,
+          "right": 192.625,
+          "bottom": 354
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "54px",
+          "height": "54px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 50,
+          "clientHeight": 50,
+          "overflowX": false
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "labelText": "บันทึกและถัดไป",
+        "wrapperClassMatches": true,
+        "wrapperDisplay": "flex",
+        "wrapperTransform": "none",
+        "lineCount": 1,
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 317.484375,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 336.484375
+          },
+          "computedTransform": "none"
+        },
+        "screenshot": "thyc224-harness-before-states-b-390x700.png",
+        "buttonCenterY": 327,
+        "height": 54,
+        "width": 172.625,
+        "top": 300,
+        "labelRect": {
+          "left": 42,
+          "top": 315.797,
+          "width": 101.625,
+          "height": 22.391,
+          "right": 143.625,
+          "bottom": 338.188
+        },
+        "labelInk": {
+          "xMinDev": 129,
+          "xMaxDev": 427,
+          "yMinDev": 949,
+          "yMaxDev": 993,
+          "xMinCss": 43,
+          "xMaxCss": 142.66666666666666,
+          "yMinCss": 316.3333333333333,
+          "yMaxCss": 331.3333333333333,
+          "centerXCss": 92.83333333333333,
+          "centerYCss": 323.8333333333333,
+          "widthCss": 99.66666666666667,
+          "heightCss": 15
+        },
+        "offsetYCss": -3.17,
+        "topGapCss": 16.33,
+        "bottomGapCss": 22.67,
+        "gapDiffCss": 6.33,
+        "offsetPass15": false,
+        "gapPass30": false,
+        "iconMeasuredBy": "pixel-ink",
+        "iconRect": {
+          "left": 151.625,
+          "top": 317.484,
+          "width": 19,
+          "height": 19,
+          "right": 170.625,
+          "bottom": 336.484
+        },
+        "iconInk": {
+          "xMinDev": 466,
+          "xMaxDev": 503,
+          "yMinDev": 961,
+          "yMaxDev": 997,
+          "xMinCss": 155.33333333333334,
+          "xMaxCss": 168,
+          "yMinCss": 320.3333333333333,
+          "yMaxCss": 332.6666666666667,
+          "centerXCss": 161.66666666666666,
+          "centerYCss": 326.5,
+          "widthCss": 12.666666666666666,
+          "heightCss": 12.333333333333334
+        },
+        "iconOffsetYCss": -0.5
+      },
+      {
+        "phase": "before",
+        "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+        "viewport": {
+          "w": 390,
+          "h": 700
+        },
         "id": "multiline-secondary",
         "group": "states-b",
         "tag": "button",
@@ -3292,11 +3538,11 @@
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 300,
+          "top": 370,
           "width": 190,
           "height": 89.172,
           "right": 210,
-          "bottom": 389.172
+          "bottom": 459.172
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -3332,29 +3578,29 @@
         "lineCount": 3,
         "icon": null,
         "screenshot": "thyc224-harness-before-states-b-390x700.png",
-        "buttonCenterY": 344.586,
+        "buttonCenterY": 414.586,
         "height": 89.172,
         "width": 190,
-        "top": 300,
+        "top": 370,
         "labelRect": {
           "left": 41,
-          "top": 311,
+          "top": 381,
           "width": 148,
           "height": 67.172,
           "right": 189,
-          "bottom": 378.172
+          "bottom": 448.172
         },
         "labelInk": {
           "xMinDev": 156,
           "xMaxDev": 532,
-          "yMinDev": 933,
-          "yMaxDev": 1129,
+          "yMinDev": 1143,
+          "yMaxDev": 1339,
           "xMinCss": 52,
           "xMaxCss": 177.66666666666666,
-          "yMinCss": 311,
-          "yMaxCss": 376.6666666666667,
+          "yMinCss": 381,
+          "yMaxCss": 446.6666666666667,
           "centerXCss": 114.83333333333333,
-          "centerYCss": 343.8333333333333,
+          "centerYCss": 413.8333333333333,
           "widthCss": 125.66666666666667,
           "heightCss": 65.66666666666667
         },
@@ -3367,7 +3613,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -3490,7 +3736,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -3613,7 +3859,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -3736,7 +3982,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -3859,7 +4105,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -3946,7 +4192,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -3993,7 +4239,7 @@
         "wrapperTextEmpty": false,
         "labelText": "อัปเดตสถานะ",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": null,
@@ -4033,7 +4279,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -4156,7 +4402,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -4279,7 +4525,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -4402,7 +4648,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -4525,7 +4771,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -4612,7 +4858,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -4659,7 +4905,7 @@
         "wrapperTextEmpty": false,
         "labelText": "อัปเดตสถานะ",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": null,
@@ -4699,7 +4945,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -4746,7 +4992,7 @@
         "wrapperTextEmpty": false,
         "labelText": "ดาวน์โหลดรายละเอียด",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": {
@@ -4822,7 +5068,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -4869,7 +5115,7 @@
         "wrapperTextEmpty": false,
         "labelText": "กำลังบันทึก",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": {
@@ -4932,7 +5178,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -4979,7 +5225,7 @@
         "wrapperTextEmpty": false,
         "labelText": "ตรวจสอบและส่งใบสมัคร",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": null,
@@ -5019,7 +5265,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -5066,7 +5312,7 @@
         "wrapperTextEmpty": false,
         "labelText": "ปิดใช้งาน",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": null,
@@ -5106,7 +5352,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -5188,7 +5434,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -5235,7 +5481,7 @@
         "wrapperTextEmpty": false,
         "labelText": "ดาวน์โหลดรายละเอียด",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": {
@@ -5311,7 +5557,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -5358,7 +5604,7 @@
         "wrapperTextEmpty": false,
         "labelText": "กำลังบันทึก",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": {
@@ -5421,7 +5667,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -5468,7 +5714,7 @@
         "wrapperTextEmpty": false,
         "labelText": "ตรวจสอบและส่งใบสมัคร",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": null,
@@ -5508,7 +5754,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -5555,7 +5801,7 @@
         "wrapperTextEmpty": false,
         "labelText": "ปิดใช้งาน",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 1,
         "icon": null,
@@ -5595,7 +5841,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -5677,7 +5923,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -5772,7 +6018,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -5867,7 +6113,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -5990,7 +6236,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -6038,7 +6284,7 @@
         "labelText": "ไปกลุ่มของฉัน",
         "wrapperClassMatches": true,
         "wrapperDisplay": "block",
-        "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+        "wrapperTransform": "none",
         "lineCount": 1,
         "icon": {
           "tag": "svg",
@@ -6051,7 +6297,7 @@
             "right": 152.109375,
             "bottom": 248.1875
           },
-          "computedTransform": "matrix(1, 0, 0, 1, 0, -2)"
+          "computedTransform": "none"
         },
         "screenshot": "thyc224-harness-after-states-b-1440x700.png",
         "buttonCenterY": 242.391,
@@ -6060,32 +6306,32 @@
         "top": 216.391,
         "labelRect": {
           "left": 41,
-          "top": 232.188,
+          "top": 230.188,
           "width": 92.109,
           "height": 27,
           "right": 133.109,
-          "bottom": 259.188
+          "bottom": 257.188
         },
         "labelInk": {
           "xMinDev": 121,
           "xMaxDev": 397,
-          "yMinDev": 706,
-          "yMaxDev": 766,
+          "yMinDev": 700,
+          "yMaxDev": 760,
           "xMinCss": 40.333333333333336,
           "xMaxCss": 132.66666666666666,
-          "yMinCss": 235.33333333333334,
-          "yMaxCss": 255.66666666666666,
+          "yMinCss": 233.33333333333334,
+          "yMaxCss": 253.66666666666666,
           "centerXCss": 86.5,
-          "centerYCss": 245.5,
+          "centerYCss": 243.5,
           "widthCss": 92.33333333333333,
           "heightCss": 20.333333333333332
         },
-        "offsetYCss": 3.11,
-        "topGapCss": 18.94,
-        "bottomGapCss": 12.72,
-        "gapDiffCss": 6.22,
-        "offsetPass15": false,
-        "gapPass30": false,
+        "offsetYCss": 1.11,
+        "topGapCss": 16.94,
+        "bottomGapCss": 14.72,
+        "gapDiffCss": 2.22,
+        "offsetPass15": true,
+        "gapPass30": true,
         "iconMeasuredBy": "pixel-ink",
         "iconRect": {
           "left": 133.109,
@@ -6099,21 +6345,144 @@
           "xMinDev": 397,
           "xMaxDev": 446,
           "yMinDev": 696,
-          "yMaxDev": 746,
+          "yMaxDev": 743,
           "xMinCss": 132.33333333333334,
           "xMaxCss": 149,
           "yMinCss": 232,
-          "yMaxCss": 249,
+          "yMaxCss": 248,
           "centerXCss": 140.66666666666666,
-          "centerYCss": 240.5,
+          "centerYCss": 240,
           "widthCss": 16.666666666666668,
-          "heightCss": 17
+          "heightCss": 16
         },
-        "iconOffsetYCss": -1.89
+        "iconOffsetYCss": -2.39
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+        "viewport": {
+          "w": 1440,
+          "h": 700
+        },
+        "id": "button-primary-trailing-icon-children",
+        "group": "states-b",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 284.391,
+          "width": 172.625,
+          "height": 52,
+          "right": 192.625,
+          "bottom": 336.391
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "52px",
+          "height": "52px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 48,
+          "clientHeight": 48,
+          "overflowX": false
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "labelText": "บันทึกและถัดไป",
+        "wrapperClassMatches": true,
+        "wrapperDisplay": "flex",
+        "wrapperTransform": "none",
+        "lineCount": 1,
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 300.875,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 319.875
+          },
+          "computedTransform": "none"
+        },
+        "screenshot": "thyc224-harness-after-states-b-1440x700.png",
+        "buttonCenterY": 310.391,
+        "height": 52,
+        "width": 172.625,
+        "top": 284.391,
+        "labelRect": {
+          "left": 42,
+          "top": 299.188,
+          "width": 101.625,
+          "height": 22.391,
+          "right": 143.625,
+          "bottom": 321.578
+        },
+        "labelInk": {
+          "xMinDev": 129,
+          "xMaxDev": 427,
+          "yMinDev": 898,
+          "yMaxDev": 942,
+          "xMinCss": 43,
+          "xMaxCss": 142.66666666666666,
+          "yMinCss": 299.3333333333333,
+          "yMaxCss": 314.3333333333333,
+          "centerXCss": 92.83333333333333,
+          "centerYCss": 306.8333333333333,
+          "widthCss": 99.66666666666667,
+          "heightCss": 15
+        },
+        "offsetYCss": -3.56,
+        "topGapCss": 14.94,
+        "bottomGapCss": 22.06,
+        "gapDiffCss": 7.11,
+        "offsetPass15": false,
+        "gapPass30": false,
+        "iconMeasuredBy": "pixel-ink",
+        "iconRect": {
+          "left": 151.625,
+          "top": 300.875,
+          "width": 19,
+          "height": 19,
+          "right": 170.625,
+          "bottom": 319.875
+        },
+        "iconInk": {
+          "xMinDev": 466,
+          "xMaxDev": 503,
+          "yMinDev": 913,
+          "yMaxDev": 949,
+          "xMinCss": 155.33333333333334,
+          "xMaxCss": 168,
+          "yMinCss": 304.3333333333333,
+          "yMaxCss": 316.6666666666667,
+          "centerXCss": 161.66666666666666,
+          "centerYCss": 310.5,
+          "widthCss": 12.666666666666666,
+          "heightCss": 12.333333333333334
+        },
+        "iconOffsetYCss": 0.11
+      },
+      {
+        "phase": "after",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 700
@@ -6125,11 +6494,11 @@
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 284.391,
+          "top": 352.391,
           "width": 190,
           "height": 89.172,
           "right": 210,
-          "bottom": 373.562
+          "bottom": 441.562
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -6160,34 +6529,34 @@
         "wrapperTextEmpty": false,
         "labelText": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 3,
         "icon": null,
         "screenshot": "thyc224-harness-after-states-b-1440x700.png",
-        "buttonCenterY": 328.977,
+        "buttonCenterY": 396.977,
         "height": 89.172,
         "width": 190,
-        "top": 284.391,
+        "top": 352.391,
         "labelRect": {
           "left": 41,
-          "top": 297.391,
+          "top": 365.391,
           "width": 148,
           "height": 67.172,
           "right": 189,
-          "bottom": 364.562
+          "bottom": 432.562
         },
         "labelInk": {
           "xMinDev": 156,
           "xMaxDev": 532,
-          "yMinDev": 891,
-          "yMaxDev": 1087,
+          "yMinDev": 1095,
+          "yMaxDev": 1291,
           "xMinCss": 52,
           "xMaxCss": 177.66666666666666,
-          "yMinCss": 297,
-          "yMaxCss": 362.6666666666667,
+          "yMinCss": 365,
+          "yMaxCss": 430.6666666666667,
           "centerXCss": 114.83333333333333,
-          "centerYCss": 329.8333333333333,
+          "centerYCss": 397.8333333333333,
           "widthCss": 125.66666666666667,
           "heightCss": 65.66666666666667
         },
@@ -6200,7 +6569,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -6295,7 +6664,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -6390,7 +6759,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -6513,7 +6882,7 @@
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -6561,7 +6930,7 @@
         "labelText": "ไปกลุ่มของฉัน",
         "wrapperClassMatches": true,
         "wrapperDisplay": "block",
-        "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+        "wrapperTransform": "none",
         "lineCount": 1,
         "icon": {
           "tag": "svg",
@@ -6574,7 +6943,7 @@
             "right": 152.109375,
             "bottom": 262.796875
           },
-          "computedTransform": "matrix(1, 0, 0, 1, 0, -2)"
+          "computedTransform": "none"
         },
         "screenshot": "thyc224-harness-after-states-b-390x700.png",
         "buttonCenterY": 257,
@@ -6583,32 +6952,32 @@
         "top": 230,
         "labelRect": {
           "left": 41,
-          "top": 246.797,
+          "top": 244.797,
           "width": 92.109,
           "height": 27,
           "right": 133.109,
-          "bottom": 273.797
+          "bottom": 271.797
         },
         "labelInk": {
           "xMinDev": 121,
           "xMaxDev": 397,
-          "yMinDev": 751,
-          "yMaxDev": 811,
+          "yMinDev": 745,
+          "yMaxDev": 805,
           "xMinCss": 40.333333333333336,
           "xMaxCss": 132.66666666666666,
-          "yMinCss": 250.33333333333334,
-          "yMaxCss": 270.6666666666667,
+          "yMinCss": 248.33333333333334,
+          "yMaxCss": 268.6666666666667,
           "centerXCss": 86.5,
-          "centerYCss": 260.5,
+          "centerYCss": 258.5,
           "widthCss": 92.33333333333333,
           "heightCss": 20.333333333333332
         },
-        "offsetYCss": 3.5,
-        "topGapCss": 20.33,
-        "bottomGapCss": 13.33,
-        "gapDiffCss": 7,
-        "offsetPass15": false,
-        "gapPass30": false,
+        "offsetYCss": 1.5,
+        "topGapCss": 18.33,
+        "bottomGapCss": 15.33,
+        "gapDiffCss": 3,
+        "offsetPass15": true,
+        "gapPass30": true,
         "iconMeasuredBy": "pixel-ink",
         "iconRect": {
           "left": 133.109,
@@ -6622,21 +6991,144 @@
           "xMinDev": 397,
           "xMaxDev": 446,
           "yMinDev": 741,
-          "yMaxDev": 789,
+          "yMaxDev": 788,
           "xMinCss": 132.33333333333334,
           "xMaxCss": 149,
           "yMinCss": 247,
-          "yMaxCss": 263.3333333333333,
+          "yMaxCss": 263,
           "centerXCss": 140.66666666666666,
-          "centerYCss": 255.16666666666666,
+          "centerYCss": 255,
           "widthCss": 16.666666666666668,
-          "heightCss": 16.333333333333332
+          "heightCss": 16
         },
-        "iconOffsetYCss": -1.83
+        "iconOffsetYCss": -2
       },
       {
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+        "viewport": {
+          "w": 390,
+          "h": 700
+        },
+        "id": "button-primary-trailing-icon-children",
+        "group": "states-b",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 300,
+          "width": 172.625,
+          "height": 54,
+          "right": 192.625,
+          "bottom": 354
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "54px",
+          "height": "54px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 50,
+          "clientHeight": 50,
+          "overflowX": false
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "labelText": "บันทึกและถัดไป",
+        "wrapperClassMatches": true,
+        "wrapperDisplay": "flex",
+        "wrapperTransform": "none",
+        "lineCount": 1,
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 317.484375,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 336.484375
+          },
+          "computedTransform": "none"
+        },
+        "screenshot": "thyc224-harness-after-states-b-390x700.png",
+        "buttonCenterY": 327,
+        "height": 54,
+        "width": 172.625,
+        "top": 300,
+        "labelRect": {
+          "left": 42,
+          "top": 315.797,
+          "width": 101.625,
+          "height": 22.391,
+          "right": 143.625,
+          "bottom": 338.188
+        },
+        "labelInk": {
+          "xMinDev": 129,
+          "xMaxDev": 427,
+          "yMinDev": 949,
+          "yMaxDev": 993,
+          "xMinCss": 43,
+          "xMaxCss": 142.66666666666666,
+          "yMinCss": 316.3333333333333,
+          "yMaxCss": 331.3333333333333,
+          "centerXCss": 92.83333333333333,
+          "centerYCss": 323.8333333333333,
+          "widthCss": 99.66666666666667,
+          "heightCss": 15
+        },
+        "offsetYCss": -3.17,
+        "topGapCss": 16.33,
+        "bottomGapCss": 22.67,
+        "gapDiffCss": 6.33,
+        "offsetPass15": false,
+        "gapPass30": false,
+        "iconMeasuredBy": "pixel-ink",
+        "iconRect": {
+          "left": 151.625,
+          "top": 317.484,
+          "width": 19,
+          "height": 19,
+          "right": 170.625,
+          "bottom": 336.484
+        },
+        "iconInk": {
+          "xMinDev": 466,
+          "xMaxDev": 503,
+          "yMinDev": 961,
+          "yMaxDev": 997,
+          "xMinCss": 155.33333333333334,
+          "xMaxCss": 168,
+          "yMinCss": 320.3333333333333,
+          "yMaxCss": 332.6666666666667,
+          "centerXCss": 161.66666666666666,
+          "centerYCss": 326.5,
+          "widthCss": 12.666666666666666,
+          "heightCss": 12.333333333333334
+        },
+        "iconOffsetYCss": -0.5
+      },
+      {
+        "phase": "after",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 700
@@ -6648,11 +7140,11 @@
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 300,
+          "top": 370,
           "width": 190,
           "height": 89.172,
           "right": 210,
-          "bottom": 389.172
+          "bottom": 459.172
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -6683,34 +7175,34 @@
         "wrapperTextEmpty": false,
         "labelText": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
         "wrapperClassMatches": true,
-        "wrapperDisplay": "flex",
+        "wrapperDisplay": "block",
         "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
         "lineCount": 3,
         "icon": null,
         "screenshot": "thyc224-harness-after-states-b-390x700.png",
-        "buttonCenterY": 344.586,
+        "buttonCenterY": 414.586,
         "height": 89.172,
         "width": 190,
-        "top": 300,
+        "top": 370,
         "labelRect": {
           "left": 41,
-          "top": 313,
+          "top": 383,
           "width": 148,
           "height": 67.172,
           "right": 189,
-          "bottom": 380.172
+          "bottom": 450.172
         },
         "labelInk": {
           "xMinDev": 156,
           "xMaxDev": 532,
-          "yMinDev": 939,
-          "yMaxDev": 1135,
+          "yMinDev": 1149,
+          "yMaxDev": 1345,
           "xMinCss": 52,
           "xMaxCss": 177.66666666666666,
-          "yMinCss": 313,
-          "yMaxCss": 378.6666666666667,
+          "yMinCss": 383,
+          "yMaxCss": 448.6666666666667,
           "centerXCss": 114.83333333333333,
-          "centerYCss": 345.8333333333333,
+          "centerYCss": 415.8333333333333,
           "widthCss": 125.66666666666667,
           "heightCss": 65.66666666666667
         },
@@ -6903,7 +7395,7 @@
           "gapDiffCss": 1.33,
           "height": 50,
           "width": 132.906,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7093,7 +7585,7 @@
           "gapDiffCss": 0.67,
           "height": 54,
           "width": 98.703,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7124,7 +7616,7 @@
           "gapDiffCss": 2.67,
           "height": 52,
           "width": 224.016,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7156,7 +7648,7 @@
           "gapDiffCss": 2,
           "height": 52,
           "width": 149.094,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7188,7 +7680,7 @@
           "gapDiffCss": 2.67,
           "height": 52,
           "width": 210.656,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7219,7 +7711,7 @@
           "gapDiffCss": 2.67,
           "height": 50,
           "width": 103.219,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7281,7 +7773,7 @@
           "gapDiffCss": 2.67,
           "height": 54,
           "width": 224.016,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7313,7 +7805,7 @@
           "gapDiffCss": 2,
           "height": 54,
           "width": 149.094,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7345,7 +7837,7 @@
           "gapDiffCss": 2.67,
           "height": 54,
           "width": 210.656,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7376,7 +7868,7 @@
           "gapDiffCss": 2.67,
           "height": 54,
           "width": 103.219,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -7526,22 +8018,54 @@
           "lineCount": 1
         },
         "after": {
-          "offsetYCss": 3.11,
-          "topGapCss": 18.94,
-          "bottomGapCss": 12.72,
-          "gapDiffCss": 6.22,
+          "offsetYCss": 1.11,
+          "topGapCss": 16.94,
+          "bottomGapCss": 14.72,
+          "gapDiffCss": 2.22,
           "height": 52,
           "width": 153.109,
           "wrapperDisplay": "block",
-          "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+          "wrapperTransform": "none",
           "lineCount": 1
         },
         "beforeIconOffset": -2.39,
-        "afterIconOffset": -1.89,
+        "afterIconOffset": -2.39,
         "heightDelta": 0,
         "widthDelta": 0,
-        "offsetDelta": 2,
-        "iconOffsetDelta": 0.5
+        "offsetDelta": 0,
+        "iconOffsetDelta": 0
+      },
+      {
+        "id": "button-primary-trailing-icon-children",
+        "viewport": 1440,
+        "before": {
+          "offsetYCss": -3.56,
+          "topGapCss": 14.94,
+          "bottomGapCss": 22.06,
+          "gapDiffCss": 7.11,
+          "height": 52,
+          "width": 172.625,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "after": {
+          "offsetYCss": -3.56,
+          "topGapCss": 14.94,
+          "bottomGapCss": 22.06,
+          "gapDiffCss": 7.11,
+          "height": 52,
+          "width": 172.625,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "beforeIconOffset": 0.11,
+        "afterIconOffset": 0.11,
+        "heightDelta": 0,
+        "widthDelta": 0,
+        "offsetDelta": 0,
+        "iconOffsetDelta": 0
       },
       {
         "id": "multiline-secondary",
@@ -7564,7 +8088,7 @@
           "gapDiffCss": 1.71,
           "height": 89.172,
           "width": 190,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 3
         },
@@ -7683,22 +8207,54 @@
           "lineCount": 1
         },
         "after": {
-          "offsetYCss": 3.5,
-          "topGapCss": 20.33,
-          "bottomGapCss": 13.33,
-          "gapDiffCss": 7,
+          "offsetYCss": 1.5,
+          "topGapCss": 18.33,
+          "bottomGapCss": 15.33,
+          "gapDiffCss": 3,
           "height": 54,
           "width": 153.109,
           "wrapperDisplay": "block",
-          "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+          "wrapperTransform": "none",
           "lineCount": 1
         },
         "beforeIconOffset": -2,
-        "afterIconOffset": -1.83,
+        "afterIconOffset": -2,
         "heightDelta": 0,
         "widthDelta": 0,
-        "offsetDelta": 2,
-        "iconOffsetDelta": 0.17
+        "offsetDelta": 0,
+        "iconOffsetDelta": 0
+      },
+      {
+        "id": "button-primary-trailing-icon-children",
+        "viewport": 390,
+        "before": {
+          "offsetYCss": -3.17,
+          "topGapCss": 16.33,
+          "bottomGapCss": 22.67,
+          "gapDiffCss": 6.33,
+          "height": 54,
+          "width": 172.625,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "after": {
+          "offsetYCss": -3.17,
+          "topGapCss": 16.33,
+          "bottomGapCss": 22.67,
+          "gapDiffCss": 6.33,
+          "height": 54,
+          "width": 172.625,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "beforeIconOffset": -0.5,
+        "afterIconOffset": -0.5,
+        "heightDelta": 0,
+        "widthDelta": 0,
+        "offsetDelta": 0,
+        "iconOffsetDelta": 0
       },
       {
         "id": "multiline-secondary",
@@ -7721,7 +8277,7 @@
           "gapDiffCss": 2.49,
           "height": 89.172,
           "width": 190,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 3
         },
@@ -8996,6 +9552,94 @@
               "heightCss": 13
             },
             "iconOffsetYCss": -0.33
+          }
+        ]
+      },
+      {
+        "scenario": "yl-shortcut",
+        "phase": "before",
+        "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "file": "thyc224-app-before-yl-shortcut-1440x900.png",
+        "consoleErrors": [],
+        "buttons": [
+          {
+            "text": "เข้าสู่พื้นที่ YL",
+            "tag": "a",
+            "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+            "buttonRect": {
+              "left": 1237.25,
+              "top": 670.125,
+              "width": 129.75,
+              "height": 63.391,
+              "right": 1367,
+              "bottom": 733.516
+            },
+            "height": 63.391,
+            "width": 129.75,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "fontSize": "16px",
+            "lineHeight": "22.4px",
+            "paddingTop": "10px",
+            "paddingBottom": "10px",
+            "minHeight": "44px",
+            "gap": "10px",
+            "disabled": false,
+            "ariaBusy": null,
+            "dataLoading": null,
+            "label": {
+              "text": "เข้าสู่พื้นที่ YL",
+              "rect": {
+                "left": 1258.25,
+                "top": 681.125,
+                "width": 87.75,
+                "height": 41.391,
+                "right": 1346,
+                "bottom": 722.516
+              },
+              "className": "",
+              "display": "block",
+              "transform": "none"
+            },
+            "spinner": null,
+            "icon": {
+              "rect": {
+                "left": 1258.25,
+                "top": 703.516,
+                "width": 19,
+                "height": 19,
+                "right": 1277.25,
+                "bottom": 722.516
+              },
+              "className": {},
+              "transform": "none"
+            },
+            "overflowX": false,
+            "labelInk": {
+              "xMinCss": 1259,
+              "xMaxCss": 1346,
+              "yMinCss": 679,
+              "yMaxCss": 720,
+              "centerYCss": 699.5,
+              "heightCss": 41
+            },
+            "offsetYCss": -2.32,
+            "topGapCss": 8.88,
+            "bottomGapCss": 13.52,
+            "gapDiffCss": 4.64,
+            "iconInk": {
+              "xMinCss": 1261,
+              "xMaxCss": 1274,
+              "yMinCss": 707,
+              "yMaxCss": 720,
+              "centerYCss": 713.5,
+              "heightCss": 13
+            },
+            "iconOffsetYCss": 11.68
           }
         ]
       },
@@ -10300,9 +10944,97 @@
         ]
       },
       {
+        "scenario": "yl-shortcut",
+        "phase": "before",
+        "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "file": "thyc224-app-before-yl-shortcut-390x844.png",
+        "consoleErrors": [],
+        "buttons": [
+          {
+            "text": "เข้าสู่พื้นที่ YL",
+            "tag": "a",
+            "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+            "buttonRect": {
+              "left": 33,
+              "top": 435.875,
+              "width": 324,
+              "height": 63.391,
+              "right": 357,
+              "bottom": 499.266
+            },
+            "height": 63.391,
+            "width": 324,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "fontSize": "16px",
+            "lineHeight": "22.4px",
+            "paddingTop": "10px",
+            "paddingBottom": "10px",
+            "minHeight": "44px",
+            "gap": "10px",
+            "disabled": false,
+            "ariaBusy": null,
+            "dataLoading": null,
+            "label": {
+              "text": "เข้าสู่พื้นที่ YL",
+              "rect": {
+                "left": 151.125,
+                "top": 446.875,
+                "width": 87.75,
+                "height": 41.391,
+                "right": 238.875,
+                "bottom": 488.266
+              },
+              "className": "",
+              "display": "block",
+              "transform": "none"
+            },
+            "spinner": null,
+            "icon": {
+              "rect": {
+                "left": 151.125,
+                "top": 469.266,
+                "width": 19,
+                "height": 19,
+                "right": 170.125,
+                "bottom": 488.266
+              },
+              "className": {},
+              "transform": "none"
+            },
+            "overflowX": false,
+            "labelInk": {
+              "xMinCss": 152,
+              "xMaxCss": 239,
+              "yMinCss": 444,
+              "yMaxCss": 485,
+              "centerYCss": 464.5,
+              "heightCss": 41
+            },
+            "offsetYCss": -3.07,
+            "topGapCss": 8.12,
+            "bottomGapCss": 14.27,
+            "gapDiffCss": 6.14,
+            "iconInk": {
+              "xMinCss": 154,
+              "xMaxCss": 167,
+              "yMinCss": 472,
+              "yMaxCss": 485,
+              "centerYCss": 478.5,
+              "heightCss": 13
+            },
+            "iconOffsetYCss": 10.93
+          }
+        ]
+      },
+      {
         "scenario": "status",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 900
@@ -10476,7 +11208,7 @@
                 "bottom": 418.578
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -10500,7 +11232,7 @@
       {
         "scenario": "status-loading",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 900
@@ -10544,7 +11276,7 @@
                 "bottom": 418.578
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": {
@@ -10709,7 +11441,7 @@
       {
         "scenario": "editor-reference",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 900
@@ -10993,7 +11725,7 @@
                 "bottom": 386.766
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -11068,7 +11800,7 @@
                 "bottom": 2774.016
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -11115,15 +11847,15 @@
               "text": "บันทึกและถัดไป",
               "rect": {
                 "left": 1208.375,
-                "top": 2751.625,
+                "top": 2749.625,
                 "width": 128.625,
                 "height": 22.391,
                 "right": 1337,
-                "bottom": 2774.016
+                "bottom": 2772.016
               },
               "className": "components-module__5hFBZa__buttonLabel",
               "display": "flex",
-              "transform": "matrix(1, 0, 0, 1, 0, 2)"
+              "transform": "none"
             },
             "spinner": null,
             "icon": {
@@ -11136,7 +11868,7 @@
                 "bottom": 2770.313
               },
               "className": {},
-              "transform": "matrix(1, 0, 0, 1, 0, -2)"
+              "transform": "none"
             },
             "overflowX": false
           }
@@ -11145,7 +11877,7 @@
       {
         "scenario": "editor-actions",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 1440,
           "h": 900
@@ -11393,7 +12125,7 @@
                 "bottom": -1672.234
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -11447,7 +12179,7 @@
                 "bottom": 715.016
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -11515,15 +12247,15 @@
               "text": "บันทึกและถัดไป",
               "rect": {
                 "left": 1208.375,
-                "top": 692.625,
+                "top": 690.625,
                 "width": 128.625,
                 "height": 22.391,
                 "right": 1337,
-                "bottom": 715.016
+                "bottom": 713.016
               },
               "className": "components-module__5hFBZa__buttonLabel",
               "display": "flex",
-              "transform": "matrix(1, 0, 0, 1, 0, 2)"
+              "transform": "none"
             },
             "spinner": null,
             "icon": {
@@ -11536,21 +12268,21 @@
                 "bottom": 711.313
               },
               "className": {},
-              "transform": "matrix(1, 0, 0, 1, 0, -2)"
+              "transform": "none"
             },
             "overflowX": false,
             "labelInk": {
               "xMinCss": 1209,
               "xMaxCss": 1334,
-              "yMinCss": 693,
+              "yMinCss": 691,
               "yMaxCss": 708,
-              "centerYCss": 700.5,
-              "heightCss": 15
+              "centerYCss": 699.5,
+              "heightCss": 17
             },
-            "offsetYCss": -1.33,
-            "topGapCss": 17.17,
+            "offsetYCss": -2.33,
+            "topGapCss": 15.17,
             "bottomGapCss": 19.83,
-            "gapDiffCss": 2.66,
+            "gapDiffCss": 4.66,
             "iconInk": {
               "xMinCss": 1321,
               "xMaxCss": 1334,
@@ -11564,9 +12296,97 @@
         ]
       },
       {
+        "scenario": "yl-shortcut",
+        "phase": "after",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "file": "thyc224-app-after-yl-shortcut-1440x900.png",
+        "consoleErrors": [],
+        "buttons": [
+          {
+            "text": "เข้าสู่พื้นที่ YL",
+            "tag": "a",
+            "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+            "buttonRect": {
+              "left": 1237.25,
+              "top": 670.125,
+              "width": 129.75,
+              "height": 63.391,
+              "right": 1367,
+              "bottom": 733.516
+            },
+            "height": 63.391,
+            "width": 129.75,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "fontSize": "16px",
+            "lineHeight": "22.4px",
+            "paddingTop": "10px",
+            "paddingBottom": "10px",
+            "minHeight": "44px",
+            "gap": "10px",
+            "disabled": false,
+            "ariaBusy": null,
+            "dataLoading": null,
+            "label": {
+              "text": "เข้าสู่พื้นที่ YL",
+              "rect": {
+                "left": 1258.25,
+                "top": 681.125,
+                "width": 87.75,
+                "height": 41.391,
+                "right": 1346,
+                "bottom": 722.516
+              },
+              "className": "yc-module__jsA8QW__buttonLabel",
+              "display": "block",
+              "transform": "none"
+            },
+            "spinner": null,
+            "icon": {
+              "rect": {
+                "left": 1258.25,
+                "top": 703.516,
+                "width": 19,
+                "height": 19,
+                "right": 1277.25,
+                "bottom": 722.516
+              },
+              "className": {},
+              "transform": "none"
+            },
+            "overflowX": false,
+            "labelInk": {
+              "xMinCss": 1259,
+              "xMaxCss": 1346,
+              "yMinCss": 679,
+              "yMaxCss": 720,
+              "centerYCss": 699.5,
+              "heightCss": 41
+            },
+            "offsetYCss": -2.32,
+            "topGapCss": 8.88,
+            "bottomGapCss": 13.52,
+            "gapDiffCss": 4.64,
+            "iconInk": {
+              "xMinCss": 1261,
+              "xMaxCss": 1274,
+              "yMinCss": 707,
+              "yMaxCss": 720,
+              "centerYCss": 713.5,
+              "heightCss": 13
+            },
+            "iconOffsetYCss": 11.68
+          }
+        ]
+      },
+      {
         "scenario": "status",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 844
@@ -11740,7 +12560,7 @@
                 "bottom": 507.75
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -11764,7 +12584,7 @@
       {
         "scenario": "status-loading",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 844
@@ -11808,7 +12628,7 @@
                 "bottom": 507.75
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": {
@@ -11973,7 +12793,7 @@
       {
         "scenario": "editor-reference",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 844
@@ -12257,7 +13077,7 @@
                 "bottom": 458.813
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -12332,7 +13152,7 @@
                 "bottom": 3437.438
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -12379,15 +13199,15 @@
               "text": "บันทึกและถัดไป",
               "rect": {
                 "left": 130.688,
-                "top": 3477.047,
+                "top": 3475.047,
                 "width": 128.625,
                 "height": 22.391,
                 "right": 259.313,
-                "bottom": 3499.438
+                "bottom": 3497.438
               },
               "className": "components-module__5hFBZa__buttonLabel",
               "display": "flex",
-              "transform": "matrix(1, 0, 0, 1, 0, 2)"
+              "transform": "none"
             },
             "spinner": null,
             "icon": {
@@ -12400,7 +13220,7 @@
                 "bottom": 3495.734
               },
               "className": {},
-              "transform": "matrix(1, 0, 0, 1, 0, -2)"
+              "transform": "none"
             },
             "overflowX": false
           }
@@ -12409,7 +13229,7 @@
       {
         "scenario": "editor-actions",
         "phase": "after",
-        "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
         "viewport": {
           "w": 390,
           "h": 844
@@ -12693,7 +13513,7 @@
                 "bottom": -2617.187
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -12747,7 +13567,7 @@
                 "bottom": 361.438
               },
               "className": "components-module__5hFBZa__buttonLabel",
-              "display": "flex",
+              "display": "block",
               "transform": "matrix(1, 0, 0, 1, 0, 2)"
             },
             "spinner": null,
@@ -12815,15 +13635,15 @@
               "text": "บันทึกและถัดไป",
               "rect": {
                 "left": 130.688,
-                "top": 401.047,
+                "top": 399.047,
                 "width": 128.625,
                 "height": 22.391,
                 "right": 259.313,
-                "bottom": 423.438
+                "bottom": 421.438
               },
               "className": "components-module__5hFBZa__buttonLabel",
               "display": "flex",
-              "transform": "matrix(1, 0, 0, 1, 0, 2)"
+              "transform": "none"
             },
             "spinner": null,
             "icon": {
@@ -12836,21 +13656,21 @@
                 "bottom": 419.734
               },
               "className": {},
-              "transform": "matrix(1, 0, 0, 1, 0, -2)"
+              "transform": "none"
             },
             "overflowX": false,
             "labelInk": {
               "xMinCss": 132,
               "xMaxCss": 256,
-              "yMinCss": 401,
+              "yMinCss": 399,
               "yMaxCss": 417,
-              "centerYCss": 409,
-              "heightCss": 16
+              "centerYCss": 408,
+              "heightCss": 18
             },
-            "offsetYCss": -1.25,
-            "topGapCss": 16.75,
+            "offsetYCss": -2.25,
+            "topGapCss": 14.75,
             "bottomGapCss": 19.25,
-            "gapDiffCss": 2.5,
+            "gapDiffCss": 4.5,
             "iconInk": {
               "xMinCss": 243,
               "xMaxCss": 256,
@@ -12860,6 +13680,94 @@
               "heightCss": 13
             },
             "iconOffsetYCss": 0.25
+          }
+        ]
+      },
+      {
+        "scenario": "yl-shortcut",
+        "phase": "after",
+        "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "file": "thyc224-app-after-yl-shortcut-390x844.png",
+        "consoleErrors": [],
+        "buttons": [
+          {
+            "text": "เข้าสู่พื้นที่ YL",
+            "tag": "a",
+            "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+            "buttonRect": {
+              "left": 33,
+              "top": 435.875,
+              "width": 324,
+              "height": 63.391,
+              "right": 357,
+              "bottom": 499.266
+            },
+            "height": 63.391,
+            "width": 324,
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 32, 33)",
+            "fontSize": "16px",
+            "lineHeight": "22.4px",
+            "paddingTop": "10px",
+            "paddingBottom": "10px",
+            "minHeight": "44px",
+            "gap": "10px",
+            "disabled": false,
+            "ariaBusy": null,
+            "dataLoading": null,
+            "label": {
+              "text": "เข้าสู่พื้นที่ YL",
+              "rect": {
+                "left": 151.125,
+                "top": 446.875,
+                "width": 87.75,
+                "height": 41.391,
+                "right": 238.875,
+                "bottom": 488.266
+              },
+              "className": "yc-module__jsA8QW__buttonLabel",
+              "display": "block",
+              "transform": "none"
+            },
+            "spinner": null,
+            "icon": {
+              "rect": {
+                "left": 151.125,
+                "top": 469.266,
+                "width": 19,
+                "height": 19,
+                "right": 170.125,
+                "bottom": 488.266
+              },
+              "className": {},
+              "transform": "none"
+            },
+            "overflowX": false,
+            "labelInk": {
+              "xMinCss": 152,
+              "xMaxCss": 239,
+              "yMinCss": 444,
+              "yMaxCss": 485,
+              "centerYCss": 464.5,
+              "heightCss": 41
+            },
+            "offsetYCss": -3.07,
+            "topGapCss": 8.12,
+            "bottomGapCss": 14.27,
+            "gapDiffCss": 6.14,
+            "iconInk": {
+              "xMinCss": 154,
+              "xMaxCss": 167,
+              "yMinCss": 472,
+              "yMaxCss": 485,
+              "centerYCss": 478.5,
+              "heightCss": 13
+            },
+            "iconOffsetYCss": 10.93
           }
         ]
       }
@@ -13033,7 +13941,7 @@
               "bottom": 418.578
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -13093,7 +14001,7 @@
               "bottom": 418.578
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -13513,7 +14421,7 @@
               "bottom": 386.766
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -13573,7 +14481,7 @@
               "bottom": 2774.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -13625,15 +14533,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 1208.375,
-              "top": 2751.625,
+              "top": 2749.625,
               "width": 128.625,
               "height": 22.391,
               "right": 1337,
-              "bottom": 2774.016
+              "bottom": 2772.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           }
         },
         "beforeIconOffset": null,
@@ -13928,7 +14836,7 @@
               "bottom": -1672.234
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -13987,7 +14895,7 @@
               "bottom": 715.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -14028,10 +14936,10 @@
           }
         },
         "after": {
-          "offsetYCss": -1.33,
-          "topGapCss": 17.17,
+          "offsetYCss": -2.33,
+          "topGapCss": 15.17,
           "bottomGapCss": 19.83,
-          "gapDiffCss": 2.66,
+          "gapDiffCss": 4.66,
           "height": 52,
           "width": 172.625,
           "minHeight": "52px",
@@ -14040,15 +14948,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 1208.375,
-              "top": 692.625,
+              "top": 690.625,
               "width": 128.625,
               "height": 22.391,
               "right": 1337,
-              "bottom": 715.016
+              "bottom": 713.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           }
         },
         "beforeIconOffset": -0.33,
@@ -14057,7 +14965,67 @@
         "afterSpinnerOffset": null,
         "heightDelta": 0,
         "widthDelta": 0,
-        "offsetDelta": 1
+        "offsetDelta": 0
+      },
+      {
+        "scenario": "yl-shortcut",
+        "viewport": 1440,
+        "text": "เข้าสู่พื้นที่ YL",
+        "before": {
+          "offsetYCss": -2.32,
+          "topGapCss": 8.88,
+          "bottomGapCss": 13.52,
+          "gapDiffCss": 4.64,
+          "height": 63.391,
+          "width": 129.75,
+          "minHeight": "44px",
+          "fontSize": "16px",
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 1258.25,
+              "top": 681.125,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 1346,
+              "bottom": 722.516
+            },
+            "className": "",
+            "display": "block",
+            "transform": "none"
+          }
+        },
+        "after": {
+          "offsetYCss": -2.32,
+          "topGapCss": 8.88,
+          "bottomGapCss": 13.52,
+          "gapDiffCss": 4.64,
+          "height": 63.391,
+          "width": 129.75,
+          "minHeight": "44px",
+          "fontSize": "16px",
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 1258.25,
+              "top": 681.125,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 1346,
+              "bottom": 722.516
+            },
+            "className": "yc-module__jsA8QW__buttonLabel",
+            "display": "block",
+            "transform": "none"
+          }
+        },
+        "beforeIconOffset": 11.68,
+        "afterIconOffset": 11.68,
+        "beforeSpinnerOffset": null,
+        "afterSpinnerOffset": null,
+        "heightDelta": 0,
+        "widthDelta": 0,
+        "offsetDelta": 0
       },
       {
         "scenario": "status",
@@ -14227,7 +15195,7 @@
               "bottom": 507.75
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -14287,7 +15255,7 @@
               "bottom": 507.75
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -14707,7 +15675,7 @@
               "bottom": 458.813
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -14767,7 +15735,7 @@
               "bottom": 3437.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -14819,15 +15787,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 130.688,
-              "top": 3477.047,
+              "top": 3475.047,
               "width": 128.625,
               "height": 22.391,
               "right": 259.313,
-              "bottom": 3499.438
+              "bottom": 3497.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           }
         },
         "beforeIconOffset": null,
@@ -15125,7 +16093,7 @@
               "bottom": -2617.187
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -15184,7 +16152,7 @@
               "bottom": 361.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           }
         },
@@ -15225,10 +16193,10 @@
           }
         },
         "after": {
-          "offsetYCss": -1.25,
-          "topGapCss": 16.75,
+          "offsetYCss": -2.25,
+          "topGapCss": 14.75,
           "bottomGapCss": 19.25,
-          "gapDiffCss": 2.5,
+          "gapDiffCss": 4.5,
           "height": 52,
           "width": 320,
           "minHeight": "52px",
@@ -15237,15 +16205,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 130.688,
-              "top": 401.047,
+              "top": 399.047,
               "width": 128.625,
               "height": 22.391,
               "right": 259.313,
-              "bottom": 423.438
+              "bottom": 421.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           }
         },
         "beforeIconOffset": 0.25,
@@ -15254,7 +16222,67 @@
         "afterSpinnerOffset": null,
         "heightDelta": 0,
         "widthDelta": 0,
-        "offsetDelta": 1
+        "offsetDelta": 0
+      },
+      {
+        "scenario": "yl-shortcut",
+        "viewport": 390,
+        "text": "เข้าสู่พื้นที่ YL",
+        "before": {
+          "offsetYCss": -3.07,
+          "topGapCss": 8.12,
+          "bottomGapCss": 14.27,
+          "gapDiffCss": 6.14,
+          "height": 63.391,
+          "width": 324,
+          "minHeight": "44px",
+          "fontSize": "16px",
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 151.125,
+              "top": 446.875,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 238.875,
+              "bottom": 488.266
+            },
+            "className": "",
+            "display": "block",
+            "transform": "none"
+          }
+        },
+        "after": {
+          "offsetYCss": -3.07,
+          "topGapCss": 8.12,
+          "bottomGapCss": 14.27,
+          "gapDiffCss": 6.14,
+          "height": 63.391,
+          "width": 324,
+          "minHeight": "44px",
+          "fontSize": "16px",
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 151.125,
+              "top": 446.875,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 238.875,
+              "bottom": 488.266
+            },
+            "className": "yc-module__jsA8QW__buttonLabel",
+            "display": "block",
+            "transform": "none"
+          }
+        },
+        "beforeIconOffset": 10.93,
+        "afterIconOffset": 10.93,
+        "beforeSpinnerOffset": null,
+        "afterSpinnerOffset": null,
+        "heightDelta": 0,
+        "widthDelta": 0,
+        "offsetDelta": 0
       }
     ]
   }

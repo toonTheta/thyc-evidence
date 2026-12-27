@@ -477,7 +477,7 @@
 .button:disabled { background: var(--yc-color-bg-sunken); color: var(--yc-color-text-muted); border-color: var(--yc-color-border-default); box-shadow: none; transform: none; }
 .button[data-loading] { opacity: .88; }
 .buttonBlock { width: 100%; }
-.buttonLabel { display: inline-flex; align-items: center; gap: 8px; }
+.ed-buttonLabel { display: inline-flex; align-items: center; gap: 8px; }
 .button svg { width: 19px; height: 19px; flex: 0 0 auto; }
 
 .spinner {
@@ -1019,7 +1019,7 @@ body { padding: 20px; }
 <div class="item" data-case="primary-receipt"><a class="buttonLink buttonLink_primary" href="#" ><span class="buttonLinkIcon" aria-hidden="true"><svg class="measure-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span><span class="measure-label">แนบหลักฐานการชำระเงิน</span></a></div>
 <div class="item" data-case="primary-review"><a class="buttonLink buttonLink_primary" href="#" ><span class="buttonLinkIcon" aria-hidden="true"><svg class="measure-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span><span class="measure-label">ตรวจสอบและส่งใบสมัคร</span></a></div>
 <div class="item" data-case="secondary-faq"><a class="buttonLink buttonLink_secondary status-small" href="#" ><span class="measure-label">ดูคำถามที่พบบ่อย</span></a></div>
-<div class="item" data-case="secondary-update"><button type="button" class="button button_secondary status-small"   ><span class="buttonLabel measure-label">อัปเดตสถานะ</span></button></div></div>
+<div class="item" data-case="secondary-update"><button type="button" class="button button_secondary status-small"   ><span class="ed-buttonLabel measure-label">อัปเดตสถานะ</span></button></div></div>
 <pre id="metrics" style="display:none"></pre>
 <script>
 window.addEventListener('load', async () => {

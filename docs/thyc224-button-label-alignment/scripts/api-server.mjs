@@ -1,7 +1,8 @@
 import http from "node:http";
 
-const PORT = 18782;
+const PORT = 18783;
 let mode = "receipt-missing";
+let ylManageGroups = false;
 let requests = [];
 
 const user = { id: "00000000-0000-4000-8000-000000000223", email: "synthetic.applicant224@example.test", createdAt: "2026-12-01T00:00:00Z" };
@@ -125,6 +126,7 @@ http.createServer(async (req, res) => {
   if (url.pathname === "/__control" && req.method === "POST") {
     const data = JSON.parse((await readBody(req)) || "{}");
     if (data.mode) mode = data.mode;
+    if (typeof data.ylManageGroups === "boolean") ylManageGroups = data.ylManageGroups;
     if (data.reset) requests = [];
     send(res, 200, { mode, requests });
     return;
@@ -143,11 +145,11 @@ http.createServer(async (req, res) => {
   if (url.pathname === "/v1/registration/status" && req.method === "GET") { reply(200, statusRecord()); return; }
   if (url.pathname === "/v1/registration/documents" && req.method === "GET") { reply(200, documentsList()); return; }
   if (url.pathname === "/v1/registration/yl-access" && req.method === "GET") {
-    reply(200, { role: "member", version: 1, selected: true, staffOverride: false, churchId: 101, active: true, capabilities: { manageGroups: false } });
+    reply(200, { role: ylManageGroups ? "YL" : "member", version: 1, selected: true, staffOverride: false, churchId: 101, active: true, capabilities: { manageGroups: ylManageGroups } });
     return;
   }
   if (url.pathname === "/v1/registration/yl-access" && req.method === "POST") {
-    reply(200, { role: "member", version: 2, selected: true, staffOverride: false, churchId: 101, active: true, capabilities: { manageGroups: false } });
+    reply(200, { role: ylManageGroups ? "YL" : "member", version: 2, selected: true, staffOverride: false, churchId: 101, active: true, capabilities: { manageGroups: ylManageGroups } });
     return;
   }
   if (url.pathname === "/v1/workshops" && req.method === "GET") { reply(200, { rounds: [] }); return; }

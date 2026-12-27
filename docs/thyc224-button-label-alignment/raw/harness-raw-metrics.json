@@ -1748,17 +1748,88 @@
         "group": "states-b"
       },
       {
+        "id": "button-primary-trailing-icon-children",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 284.390625,
+          "width": 172.625,
+          "height": 52,
+          "right": 192.625,
+          "bottom": 336.390625
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "52px",
+          "height": "52px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 48,
+          "clientHeight": 48,
+          "overflowX": false
+        },
+        "label": {
+          "text": "บันทึกและถัดไป",
+          "rect": {
+            "left": 42,
+            "top": 299.1875,
+            "width": 101.625,
+            "height": 22.390625,
+            "right": 143.625,
+            "bottom": 321.578125
+          },
+          "labelWrapperText": "บันทึกและถัดไป",
+          "wrapperClassMatches": true,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 300.875,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 319.875
+          },
+          "computedTransform": "none"
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "group": "states-b"
+      },
+      {
         "id": "multiline-secondary",
         "tag": "button",
         "className": "button button_secondary multiline",
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 284.390625,
+          "top": 352.390625,
           "width": 190,
           "height": 89.171875,
           "right": 210,
-          "bottom": 373.5625
+          "bottom": 441.5625
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -1789,11 +1860,11 @@
           "text": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "rect": {
             "left": 41,
-            "top": 295.390625,
+            "top": 363.390625,
             "width": 148,
             "height": 67.171875,
             "right": 189,
-            "bottom": 362.5625
+            "bottom": 430.5625
           },
           "labelWrapperText": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "wrapperClassMatches": true,
@@ -2073,17 +2144,88 @@
         "group": "states-b"
       },
       {
+        "id": "button-primary-trailing-icon-children",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 300,
+          "width": 172.625,
+          "height": 54,
+          "right": 192.625,
+          "bottom": 354
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "54px",
+          "height": "54px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 50,
+          "clientHeight": 50,
+          "overflowX": false
+        },
+        "label": {
+          "text": "บันทึกและถัดไป",
+          "rect": {
+            "left": 42,
+            "top": 315.796875,
+            "width": 101.625,
+            "height": 22.390625,
+            "right": 143.625,
+            "bottom": 338.1875
+          },
+          "labelWrapperText": "บันทึกและถัดไป",
+          "wrapperClassMatches": true,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 317.484375,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 336.484375
+          },
+          "computedTransform": "none"
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "group": "states-b"
+      },
+      {
         "id": "multiline-secondary",
         "tag": "button",
         "className": "button button_secondary multiline",
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 300,
+          "top": 370,
           "width": 190,
           "height": 89.171875,
           "right": 210,
-          "bottom": 389.171875
+          "bottom": 459.171875
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -2114,11 +2256,11 @@
           "text": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "rect": {
             "left": 41,
-            "top": 311,
+            "top": 381,
             "width": 148,
             "height": 67.171875,
             "right": 189,
-            "bottom": 378.171875
+            "bottom": 448.171875
           },
           "labelWrapperText": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "wrapperClassMatches": true,
@@ -2135,7 +2277,7 @@
   },
   {
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "group": "core",
     "viewport": {
       "w": 1440,
@@ -2536,7 +2678,7 @@
           },
           "labelWrapperText": "อัปเดตสถานะ",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -2549,7 +2691,7 @@
   },
   {
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "group": "core",
     "viewport": {
       "w": 390,
@@ -2950,7 +3092,7 @@
           },
           "labelWrapperText": "อัปเดตสถานะ",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -2963,7 +3105,7 @@
   },
   {
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "group": "states-a",
     "viewport": {
       "w": 1440,
@@ -3021,7 +3163,7 @@
           },
           "labelWrapperText": "ดาวน์โหลดรายละเอียด",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3092,7 +3234,7 @@
           },
           "labelWrapperText": "กำลังบันทึก",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3163,7 +3305,7 @@
           },
           "labelWrapperText": "ตรวจสอบและส่งใบสมัคร",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3222,7 +3364,7 @@
           },
           "labelWrapperText": "ปิดใช้งาน",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3291,7 +3433,7 @@
   },
   {
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "group": "states-a",
     "viewport": {
       "w": 390,
@@ -3349,7 +3491,7 @@
           },
           "labelWrapperText": "ดาวน์โหลดรายละเอียด",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3420,7 +3562,7 @@
           },
           "labelWrapperText": "กำลังบันทึก",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3491,7 +3633,7 @@
           },
           "labelWrapperText": "ตรวจสอบและส่งใบสมัคร",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3550,7 +3692,7 @@
           },
           "labelWrapperText": "ปิดใช้งาน",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 1
         },
@@ -3619,7 +3761,7 @@
   },
   {
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "group": "states-b",
     "viewport": {
       "w": 1440,
@@ -3852,16 +3994,16 @@
           "text": "ไปกลุ่มของฉัน",
           "rect": {
             "left": 41,
-            "top": 232.1875,
+            "top": 230.1875,
             "width": 92.109375,
             "height": 27,
             "right": 133.109375,
-            "bottom": 259.1875
+            "bottom": 257.1875
           },
           "labelWrapperText": "ไปกลุ่มของฉัน",
           "wrapperClassMatches": true,
           "wrapperDisplay": "block",
-          "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+          "wrapperTransform": "none",
           "lineCount": 1
         },
         "icon": {
@@ -3875,7 +4017,78 @@
             "right": 152.109375,
             "bottom": 248.1875
           },
-          "computedTransform": "matrix(1, 0, 0, 1, 0, -2)"
+          "computedTransform": "none"
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "group": "states-b"
+      },
+      {
+        "id": "button-primary-trailing-icon-children",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 284.390625,
+          "width": 172.625,
+          "height": 52,
+          "right": 192.625,
+          "bottom": 336.390625
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "52px",
+          "height": "52px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 48,
+          "clientHeight": 48,
+          "overflowX": false
+        },
+        "label": {
+          "text": "บันทึกและถัดไป",
+          "rect": {
+            "left": 42,
+            "top": 299.1875,
+            "width": 101.625,
+            "height": 22.390625,
+            "right": 143.625,
+            "bottom": 321.578125
+          },
+          "labelWrapperText": "บันทึกและถัดไป",
+          "wrapperClassMatches": true,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 300.875,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 319.875
+          },
+          "computedTransform": "none"
         },
         "wrapperPresent": true,
         "wrapperTextEmpty": false,
@@ -3888,11 +4101,11 @@
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 284.390625,
+          "top": 352.390625,
           "width": 190,
           "height": 89.171875,
           "right": 210,
-          "bottom": 373.5625
+          "bottom": 441.5625
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -3923,15 +4136,15 @@
           "text": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "rect": {
             "left": 41,
-            "top": 297.390625,
+            "top": 365.390625,
             "width": 148,
             "height": 67.171875,
             "right": 189,
-            "bottom": 364.5625
+            "bottom": 432.5625
           },
           "labelWrapperText": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 3
         },
@@ -3944,7 +4157,7 @@
   },
   {
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "group": "states-b",
     "viewport": {
       "w": 390,
@@ -4177,16 +4390,16 @@
           "text": "ไปกลุ่มของฉัน",
           "rect": {
             "left": 41,
-            "top": 246.796875,
+            "top": 244.796875,
             "width": 92.109375,
             "height": 27,
             "right": 133.109375,
-            "bottom": 273.796875
+            "bottom": 271.796875
           },
           "labelWrapperText": "ไปกลุ่มของฉัน",
           "wrapperClassMatches": true,
           "wrapperDisplay": "block",
-          "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
+          "wrapperTransform": "none",
           "lineCount": 1
         },
         "icon": {
@@ -4200,7 +4413,78 @@
             "right": 152.109375,
             "bottom": 262.796875
           },
-          "computedTransform": "matrix(1, 0, 0, 1, 0, -2)"
+          "computedTransform": "none"
+        },
+        "wrapperPresent": true,
+        "wrapperTextEmpty": false,
+        "group": "states-b"
+      },
+      {
+        "id": "button-primary-trailing-icon-children",
+        "tag": "button",
+        "className": "button button_primary trailing-button",
+        "ariaLabel": null,
+        "buttonRect": {
+          "left": 20,
+          "top": 300,
+          "width": 172.625,
+          "height": 54,
+          "right": 192.625,
+          "bottom": 354
+        },
+        "buttonStyle": {
+          "backgroundColor": "rgb(236, 117, 46)",
+          "color": "rgb(34, 32, 33)",
+          "fontFamily": "\"IBM Plex Sans Thai\", \"Noto Sans Thai\", Thonburi, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "54px",
+          "height": "54px",
+          "width": "172.625px",
+          "gap": "10px",
+          "borderTopWidth": "2px",
+          "borderBottomWidth": "2px",
+          "display": "inline-flex",
+          "boxSizing": "border-box",
+          "scrollWidth": 169,
+          "clientWidth": 169,
+          "scrollHeight": 50,
+          "clientHeight": 50,
+          "overflowX": false
+        },
+        "label": {
+          "text": "บันทึกและถัดไป",
+          "rect": {
+            "left": 42,
+            "top": 315.796875,
+            "width": 101.625,
+            "height": 22.390625,
+            "right": 143.625,
+            "bottom": 338.1875
+          },
+          "labelWrapperText": "บันทึกและถัดไป",
+          "wrapperClassMatches": true,
+          "wrapperDisplay": "flex",
+          "wrapperTransform": "none",
+          "lineCount": 1
+        },
+        "icon": {
+          "tag": "svg",
+          "className": {},
+          "rect": {
+            "left": 151.625,
+            "top": 317.484375,
+            "width": 19,
+            "height": 19,
+            "right": 170.625,
+            "bottom": 336.484375
+          },
+          "computedTransform": "none"
         },
         "wrapperPresent": true,
         "wrapperTextEmpty": false,
@@ -4213,11 +4497,11 @@
         "ariaLabel": null,
         "buttonRect": {
           "left": 20,
-          "top": 300,
+          "top": 370,
           "width": 190,
           "height": 89.171875,
           "right": 210,
-          "bottom": 389.171875
+          "bottom": 459.171875
         },
         "buttonStyle": {
           "backgroundColor": "rgb(255, 255, 255)",
@@ -4248,15 +4532,15 @@
           "text": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "rect": {
             "left": 41,
-            "top": 313,
+            "top": 383,
             "width": 148,
             "height": 67.171875,
             "right": 189,
-            "bottom": 380.171875
+            "bottom": 450.171875
           },
           "labelWrapperText": "ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล",
           "wrapperClassMatches": true,
-          "wrapperDisplay": "flex",
+          "wrapperDisplay": "block",
           "wrapperTransform": "matrix(1, 0, 0, 1, 0, 2)",
           "lineCount": 3
         },

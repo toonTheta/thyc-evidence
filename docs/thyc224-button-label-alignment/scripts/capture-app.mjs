@@ -1,12 +1,12 @@
 import fs from 'node:fs';
 import { chromium } from '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-web/node_modules/.pnpm/playwright@1.65.1/node_modules/playwright/index.mjs';
 
-const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2';
-const API = 'http://127.0.0.1:18782';
-const BASE_BEFORE = 'http://127.0.0.1:4487';
-const BASE_AFTER = 'http://127.0.0.1:4488';
+const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r3';
+const API = 'http://127.0.0.1:18783';
+const BASE_BEFORE = 'http://127.0.0.1:4489';
+const BASE_AFTER = 'http://127.0.0.1:4490';
 const BEFORE_SHA = '2c6137cbc1cf2a8c925a076608a09b087c734805';
-const AFTER_SHA = '960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b';
+const AFTER_SHA = '511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9';
 const VIEWS = [{ w: 1440, h: 900 }, { w: 390, h: 844 }];
 
 async function control(body) {
@@ -69,7 +69,7 @@ try {
     const sha = phase === 'before' ? BEFORE_SHA : AFTER_SHA;
     for (const { w, h } of VIEWS) {
       // 1. /status draft (owner-reported primary/secondary/update)
-      await control({ mode: 'profile-missing', reset: true });
+      await control({ mode: 'profile-missing', reset: true, ylManageGroups: false });
       let context = await browser.newContext({ viewport: { width: w, height: h }, reducedMotion: 'reduce', locale: 'th-TH' });
       let page = await context.newPage();
       const errors = [];
@@ -106,7 +106,7 @@ try {
       await context.close();
 
       // 3. / editor synthetic profile-missing
-      await control({ mode: 'profile-missing', reset: true });
+      await control({ mode: 'profile-missing', reset: true, ylManageGroups: false });
       context = await browser.newContext({ viewport: { width: w, height: h }, reducedMotion: 'reduce', locale: 'th-TH' });
       page = await context.newPage();
       const editorErrors = [];
@@ -135,7 +135,30 @@ try {
       await page.screenshot({ path: `${T}/shots/${fileActions}` });
       results.push({ scenario: 'editor-actions', phase, sha, viewport: { w, h }, file: fileActions, consoleErrors: [...editorErrors], metrics: actionMetrics });
       await context.close();
-      console.log(`THYC-224 ${phase} ${w}x${h} captured status/loading/editor errors=${errors.length}/${editorErrors.length}`);
+
+      // 4. / receipt step with synthetic YL manageGroups access -> YlShortcut YCButtonLink trailing ArrowRight
+      await control({ mode: 'profile-missing', reset: true, ylManageGroups: true });
+      context = await browser.newContext({ viewport: { width: w, height: h }, reducedMotion: 'reduce', locale: 'th-TH' });
+      page = await context.newPage();
+      const ylErrors = [];
+      page.on('console', msg => { if (msg.type() === 'error') ylErrors.push(msg.text()); });
+      page.on('pageerror', err => ylErrors.push(String(err)));
+      await page.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
+      await page.waitForSelector('.step1-stepper', { timeout: 30000 });
+      await page.waitForTimeout(900);
+      const step3 = page.getByRole('button', { name: /ใบเสร็จสมัครค่าย/ }).first();
+      await step3.click();
+      await page.waitForSelector('[data-testid="yl-shortcut"] a', { timeout: 30000 });
+      await page.waitForTimeout(500);
+      const ylCard = page.locator('[data-testid="yl-shortcut"]');
+      await ylCard.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+      await page.waitForTimeout(250);
+      const fileYl = `thyc224-app-${phase}-yl-shortcut-${w}x${h}.png`;
+      const ylMetrics = await page.evaluate(collectScript, ['[data-testid="yl-shortcut"] a[class*="buttonLink"]', '[data-testid="yl-shortcut"] button[class*="button_"]']);
+      await page.screenshot({ path: `${T}/shots/${fileYl}` });
+      results.push({ scenario: 'yl-shortcut', phase, sha, viewport: { w, h }, file: fileYl, consoleErrors: [...ylErrors], metrics: ylMetrics });
+      await context.close();
+      console.log(`THYC-224 ${phase} ${w}x${h} captured status/loading/editor/yl errors=${errors.length}/${editorErrors.length}/${ylErrors.length}`);
     }
   }
 } finally {

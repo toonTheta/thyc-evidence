@@ -2,12 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-web/node_modules/.pnpm/playwright@1.65.1/node_modules/playwright/index.mjs';
 
-const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2';
+const T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r3';
 const AFTER = '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-web';
 const BEFORE = '/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc224-before';
 const FONT = `${AFTER}/public/yc27/IBMPlexSansThai-Bold.ttf`;
 const BEFORE_SHA = '2c6137cbc1cf2a8c925a076608a09b087c734805';
-const AFTER_SHA = '960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b';
+const AFTER_SHA = '511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9';
 const VIEWS = [{ w: 1440, h: 700 }, { w: 390, h: 700 }];
 
 const chevron = `<svg class="measure-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`;
@@ -32,6 +32,7 @@ const cases = [
   { id: 'link-icon-only', group: 'states-b', kind: 'link', variant: 'primary', icon: chevron, iconProp: true, ariaLabel: 'เปิดสถานะ' },
   { id: 'button-legacy-icon-children', group: 'states-b', kind: 'legacy-button', variant: 'ghost', label: 'ออกจากระบบ' },
   { id: 'link-trailing-icon-children', group: 'states-b', kind: 'legacy-link', variant: 'secondary', label: 'ไปกลุ่มของฉัน' },
+  { id: 'button-primary-trailing-icon-children', group: 'states-b', kind: 'trailing-button', variant: 'primary', label: 'บันทึกและถัดไป' },
   { id: 'multiline-secondary', group: 'states-b', kind: 'button', variant: 'secondary', label: 'ตรวจสอบและส่งใบสมัครอีกครั้งหลังแก้ไขข้อมูล', multiline: true },
 ];
 const GROUPS = ['core', 'states-a', 'states-b'];
@@ -39,7 +40,7 @@ const GROUPS = ['core', 'states-a', 'states-b'];
 function markup(c, phase) {
   const after = phase === 'after';
   const cls = (...xs) => xs.filter(Boolean).join(' ');
-  const labelSpan = `<span class="${cls(after && c.kind === 'link' ? 'buttonLabel' : '', c.kind === 'button' || c.kind === 'legacy-button' ? 'buttonLabel' : '', 'measure-label')}">${c.label ?? ''}</span>`;
+  const labelSpan = `<span class="${cls(after && c.kind === 'link' ? 'buttonLabel' : '', c.kind === 'button' || c.kind === 'legacy-button' ? 'ed-buttonLabel' : '', 'measure-label')}">${c.label ?? ''}</span>`;
   if (c.kind === 'link') {
     const iconPart = c.iconProp ? `<span class="buttonLinkIcon" aria-hidden="true">${c.icon}</span>` : '';
     return `<a class="${cls('buttonLink', `buttonLink_${c.variant}`, c.statusSmall && 'status-small', c.multiline && 'multiline')}" href="#" ${c.ariaLabel ? `aria-label="${c.ariaLabel}"` : ''}>${iconPart}${labelSpan}</a>`;
@@ -49,17 +50,21 @@ function markup(c, phase) {
     return `<button type="button" class="${cls('button', `button_${c.variant}`, c.statusSmall && 'status-small', c.multiline && 'multiline')}" ${c.disabled ? 'disabled' : ''} ${c.loading ? 'data-loading="true" aria-busy="true"' : ''} ${c.ariaLabel ? `aria-label="${c.ariaLabel}"` : ''}>${lead}${labelSpan}</button>`;
   }
   if (c.kind === 'legacy-button') {
-    return `<button type="button" class="${cls('button', `button_${c.variant}`, 'legacy-button')}"><span class="buttonLabel">${logout}<span class="measure-label legacy-text">${c.label}</span></span></button>`;
+    return `<button type="button" class="${cls('button', `button_${c.variant}`, 'legacy-button')}"><span class="ed-buttonLabel">${logout}<span class="measure-label legacy-text">${c.label}</span></span></button>`;
   }
   if (c.kind === 'legacy-link') {
     return `<a class="${cls('buttonLink', `buttonLink_${c.variant}`, 'legacy-link')}" href="#"><span class="${cls(after && 'buttonLabel')}"><span class="measure-label legacy-text">${c.label}</span>${arrowRight}</span></a>`;
+  }
+  if (c.kind === 'trailing-button') {
+    return `<button type="button" class="${cls('button', `button_${c.variant}`, 'trailing-button')}"><span class="ed-buttonLabel"><span class="measure-label legacy-text">${c.label}</span>${arrowRight}</span></button>`;
   }
 }
 
 function harnessCss(phase) {
   const dir = phase === 'before' ? BEFORE : AFTER;
   const tokens = fs.readFileSync(path.join(dir, 'src/common/design-system/editorial/tokens.css'), 'utf8');
-  const editorial = fs.readFileSync(path.join(dir, 'src/common/design-system/editorial/components.module.css'), 'utf8');
+  // Emulate CSS Modules isolation: both raw files define .buttonLabel, but in the app they are distinct hashed classes.
+  const editorial = fs.readFileSync(path.join(dir, 'src/common/design-system/editorial/components.module.css'), 'utf8').replace(/\.buttonLabel\b/g, '.ed-buttonLabel');
   const yc = fs.readFileSync(path.join(dir, 'src/common/design-system/yc/yc.module.css'), 'utf8');
   return `
 @font-face { font-family: "IBM Plex Sans Thai"; src: url("file://${FONT}") format("truetype"); font-weight: 700; font-style: normal; }

@@ -1,5 +1,5 @@
-THYC-224 before 1440x900 captured status/loading/editor errors=0/0
-THYC-224 before 390x844 captured status/loading/editor errors=0/0
-THYC-224 after 1440x900 captured status/loading/editor errors=0/0
-THYC-224 after 390x844 captured status/loading/editor errors=0/0
-app capture done 16
+THYC-224 before 1440x900 captured status/loading/editor/yl errors=0/0/0
+THYC-224 before 390x844 captured status/loading/editor/yl errors=0/0/0
+THYC-224 after 1440x900 captured status/loading/editor/yl errors=0/0/0
+THYC-224 after 390x844 captured status/loading/editor/yl errors=0/0/0
+app capture done 20

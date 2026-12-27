@@ -477,7 +477,7 @@
 .button:disabled { background: var(--yc-color-bg-sunken); color: var(--yc-color-text-muted); border-color: var(--yc-color-border-default); box-shadow: none; transform: none; }
 .button[data-loading] { opacity: .88; }
 .buttonBlock { width: 100%; }
-.buttonLabel { display: inline-flex; align-items: center; gap: 8px; }
+.ed-buttonLabel { display: inline-flex; align-items: center; gap: 8px; }
 .button svg { width: 19px; height: 19px; flex: 0 0 auto; }
 
 .spinner {
@@ -1014,11 +1014,11 @@ body { padding: 20px; }
 .multiline { width: 190px; }
 * { animation: none !important; transition: none !important; }
 </style></head><body>
-<div class="harness" id="harness"><div class="item" data-case="button-icon-label"><button type="button" class="button button_primary"   ><svg class="measure-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span class="buttonLabel measure-label">ดาวน์โหลดรายละเอียด</span></button></div>
-<div class="item" data-case="button-loading-label"><button type="button" class="button button_primary"  data-loading="true" aria-busy="true" ><span class="spinner measure-icon" aria-hidden="true"></span><span class="buttonLabel measure-label">กำลังบันทึก</span></button></div>
-<div class="item" data-case="button-disabled-primary"><button type="button" class="button button_primary" disabled  ><span class="buttonLabel measure-label">ตรวจสอบและส่งใบสมัคร</span></button></div>
-<div class="item" data-case="button-disabled-secondary"><button type="button" class="button button_secondary" disabled  ><span class="buttonLabel measure-label">ปิดใช้งาน</span></button></div>
-<div class="item" data-case="button-loading-only"><button type="button" class="button button_secondary"  data-loading="true" aria-busy="true" aria-label="กำลังโหลด"><span class="spinner measure-icon" aria-hidden="true"></span><span class="buttonLabel measure-label"></span></button></div></div>
+<div class="harness" id="harness"><div class="item" data-case="button-icon-label"><button type="button" class="button button_primary"   ><svg class="measure-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span class="ed-buttonLabel measure-label">ดาวน์โหลดรายละเอียด</span></button></div>
+<div class="item" data-case="button-loading-label"><button type="button" class="button button_primary"  data-loading="true" aria-busy="true" ><span class="spinner measure-icon" aria-hidden="true"></span><span class="ed-buttonLabel measure-label">กำลังบันทึก</span></button></div>
+<div class="item" data-case="button-disabled-primary"><button type="button" class="button button_primary" disabled  ><span class="ed-buttonLabel measure-label">ตรวจสอบและส่งใบสมัคร</span></button></div>
+<div class="item" data-case="button-disabled-secondary"><button type="button" class="button button_secondary" disabled  ><span class="ed-buttonLabel measure-label">ปิดใช้งาน</span></button></div>
+<div class="item" data-case="button-loading-only"><button type="button" class="button button_secondary"  data-loading="true" aria-busy="true" aria-label="กำลังโหลด"><span class="spinner measure-icon" aria-hidden="true"></span><span class="ed-buttonLabel measure-label"></span></button></div></div>
 <pre id="metrics" style="display:none"></pre>
 <script>
 window.addEventListener('load', async () => {

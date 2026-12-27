@@ -1,7 +1,7 @@
 import json, math
 from PIL import Image
 
-T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r2'
+T = '/private/var/folders/gy/sn4nsqsn45xf96pbzgzjylh80000gn/T/opencode/thyc224-r3'
 DPR = 1
 raw = json.load(open(f'{T}/app-metrics.json'))
 

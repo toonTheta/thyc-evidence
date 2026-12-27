@@ -10,7 +10,7 @@
     "file": "thyc224-app-before-status-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4487/status",
+      "url": "http://127.0.0.1:4489/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -197,7 +197,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4487/status",
+      "url": "http://127.0.0.1:4489/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -393,7 +393,7 @@
     "file": "thyc224-app-before-editor-reference-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4487/",
+      "url": "http://127.0.0.1:4489/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -812,7 +812,7 @@
     "file": "thyc224-app-before-editor-actions-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4487/",
+      "url": "http://127.0.0.1:4489/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -1221,6 +1221,92 @@
     }
   },
   {
+    "scenario": "yl-shortcut",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc224-app-before-yl-shortcut-1440x900.png",
+    "consoleErrors": [],
+    "metrics": {
+      "url": "http://127.0.0.1:4489/",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "scrollX": 0,
+      "scrollY": 63,
+      "docWidth": 1440,
+      "docHeight": 963,
+      "overflowX": false,
+      "buttons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "ariaLabel": null,
+          "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+          "buttonRect": {
+            "left": 1237.25,
+            "top": 670.125,
+            "width": 129.75,
+            "height": 63.391,
+            "right": 1367,
+            "bottom": 733.516
+          },
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(34, 32, 33)",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "44px",
+          "gap": "10px",
+          "display": "flex",
+          "borderTopWidth": "1px",
+          "borderBottomWidth": "1px",
+          "disabled": false,
+          "ariaBusy": null,
+          "dataLoading": null,
+          "scrollWidth": 128,
+          "clientWidth": 128,
+          "scrollHeight": 61,
+          "clientHeight": 61,
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 1258.25,
+              "top": 681.125,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 1346,
+              "bottom": 722.516
+            },
+            "className": "",
+            "display": "block",
+            "transform": "none"
+          },
+          "spinner": null,
+          "icon": {
+            "rect": {
+              "left": 1258.25,
+              "top": 703.516,
+              "width": 19,
+              "height": 19,
+              "right": 1277.25,
+              "bottom": 722.516
+            },
+            "className": {},
+            "transform": "none"
+          }
+        }
+      ]
+    }
+  },
+  {
     "scenario": "status",
     "phase": "before",
     "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
@@ -1231,7 +1317,7 @@
     "file": "thyc224-app-before-status-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4487/status",
+      "url": "http://127.0.0.1:4489/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -1418,7 +1504,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4487/status",
+      "url": "http://127.0.0.1:4489/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -1614,7 +1700,7 @@
     "file": "thyc224-app-before-editor-reference-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4487/",
+      "url": "http://127.0.0.1:4489/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -2033,7 +2119,7 @@
     "file": "thyc224-app-before-editor-actions-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4487/",
+      "url": "http://127.0.0.1:4489/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -2442,9 +2528,95 @@
     }
   },
   {
+    "scenario": "yl-shortcut",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc224-app-before-yl-shortcut-390x844.png",
+    "consoleErrors": [],
+    "metrics": {
+      "url": "http://127.0.0.1:4489/",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "scrollX": 0,
+      "scrollY": 581,
+      "docWidth": 390,
+      "docHeight": 1481,
+      "overflowX": false,
+      "buttons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "ariaLabel": null,
+          "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+          "buttonRect": {
+            "left": 33,
+            "top": 435.875,
+            "width": 324,
+            "height": 63.391,
+            "right": 357,
+            "bottom": 499.266
+          },
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(34, 32, 33)",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "44px",
+          "gap": "10px",
+          "display": "flex",
+          "borderTopWidth": "1px",
+          "borderBottomWidth": "1px",
+          "disabled": false,
+          "ariaBusy": null,
+          "dataLoading": null,
+          "scrollWidth": 322,
+          "clientWidth": 322,
+          "scrollHeight": 61,
+          "clientHeight": 61,
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 151.125,
+              "top": 446.875,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 238.875,
+              "bottom": 488.266
+            },
+            "className": "",
+            "display": "block",
+            "transform": "none"
+          },
+          "spinner": null,
+          "icon": {
+            "rect": {
+              "left": 151.125,
+              "top": 469.266,
+              "width": 19,
+              "height": 19,
+              "right": 170.125,
+              "bottom": 488.266
+            },
+            "className": {},
+            "transform": "none"
+          }
+        }
+      ]
+    }
+  },
+  {
     "scenario": "status",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -2452,7 +2624,7 @@
     "file": "thyc224-app-after-status-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4488/status",
+      "url": "http://127.0.0.1:4490/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2618,7 +2790,7 @@
               "bottom": 418.578
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -2630,7 +2802,7 @@
   {
     "scenario": "status-loading",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -2639,7 +2811,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4488/status",
+      "url": "http://127.0.0.1:4490/status",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2694,7 +2866,7 @@
               "bottom": 418.578
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": {
@@ -2827,7 +2999,7 @@
   {
     "scenario": "editor-reference",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -2835,7 +3007,7 @@
     "file": "thyc224-app-after-editor-reference-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4488/",
+      "url": "http://127.0.0.1:4490/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -3101,7 +3273,7 @@
               "bottom": 386.766
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -3162,7 +3334,7 @@
               "bottom": 2774.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -3216,15 +3388,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 1208.375,
-              "top": 2751.625,
+              "top": 2749.625,
               "width": 128.625,
               "height": 22.391,
               "right": 1337,
-              "bottom": 2774.016
+              "bottom": 2772.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -3237,7 +3409,7 @@
               "bottom": 2770.313
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
           }
         }
       ]
@@ -3246,7 +3418,7 @@
   {
     "scenario": "editor-actions",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 1440,
       "h": 900
@@ -3254,7 +3426,7 @@
     "file": "thyc224-app-after-editor-actions-1440x900.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4488/",
+      "url": "http://127.0.0.1:4490/",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -3520,7 +3692,7 @@
               "bottom": -1672.234
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -3581,7 +3753,7 @@
               "bottom": 715.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -3635,15 +3807,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 1208.375,
-              "top": 692.625,
+              "top": 690.625,
               "width": 128.625,
               "height": 22.391,
               "right": 1337,
-              "bottom": 715.016
+              "bottom": 713.016
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -3656,7 +3828,93 @@
               "bottom": 711.313
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "yl-shortcut",
+    "phase": "after",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc224-app-after-yl-shortcut-1440x900.png",
+    "consoleErrors": [],
+    "metrics": {
+      "url": "http://127.0.0.1:4490/",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "scrollX": 0,
+      "scrollY": 63,
+      "docWidth": 1440,
+      "docHeight": 963,
+      "overflowX": false,
+      "buttons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "ariaLabel": null,
+          "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+          "buttonRect": {
+            "left": 1237.25,
+            "top": 670.125,
+            "width": 129.75,
+            "height": 63.391,
+            "right": 1367,
+            "bottom": 733.516
+          },
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(34, 32, 33)",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "44px",
+          "gap": "10px",
+          "display": "flex",
+          "borderTopWidth": "1px",
+          "borderBottomWidth": "1px",
+          "disabled": false,
+          "ariaBusy": null,
+          "dataLoading": null,
+          "scrollWidth": 128,
+          "clientWidth": 128,
+          "scrollHeight": 61,
+          "clientHeight": 61,
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 1258.25,
+              "top": 681.125,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 1346,
+              "bottom": 722.516
+            },
+            "className": "yc-module__jsA8QW__buttonLabel",
+            "display": "block",
+            "transform": "none"
+          },
+          "spinner": null,
+          "icon": {
+            "rect": {
+              "left": 1258.25,
+              "top": 703.516,
+              "width": 19,
+              "height": 19,
+              "right": 1277.25,
+              "bottom": 722.516
+            },
+            "className": {},
+            "transform": "none"
           }
         }
       ]
@@ -3665,7 +3923,7 @@
   {
     "scenario": "status",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 390,
       "h": 844
@@ -3673,7 +3931,7 @@
     "file": "thyc224-app-after-status-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4488/status",
+      "url": "http://127.0.0.1:4490/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -3839,7 +4097,7 @@
               "bottom": 507.75
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -3851,7 +4109,7 @@
   {
     "scenario": "status-loading",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 390,
       "h": 844
@@ -3860,7 +4118,7 @@
     "consoleErrors": [],
     "loadingError": null,
     "metrics": {
-      "url": "http://127.0.0.1:4488/status",
+      "url": "http://127.0.0.1:4490/status",
       "viewport": {
         "w": 390,
         "h": 844
@@ -3915,7 +4173,7 @@
               "bottom": 507.75
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": {
@@ -4048,7 +4306,7 @@
   {
     "scenario": "editor-reference",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 390,
       "h": 844
@@ -4056,7 +4314,7 @@
     "file": "thyc224-app-after-editor-reference-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4488/",
+      "url": "http://127.0.0.1:4490/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4322,7 +4580,7 @@
               "bottom": 458.813
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -4383,7 +4641,7 @@
               "bottom": 3437.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -4437,15 +4695,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 130.688,
-              "top": 3477.047,
+              "top": 3475.047,
               "width": 128.625,
               "height": 22.391,
               "right": 259.313,
-              "bottom": 3499.438
+              "bottom": 3497.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -4458,7 +4716,7 @@
               "bottom": 3495.734
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
           }
         }
       ]
@@ -4467,7 +4725,7 @@
   {
     "scenario": "editor-actions",
     "phase": "after",
-    "sha": "960ef5d7a3c0c4a9ed42f3e2e2d5c1f0c878c07b",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
     "viewport": {
       "w": 390,
       "h": 844
@@ -4475,7 +4733,7 @@
     "file": "thyc224-app-after-editor-actions-390x844.png",
     "consoleErrors": [],
     "metrics": {
-      "url": "http://127.0.0.1:4488/",
+      "url": "http://127.0.0.1:4490/",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4741,7 +4999,7 @@
               "bottom": -2617.187
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -4802,7 +5060,7 @@
               "bottom": 361.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
-            "display": "flex",
+            "display": "block",
             "transform": "matrix(1, 0, 0, 1, 0, 2)"
           },
           "spinner": null,
@@ -4856,15 +5114,15 @@
             "text": "บันทึกและถัดไป",
             "rect": {
               "left": 130.688,
-              "top": 401.047,
+              "top": 399.047,
               "width": 128.625,
               "height": 22.391,
               "right": 259.313,
-              "bottom": 423.438
+              "bottom": 421.438
             },
             "className": "components-module__5hFBZa__buttonLabel",
             "display": "flex",
-            "transform": "matrix(1, 0, 0, 1, 0, 2)"
+            "transform": "none"
           },
           "spinner": null,
           "icon": {
@@ -4877,7 +5135,93 @@
               "bottom": 419.734
             },
             "className": {},
-            "transform": "matrix(1, 0, 0, 1, 0, -2)"
+            "transform": "none"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "yl-shortcut",
+    "phase": "after",
+    "sha": "511de0b9b7c3c6af930dcec5ece8bf35ec06e1e9",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc224-app-after-yl-shortcut-390x844.png",
+    "consoleErrors": [],
+    "metrics": {
+      "url": "http://127.0.0.1:4490/",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "scrollX": 0,
+      "scrollY": 581,
+      "docWidth": 390,
+      "docHeight": 1481,
+      "overflowX": false,
+      "buttons": [
+        {
+          "tag": "a",
+          "text": "เข้าสู่พื้นที่ YL",
+          "ariaLabel": null,
+          "className": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary styles-module__PJRyXa__link",
+          "buttonRect": {
+            "left": 33,
+            "top": 435.875,
+            "width": 324,
+            "height": 63.391,
+            "right": 357,
+            "bottom": 499.266
+          },
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(34, 32, 33)",
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "paddingTop": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "minHeight": "44px",
+          "gap": "10px",
+          "display": "flex",
+          "borderTopWidth": "1px",
+          "borderBottomWidth": "1px",
+          "disabled": false,
+          "ariaBusy": null,
+          "dataLoading": null,
+          "scrollWidth": 322,
+          "clientWidth": 322,
+          "scrollHeight": 61,
+          "clientHeight": 61,
+          "label": {
+            "text": "เข้าสู่พื้นที่ YL",
+            "rect": {
+              "left": 151.125,
+              "top": 446.875,
+              "width": 87.75,
+              "height": 41.391,
+              "right": 238.875,
+              "bottom": 488.266
+            },
+            "className": "yc-module__jsA8QW__buttonLabel",
+            "display": "block",
+            "transform": "none"
+          },
+          "spinner": null,
+          "icon": {
+            "rect": {
+              "left": 151.125,
+              "top": 469.266,
+              "width": 19,
+              "height": 19,
+              "right": 170.125,
+              "bottom": 488.266
+            },
+            "className": {},
+            "transform": "none"
           }
         }
       ]
