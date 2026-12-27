@@ -1,0 +1,13 @@
+harness before core 1440x700 metrics=6
+harness before core 390x700 metrics=6
+harness before states-a 1440x700 metrics=5
+harness before states-a 390x700 metrics=5
+harness before states-b 1440x700 metrics=5
+harness before states-b 390x700 metrics=5
+harness after core 1440x700 metrics=6
+harness after core 390x700 metrics=6
+harness after states-a 1440x700 metrics=5
+harness after states-a 390x700 metrics=5
+harness after states-b 1440x700 metrics=5
+harness after states-b 390x700 metrics=5
+harness done

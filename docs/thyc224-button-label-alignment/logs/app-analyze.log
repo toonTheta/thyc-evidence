@@ -1,0 +1,7 @@
+app analyzed 16 runs; comparisons 40
+status 390 ไปกรอกข้อมูลทั่วไป B -1.81 A 0.19 H 54 -> 54 W 314 -> 314 icon 0.19 -> 0.19 spin None -> None
+status 390 ดูคำถามที่พบบ่อย B -0.81 A 1.19 H 54 -> 54 W 152 -> 152 icon None -> None spin None -> None
+status 390 อัปเดตสถานะ B -1.81 A 0.19 H 54 -> 54 W 152 -> 152 icon None -> None spin None -> None
+status-loading 390 อัปเดตสถานะ B -1.81 A 0.19 H 54 -> 54 W 152 -> 152 icon None -> None spin 0.0 -> 0.0
+status-loading 390 ไปกรอกข้อมูลทั่วไป B -1.81 A 0.19 H 54 -> 54 W 314 -> 314 icon 0.19 -> 0.19 spin None -> None
+status-loading 390 ดูคำถามที่พบบ่อย B -0.81 A 1.19 H 54 -> 54 W 152 -> 152 icon None -> None spin None -> None
