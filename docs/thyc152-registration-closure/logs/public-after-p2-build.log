@@ -2,24 +2,24 @@
 > thaiyc-website@0.1.0 build
 > astro build
 
-14:03:44 [types] Generated 48ms
-14:03:44 [build] output: "static"
-14:03:44 [build] mode: "static"
-14:03:44 [build] directory: /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc152-public/dist/
-14:03:44 [build] Collecting build info...
-14:03:44 [build] ✓ Completed in 60ms.
-14:03:44 [build] Building static entrypoints...
-14:03:45 [vite] ✓ built in 218ms
-14:03:45 [vite] ✓ built in 19ms
-14:03:45 [build] Rearranging server assets...
+14:58:28 [types] Generated 38ms
+14:58:28 [build] output: "static"
+14:58:28 [build] mode: "static"
+14:58:28 [build] directory: /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thyc152-public/dist/
+14:58:28 [build] Collecting build info...
+14:58:28 [build] ✓ Completed in 48ms.
+14:58:28 [build] Building static entrypoints...
+14:58:28 [vite] ✓ built in 168ms
+14:58:28 [vite] ✓ built in 12ms
+14:58:28 [build] Rearranging server assets...
 
  generating static routes 
-14:03:45   ├─ /404.html (+17ms) 
-14:03:45   ├─ /register/index.html (+6ms) 
-14:03:45   ├─ /robots.txt (+3ms) 
-14:03:45   ├─ /index.html (+6ms) 
-14:03:45 ✓ Completed in 48ms.
+14:58:28   ├─ /404.html (+12ms) 
+14:58:28   ├─ /register/index.html (+3ms) 
+14:58:28   ├─ /robots.txt (+1ms) 
+14:58:28   ├─ /index.html (+3ms) 
+14:58:28 ✓ Completed in 28ms.
 
-14:03:45 [build] ✓ Completed in 328ms.
-14:03:45 [build] 3 page(s) built in 393ms
-14:03:45 [build] Complete!
+14:58:28 [build] ✓ Completed in 243ms.
+14:58:28 [build] 3 page(s) built in 295ms
+14:58:28 [build] Complete!

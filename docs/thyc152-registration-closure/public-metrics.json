@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:12:08.717Z",
+  "generatedAt": "2026-12-27T07:59:09.693Z",
   "captures": [
     {
       "page": "P1",
@@ -1495,7 +1495,7 @@
       "variant": "full",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -1683,7 +1683,7 @@
       "variant": "full",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -1854,7 +1854,7 @@
       "variant": "full",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2194,7 +2194,7 @@
       "variant": "full",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2498,7 +2498,7 @@
       "variant": "section",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -2819,7 +2819,7 @@
       "variant": "section",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -3104,7 +3104,7 @@
       "variant": "full",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -3311,7 +3311,7 @@
       "variant": "full",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -3501,7 +3501,7 @@
       "variant": "full",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -3689,7 +3689,7 @@
       "variant": "full",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -3860,7 +3860,7 @@
       "variant": "full",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4200,7 +4200,7 @@
       "variant": "full",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4504,7 +4504,7 @@
       "variant": "section",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -4825,7 +4825,7 @@
       "variant": "section",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -5110,7 +5110,7 @@
       "variant": "full",
       "requestedState": "closed",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844
@@ -5317,7 +5317,7 @@
       "variant": "full",
       "requestedState": "fallback",
       "phase": "after",
-      "sha": "e595392a0daee7bf758a659165634618bd869031",
+      "sha": "395c6dea0ac1b566ba6a269ca74f1df3022e73e6",
       "viewport": {
         "w": 390,
         "h": 844

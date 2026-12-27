@@ -2,35 +2,36 @@
 > thaiyc-website@0.1.0 test:e2e
 > playwright test
 
-[WebServer] (node:30775) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:45372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 
-Running 15 tests using 5 workers
+Running 16 tests using 5 workers
 
-(node:30783) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:45377) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:30785) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:45381) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:30786) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:45379) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:30782) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:45380) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:30784) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:45378) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-  ✓   3 tests/e2e/site.spec.ts:97:1 › the root CTA navigates to the history section on mobile (790ms)
-  ✓   5 tests/e2e/site.spec.ts:77:1 › history shows the three YC2023 regions with complete figures (813ms)
-  ✓   4 tests/e2e/site.spec.ts:12:1 › preserves the original ThaiYC root landing page and adds the YC27 speaker section (848ms)
-  ✓   1 tests/e2e/site.spec.ts:46:1 › keeps balanced breathing room between speakers and the story section at desktop and mobile (869ms)
-  ✓   6 tests/e2e/site.spec.ts:120:1 › registration page clearly shows the current upcoming state (622ms)
-  ✓   7 tests/e2e/site.spec.ts:138:1 › root is the original landing page with speakers and /home and /speakers are gone (626ms)
-  ✓   8 tests/e2e/site.spec.ts:169:1 › root renders the dark ThaiYC footer with logo, nav and notes at 1440 and 390 (590ms)
-  ✓   2 tests/e2e/site.spec.ts:106:1 › has no horizontal overflow at the requested viewport widths (2.0s)
-  ✓  13 tests/e2e/site.spec.ts:407:1 › serves the new orange H favicon on every page and at /favicon.ico (844ms)
-  ✓  12 tests/e2e/site.spec.ts:378:1 › availability unreadable renders neutral fallback without full/closed claim or apply CTA (1.5s)
-  ✓  11 tests/e2e/site.spec.ts:343:1 › availability closed renders generic closed states on P1 and P3 with member login and zero capacity number (1.5s)
-  ✓  10 tests/e2e/site.spec.ts:316:1 › captures desktop and mobile review screenshots (1.5s)
-  ✓  15 tests/e2e/site.spec.ts:458:1 › THYC-109 speakers section sits between hero and history with exact copy and PNG8 portraits (535ms)
-  ✓  14 tests/e2e/site.spec.ts:570:1 › THYC-109 speakers have no overflow and keep Thai phrases intact at 320–1440 (1.0s)
-  ✓   9 tests/e2e/site.spec.ts:241:1 › every rendered root footer link resolves to a real target and navigates meaningfully (4.6s)
+  ✓   2 tests/e2e/site.spec.ts:97:1 › the root CTA navigates to the history section on mobile (953ms)
+  ✓   1 tests/e2e/site.spec.ts:77:1 › history shows the three YC2023 regions with complete figures (961ms)
+  ✓   4 tests/e2e/site.spec.ts:46:1 › keeps balanced breathing room between speakers and the story section at desktop and mobile (977ms)
+  ✓   5 tests/e2e/site.spec.ts:12:1 › preserves the original ThaiYC root landing page and adds the YC27 speaker section (1.0s)
+  ✓   6 tests/e2e/site.spec.ts:120:1 › registration page clearly shows the current upcoming state (567ms)
+  ✓   7 tests/e2e/site.spec.ts:138:1 › register open state keeps the exact pending-link copy (568ms)
+  ✓   8 tests/e2e/site.spec.ts:154:1 › root is the original landing page with speakers and /home and /speakers are gone (650ms)
+  ✓   9 tests/e2e/site.spec.ts:185:1 › root renders the dark ThaiYC footer with logo, nav and notes at 1440 and 390 (595ms)
+  ✓   3 tests/e2e/site.spec.ts:106:1 › has no horizontal overflow at the requested viewport widths (1.7s)
+  ✓  14 tests/e2e/site.spec.ts:423:1 › serves the new orange H favicon on every page and at /favicon.ico (821ms)
+  ✓  13 tests/e2e/site.spec.ts:394:1 › availability unreadable renders neutral fallback without full/closed claim or apply CTA (1.3s)
+  ✓  12 tests/e2e/site.spec.ts:359:1 › availability closed renders generic closed states on P1 and P3 with member login and zero capacity number (1.3s)
+  ✓  11 tests/e2e/site.spec.ts:332:1 › captures desktop and mobile review screenshots (1.4s)
+  ✓  15 tests/e2e/site.spec.ts:474:1 › THYC-109 speakers section sits between hero and history with exact copy and PNG8 portraits (540ms)
+  ✓  16 tests/e2e/site.spec.ts:586:1 › THYC-109 speakers have no overflow and keep Thai phrases intact at 320–1440 (887ms)
+  ✓  10 tests/e2e/site.spec.ts:257:1 › every rendered root footer link resolves to a real target and navigates meaningfully (4.0s)
 
-  15 passed (7.7s)
+  16 passed (7.9s)
