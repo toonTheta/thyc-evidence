@@ -3,7 +3,7 @@
 - **Card:** [THYC-152](https://thaiyc.atlassian.net/browse/THYC-152) · **Status:** Round 2 implemented and pushed for review · **not merged / not deployed / Jira not edited**
 - **Web repo:** `Thai-YC/registration-web` · branch `fix/thyc-152-registration-closure-web` · **Before (main)** `c0e684e2e9d78cd68e5e6fdf1bb98702b36e075d` → **After (tested head)** `474d02618d603af32bada15dca89c0ee0da7e55e` · **PR:** https://github.com/Thai-YC/registration-web/pull/153 (login delta reviewed at `c2c66315`; application-start delta added on top)
 - **Public repo:** `Thai-YC/thaiyc-website` · branch `fix/thyc-152-registration-closure-public` · **Before (main)** `09d768c3207303a113e0b87e9ed0c812400b30ee` → **After (tested head)** `395c6dea0ac1b566ba6a269ca74f1df3022e73e6` · **PR:** https://github.com/Thai-YC/thaiyc-website/pull/16
-- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at `cbb4287b7a953a9dd01057745098c1726514abb8` (PNG URLs pinned) · **Shared evidence:** `Shared/THYC-152/web-evidence/`
+- **Evidence mirror:** `toonTheta/thyc-evidence` `docs/thyc152-registration-closure/` at PENDING_MIRROR · **Shared evidence:** `Shared/THYC-152/web-evidence/`
 - **Design source:** frozen owner-approved package `Shared/THYC-152/design/owner-review-20261227/` (27 Dec 2026; Vera PASS). No copy or counts from the retired 19 Dec / `700` files.
 - **Scope:** real production builds + local synthetic API stub only. No production API/DB/email, no deploy, no Jira edits, no unrelated PRs, no changes to THYC-224/PR #152 or THYC-223/PR #151 worktrees.
 
@@ -48,7 +48,8 @@ GitHub Actions CI is billing-blocked and is **not** claimed green. Live email de
 - Chromium headless (Playwright 1.65.1), viewport **390×844** and **1440×900** CSS px, **DPR 2**, `th-TH`, `Asia/Bangkok`, reduced motion. Register PNGs full-page; public P1/P3 viewport PNGs, P2 full-page (plus `-section` viewport PNGs scrolled to `#register` for readable comparison).
 - **Contrast** was measured from the actual PNG pixels inside each rendered element rect (background = mode colour, foreground = highest-contrast repeated opaque colour ≥5 px, WCAG 2.x). **Touch targets** are rendered DOM rects in CSS px (filled buttons also checked with solid-fill pixel bbox + authored border); threshold **44 px**. Raw metrics: `register-metrics.json`, `public-metrics.json`, `measurements.json`.
 - **Application-start delta captures** (`shots/application-start/`, 20 PNGs): logged-in synthetic user `synthetic.applicant152@example.test`, local stub GET profile/status/role/workshops/documents, POST profile returns 409 `registration_full` for `application-full`, 500 generic for `error`, 404 `not_found` + availability `{"status":"closed"}` for `status-closed`, and 200 existing draft save for `draft-existing`; web Before `c2c66315` at `4491` vs After `474d0261` at `4492`. Viewport PNGs for editor/error/draft states; full-page PNGs for full-card states.
-- Console output in captures contains only expected browser resource messages for the deliberately synthetic 404/409/500 responses (0 JS page errors); see per-capture `consoleErrors`/`failedResponses` in the JSON. Before full/full-verify/login/application-full screenshots honestly show the old generic error or empty state (no full state existed). Before public screenshots honestly show the old static upcoming/recruiting state because baseline never calls availability (0 requests).
+- **Final closure captures** (`shots/application-start/`, 12 PNGs): same After `474d0261` production build, synthetic user only. `/status` noApplication availability route is intentionally hung (never fulfilled/continued) so the real client AbortController aborts at ~5s; page-side `performance.now()` around `fetch`/`AbortSignal` plus DOM MutationObserver record elapsed ms, with screenshots during hang and after timeout. Editor form filled on 11 fields plus role `สมาชิกทั่วไป` (synthetic values) then `POST /v1/registration/profile` returns 500; field-by-field DOM values before/after are recorded and compared. No UI code changed.
+- Console output in captures contains only expected browser resource messages for the deliberately synthetic 404/409/500 responses and the intentionally aborted availability request (0 JS page errors; see per-capture `consoleErrors`/`pageErrors`/`failedResponses` in the JSON). Before full/full-verify/login/application-full screenshots honestly show the old generic error or empty state (no full state existed). Before public screenshots honestly show the old static upcoming/recruiting state because baseline never calls availability (0 requests).
 
 ## Measured results — Register (After `c2c66315`)
 
@@ -211,9 +212,51 @@ GitHub Actions CI is billing-blocked and is **not** claimed green. Live email de
 | guard-code-only | 390×844 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
 | guard-network | 390×844 | generic saveFailed alert · editor/form remains · no full card · min contrast 7.15:1 · touch Nonepx | 0 |
 
+### Final Vera checklist closure real-app evidence (After `474d0261`, 390/1440)
+
+- **Real hanging endpoint, not a delayed response:** `/status` noApplication availability route was intentionally left unfulfilled. At ~1s the page still showed only the loading skeleton; the client aborted at ~5s and immediately showed the existing empty card with `กลับไปหน้าใบสมัคร` + FAQ links and header sign-out, no full card/full copy, no 700. This supersedes the earlier `status-unavailable-timeout` capture (which used a 5.6s delayed response) for elapsed-time proof.
+
+| Viewport | Sample during hang | Abort elapsed | Empty card appeared | Empty after abort | Result |
+|---|---:|---:|---:|---:|---|
+| 1440×900 | 1023 ms: loading visible, no empty/full/full copy | 5002.7 ms | 5006 ms from fetch start | 3.3 ms | existing empty card + back/FAQ links + sign-out visible · no full card/full copy/700 · contrast 5.58:1 · touch 52px · overflow none · 1 availability request (`net::ERR_ABORTED`) |
+| 390×844 | 1022.3 ms: loading visible, no empty/full/full copy | 5001.6 ms | 5003.7 ms from fetch start | 2.1 ms | existing empty card + back/FAQ links + sign-out visible · no full card/full copy/700 · contrast 5.58:1 · touch 54px · overflow none · 1 availability request (`net::ERR_ABORTED`) |
+
+- Timeout checks: `loadingVisibleDuringHangSample`, `noEmptyOrFullDuringHangSample`, `abortBetween4800And5600ms`, `emptyCardAppearedBetween4800And6000ms`, `emptyCardAfterAbort`, `backAndFaqLinksVisible`, `headerSignOutVisible`, `noFullCardOrFullCopy`, `noCapacityNumber700`, `noHorizontalOverflow`, `noJsPageErrors` all PASS at both viewports (0 JS page errors).
+
+- **Generic 500 preserves every entered field (11/11 equal before vs after at both viewports):** synthetic values were filled, role `สมาชิกทั่วไป` selected, then `บันทึกร่าง` clicked. Role POST succeeded once (200; UI shows `สมาชิกทั่วไป บันทึกแล้ว`), then `POST /v1/registration/profile` returned 500 once. The editor/form stayed mounted with the exact generic alert `บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่`, no full card/full copy/700, availability requests 0, overflow none, 0 JS page errors. Current editor has no separate school field; occupation/study is the `workDeptId` combobox (`นักศึกษา`).
+
+| Field (DOM id) | Filled / before | After HTTP 500 | Equal |
+|---|---|---|---|
+| ชื่อจริง (firstName) | `สมชาย` | `สมชาย` | ✓ |
+| นามสกุล (lastName) | `ทดสอบระบบ` | `ทดสอบระบบ` | ✓ |
+| ชื่อเล่น (nickname) | `ชาย` | `ชาย` | ✓ |
+| วันเกิด (birthDate · default from empty) | `1990-01-01` | `1990-01-01` | ✓ |
+| สถานภาพสมรส (maritalStatus) | `single` | `single` | ✓ |
+| เพศ (gender) | `male` | `male` | ✓ |
+| เบอร์โทรศัพท์ (phone) | `0812345678` | `0812345678` | ✓ |
+| LINE ID (lineId) | `synthetic152` | `synthetic152` | ✓ |
+| อาชีพ (workDeptId combobox) | `นักศึกษา` | `นักศึกษา` | ✓ |
+| ข้อมูลแพ้อาหาร (foodAllergies) | `แพ้ถั่วและนม` | `แพ้ถั่วและนม` | ✓ |
+| ที่อยู่ (addressLine) | `123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง` | `123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง` | ✓ |
+
+- **Role choice:** before `selectedRadio=member`; after role POST 200 once saved `สมาชิกทั่วไป บันทึกแล้ว` (`rolePreserved=true`), profile POST 500 once. No role save occurs after a `registration_full` full response (unchanged code/tests); this 500 path saves role as its own POST before the failing profile save, and no field value is lost.
+
+**Screenshots (12 new PNGs, all After `474d0261`, synthetic data only):**
+
+| State | 1440×900 | 390×844 |
+|---|---|---|
+| `/status` hang · loading at ~1s | [loading 1440](shots/application-start/thyc152-appstart-after-status-hang-loading-1440x900.png) | [loading 390](shots/application-start/thyc152-appstart-after-status-hang-loading-390x844.png) |
+| `/status` hang · timeout → empty card | [timeout 1440](shots/application-start/thyc152-appstart-after-status-hang-timeout-1440x900.png) | [timeout 390](shots/application-start/thyc152-appstart-after-status-hang-timeout-390x844.png) |
+| Form filled before save (viewport + full page) | [before 1440](shots/application-start/thyc152-appstart-after-form-500-before-1440x900.png) · [full 1440](shots/application-start/thyc152-appstart-after-form-500-before-full-1440x900.png) | [before 390](shots/application-start/thyc152-appstart-after-form-500-before-390x844.png) · [full 390](shots/application-start/thyc152-appstart-after-form-500-before-full-390x844.png) |
+| After HTTP 500 · generic alert + preserved values (viewport + full page) | [after 1440](shots/application-start/thyc152-appstart-after-form-500-after-1440x900.png) · [full 1440](shots/application-start/thyc152-appstart-after-form-500-after-full-1440x900.png) | [after 390](shots/application-start/thyc152-appstart-after-form-500-after-390x844.png) · [full 390](shots/application-start/thyc152-appstart-after-form-500-after-full-390x844.png) |
+
+- Jira-ready captions for all 12 new PNGs: `application-start-closure-captions.md` · raw timings/trace/DOM comparisons: `application-start-closure-metrics.json` · checks and PNG contrast/touch: `application-start-closure-measurements.json` · logs: `logs/web-capture-application-start-closure.log`, `logs/web-measure-application-start-closure.log`.
+
+- Final closure summary: `allTimeoutPass: true`, `allField500Pass: true`, `overflowViews: []`, `jsPageErrorsTotal: 0`, `allContrastPassAA: true`, `allTouchPass44: true`.
+
 ## Files and integrity
 
-- 88 screenshots (20 register + 32 public + 20 application-start + 16 Vera-checklist extra; PNGs in `shots/`), `register-metrics.json`, `public-metrics.json`, `measurements.json`, `application-start-metrics.json`, `application-start-measurements.json`, `application-start-extra-metrics.json`, `application-start-extra-measurements.json`, `application-start-request-audit.json`, `application-start-captions.md`, `application-start-extra-captions.md`, scripts (`capture-register.mjs`, `capture-public.mjs`, `capture-application-start.mjs`, `capture-application-start-extra.mjs`, `measure.py`, `measure-application-start.py`, `measure-application-start-extra.py`), logs in `logs/`, `SHA256SUMS`.
+- 100 screenshots (20 register + 32 public + 20 application-start + 16 Vera-checklist extra + 12 final closure; PNGs in `shots/`), `register-metrics.json`, `public-metrics.json`, `measurements.json`, `application-start-metrics.json`, `application-start-measurements.json`, `application-start-extra-metrics.json`, `application-start-extra-measurements.json`, `application-start-closure-metrics.json`, `application-start-closure-measurements.json`, `application-start-request-audit.json`, `application-start-captions.md`, `application-start-extra-captions.md`, `application-start-closure-captions.md`, scripts (`capture-register.mjs`, `capture-public.mjs`, `capture-application-start.mjs`, `capture-application-start-extra.mjs`, `capture-application-start-closure.mjs`, `measure.py`, `measure-application-start.py`, `measure-application-start-extra.py`, `measure-application-start-closure.py`), logs in `logs/`, `SHA256SUMS`.
 - SHA-256 manifest covers all evidence files (verify `shasum -a 256 -c SHA256SUMS`).
 
 ## Deploy / merge notes

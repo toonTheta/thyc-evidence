@@ -1,0 +1,882 @@
+{
+  "method": "Real production After build 474d0261 at 1440x900 and 390x844, DPR2, synthetic logged-in user synthetic.applicant152@example.test, local stubs only. Timeout elapsed from page-side performance.now around the availability fetch and DOM MutationObserver; contrast from PNG pixels; touch from rendered DOM rect.",
+  "captures": {
+    "status-hang-timeout-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "scenario": "status-hang-timeout",
+      "screenshots": {
+        "loading": "shots/application-start/thyc152-appstart-after-status-hang-loading-1440x900.png",
+        "final": "shots/application-start/thyc152-appstart-after-status-hang-timeout-1440x900.png"
+      },
+      "elapsed": {
+        "fetchStartedAtPerf": 767.7999999523163,
+        "abortedAtPerf": 5770.5,
+        "rejectedAtPerf": 5771,
+        "abortElapsedMs": 5002.7,
+        "rejectElapsedMs": 5003.2,
+        "emptyAppearedElapsedMs": 5006,
+        "emptyAfterAbortMs": 3.3,
+        "duringHangElapsedMs": 1023,
+        "routeStartWallDeltaMs": -2,
+        "loadingMutationElapsedMs": -688,
+        "emptyObservedAfterWaitWall": 1798363366650
+      },
+      "trace": {
+        "fetch": {
+          "url": "https://api.thaiyc.com/v1/registration/availability",
+          "startedAtPerf": 767.7999999523163,
+          "startedAtWall": 1798363361640,
+          "abortedAtPerf": 5770.5,
+          "abortedAtWall": 1798363366643,
+          "rejectedAtPerf": 5771,
+          "rejectedAtWall": 1798363366644,
+          "resolvedAtPerf": null,
+          "error": "AbortError"
+        },
+        "mutations": [
+          {
+            "t": 79.79999995231628,
+            "wall": 1798363360952,
+            "loading": true,
+            "empty": false,
+            "full": false,
+            "hasFullCopy": false
+          },
+          {
+            "t": 166.69999992847443,
+            "wall": 1798363361039,
+            "loading": false,
+            "empty": false,
+            "full": false,
+            "hasFullCopy": false
+          },
+          {
+            "t": 465,
+            "wall": 1798363361337,
+            "loading": true,
+            "empty": false,
+            "full": false,
+            "hasFullCopy": false
+          },
+          {
+            "t": 5773.799999952316,
+            "wall": 1798363366646,
+            "loading": false,
+            "empty": true,
+            "full": false,
+            "hasFullCopy": false
+          }
+        ]
+      },
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability",
+        "FAILED GET /v1/registration/availability (net::ERR_ABORTED)"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": [],
+      "availabilityRequests": 1,
+      "duringHangText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ กำลังโหลดสถานะใบสมัคร…",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": false,
+        "loadingVisible": true,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "finalText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "loadingVisible": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 5566,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2636,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1858,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touchTargets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 200.797,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 189.047,
+          "dom_height_css": 52,
+          "dom_pass_44": true
+        }
+      ],
+      "minContrast": 5.58,
+      "allContrastPassAA": true,
+      "allTouchPass44": true,
+      "horizontalOverflow": false
+    },
+    "form-500-preserve-fields-1440": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "scenario": "form-500-preserve-fields",
+      "screenshots": {
+        "beforeViewport": "shots/application-start/thyc152-appstart-after-form-500-before-1440x900.png",
+        "beforeFullPage": "shots/application-start/thyc152-appstart-after-form-500-before-full-1440x900.png",
+        "afterViewport": "shots/application-start/thyc152-appstart-after-form-500-after-1440x900.png",
+        "afterFullPage": "shots/application-start/thyc152-appstart-after-form-500-after-full-1440x900.png"
+      },
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/role",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "500 POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "pageErrors": [],
+      "availabilityRequests": 0,
+      "rolePosts": 1,
+      "profilePosts": 1,
+      "submittedProfilePayload": {
+        "firstName": "สมชาย",
+        "lastName": "ทดสอบระบบ",
+        "nickname": "ชาย",
+        "birthDate": "1990-01-01",
+        "maritalStatus": "single",
+        "gender": "male",
+        "phone": "0812345678",
+        "lineId": "synthetic152",
+        "workDeptId": 7,
+        "occupationOther": "",
+        "addressLine": "123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง",
+        "provinceId": null,
+        "amphureId": null,
+        "districtId": null,
+        "postalCode": "",
+        "country": "",
+        "churchId": null,
+        "churchOther": "",
+        "foodAllergies": "แพ้ถั่วและนม"
+      },
+      "submittedRolePayload": {
+        "role": "member",
+        "expectedVersion": 0
+      },
+      "comparison": {
+        "firstName": {
+          "before": "สมชาย",
+          "after": "สมชาย",
+          "equal": true
+        },
+        "lastName": {
+          "before": "ทดสอบระบบ",
+          "after": "ทดสอบระบบ",
+          "equal": true
+        },
+        "nickname": {
+          "before": "ชาย",
+          "after": "ชาย",
+          "equal": true
+        },
+        "birthDate": {
+          "before": "1990-01-01",
+          "after": "1990-01-01",
+          "equal": true
+        },
+        "maritalStatus": {
+          "before": "single",
+          "after": "single",
+          "equal": true
+        },
+        "gender": {
+          "before": "male",
+          "after": "male",
+          "equal": true
+        },
+        "phone": {
+          "before": "0812345678",
+          "after": "0812345678",
+          "equal": true
+        },
+        "lineId": {
+          "before": "synthetic152",
+          "after": "synthetic152",
+          "equal": true
+        },
+        "workDeptId": {
+          "before": "นักศึกษา",
+          "after": "นักศึกษา",
+          "equal": true
+        },
+        "foodAllergies": {
+          "before": "แพ้ถั่วและนม",
+          "after": "แพ้ถั่วและนม",
+          "equal": true
+        },
+        "addressLine": {
+          "before": "123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง",
+          "after": "123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง",
+          "equal": true
+        }
+      },
+      "allFieldsEqual": true,
+      "rolePreserved": true,
+      "roleBefore": {
+        "selectedRadio": "member",
+        "saved": false,
+        "savedText": "",
+        "state": "D2"
+      },
+      "roleAfter": {
+        "selectedRadio": null,
+        "saved": true,
+        "savedText": "✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+        "state": "D6"
+      },
+      "beforeText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย มีการแก้ไขที่ยังไม่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "loadingVisible": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "afterText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant152@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ 2 เลือก Workshop ยังไม่เริ่ม 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ มีการแก้ไขที่ยังไม่บันทึก บันทึกร่าง บันทึกและถัดไป Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "loadingVisible": false,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "beforeHorizontalOverflow": false,
+      "afterHorizontalOverflow": false,
+      "checks": {
+        "all11FieldsEqualBeforeAfter": true,
+        "filledValuesMatchExpected": true,
+        "submittedPayloadHasFilledValues": true,
+        "roleChoiceMemberPreservedAsSaved": true,
+        "rolePostOnceThenProfilePostOnce": true,
+        "profile500Observed": true,
+        "genericAlertExact": true,
+        "editorStillPresent": true,
+        "noFullCardOrFullCopy": true,
+        "noCapacityNumber700": true,
+        "availabilityRequestsZero": true,
+        "noHorizontalOverflow": true,
+        "noJsPageErrors": true
+      }
+    },
+    "status-hang-timeout-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "scenario": "status-hang-timeout",
+      "screenshots": {
+        "loading": "shots/application-start/thyc152-appstart-after-status-hang-loading-390x844.png",
+        "final": "shots/application-start/thyc152-appstart-after-status-hang-timeout-390x844.png"
+      },
+      "elapsed": {
+        "fetchStartedAtPerf": 678.1000000238419,
+        "abortedAtPerf": 5679.700000047684,
+        "rejectedAtPerf": 5679.700000047684,
+        "abortElapsedMs": 5001.6,
+        "rejectElapsedMs": 5001.6,
+        "emptyAppearedElapsedMs": 5003.7,
+        "emptyAfterAbortMs": 2.1,
+        "duringHangElapsedMs": 1022.3,
+        "routeStartWallDeltaMs": -1,
+        "loadingMutationElapsedMs": -650,
+        "emptyObservedAfterWaitWall": 1798363375134
+      },
+      "trace": {
+        "fetch": {
+          "url": "https://api.thaiyc.com/v1/registration/availability",
+          "startedAtPerf": 678.1000000238419,
+          "startedAtWall": 1798363370120,
+          "abortedAtPerf": 5679.700000047684,
+          "abortedAtWall": 1798363375121,
+          "rejectedAtPerf": 5679.700000047684,
+          "rejectedAtWall": 1798363375121,
+          "resolvedAtPerf": null,
+          "error": "AbortError"
+        },
+        "mutations": [
+          {
+            "t": 28.100000023841858,
+            "wall": 1798363369470,
+            "loading": true,
+            "empty": false,
+            "full": false,
+            "hasFullCopy": false
+          },
+          {
+            "t": 76.5,
+            "wall": 1798363369518,
+            "loading": false,
+            "empty": false,
+            "full": false,
+            "hasFullCopy": false
+          },
+          {
+            "t": 376.2999999523163,
+            "wall": 1798363369818,
+            "loading": true,
+            "empty": false,
+            "full": false,
+            "hasFullCopy": false
+          },
+          {
+            "t": 5681.799999952316,
+            "wall": 1798363375123,
+            "loading": false,
+            "empty": true,
+            "full": false,
+            "hasFullCopy": false
+          }
+        ]
+      },
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/status",
+        "GET /v1/registration/availability",
+        "FAILED GET /v1/registration/availability (net::ERR_ABORTED)"
+      ],
+      "failedResponses": [
+        "404 GET /v1/registration/status"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": [],
+      "availabilityRequests": 1,
+      "duringHangText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ กำลังโหลดสถานะใบสมัคร…",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": false,
+        "loadingVisible": true,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "finalText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่มีข้อมูลใบสมัคร ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร กลับไปหน้าใบสมัคร ดูคำถามที่พบบ่อย",
+        "fullCardPresent": false,
+        "emptyCardPresent": true,
+        "editorHeadingPresent": false,
+        "loadingVisible": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": true,
+        "faqLinkVisible": true,
+        "signOutVisibleCount": 1
+      },
+      "contrasts": [
+        {
+          "id": "empty-title",
+          "label": "Empty card title",
+          "text": "ยังไม่มีข้อมูลใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 4135,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-description",
+          "label": "Empty card description",
+          "text": "ไม่พบข้อมูลใบสมัครสำหรับบัญชีนี้ หากต้องการเริ่มสมัคร กรุณากลับไปที่หน้าใบสมัคร",
+          "css_color": "#625D5B",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#625D5B",
+          "contrast_ratio": 6.49,
+          "foreground_pixel_count": 2427,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-1",
+          "label": "Empty card link 1",
+          "text": "กลับไปหน้าใบสมัคร",
+          "css_color": "#222021",
+          "background_hex": "#EC752E",
+          "foreground_hex": "#211F20",
+          "contrast_ratio": 5.58,
+          "foreground_pixel_count": 49,
+          "pass_aa_4_5": true
+        },
+        {
+          "id": "empty-link-2",
+          "label": "Empty card link 2",
+          "text": "ดูคำถามที่พบบ่อย",
+          "css_color": "#222021",
+          "background_hex": "#FFFFFF",
+          "foreground_hex": "#222021",
+          "contrast_ratio": 16.2,
+          "foreground_pixel_count": 1899,
+          "pass_aa_4_5": true
+        }
+      ],
+      "touchTargets": [
+        {
+          "tag": "a",
+          "text": "กลับไปหน้าใบสมัคร",
+          "href": "/",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        },
+        {
+          "tag": "a",
+          "text": "ดูคำถามที่พบบ่อย",
+          "href": "/help",
+          "dom_width_css": 316,
+          "dom_height_css": 54,
+          "dom_pass_44": true
+        }
+      ],
+      "minContrast": 5.58,
+      "allContrastPassAA": true,
+      "allTouchPass44": true,
+      "horizontalOverflow": false
+    },
+    "form-500-preserve-fields-390": {
+      "sha": "474d02618d603af32bada15dca89c0ee0da7e55e",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "scenario": "form-500-preserve-fields",
+      "screenshots": {
+        "beforeViewport": "shots/application-start/thyc152-appstart-after-form-500-before-390x844.png",
+        "beforeFullPage": "shots/application-start/thyc152-appstart-after-form-500-before-full-390x844.png",
+        "afterViewport": "shots/application-start/thyc152-appstart-after-form-500-after-390x844.png",
+        "afterFullPage": "shots/application-start/thyc152-appstart-after-form-500-after-full-390x844.png"
+      },
+      "requests": [
+        "POST /v1/auth/refresh",
+        "GET /v1/registration/profile",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/reference/provinces",
+        "GET /v1/reference/work-dept",
+        "GET /v1/registration/yl-access",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "GET /v1/workshops",
+        "GET /v1/registration/reservations",
+        "GET /v1/registration/documents",
+        "GET /v1/registration/status",
+        "GET /v1/registration/status",
+        "POST /v1/registration/role",
+        "POST /v1/registration/profile"
+      ],
+      "failedResponses": [
+        "500 POST /v1/registration/profile"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "pageErrors": [],
+      "availabilityRequests": 0,
+      "rolePosts": 1,
+      "profilePosts": 1,
+      "submittedProfilePayload": {
+        "firstName": "สมชาย",
+        "lastName": "ทดสอบระบบ",
+        "nickname": "ชาย",
+        "birthDate": "1990-01-01",
+        "maritalStatus": "single",
+        "gender": "male",
+        "phone": "0812345678",
+        "lineId": "synthetic152",
+        "workDeptId": 7,
+        "occupationOther": "",
+        "addressLine": "123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง",
+        "provinceId": null,
+        "amphureId": null,
+        "districtId": null,
+        "postalCode": "",
+        "country": "",
+        "churchId": null,
+        "churchOther": "",
+        "foodAllergies": "แพ้ถั่วและนม"
+      },
+      "submittedRolePayload": {
+        "role": "member",
+        "expectedVersion": 0
+      },
+      "comparison": {
+        "firstName": {
+          "before": "สมชาย",
+          "after": "สมชาย",
+          "equal": true
+        },
+        "lastName": {
+          "before": "ทดสอบระบบ",
+          "after": "ทดสอบระบบ",
+          "equal": true
+        },
+        "nickname": {
+          "before": "ชาย",
+          "after": "ชาย",
+          "equal": true
+        },
+        "birthDate": {
+          "before": "1990-01-01",
+          "after": "1990-01-01",
+          "equal": true
+        },
+        "maritalStatus": {
+          "before": "single",
+          "after": "single",
+          "equal": true
+        },
+        "gender": {
+          "before": "male",
+          "after": "male",
+          "equal": true
+        },
+        "phone": {
+          "before": "0812345678",
+          "after": "0812345678",
+          "equal": true
+        },
+        "lineId": {
+          "before": "synthetic152",
+          "after": "synthetic152",
+          "equal": true
+        },
+        "workDeptId": {
+          "before": "นักศึกษา",
+          "after": "นักศึกษา",
+          "equal": true
+        },
+        "foodAllergies": {
+          "before": "แพ้ถั่วและนม",
+          "after": "แพ้ถั่วและนม",
+          "equal": true
+        },
+        "addressLine": {
+          "before": "123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง",
+          "after": "123/45 ถนนทดสอบ แขวงทดลอง เขตทดลอง",
+          "equal": true
+        }
+      },
+      "allFieldsEqual": true,
+      "rolePreserved": true,
+      "roleBefore": {
+        "selectedRadio": "member",
+        "saved": false,
+        "savedText": "",
+        "state": "D2"
+      },
+      "roleAfter": {
+        "selectedRadio": null,
+        "saved": true,
+        "savedText": "✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+        "state": "D6"
+      },
+      "beforeText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ สมัครในฐานะ สมาชิกทั่วไป สมัครเข้าค่ายในฐานะผู้เข้าค่ายทั่วไป ผู้นำกลุ่ม (YL) สำหรับผู้นำกลุ่มที่ดูแลสมาชิกในคริสตจักร เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ เลือกได้ครั้งเดียว เมื่อเลือกแล้ว ระบบจะบันทึกตัวเลือกนี้พร้อมกับฟอร์มตอนกดบันทึกร่างหรือบันทึกและถัดไป · การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย มีการแก้ไขที่ยังไม่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "loadingVisible": false,
+        "errorAlertText": "",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "afterText": {
+        "visibleText": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั้นตอนถัดไป ชื่อจริง * นามสกุล * ชื่อเล่น * วันเกิด * สถานภาพสมรส * กรุณาเลือก โสด สมรส หย่าร้าง หม้าย เพศ * กรุณาเลือก ชาย หญิง เบอร์โทรศัพท์ * LINE ID อาชีพ * ข้อมูลแพ้อาหาร ระบุอาหารที่แพ้หรือข้อจำกัดด้านอาหาร เช่น แพ้ถั่ว แพ้นม หากไม่มีให้พิมพ์ \"ไม่มี\" 02 ที่อยู่ เลือกจังหวัดก่อน แล้วเลือกพื้นที่ของคุณตามลำดับ บ้านเลขที่ / ถนน / รายละเอียดที่อยู่ จังหวัด * ยังไม่มีตัวเลือกในพื้นที่นี้ เขต / อำเภอ * แขวง / ตำบล * รหัสไปรษณีย์ * 03 คริสตจักร * ค้นหาคริสตจักรของคุณ หรือระบุชื่อหากไม่พบ วิธีระบุคริสตจักร ค้นหาคริสตจักร ไม่พบคริสตจักร — ระบุเอง ค้นหาคริสตจักร เลือกชื่อจากผลค้นหา หรือเลือก “ระบุเอง” 04 เลขบัตรประชาชน * ใช้เพื่อจัดทำประกันกลุ่ม YC27 ให้คุณเท่านั้น เลขบัตรประชาชน * ไม่ต้องแนบสำเนาบัตร · เลข 13 หลักบนบัตรประชาชน ข้าพเจ้ายินยอมให้ใช้เลขบัตรประชาชนของข้าพเจ้าเพื่อจัดทำประกันกลุ่ม YC27 ต้องยินยอมก่อนบันทึกและถัดไป 05 สมัครในฐานะ เลือกบทบาทสำหรับการสมัครค่ายครั้งนี้ ✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย บันทึกตัวเลือกบทบาทแล้ว บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่ มีการแก้ไขที่ยังไม่บันทึก บันทึกร่าง บันทึกและถัดไป สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+        "fullCardPresent": false,
+        "emptyCardPresent": false,
+        "editorHeadingPresent": true,
+        "loadingVisible": false,
+        "errorAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "capacityNumberPresent": false,
+        "fullCopyPresent": false,
+        "backLinkVisible": false,
+        "faqLinkVisible": false,
+        "signOutVisibleCount": 1
+      },
+      "beforeHorizontalOverflow": false,
+      "afterHorizontalOverflow": false,
+      "checks": {
+        "all11FieldsEqualBeforeAfter": true,
+        "filledValuesMatchExpected": true,
+        "submittedPayloadHasFilledValues": true,
+        "roleChoiceMemberPreservedAsSaved": true,
+        "rolePostOnceThenProfilePostOnce": true,
+        "profile500Observed": true,
+        "genericAlertExact": true,
+        "editorStillPresent": true,
+        "noFullCardOrFullCopy": true,
+        "noCapacityNumber700": true,
+        "availabilityRequestsZero": true,
+        "noHorizontalOverflow": true,
+        "noJsPageErrors": true
+      }
+    }
+  },
+  "summary": {
+    "captures": 4,
+    "statusHangTimeout": {
+      "1440": {
+        "passed": true,
+        "abortElapsedMs": 5002.7,
+        "rejectElapsedMs": 5003.2,
+        "emptyCardAppearedElapsedMs": 5006,
+        "emptyAfterAbortMs": 3.3,
+        "duringHangSampleElapsedMs": 1023,
+        "availabilityRequests": 1,
+        "failedAvailabilityRequest": [
+          "FAILED GET /v1/registration/availability (net::ERR_ABORTED)"
+        ],
+        "checks": {
+          "loadingVisibleDuringHangSample": true,
+          "noEmptyOrFullDuringHangSample": true,
+          "abortBetween4800And5600ms": true,
+          "emptyCardAppearedBetween4800And6000ms": true,
+          "emptyCardAfterAbort": true,
+          "backAndFaqLinksVisible": true,
+          "headerSignOutVisible": true,
+          "noFullCardOrFullCopy": true,
+          "noCapacityNumber700": true,
+          "noHorizontalOverflow": true,
+          "noJsPageErrors": true
+        },
+        "minContrast": 5.58,
+        "allContrastPassAA": true,
+        "minTouchHeightCss": 52,
+        "allTouchPass44": true,
+        "finalScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-timeout-1440x900.png",
+        "loadingScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-loading-1440x900.png"
+      },
+      "390": {
+        "passed": true,
+        "abortElapsedMs": 5001.6,
+        "rejectElapsedMs": 5001.6,
+        "emptyCardAppearedElapsedMs": 5003.7,
+        "emptyAfterAbortMs": 2.1,
+        "duringHangSampleElapsedMs": 1022.3,
+        "availabilityRequests": 1,
+        "failedAvailabilityRequest": [
+          "FAILED GET /v1/registration/availability (net::ERR_ABORTED)"
+        ],
+        "checks": {
+          "loadingVisibleDuringHangSample": true,
+          "noEmptyOrFullDuringHangSample": true,
+          "abortBetween4800And5600ms": true,
+          "emptyCardAppearedBetween4800And6000ms": true,
+          "emptyCardAfterAbort": true,
+          "backAndFaqLinksVisible": true,
+          "headerSignOutVisible": true,
+          "noFullCardOrFullCopy": true,
+          "noCapacityNumber700": true,
+          "noHorizontalOverflow": true,
+          "noJsPageErrors": true
+        },
+        "minContrast": 5.58,
+        "allContrastPassAA": true,
+        "minTouchHeightCss": 54,
+        "allTouchPass44": true,
+        "finalScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-timeout-390x844.png",
+        "loadingScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-loading-390x844.png"
+      }
+    },
+    "field500Preserve": {
+      "1440": {
+        "passed": true,
+        "fieldsCompared": 11,
+        "allFieldsEqual": true,
+        "rolePreserved": true,
+        "genericAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "roleBefore": {
+          "selectedRadio": "member",
+          "saved": false,
+          "savedText": "",
+          "state": "D2"
+        },
+        "roleAfter": {
+          "selectedRadio": null,
+          "saved": true,
+          "savedText": "✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+          "state": "D6"
+        },
+        "checks": {
+          "all11FieldsEqualBeforeAfter": true,
+          "filledValuesMatchExpected": true,
+          "submittedPayloadHasFilledValues": true,
+          "roleChoiceMemberPreservedAsSaved": true,
+          "rolePostOnceThenProfilePostOnce": true,
+          "profile500Observed": true,
+          "genericAlertExact": true,
+          "editorStillPresent": true,
+          "noFullCardOrFullCopy": true,
+          "noCapacityNumber700": true,
+          "availabilityRequestsZero": true,
+          "noHorizontalOverflow": true,
+          "noJsPageErrors": true
+        },
+        "screenshots": {
+          "beforeViewport": "shots/application-start/thyc152-appstart-after-form-500-before-1440x900.png",
+          "beforeFullPage": "shots/application-start/thyc152-appstart-after-form-500-before-full-1440x900.png",
+          "afterViewport": "shots/application-start/thyc152-appstart-after-form-500-after-1440x900.png",
+          "afterFullPage": "shots/application-start/thyc152-appstart-after-form-500-after-full-1440x900.png"
+        }
+      },
+      "390": {
+        "passed": true,
+        "fieldsCompared": 11,
+        "allFieldsEqual": true,
+        "rolePreserved": true,
+        "genericAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+        "roleBefore": {
+          "selectedRadio": "member",
+          "saved": false,
+          "savedText": "",
+          "state": "D2"
+        },
+        "roleAfter": {
+          "selectedRadio": null,
+          "saved": true,
+          "savedText": "✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+          "state": "D6"
+        },
+        "checks": {
+          "all11FieldsEqualBeforeAfter": true,
+          "filledValuesMatchExpected": true,
+          "submittedPayloadHasFilledValues": true,
+          "roleChoiceMemberPreservedAsSaved": true,
+          "rolePostOnceThenProfilePostOnce": true,
+          "profile500Observed": true,
+          "genericAlertExact": true,
+          "editorStillPresent": true,
+          "noFullCardOrFullCopy": true,
+          "noCapacityNumber700": true,
+          "availabilityRequestsZero": true,
+          "noHorizontalOverflow": true,
+          "noJsPageErrors": true
+        },
+        "screenshots": {
+          "beforeViewport": "shots/application-start/thyc152-appstart-after-form-500-before-390x844.png",
+          "beforeFullPage": "shots/application-start/thyc152-appstart-after-form-500-before-full-390x844.png",
+          "afterViewport": "shots/application-start/thyc152-appstart-after-form-500-after-390x844.png",
+          "afterFullPage": "shots/application-start/thyc152-appstart-after-form-500-after-full-390x844.png"
+        }
+      }
+    },
+    "allTimeoutPass": true,
+    "allField500Pass": true,
+    "overflowViews": [],
+    "jsPageErrorsTotal": 0
+  }
+}

@@ -1,0 +1,5 @@
+status-hang-timeout 1440x900 abortMs=5002.7 emptyMs=5006 duringLoading=true finalEmpty=true finalFull=false back=true faq=true signout=1 availReq=1
+form-500-preserve-fields 1440x900 posts=1/1 allEqual=true role=true editor=true full=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" availReq=0
+status-hang-timeout 390x844 abortMs=5001.6 emptyMs=5003.7 duringLoading=true finalEmpty=true finalFull=false back=true faq=true signout=1 availReq=1
+form-500-preserve-fields 390x844 posts=1/1 allEqual=true role=true editor=true full=false alert="บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่" availReq=0
+application-start closure capture done 4

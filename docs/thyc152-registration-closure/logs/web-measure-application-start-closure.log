@@ -1,0 +1,153 @@
+{
+  "captures": 4,
+  "statusHangTimeout": {
+    "1440": {
+      "passed": true,
+      "abortElapsedMs": 5002.7,
+      "rejectElapsedMs": 5003.2,
+      "emptyCardAppearedElapsedMs": 5006,
+      "emptyAfterAbortMs": 3.3,
+      "duringHangSampleElapsedMs": 1023,
+      "availabilityRequests": 1,
+      "failedAvailabilityRequest": [
+        "FAILED GET /v1/registration/availability (net::ERR_ABORTED)"
+      ],
+      "checks": {
+        "loadingVisibleDuringHangSample": true,
+        "noEmptyOrFullDuringHangSample": true,
+        "abortBetween4800And5600ms": true,
+        "emptyCardAppearedBetween4800And6000ms": true,
+        "emptyCardAfterAbort": true,
+        "backAndFaqLinksVisible": true,
+        "headerSignOutVisible": true,
+        "noFullCardOrFullCopy": true,
+        "noCapacityNumber700": true,
+        "noHorizontalOverflow": true,
+        "noJsPageErrors": true
+      },
+      "minContrast": 5.58,
+      "allContrastPassAA": true,
+      "minTouchHeightCss": 52,
+      "allTouchPass44": true,
+      "finalScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-timeout-1440x900.png",
+      "loadingScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-loading-1440x900.png"
+    },
+    "390": {
+      "passed": true,
+      "abortElapsedMs": 5001.6,
+      "rejectElapsedMs": 5001.6,
+      "emptyCardAppearedElapsedMs": 5003.7,
+      "emptyAfterAbortMs": 2.1,
+      "duringHangSampleElapsedMs": 1022.3,
+      "availabilityRequests": 1,
+      "failedAvailabilityRequest": [
+        "FAILED GET /v1/registration/availability (net::ERR_ABORTED)"
+      ],
+      "checks": {
+        "loadingVisibleDuringHangSample": true,
+        "noEmptyOrFullDuringHangSample": true,
+        "abortBetween4800And5600ms": true,
+        "emptyCardAppearedBetween4800And6000ms": true,
+        "emptyCardAfterAbort": true,
+        "backAndFaqLinksVisible": true,
+        "headerSignOutVisible": true,
+        "noFullCardOrFullCopy": true,
+        "noCapacityNumber700": true,
+        "noHorizontalOverflow": true,
+        "noJsPageErrors": true
+      },
+      "minContrast": 5.58,
+      "allContrastPassAA": true,
+      "minTouchHeightCss": 54,
+      "allTouchPass44": true,
+      "finalScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-timeout-390x844.png",
+      "loadingScreenshot": "shots/application-start/thyc152-appstart-after-status-hang-loading-390x844.png"
+    }
+  },
+  "field500Preserve": {
+    "1440": {
+      "passed": true,
+      "fieldsCompared": 11,
+      "allFieldsEqual": true,
+      "rolePreserved": true,
+      "genericAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+      "roleBefore": {
+        "selectedRadio": "member",
+        "saved": false,
+        "savedText": "",
+        "state": "D2"
+      },
+      "roleAfter": {
+        "selectedRadio": null,
+        "saved": true,
+        "savedText": "✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+        "state": "D6"
+      },
+      "checks": {
+        "all11FieldsEqualBeforeAfter": true,
+        "filledValuesMatchExpected": true,
+        "submittedPayloadHasFilledValues": true,
+        "roleChoiceMemberPreservedAsSaved": true,
+        "rolePostOnceThenProfilePostOnce": true,
+        "profile500Observed": true,
+        "genericAlertExact": true,
+        "editorStillPresent": true,
+        "noFullCardOrFullCopy": true,
+        "noCapacityNumber700": true,
+        "availabilityRequestsZero": true,
+        "noHorizontalOverflow": true,
+        "noJsPageErrors": true
+      },
+      "screenshots": {
+        "beforeViewport": "shots/application-start/thyc152-appstart-after-form-500-before-1440x900.png",
+        "beforeFullPage": "shots/application-start/thyc152-appstart-after-form-500-before-full-1440x900.png",
+        "afterViewport": "shots/application-start/thyc152-appstart-after-form-500-after-1440x900.png",
+        "afterFullPage": "shots/application-start/thyc152-appstart-after-form-500-after-full-1440x900.png"
+      }
+    },
+    "390": {
+      "passed": true,
+      "fieldsCompared": 11,
+      "allFieldsEqual": true,
+      "rolePreserved": true,
+      "genericAlertText": "บันทึกไม่สำเร็จ ข้อมูลที่กรอกยังอยู่ กรุณาลองใหม่",
+      "roleBefore": {
+        "selectedRadio": "member",
+        "saved": false,
+        "savedText": "",
+        "state": "D2"
+      },
+      "roleAfter": {
+        "selectedRadio": null,
+        "saved": true,
+        "savedText": "✓ สมาชิกทั่วไป บันทึกแล้ว คุณสมัครในฐานะสมาชิกทั่วไป หากต้องการเปลี่ยนบทบาทภายหลังให้ติดต่อฝ่ายรับสมัคร การเลือกบทบาทไม่ใช่การอนุมัติใบสมัครค่าย",
+        "state": "D6"
+      },
+      "checks": {
+        "all11FieldsEqualBeforeAfter": true,
+        "filledValuesMatchExpected": true,
+        "submittedPayloadHasFilledValues": true,
+        "roleChoiceMemberPreservedAsSaved": true,
+        "rolePostOnceThenProfilePostOnce": true,
+        "profile500Observed": true,
+        "genericAlertExact": true,
+        "editorStillPresent": true,
+        "noFullCardOrFullCopy": true,
+        "noCapacityNumber700": true,
+        "availabilityRequestsZero": true,
+        "noHorizontalOverflow": true,
+        "noJsPageErrors": true
+      },
+      "screenshots": {
+        "beforeViewport": "shots/application-start/thyc152-appstart-after-form-500-before-390x844.png",
+        "beforeFullPage": "shots/application-start/thyc152-appstart-after-form-500-before-full-390x844.png",
+        "afterViewport": "shots/application-start/thyc152-appstart-after-form-500-after-390x844.png",
+        "afterFullPage": "shots/application-start/thyc152-appstart-after-form-500-after-full-390x844.png"
+      }
+    }
+  },
+  "allTimeoutPass": true,
+  "allField500Pass": true,
+  "overflowViews": [],
+  "jsPageErrorsTotal": 0
+}
