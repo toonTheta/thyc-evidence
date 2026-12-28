@@ -1,0 +1,774 @@
+[
+  {
+    "card": "THYC-230",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc230-before-receipt-upload-error-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "heading": "ใบเสร็จสมัครค่าย",
+      "dataStep": "2",
+      "alertText": "อัปโหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง ลองอีกครั้ง เลือกไฟล์ใหม่",
+      "alertTitle": "อัปโหลดไม่สำเร็จ",
+      "alertSubtitle": "ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+      "alertRect": {
+        "left": 427,
+        "top": 327.97,
+        "width": 910,
+        "height": 120.48
+      },
+      "serverMessagePresent": false,
+      "genericConnectionCopyPresent": true,
+      "selectedFileName": "line-trailing.jpeg",
+      "retryButtonPresent": true,
+      "chooseNewButtonPresent": true,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ line-trailing.jpeg 1 KB อัปโหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง ลองอีกครั้ง เลือกไฟล์ใหม่ ยังส่งใบสมัครไม่ได้ อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร ตรวจข้อมูลล่าสุด ส่งใบสมัคร Youth Challenge 2027",
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440
+    },
+    "fixture": {
+      "path": "fixtures/line-trailing.jpeg",
+      "bytes": 720,
+      "contentType": "image/jpeg",
+      "note": "synthetic JPEG with trailing bytes after EOI; UI stub returns 422 invalid_file with the real API Thai message"
+    },
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/documents/uploads",
+        "status": 201,
+        "contentType": "image/jpeg",
+        "binaryBytes": null
+      },
+      {
+        "method": "PUT",
+        "path": "/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "contentType": "image/jpeg",
+        "binaryBytes": 1144
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads",
+        "status": 201,
+        "method": "POST"
+      },
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "method": "PUT"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "pageErrors": []
+  },
+  {
+    "card": "THYC-230",
+    "phase": "before",
+    "sha": "2c6137cbc1cf2a8c925a076608a09b087c734805",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc230-before-receipt-upload-error-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4481/",
+      "pathname": "/",
+      "search": "",
+      "heading": "ใบเสร็จสมัครค่าย",
+      "dataStep": "2",
+      "alertText": "อัปโหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง ลองอีกครั้ง เลือกไฟล์ใหม่",
+      "alertTitle": "อัปโหลดไม่สำเร็จ",
+      "alertSubtitle": "ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+      "alertRect": {
+        "left": 113,
+        "top": 325.69,
+        "width": 224,
+        "height": 192.52
+      },
+      "serverMessagePresent": false,
+      "genericConnectionCopyPresent": true,
+      "selectedFileName": "line-trailing.jpeg",
+      "retryButtonPresent": true,
+      "chooseNewButtonPresent": true,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ line-trailing.jpeg 1 KB อัปโหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง ลองอีกครั้ง เลือกไฟล์ใหม่ ยังส่งใบสมัครไม่ได้ อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร ตรวจข้อมูลล่าสุด ส่งใบสมัคร สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390
+    },
+    "fixture": {
+      "path": "fixtures/line-trailing.jpeg",
+      "bytes": 720,
+      "contentType": "image/jpeg",
+      "note": "synthetic JPEG with trailing bytes after EOI; UI stub returns 422 invalid_file with the real API Thai message"
+    },
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/documents/uploads",
+        "status": 201,
+        "contentType": "image/jpeg",
+        "binaryBytes": null
+      },
+      {
+        "method": "PUT",
+        "path": "/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "contentType": "image/jpeg",
+        "binaryBytes": 1144
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads",
+        "status": 201,
+        "method": "POST"
+      },
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "method": "PUT"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "pageErrors": []
+  },
+  {
+    "card": "THYC-230",
+    "phase": "after",
+    "sha": "28b58f5dd347873bbf7b210f0b7f306e2a7e0c64",
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "file": "thyc230-after-receipt-upload-error-1440x900.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/",
+      "pathname": "/",
+      "search": "",
+      "heading": "ใบเสร็จสมัครค่าย",
+      "dataStep": "2",
+      "alertText": "อัปโหลดไม่สำเร็จ ใช้ PDF/JPEG/PNG ที่สมบูรณ์ ไม่เกิน 10 MiB และชนิด/ขนาดตรงกับที่ขออัปโหลด ลองอีกครั้ง เลือกไฟล์ใหม่",
+      "alertTitle": "อัปโหลดไม่สำเร็จ",
+      "alertSubtitle": "ใช้ PDF/JPEG/PNG ที่สมบูรณ์ ไม่เกิน 10 MiB และชนิด/ขนาดตรงกับที่ขออัปโหลด",
+      "alertRect": {
+        "left": 427,
+        "top": 327.97,
+        "width": 910,
+        "height": 120.48
+      },
+      "serverMessagePresent": true,
+      "genericConnectionCopyPresent": false,
+      "selectedFileName": "line-trailing.jpeg",
+      "retryButtonPresent": true,
+      "chooseNewButtonPresent": true,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ line-trailing.jpeg 1 KB อัปโหลดไม่สำเร็จ ใช้ PDF/JPEG/PNG ที่สมบูรณ์ ไม่เกิน 10 MiB และชนิด/ขนาดตรงกับที่ขออัปโหลด ลองอีกครั้ง เลือกไฟล์ใหม่ ยังส่งใบสมัครไม่ได้ อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร ตรวจข้อมูลล่าสุด ส่งใบสมัคร Youth Challenge 2027",
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440
+    },
+    "fixture": {
+      "path": "fixtures/line-trailing.jpeg",
+      "bytes": 720,
+      "contentType": "image/jpeg",
+      "note": "synthetic JPEG with trailing bytes after EOI; UI stub returns 422 invalid_file with the real API Thai message"
+    },
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/documents/uploads",
+        "status": 201,
+        "contentType": "image/jpeg",
+        "binaryBytes": null
+      },
+      {
+        "method": "PUT",
+        "path": "/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "contentType": "image/jpeg",
+        "binaryBytes": 1144
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads",
+        "status": 201,
+        "method": "POST"
+      },
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "method": "PUT"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "pageErrors": []
+  },
+  {
+    "card": "THYC-230",
+    "phase": "after",
+    "sha": "28b58f5dd347873bbf7b210f0b7f306e2a7e0c64",
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "file": "thyc230-after-receipt-upload-error-390x844.png",
+    "error": null,
+    "metrics": {
+      "url": "http://127.0.0.1:4482/",
+      "pathname": "/",
+      "search": "",
+      "heading": "ใบเสร็จสมัครค่าย",
+      "dataStep": "2",
+      "alertText": "อัปโหลดไม่สำเร็จ ใช้ PDF/JPEG/PNG ที่สมบูรณ์ ไม่เกิน 10 MiB และชนิด/ขนาดตรงกับที่ขออัปโหลด ลองอีกครั้ง เลือกไฟล์ใหม่",
+      "alertTitle": "อัปโหลดไม่สำเร็จ",
+      "alertSubtitle": "ใช้ PDF/JPEG/PNG ที่สมบูรณ์ ไม่เกิน 10 MiB และชนิด/ขนาดตรงกับที่ขออัปโหลด",
+      "alertRect": {
+        "left": 113,
+        "top": 315.69,
+        "width": 224,
+        "height": 213.31
+      },
+      "serverMessagePresent": true,
+      "genericConnectionCopyPresent": false,
+      "selectedFileName": "line-trailing.jpeg",
+      "retryButtonPresent": true,
+      "chooseNewButtonPresent": true,
+      "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ line-trailing.jpeg 1 KB อัปโหลดไม่สำเร็จ ใช้ PDF/JPEG/PNG ที่สมบูรณ์ ไม่เกิน 10 MiB และชนิด/ขนาดตรงกับที่ขออัปโหลด ลองอีกครั้ง เลือกไฟล์ใหม่ ยังส่งใบสมัครไม่ได้ อัปโหลดใบเสร็จสมัครค่ายเพื่อส่งใบสมัคร ตรวจข้อมูลล่าสุด ส่งใบสมัคร สถานะใบสมัคร ข้อความถึงทีมงาน คำถามที่พบบ่อย Youth Challenge 2027",
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390
+    },
+    "fixture": {
+      "path": "fixtures/line-trailing.jpeg",
+      "bytes": 720,
+      "contentType": "image/jpeg",
+      "note": "synthetic JPEG with trailing bytes after EOI; UI stub returns 422 invalid_file with the real API Thai message"
+    },
+    "requests": [
+      {
+        "method": "POST",
+        "path": "/v1/auth/refresh",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/profile",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/provinces",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/work-dept",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/reference/amphures?provinceId=1",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/workshops",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/reservations",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/documents",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/yl-access",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "GET",
+        "path": "/v1/registration/status",
+        "status": 200,
+        "contentType": null,
+        "binaryBytes": null
+      },
+      {
+        "method": "POST",
+        "path": "/v1/registration/documents/uploads",
+        "status": 201,
+        "contentType": "image/jpeg",
+        "binaryBytes": null
+      },
+      {
+        "method": "PUT",
+        "path": "/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "contentType": "image/jpeg",
+        "binaryBytes": 1144
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads",
+        "status": 201,
+        "method": "POST"
+      },
+      {
+        "url": "http://127.0.0.1:18780/v1/registration/documents/uploads/00000000-0000-4000-8000-000000000230",
+        "status": 422,
+        "method": "PUT"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ],
+    "pageErrors": []
+  }
+]
