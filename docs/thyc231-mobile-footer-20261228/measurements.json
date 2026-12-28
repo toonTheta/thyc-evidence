@@ -1,0 +1,1480 @@
+{
+  "generatedAt": "2026-12-28T13:05:39.877Z",
+  "shas": {
+    "before": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+    "after": "47a4db702cd794c94055a9c31c14f9e72d8632c5"
+  },
+  "apiStub": "http://127.0.0.1:18781",
+  "bases": {
+    "before": "http://127.0.0.1:4491",
+    "after": "http://127.0.0.1:4492"
+  },
+  "results": [
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "1440x900",
+      "page": "/",
+      "step": "step1-general",
+      "slug": "thyc231-before-step1-general-1440x900",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "0",
+        "headings": [
+          "มารู้จักกันอีกนิดนะ"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "none",
+        "mobileFooterVisible": false,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "mobileFooterAnchorCount": 3,
+        "mobileFooterAnchors": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status"
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages"
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": null,
+            "inMobileFooter": true
+          }
+        ],
+        "contentDuplicateLinkCount": 3,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัครของฉัน",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไ"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "1440x900",
+      "page": "/",
+      "step": "step2-workshop",
+      "slug": "thyc231-before-step2-workshop-1440x900",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "1",
+        "headings": [
+          "เลือก Workshop"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "none",
+        "mobileFooterVisible": false,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "mobileFooterAnchorCount": 3,
+        "mobileFooterAnchors": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status"
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages"
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": null,
+            "inMobileFooter": true
+          }
+        ],
+        "contentDuplicateLinkCount": 3,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัครของฉัน",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว 2 เลือก Workshop กำลังทำขั้นตอนนี้ 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ยั"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "1440x900",
+      "page": "/",
+      "step": "step3-receipt",
+      "slug": "thyc231-before-step3-receipt-1440x900",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "2",
+        "headings": [
+          "ใบเสร็จสมัครค่าย"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "none",
+        "mobileFooterVisible": false,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "mobileFooterAnchorCount": 3,
+        "mobileFooterAnchors": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status"
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages"
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": null,
+            "inMobileFooter": true
+          }
+        ],
+        "contentDuplicateLinkCount": 3,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัครของฉัน",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "390x844",
+      "page": "/",
+      "step": "step1-general",
+      "slug": "thyc231-before-step1-general-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "0",
+        "headings": [
+          "มารู้จักกันอีกนิดนะ"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "flex",
+        "mobileFooterVisible": true,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 509.25,
+          "width": 390,
+          "height": 234.59,
+          "bottom": 743.84
+        },
+        "mobileFooterAnchorCount": 3,
+        "mobileFooterAnchors": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status"
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages"
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 24,
+          "top": 681.25,
+          "width": 342,
+          "height": 34.59,
+          "bottom": 715.84
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": null,
+            "inMobileFooter": true
+          }
+        ],
+        "contentDuplicateLinkCount": 3,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัคร",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0230 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "390x844",
+      "page": "/",
+      "step": "step2-workshop",
+      "slug": "thyc231-before-step2-workshop-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "1",
+        "headings": [
+          "เลือก Workshop"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "flex",
+        "mobileFooterVisible": true,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 454.39,
+          "width": 390,
+          "height": 234.59,
+          "bottom": 688.98
+        },
+        "mobileFooterAnchorCount": 3,
+        "mobileFooterAnchors": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status"
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages"
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 24,
+          "top": 626.39,
+          "width": 342,
+          "height": 34.59,
+          "bottom": 660.98
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": null,
+            "inMobileFooter": true
+          }
+        ],
+        "contentDuplicateLinkCount": 3,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัคร",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ยังไม่มีรอบ Workshop ที่เปิดให้เลือก โหลดข้อมูลล่าสุด บันทึก Workshop และถัดไป Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจ"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "390x844",
+      "page": "/",
+      "step": "step3-receipt",
+      "slug": "thyc231-before-step3-receipt-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "2",
+        "headings": [
+          "ใบเสร็จสมัครค่าย"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "flex",
+        "mobileFooterVisible": true,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 507.61,
+          "width": 390,
+          "height": 236.19,
+          "bottom": 743.8
+        },
+        "mobileFooterAnchorCount": 3,
+        "mobileFooterAnchors": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status"
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages"
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help"
+          }
+        ],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 24,
+          "top": 679.61,
+          "width": 342,
+          "height": 36.19,
+          "bottom": 715.8
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [
+          {
+            "text": "สถานะใบสมัคร",
+            "href": "/status",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": null,
+            "inMobileFooter": true
+          },
+          {
+            "text": "คำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": null,
+            "inMobileFooter": true
+          }
+        ],
+        "contentDuplicateLinkCount": 3,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัคร",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่ม"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "390x844",
+      "page": "/status",
+      "step": "nearby",
+      "slug": "thyc231-before-nearby-status-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/status",
+        "pathname": "/status",
+        "search": "",
+        "dataStep": null,
+        "headings": [
+          "สถานะใบสมัคร",
+          "ยังไม่ส่งใบสมัคร",
+          "สิ่งที่ต้องทำต่อ",
+          "หลังส่งใบสมัคร",
+          "สถานะที่นั่ง Workshop"
+        ],
+        "mobileFooterPresent": false,
+        "mobileFooterDisplay": null,
+        "mobileFooterVisible": false,
+        "mobileFooterRect": null,
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": false,
+        "mobileFooterIdentityText": "",
+        "mobileFooterIdentityRect": null,
+        "desktopFooterPresent": false,
+        "desktopFooterText": "",
+        "contentDuplicateLinks": [
+          {
+            "text": "ดูคำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary",
+            "inMobileFooter": false
+          }
+        ],
+        "contentDuplicateLinkCount": 1,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/status",
+            "label": "สถานะ",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: แนบหลักฐานการชำระเงิน เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน แนบหลักฐานการชำระเงิน ดูคำถามที่พบบ่อย อัปเดตล่าสุด 28 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัคร"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "390x844",
+      "page": "/messages",
+      "step": "nearby",
+      "slug": "thyc231-before-nearby-messages-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/messages",
+        "pathname": "/messages",
+        "search": "",
+        "dataStep": null,
+        "headings": [
+          "ข้อความถึงทีมงาน"
+        ],
+        "mobileFooterPresent": false,
+        "mobileFooterDisplay": null,
+        "mobileFooterVisible": false,
+        "mobileFooterRect": null,
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": false,
+        "mobileFooterIdentityText": "",
+        "mobileFooterIdentityRect": null,
+        "desktopFooterPresent": false,
+        "desktopFooterText": "",
+        "contentDuplicateLinks": [
+          {
+            "text": "ดูคำถามที่พบบ่อย →",
+            "href": "/help",
+            "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary style-module__6zdHBW__privacyLink",
+            "inMobileFooter": false
+          }
+        ],
+        "contentDuplicateLinkCount": 1,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/messages",
+            "label": "ข้อความ",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม พื้นที่ผู้สมัคร ข้อความถึงทีมงาน ถามเรื่องการสมัคร การเงิน หรือ Workshop ได้โดยตรง ทีมงานทั้งสองฝ่ายช่วยตอบที่นี่ ทั้งหมด 0 รอทีมงานตอบ 0 รอคุณตอบกลับ 0 ปิดแล้ว 0 ยังไม่มีคำถาม ＋ เปิดคำถามใหม่ ข้อความของคุณเป็นส่วนตัว เห็นได้เฉพาะคุณและทีมงานที่ได้รับสิทธิ์เท่านั้น ดูคำถามที่พบบ่อย →"
+      }
+    },
+    {
+      "phase": "before",
+      "testedSha": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
+      "viewport": "390x844",
+      "page": "/help",
+      "step": "nearby",
+      "slug": "thyc231-before-nearby-help-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4491/help",
+        "pathname": "/help",
+        "search": "",
+        "dataStep": null,
+        "headings": [
+          "ขั้นตอนการสมัคร YC Camp",
+          "3 ขั้นตอนที่คุณต้องทำ",
+          "หลังส่งแล้ว: รอการยืนยัน",
+          "คำถามที่พบบ่อย"
+        ],
+        "mobileFooterPresent": false,
+        "mobileFooterDisplay": null,
+        "mobileFooterVisible": false,
+        "mobileFooterRect": null,
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": false,
+        "mobileFooterIdentityText": "",
+        "mobileFooterIdentityRect": null,
+        "desktopFooterPresent": false,
+        "desktopFooterText": "",
+        "contentDuplicateLinks": [
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_standalone style-module__OIO9Sq__footerMessages",
+            "inMobileFooter": false
+          }
+        ],
+        "contentDuplicateLinkCount": 1,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/help",
+            "label": "คู่มือ",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม คู่มือการสมัคร ขั้นตอนการสมัคร YC Camp ดูขั้นตอน เอกสาร และความหมายของสถานะ ก่อนเริ่มสมัครหรือกลับมาแก้ไขข้อมูล 1 ขั้นตอนการสมัคร 3 ขั้น 2 คำถามที่พบบ่อย 8 ข้อ 3 ขั้นตอนที่คุณต้องทำ ทำตามลำดับ 1–3 1 ข้อมูลทั่วไป กรอกข้อมูลพื้นฐานให้ครบถ้วน 2 เลือก Workshop 2 อันที่สนใจ เลือก Workshop ที่ใช่สำหรับคุ"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "1440x900",
+      "page": "/",
+      "step": "step1-general",
+      "slug": "thyc231-after-step1-general-1440x900",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "0",
+        "headings": [
+          "มารู้จักกันอีกนิดนะ"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "none",
+        "mobileFooterVisible": false,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [],
+        "contentDuplicateLinkCount": 0,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัครของฉัน",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป กำลังทำขั้นตอนนี้ ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไ"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "1440x900",
+      "page": "/",
+      "step": "step2-workshop",
+      "slug": "thyc231-after-step2-workshop-1440x900",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "1",
+        "headings": [
+          "เลือก Workshop"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "none",
+        "mobileFooterVisible": false,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [],
+        "contentDuplicateLinkCount": 0,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัครของฉัน",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว 2 เลือก Workshop กำลังทำขั้นตอนนี้ 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ยั"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "1440x900",
+      "page": "/",
+      "step": "step3-receipt",
+      "slug": "thyc231-after-step3-receipt-1440x900",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "2",
+        "headings": [
+          "ใบเสร็จสมัครค่าย"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "none",
+        "mobileFooterVisible": false,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "height": 0,
+          "bottom": 0
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [],
+        "contentDuplicateLinkCount": 0,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัครของฉัน",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม S synthetic.applicant230@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว ✓ เลือก Workshop บันทึกครบแล้ว 3 ใบเสร็จสมัครค่าย กำลังทำขั้นตอนนี้ ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "390x844",
+      "page": "/",
+      "step": "step1-general",
+      "slug": "thyc231-after-step1-general-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "0",
+        "headings": [
+          "มารู้จักกันอีกนิดนะ"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "flex",
+        "mobileFooterVisible": true,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 681.25,
+          "width": 390,
+          "height": 62.59,
+          "bottom": 743.84
+        },
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 24,
+          "top": 681.25,
+          "width": 342,
+          "height": 34.59,
+          "bottom": 715.84
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [],
+        "contentDuplicateLinkCount": 0,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัคร",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม Youth Challenge 2027 มารู้จักกันอีกนิดนะ 1 ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 1 จาก 3: ข้อมูลทั่วไป · กำลังทำขั้นตอนนี้ # รหัสอ้างอิงผู้สมัคร ส่งรหัสนี้ให้ผู้นำกลุ่ม (YL) เพื่อเพิ่มคุณเข้ากลุ่ม YC27-SYN-0230 คัดลอกรหัสอ้างอิง 01 ข้อมูลส่วนตัว ช่องที่มี * จำเป็นสำหรับการไปขั"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "390x844",
+      "page": "/",
+      "step": "step2-workshop",
+      "slug": "thyc231-after-step2-workshop-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "1",
+        "headings": [
+          "เลือก Workshop"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "flex",
+        "mobileFooterVisible": true,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 454.39,
+          "width": 390,
+          "height": 62.59,
+          "bottom": 516.98
+        },
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 24,
+          "top": 454.39,
+          "width": 342,
+          "height": 34.59,
+          "bottom": 488.98
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [],
+        "contentDuplicateLinkCount": 0,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัคร",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ยังไม่มีรอบ Workshop ที่เปิดให้เลือก โหลดข้อมูลล่าสุด บันทึก Workshop และถัดไป Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจ"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "390x844",
+      "page": "/",
+      "step": "step3-receipt",
+      "slug": "thyc231-after-step3-receipt-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/",
+        "pathname": "/",
+        "search": "",
+        "dataStep": "2",
+        "headings": [
+          "ใบเสร็จสมัครค่าย"
+        ],
+        "mobileFooterPresent": true,
+        "mobileFooterDisplay": "flex",
+        "mobileFooterVisible": true,
+        "mobileFooterRect": {
+          "left": 0,
+          "top": 679.61,
+          "width": 390,
+          "height": 64.19,
+          "bottom": 743.8
+        },
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": true,
+        "mobileFooterIdentityText": "Youth Challenge 2027",
+        "mobileFooterIdentityRect": {
+          "left": 24,
+          "top": 679.61,
+          "width": 342,
+          "height": 36.19,
+          "bottom": 715.8
+        },
+        "desktopFooterPresent": true,
+        "desktopFooterText": "Youth Challenge 2027",
+        "contentDuplicateLinks": [],
+        "contentDuplicateLinkCount": 0,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/",
+            "label": "ใบสมัคร",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป ✓ เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 3 จาก 3: ใบเสร็จสมัครค่าย · กำลังทำขั้นตอนนี้ ใบเสร็จสมัครค่าย แนบสลิปหรือใบเสร็จค่าลงทะเบียน เพื่อให้ฝ่ายการเงินตรวจ อัปโหลดหลักฐานการชำระเงิน ลากไฟล์มาวาง หรือเลือกไฟล์จากเครื่อง PDF, JPEG, PNG · ไม่เกิน 10 MB ต่อไฟล์ เลือกไฟล์ ยังไม่ม"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "390x844",
+      "page": "/status",
+      "step": "nearby",
+      "slug": "thyc231-after-nearby-status-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/status",
+        "pathname": "/status",
+        "search": "",
+        "dataStep": null,
+        "headings": [
+          "สถานะใบสมัคร",
+          "ยังไม่ส่งใบสมัคร",
+          "สิ่งที่ต้องทำต่อ",
+          "หลังส่งใบสมัคร",
+          "สถานะที่นั่ง Workshop"
+        ],
+        "mobileFooterPresent": false,
+        "mobileFooterDisplay": null,
+        "mobileFooterVisible": false,
+        "mobileFooterRect": null,
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": false,
+        "mobileFooterIdentityText": "",
+        "mobileFooterIdentityRect": null,
+        "desktopFooterPresent": false,
+        "desktopFooterText": "",
+        "contentDuplicateLinks": [
+          {
+            "text": "ดูคำถามที่พบบ่อย",
+            "href": "/help",
+            "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary",
+            "inMobileFooter": false
+          }
+        ],
+        "contentDuplicateLinkCount": 1,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/status",
+            "label": "สถานะ",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม YC Camp 2027 · ผู้สมัคร สถานะใบสมัคร ตรวจสอบสิ่งที่ต้องทำต่อและผลการตรวจของคุณ ยังไม่ส่งใบสมัคร ขั้นต่อไป: แนบหลักฐานการชำระเงิน เริ่มจากกรอกข้อมูลทั่วไปให้ครบ แล้วค่อยเลือก Workshop และแนบหลักฐานการชำระเงิน แนบหลักฐานการชำระเงิน ดูคำถามที่พบบ่อย อัปเดตล่าสุด 28 ธ.ค. 2569 08:00 (เวลาไทย) ส่งใบสมัคร"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "390x844",
+      "page": "/messages",
+      "step": "nearby",
+      "slug": "thyc231-after-nearby-messages-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/messages",
+        "pathname": "/messages",
+        "search": "",
+        "dataStep": null,
+        "headings": [
+          "ข้อความถึงทีมงาน"
+        ],
+        "mobileFooterPresent": false,
+        "mobileFooterDisplay": null,
+        "mobileFooterVisible": false,
+        "mobileFooterRect": null,
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": false,
+        "mobileFooterIdentityText": "",
+        "mobileFooterIdentityRect": null,
+        "desktopFooterPresent": false,
+        "desktopFooterText": "",
+        "contentDuplicateLinks": [
+          {
+            "text": "ดูคำถามที่พบบ่อย →",
+            "href": "/help",
+            "cls": "yc-module__jsA8QW__buttonLink yc-module__jsA8QW__buttonLink_secondary style-module__6zdHBW__privacyLink",
+            "inMobileFooter": false
+          }
+        ],
+        "contentDuplicateLinkCount": 1,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/messages",
+            "label": "ข้อความ",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม พื้นที่ผู้สมัคร ข้อความถึงทีมงาน ถามเรื่องการสมัคร การเงิน หรือ Workshop ได้โดยตรง ทีมงานทั้งสองฝ่ายช่วยตอบที่นี่ ทั้งหมด 0 รอทีมงานตอบ 0 รอคุณตอบกลับ 0 ปิดแล้ว 0 ยังไม่มีคำถาม ＋ เปิดคำถามใหม่ ข้อความของคุณเป็นส่วนตัว เห็นได้เฉพาะคุณและทีมงานที่ได้รับสิทธิ์เท่านั้น ดูคำถามที่พบบ่อย →"
+      }
+    },
+    {
+      "phase": "after",
+      "testedSha": "47a4db702cd794c94055a9c31c14f9e72d8632c5",
+      "viewport": "390x844",
+      "page": "/help",
+      "step": "nearby",
+      "slug": "thyc231-after-nearby-help-390x844",
+      "error": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "metrics": {
+        "url": "http://127.0.0.1:4492/help",
+        "pathname": "/help",
+        "search": "",
+        "dataStep": null,
+        "headings": [
+          "ขั้นตอนการสมัคร YC Camp",
+          "3 ขั้นตอนที่คุณต้องทำ",
+          "หลังส่งแล้ว: รอการยืนยัน",
+          "คำถามที่พบบ่อย"
+        ],
+        "mobileFooterPresent": false,
+        "mobileFooterDisplay": null,
+        "mobileFooterVisible": false,
+        "mobileFooterRect": null,
+        "mobileFooterAnchorCount": 0,
+        "mobileFooterAnchors": [],
+        "mobileFooterIdentityPresent": false,
+        "mobileFooterIdentityText": "",
+        "mobileFooterIdentityRect": null,
+        "desktopFooterPresent": false,
+        "desktopFooterText": "",
+        "contentDuplicateLinks": [
+          {
+            "text": "ข้อความถึงทีมงาน",
+            "href": "/messages",
+            "cls": "yc-module__jsA8QW__link yc-module__jsA8QW__link_standalone style-module__OIO9Sq__footerMessages",
+            "inMobileFooter": false
+          }
+        ],
+        "contentDuplicateLinkCount": 1,
+        "navPresent": true,
+        "navAriaLabel": "เมนูผู้สมัคร",
+        "navLinkHrefs": [
+          "/",
+          "/status",
+          "/messages",
+          "/help",
+          "/yl/groups"
+        ],
+        "navLinkCount": 5,
+        "navCurrent": [
+          {
+            "href": "/help",
+            "label": "คู่มือ",
+            "current": "page"
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyTextSample": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม คู่มือการสมัคร ขั้นตอนการสมัคร YC Camp ดูขั้นตอน เอกสาร และความหมายของสถานะ ก่อนเริ่มสมัครหรือกลับมาแก้ไขข้อมูล 1 ขั้นตอนการสมัคร 3 ขั้น 2 คำถามที่พบบ่อย 8 ข้อ 3 ขั้นตอนที่คุณต้องทำ ทำตามลำดับ 1–3 1 ข้อมูลทั่วไป กรอกข้อมูลพื้นฐานให้ครบถ้วน 2 เลือก Workshop 2 อันที่สนใจ เลือก Workshop ที่ใช่สำหรับคุ"
+      }
+    }
+  ],
+  "navigation": [
+    {
+      "route": "/",
+      "pathname": "/",
+      "navLabel": "เมนูผู้สมัคร",
+      "navHrefs": [
+        "/",
+        "/status",
+        "/messages",
+        "/help",
+        "/yl/groups"
+      ],
+      "current": [
+        {
+          "href": "/",
+          "text": "ใบสมัคร",
+          "value": "page"
+        }
+      ],
+      "mobileFooterAnchorCount": 0
+    },
+    {
+      "route": "/status",
+      "pathname": "/status",
+      "navLabel": "เมนูผู้สมัคร",
+      "navHrefs": [
+        "/",
+        "/status",
+        "/messages",
+        "/help",
+        "/yl/groups"
+      ],
+      "current": [
+        {
+          "href": "/status",
+          "text": "สถานะ",
+          "value": "page"
+        }
+      ],
+      "mobileFooterAnchorCount": 0
+    },
+    {
+      "route": "/messages",
+      "pathname": "/messages",
+      "navLabel": "เมนูผู้สมัคร",
+      "navHrefs": [
+        "/",
+        "/status",
+        "/messages",
+        "/help",
+        "/yl/groups"
+      ],
+      "current": [
+        {
+          "href": "/messages",
+          "text": "ข้อความ",
+          "value": "page"
+        }
+      ],
+      "mobileFooterAnchorCount": 0
+    },
+    {
+      "route": "/help",
+      "pathname": "/help",
+      "navLabel": "เมนูผู้สมัคร",
+      "navHrefs": [
+        "/",
+        "/status",
+        "/messages",
+        "/help",
+        "/yl/groups"
+      ],
+      "current": [
+        {
+          "href": "/help",
+          "text": "คู่มือ",
+          "value": "page"
+        }
+      ],
+      "mobileFooterAnchorCount": 0
+    },
+    {
+      "route": "/yl/groups",
+      "pathname": "/yl/groups",
+      "navLabel": "เมนูผู้สมัคร",
+      "navHrefs": [
+        "/",
+        "/status",
+        "/messages",
+        "/help",
+        "/yl/groups"
+      ],
+      "current": [
+        {
+          "href": "/yl/groups",
+          "text": "จัดการกลุ่ม",
+          "value": "page"
+        }
+      ],
+      "mobileFooterAnchorCount": 0
+    }
+  ]
+}
