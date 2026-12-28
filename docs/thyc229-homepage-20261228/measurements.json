@@ -1,0 +1,2123 @@
+{
+  "generatedAt": "2026-12-28T08:30:26.599Z",
+  "browser": "Chromium via Playwright 1.65.1 (headless)",
+  "targets": [
+    {
+      "snapshot": "before",
+      "sha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "url": "http://127.0.0.1:4591/"
+    },
+    {
+      "snapshot": "after",
+      "sha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "url": "http://127.0.0.1:4592/"
+    }
+  ],
+  "totalShots": 24,
+  "shots": [
+    {
+      "file": "before-upcoming-1440x900.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "upcoming",
+      "clock": "2026-12-28T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "upcoming",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "เปิดรับสมัคร 4 มกราคม 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 234.46875,
+          "height": 54,
+          "left": 120,
+          "right": 354.46875,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 1,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 236.734375,
+          "height": 42,
+          "left": 120,
+          "right": 356.734375,
+          "scrollWidth": 235,
+          "clientWidth": 235
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-upcoming-390x844.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "upcoming",
+      "clock": "2026-12-28T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "upcoming",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "เปิดรับสมัคร 4 มกราคม 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 350,
+          "height": 54,
+          "left": 20,
+          "right": 370,
+          "scrollWidth": 348,
+          "clientWidth": 348
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 220.453125,
+          "height": 36.5,
+          "left": 20,
+          "right": 240.453125,
+          "scrollWidth": 218,
+          "clientWidth": 218
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-open-unready-1440x900.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 234.46875,
+          "height": 54,
+          "left": 120,
+          "right": 354.46875,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 1,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 251.609375,
+          "height": 42,
+          "left": 120,
+          "right": 371.609375,
+          "scrollWidth": 250,
+          "clientWidth": 250
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-open-unready-390x844.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 350,
+          "height": 54,
+          "left": 20,
+          "right": 370,
+          "scrollWidth": 348,
+          "clientWidth": 348
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 234.375,
+          "height": 36.5,
+          "left": 20,
+          "right": 254.375,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-open-unready-360x320.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "360×320",
+      "viewportWidth": 360,
+      "viewportHeight": 320,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "scrollHeight": 7732,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 320,
+          "height": 54,
+          "left": 20,
+          "right": 340,
+          "scrollWidth": 318,
+          "clientWidth": 318
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 234.375,
+          "height": 36.5,
+          "left": 20,
+          "right": 254.375,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 180.125,
+          "height": 28,
+          "left": 36,
+          "right": 216.125,
+          "scrollWidth": 180,
+          "clientWidth": 180
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 239.125,
+          "right": 324,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-open-unready-320x700.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "320×700",
+      "viewportWidth": 320,
+      "viewportHeight": 700,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "scrollHeight": 7885,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 280,
+          "height": 54,
+          "left": 20,
+          "right": 300,
+          "scrollWidth": 278,
+          "clientWidth": 278
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 234.375,
+          "height": 36.5,
+          "left": 20,
+          "right": 254.375,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 140.125,
+          "height": 56,
+          "left": 36,
+          "right": 176.125,
+          "scrollWidth": 140,
+          "clientWidth": 140
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 199.125,
+          "right": 284,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-closed-unready-1440x900.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "closed",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "ปิดรับสมัครแล้ว",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "ปิดรับสมัครแล้ว",
+        "box": {
+          "width": 155.5,
+          "height": 54,
+          "left": 120,
+          "right": 275.5,
+          "scrollWidth": 154,
+          "clientWidth": 154
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "ปิดรับสมัครแล้ว",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 0,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 139.5,
+          "height": 42,
+          "left": 120,
+          "right": 259.5,
+          "scrollWidth": 138,
+          "clientWidth": 138
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-closed-unready-390x844.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "closed",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "ปิดรับสมัครแล้ว",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "ปิดรับสมัครแล้ว",
+        "box": {
+          "width": 350,
+          "height": 54,
+          "left": 20,
+          "right": 370,
+          "scrollWidth": 348,
+          "clientWidth": 348
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "ปิดรับสมัครแล้ว",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 0,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 128.90625,
+          "height": 36.5,
+          "left": 20,
+          "right": 148.90625,
+          "scrollWidth": 127,
+          "clientWidth": 127
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-closed-unready-360x320.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "360×320",
+      "viewportWidth": 360,
+      "viewportHeight": 320,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "closed",
+      "overflowX": 0,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "scrollHeight": 7732,
+      "openingText": "ปิดรับสมัครแล้ว",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "ปิดรับสมัครแล้ว",
+        "box": {
+          "width": 320,
+          "height": 54,
+          "left": 20,
+          "right": 340,
+          "scrollWidth": 318,
+          "clientWidth": 318
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "ปิดรับสมัครแล้ว",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 0,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 128.90625,
+          "height": 36.5,
+          "left": 20,
+          "right": 148.90625,
+          "scrollWidth": 127,
+          "clientWidth": 127
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 180.125,
+          "height": 28,
+          "left": 36,
+          "right": 216.125,
+          "scrollWidth": 180,
+          "clientWidth": 180
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 239.125,
+          "right": 324,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-closed-unready-320x700.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "320×700",
+      "viewportWidth": 320,
+      "viewportHeight": 700,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "closed",
+      "overflowX": 0,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "scrollHeight": 7885,
+      "openingText": "ปิดรับสมัครแล้ว",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "ปิดรับสมัครแล้ว",
+        "box": {
+          "width": 280,
+          "height": 54,
+          "left": 20,
+          "right": 300,
+          "scrollWidth": 278,
+          "clientWidth": 278
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "ปิดรับสมัครแล้ว",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 0,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 128.90625,
+          "height": 36.5,
+          "left": 20,
+          "right": 148.90625,
+          "scrollWidth": 127,
+          "clientWidth": 127
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 140.125,
+          "height": 56,
+          "left": 36,
+          "right": 176.125,
+          "scrollWidth": 140,
+          "clientWidth": 140
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 199.125,
+          "right": 284,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-open-ready-1440x900.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "open-ready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": true,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": false,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 0,
+          "height": 0,
+          "left": 0,
+          "right": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        }
+      },
+      "linkCount": 1,
+      "linkVisibleCount": 1,
+      "linkHrefs": [
+        "https://apply.example.org/yc27"
+      ],
+      "linkTexts": [
+        "ไปยังระบบสมัคร"
+      ],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 0,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 251.609375,
+          "height": 42,
+          "left": 120,
+          "right": 371.609375,
+          "scrollWidth": 250,
+          "clientWidth": 250
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "before-open-ready-390x844.png",
+      "snapshot": "before",
+      "testedSha": "7fec59e4a800448eb2a67d96bfd91b2dab077a84",
+      "state": "open-ready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": true,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": false,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 0,
+          "height": 0,
+          "left": 0,
+          "right": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        }
+      },
+      "linkCount": 1,
+      "linkVisibleCount": 1,
+      "linkHrefs": [
+        "https://apply.example.org/yc27"
+      ],
+      "linkTexts": [
+        "ไปยังระบบสมัคร"
+      ],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 1,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 234.375,
+          "height": 36.5,
+          "left": 20,
+          "right": 254.375,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-upcoming-1440x900.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "upcoming",
+      "clock": "2026-12-28T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "upcoming",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "เปิดรับสมัคร 4 มกราคม 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 234.46875,
+          "height": 54,
+          "left": 120,
+          "right": 354.46875,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 1,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 236.734375,
+          "height": 42,
+          "left": 120,
+          "right": 356.734375,
+          "scrollWidth": 235,
+          "clientWidth": 235
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-upcoming-390x844.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "upcoming",
+      "clock": "2026-12-28T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "upcoming",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "เปิดรับสมัคร 4 มกราคม 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 350,
+          "height": 54,
+          "left": 20,
+          "right": 370,
+          "scrollWidth": 348,
+          "clientWidth": 348
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 220.453125,
+          "height": 36.5,
+          "left": 20,
+          "right": 240.453125,
+          "scrollWidth": 218,
+          "clientWidth": 218
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-open-unready-1440x900.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 234.46875,
+          "height": 54,
+          "left": 120,
+          "right": 354.46875,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 218.46875,
+          "height": 42,
+          "left": 120,
+          "right": 338.46875,
+          "scrollWidth": 216,
+          "clientWidth": 216
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-open-unready-390x844.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 350,
+          "height": 54,
+          "left": 20,
+          "right": 370,
+          "scrollWidth": 348,
+          "clientWidth": 348
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 3,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 202.9375,
+          "height": 36.5,
+          "left": 20,
+          "right": 222.9375,
+          "scrollWidth": 201,
+          "clientWidth": 201
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-open-unready-360x320.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "360×320",
+      "viewportWidth": 360,
+      "viewportHeight": 320,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "scrollHeight": 7732,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 320,
+          "height": 54,
+          "left": 20,
+          "right": 340,
+          "scrollWidth": 318,
+          "clientWidth": 318
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 3,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 202.9375,
+          "height": 36.5,
+          "left": 20,
+          "right": 222.9375,
+          "scrollWidth": 201,
+          "clientWidth": 201
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 180.125,
+          "height": 28,
+          "left": 36,
+          "right": 216.125,
+          "scrollWidth": 180,
+          "clientWidth": 180
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 239.125,
+          "right": 324,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-open-unready-320x700.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "open-unready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "320×700",
+      "viewportWidth": 320,
+      "viewportHeight": 700,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "scrollHeight": 7885,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 280,
+          "height": 54,
+          "left": 20,
+          "right": 300,
+          "scrollWidth": 278,
+          "clientWidth": 278
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 3,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 202.9375,
+          "height": 36.5,
+          "left": 20,
+          "right": 222.9375,
+          "scrollWidth": 201,
+          "clientWidth": 201
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 140.125,
+          "height": 56,
+          "left": 36,
+          "right": 176.125,
+          "scrollWidth": 140,
+          "clientWidth": 140
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 199.125,
+          "right": 284,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-closed-unready-1440x900.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 234.46875,
+          "height": 54,
+          "left": 120,
+          "right": 354.46875,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 2,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 218.46875,
+          "height": 42,
+          "left": 120,
+          "right": 338.46875,
+          "scrollWidth": 216,
+          "clientWidth": 216
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-closed-unready-390x844.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 350,
+          "height": 54,
+          "left": 20,
+          "right": 370,
+          "scrollWidth": 348,
+          "clientWidth": 348
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 3,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 202.9375,
+          "height": 36.5,
+          "left": 20,
+          "right": 222.9375,
+          "scrollWidth": 201,
+          "clientWidth": 201
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-closed-unready-360x320.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "360×320",
+      "viewportWidth": 360,
+      "viewportHeight": 320,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "scrollHeight": 7732,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 320,
+          "height": 54,
+          "left": 20,
+          "right": 340,
+          "scrollWidth": 318,
+          "clientWidth": 318
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 3,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 202.9375,
+          "height": 36.5,
+          "left": 20,
+          "right": 222.9375,
+          "scrollWidth": 201,
+          "clientWidth": 201
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 180.125,
+          "height": 28,
+          "left": 36,
+          "right": 216.125,
+          "scrollWidth": 180,
+          "clientWidth": 180
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 239.125,
+          "right": 324,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-closed-unready-320x700.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "closed-unready",
+      "clock": "2027-04-05T12:00:00+07:00",
+      "readyInjected": false,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "320×700",
+      "viewportWidth": 320,
+      "viewportHeight": 700,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "pending",
+      "overflowX": 0,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "scrollHeight": 7885,
+      "openingText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": true,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 280,
+          "height": 54,
+          "left": 20,
+          "right": 300,
+          "scrollWidth": 278,
+          "clientWidth": 278
+        }
+      },
+      "linkCount": 0,
+      "linkVisibleCount": 0,
+      "linkHrefs": [],
+      "linkTexts": [],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 0,
+        "pendingPhraseCount": 3,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 202.9375,
+          "height": 36.5,
+          "left": 20,
+          "right": 222.9375,
+          "scrollWidth": 201,
+          "clientWidth": 201
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 140.125,
+          "height": 56,
+          "left": 36,
+          "right": 176.125,
+          "scrollWidth": 140,
+          "clientWidth": 140
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 199.125,
+          "right": 284,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-open-ready-1440x900.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "open-ready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": true,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "1440×900",
+      "viewportWidth": 1440,
+      "viewportHeight": 900,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 4713,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": false,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 0,
+          "height": 0,
+          "left": 0,
+          "right": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        }
+      },
+      "linkCount": 1,
+      "linkVisibleCount": 1,
+      "linkHrefs": [
+        "https://apply.example.org/yc27"
+      ],
+      "linkTexts": [
+        "ไปยังระบบสมัคร"
+      ],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 0,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 251.609375,
+          "height": 42,
+          "left": 120,
+          "right": 371.609375,
+          "scrollWidth": 250,
+          "clientWidth": 250
+        },
+        "window": {
+          "width": 249.125,
+          "height": 21,
+          "left": 120,
+          "right": 369.125,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        "date": {
+          "width": 427.109375,
+          "height": 32.390625,
+          "left": 140,
+          "right": 567.109375,
+          "scrollWidth": 427,
+          "clientWidth": 427
+        },
+        "fee": {
+          "width": 105.078125,
+          "height": 33.796875,
+          "left": 598.109375,
+          "right": 703.1875,
+          "scrollWidth": 105,
+          "clientWidth": 105
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    },
+    {
+      "file": "after-open-ready-390x844.png",
+      "snapshot": "after",
+      "testedSha": "1b9c243a6be35c2b6443f3343c5d062422b368d2",
+      "state": "open-ready",
+      "clock": "2027-02-01T12:00:00+07:00",
+      "readyInjected": true,
+      "readyUrl": "https://apply.example.org/yc27",
+      "viewport": "390×844",
+      "viewportWidth": 390,
+      "viewportHeight": 844,
+      "mode": "full-page",
+      "httpStatus": 200,
+      "status": "open",
+      "overflowX": 0,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 7843,
+      "openingText": "เปิดรับสมัครถึง 4 เมษายน 2027",
+      "windowText": "รอบรับสมัคร 4 มกราคม – 4 เมษายน 2027",
+      "dateText": "1–4 พฤษภาคม 2027",
+      "feeText": "1,500 บาท",
+      "button": {
+        "present": true,
+        "visible": false,
+        "disabled": true,
+        "text": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+        "box": {
+          "width": 0,
+          "height": 0,
+          "left": 0,
+          "right": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        }
+      },
+      "linkCount": 1,
+      "linkVisibleCount": 1,
+      "linkHrefs": [
+        "https://apply.example.org/yc27"
+      ],
+      "linkTexts": [
+        "ไปยังระบบสมัคร"
+      ],
+      "mastText": "กำลังจะเปิดรับสมัครเร็ว ๆ นี้",
+      "body": {
+        "openNowPhraseCount": 0,
+        "openUntilPhraseCount": 1,
+        "pendingPhraseCount": 1,
+        "has2027CampDates": true,
+        "hasApplicationDates": true,
+        "hasFee": true,
+        "hasRegisterPathLink": false
+      },
+      "boxes": {
+        "opening": {
+          "width": 234.375,
+          "height": 36.5,
+          "left": 20,
+          "right": 254.375,
+          "scrollWidth": 232,
+          "clientWidth": 232
+        },
+        "window": {
+          "width": 231.328125,
+          "height": 19.5,
+          "left": 20,
+          "right": 251.328125,
+          "scrollWidth": 231,
+          "clientWidth": 231
+        },
+        "date": {
+          "width": 210.125,
+          "height": 28,
+          "left": 36,
+          "right": 246.125,
+          "scrollWidth": 210,
+          "clientWidth": 210
+        },
+        "fee": {
+          "width": 84.875,
+          "height": 29.390625,
+          "left": 269.125,
+          "right": 354,
+          "scrollWidth": 85,
+          "clientWidth": 85
+        }
+      },
+      "consoleErrors": 0,
+      "consoleErrorMessages": []
+    }
+  ]
+}
