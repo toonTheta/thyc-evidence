@@ -7,22 +7,22 @@
 
 
  Test Files  120 passed (120)
-      Tests  1056 passed (1056)
-   Start at  22:04:51
-   Duration  26.05s (tests 53%, environment 34%, import 8%, transform 4%, worker 1%)
+      Tests  1058 passed (1058)
+   Start at  23:22:17
+   Duration  30.43s (tests 48%, environment 37%, import 9%, transform 4%, worker 1%, setup 1%)
 
-Environment  jsdom was created 120 times · 74.90s total, 34% of tracked time
+Environment  jsdom was created 120 times · 95.32s total, 37% of tracked time
              create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
              learn more: https://vitest.dev/guide/improving-performance#test-environments
 
-✔ rejects raw controls in app screens and allows design-system files (14.668542ms)
-✔ rejects legacy Arc* imports except listed exceptions (3.333875ms)
-✔ allows module dependencies on core/common and its own domain (11.006666ms)
-✔ rejects cross-module static and dynamic imports (2.4465ms)
-✔ rejects dependencies from core/common to business modules (2.104125ms)
-✔ rejects parent-relative imports, barrels, and named unit exports (3.025125ms)
-✔ allows same-directory sidecars and checks import order (1.058542ms)
-✔ allows context hook exports and Next.js route conventions (0.756542ms)
+✔ rejects raw controls in app screens and allows design-system files (15.098ms)
+✔ rejects legacy Arc* imports except listed exceptions (3.648209ms)
+✔ allows module dependencies on core/common and its own domain (10.970542ms)
+✔ rejects cross-module static and dynamic imports (2.747333ms)
+✔ rejects dependencies from core/common to business modules (1.563583ms)
+✔ rejects parent-relative imports, barrels, and named unit exports (3.78325ms)
+✔ allows same-directory sidecars and checks import order (1.1015ms)
+✔ allows context hook exports and Next.js route conventions (0.828625ms)
 ℹ tests 8
 ℹ suites 0
 ℹ pass 8
@@ -30,18 +30,18 @@ Environment  jsdom was created 120 times · 74.90s total, 34% of tracked time
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 223.380333
-✔ reset discards synthetic mutation and preserves deterministic actor identity (25.777792ms)
-✔ auth stays healthy while content errors, empty and loading states remain distinct (118.047625ms)
-✔ fixture controls reject browsers and unsupported origins; allowed app origin gets credential CORS (6.549292ms)
-✔ logout cookie blocks restore until login or new fixture generation (4.235958ms)
-✔ document upload/readback stays Pending and never pretends a scanner passed it (5.964125ms)
-✔ group candidates and delegated Staff/YL read contracts match current service callers (4.360625ms)
-✔ normal check-in list does not invent eligible Approved applicants or confirmed seats (3.47625ms)
-✔ empty applicant fixture allows role selection and retains it until reset (4.028917ms)
-✔ empty-form visual runbook exposes controlled errors and conditional reference options (4.197417ms)
-✔ staff visual search and status filter preserve global counts and page parameters (3.486917ms)
-✔ applicant deletion fixture enforces admissions permission and owner-approval state (5.802708ms)
+ℹ duration_ms 249.397209
+✔ reset discards synthetic mutation and preserves deterministic actor identity (27.578125ms)
+✔ auth stays healthy while content errors, empty and loading states remain distinct (117.207375ms)
+✔ fixture controls reject browsers and unsupported origins; allowed app origin gets credential CORS (4.743917ms)
+✔ logout cookie blocks restore until login or new fixture generation (3.784709ms)
+✔ document upload/readback stays Pending and never pretends a scanner passed it (5.089833ms)
+✔ group candidates and delegated Staff/YL read contracts match current service callers (3.972334ms)
+✔ normal check-in list does not invent eligible Approved applicants or confirmed seats (3.201416ms)
+✔ empty applicant fixture allows role selection and retains it until reset (4.118125ms)
+✔ empty-form visual runbook exposes controlled errors and conditional reference options (4.172333ms)
+✔ staff visual search and status filter preserve global counts and page parameters (3.501292ms)
+✔ applicant deletion fixture enforces admissions permission and owner-approval state (6.463584ms)
 ℹ tests 11
 ℹ suites 0
 ℹ pass 11
@@ -49,4 +49,4 @@ Environment  jsdom was created 120 times · 74.90s total, 34% of tracked time
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 247.1245
+ℹ duration_ms 246.565459

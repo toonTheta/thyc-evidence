@@ -9,18 +9,18 @@
 ok  	github.com/Thai-YC/registration-api/internal/admissionsreview	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/applicantrole	(cached)
-ok  	github.com/Thai-YC/registration-api/internal/applicantview	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/applicantview	0.566s
 ok  	github.com/Thai-YC/registration-api/internal/application	(cached)
 ?   	github.com/Thai-YC/registration-api/internal/approval	[no test files]
 ok  	github.com/Thai-YC/registration-api/internal/approvalemail	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/audit	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/auth	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/botcheck	(cached)
-ok  	github.com/Thai-YC/registration-api/internal/checkinqr	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/checkinqr	0.298s
 ok  	github.com/Thai-YC/registration-api/internal/config	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/dashboard	(cached)
 ?   	github.com/Thai-YC/registration-api/internal/database	[no test files]
-ok  	github.com/Thai-YC/registration-api/internal/email	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/email	0.600s
 ok  	github.com/Thai-YC/registration-api/internal/endorsement	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/endorsementpdf	(cached)
 ?   	github.com/Thai-YC/registration-api/internal/endorsementpdf/processor	[no test files]
@@ -30,16 +30,16 @@ ok  	github.com/Thai-YC/registration-api/internal/files	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/groups	(cached)
 ?   	github.com/Thai-YC/registration-api/internal/groups/readiness	[no test files]
 ok  	github.com/Thai-YC/registration-api/internal/httplog	(cached)
-ok  	github.com/Thai-YC/registration-api/internal/httpserver	(cached)
-ok  	github.com/Thai-YC/registration-api/internal/mcpserver	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	0.868s
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	0.766s
 ok  	github.com/Thai-YC/registration-api/internal/operations	(cached)
 ?   	github.com/Thai-YC/registration-api/internal/operatorauth	[no test files]
-ok  	github.com/Thai-YC/registration-api/internal/paymentreview	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/paymentreview	0.601s
 ?   	github.com/Thai-YC/registration-api/internal/policylock	[no test files]
 ok  	github.com/Thai-YC/registration-api/internal/referencecode	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/registration	(cached)
 ?   	github.com/Thai-YC/registration-api/internal/registrationcapacity	[no test files]
-ok  	github.com/Thai-YC/registration-api/internal/reservation	(cached)
+ok  	github.com/Thai-YC/registration-api/internal/reservation	0.582s
 ok  	github.com/Thai-YC/registration-api/internal/scanfailureemail	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/scanqueue	(cached)
 ok  	github.com/Thai-YC/registration-api/internal/staff	(cached)

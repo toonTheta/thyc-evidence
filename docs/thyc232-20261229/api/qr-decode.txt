@@ -1,3 +1,14 @@
-/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/evidence/thyc232-20261229/api/checkin-qr.png	DECODED	2320000001
-/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/evidence/thyc232-20261229/api/checkin-qr.svg	DECODED	2320000001
-/Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/evidence/thyc232-20261229/api/checkin-qr-status.svg	DECODED	2320000001
+# QR decode evidence (synthetic payload 2320000001 · orange H badge)
+- Generated from API head: 4d05da4c4c4e6b5d8034842a744a2de42cd4f9dc
+- Badge asset: Mise crop THYC-232-qr-design/src/yc27-figure.png (461x777, SHA256 bdaa6d16...)
+- Method 1: macOS Vision VNDetectBarcodesRequest
+evidence/thyc232-20261229/api/checkin-qr.png	DECODED	2320000001
+evidence/thyc232-20261229/api/checkin-qr.svg	DECODED	2320000001
+evidence/thyc232-20261229/api/checkin-qr-status.svg	DECODED	2320000001
+evidence/thyc232-20261229/shots/thyc232-after-status-approved-qr-1440x900.png	DECODED	2320000001
+evidence/thyc232-20261229/shots/thyc232-after-status-approved-qr-390x844.png	DECODED	2320000001
+evidence/thyc232-20261229/shots/thyc232-after-approval-email-preview-600.png	DECODED	2320000001
+- Method 2: jsQR 1.4.0 (PNG direct; SVG rasterized with sharp at 300dpi)
+evidence/thyc232-20261229/api/checkin-qr.png	DECODED	2320000001
+evidence/thyc232-20261229/api/checkin-qr.svg	DECODED	2320000001
+evidence/thyc232-20261229/api/checkin-qr-status.svg	DECODED	2320000001

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T15:45:14.161Z",
+  "generatedAt": "2026-12-29T16:24:40.226Z",
   "shas": {
     "before": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
-    "thyc232": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
-    "thyc233": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a"
+    "thyc232": "97e0f94ffa91242101de147d2c7d45032402807a",
+    "thyc233": "75431775c77fff8dbb8c4f44b7d25f725fe34f15"
   },
   "apiStub": "http://127.0.0.1:18782",
   "bases": {
@@ -384,7 +384,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/status",
       "state": "Approved with QR panel",
       "viewport": "1440x900",
@@ -456,7 +456,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "permission primer",
       "viewport": "1440x900",
@@ -582,7 +582,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "camera scanning",
       "viewport": "1440x900",
@@ -718,7 +718,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "found applicant confirmation",
       "viewport": "1440x900",
@@ -844,7 +844,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "QR not found",
       "viewport": "1440x900",
@@ -972,7 +972,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "camera unavailable fallback",
       "viewport": "1440x900",
@@ -1098,7 +1098,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "already checked in (duplicate scan)",
       "viewport": "1440x900",
@@ -1224,7 +1224,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "legacy name/email search fallback",
       "viewport": "1440x900",
@@ -1351,7 +1351,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/status",
       "state": "Approved with QR panel",
       "viewport": "390x844",
@@ -1423,7 +1423,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "permission primer",
       "viewport": "390x844",
@@ -1549,7 +1549,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "camera scanning",
       "viewport": "390x844",
@@ -1685,7 +1685,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "found applicant confirmation",
       "viewport": "390x844",
@@ -1811,7 +1811,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "QR not found",
       "viewport": "390x844",
@@ -1939,7 +1939,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "camera unavailable fallback",
       "viewport": "390x844",
@@ -2065,7 +2065,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "already checked in (duplicate scan)",
       "viewport": "390x844",
@@ -2191,7 +2191,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/staff/check-in",
       "state": "legacy name/email search fallback",
       "viewport": "390x844",
@@ -2318,7 +2318,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
+      "testedSha": "97e0f94ffa91242101de147d2c7d45032402807a",
       "page": "/status",
       "state": "Rejected final status with neutral email notice (no approval/QR wording)",
       "viewport": "1440x900",

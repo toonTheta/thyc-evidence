@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T15:45:14.161Z",
+  "generatedAt": "2026-12-29T16:24:40.226Z",
   "shas": {
     "before": "11687ae030ad54331adbdf8eb13f378243c8ec3f",
-    "thyc232": "002cdab0496cb94b80604ce90e74d2bfa027c7f9",
-    "thyc233": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a"
+    "thyc232": "97e0f94ffa91242101de147d2c7d45032402807a",
+    "thyc233": "75431775c77fff8dbb8c4f44b7d25f725fe34f15"
   },
   "apiStub": "http://127.0.0.1:18782",
   "bases": {
@@ -140,7 +140,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/staff/check-in",
       "state": "staff nav dark brown (check-in)",
       "viewport": "1440x900",
@@ -180,7 +180,7 @@
           "y": 136,
           "width": 220,
           "height": 336,
-          "bottom": 471
+          "bottom": 472
         },
         "topbarBackground": null,
         "brandVisible": null,
@@ -393,7 +393,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/staff",
       "state": "staff nav dark brown (overview)",
       "viewport": "1440x900",
@@ -434,7 +434,7 @@
           "y": 136,
           "width": 220,
           "height": 336,
-          "bottom": 471
+          "bottom": 472
         },
         "topbarBackground": null,
         "brandVisible": null,
@@ -520,7 +520,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/status",
       "state": "applicant shell unchanged",
       "viewport": "1440x900",
@@ -705,7 +705,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/staff/check-in",
       "state": "staff nav dark brown (check-in)",
       "viewport": "390x844",
@@ -958,7 +958,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/staff",
       "state": "staff nav dark brown (overview)",
       "viewport": "390x844",
@@ -1085,7 +1085,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/status",
       "state": "applicant shell unchanged",
       "viewport": "390x844",
@@ -1144,7 +1144,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/staff",
       "state": "mobile More sheet dark chrome",
       "viewport": "390x844",
@@ -1280,7 +1280,7 @@
     },
     {
       "phase": "after",
-      "testedSha": "e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a",
+      "testedSha": "75431775c77fff8dbb8c4f44b7d25f725fe34f15",
       "page": "/staff",
       "state": "keyboard focus ring on nav link (real focused element, 3px solid yellow)",
       "viewport": "1440x900",
@@ -1321,7 +1321,7 @@
           "y": 136,
           "width": 220,
           "height": 336,
-          "bottom": 471
+          "bottom": 472
         },
         "topbarBackground": null,
         "brandVisible": null,
