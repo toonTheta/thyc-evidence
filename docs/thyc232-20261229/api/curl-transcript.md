@@ -1,6 +1,6 @@
 # THYC-232 real API curl evidence
-- Date: 2026-12-29T15:02:13Z UTC
-- API revision: 5b885131e17762e5224a9248a4622bd309cb74f9 (final commit SHA; rebuilt binary from this commit)
+- Date: 2026-12-29T15:43:58Z UTC
+- API revision: 3f4faefd63f18548ffedbdb8538c97bcfcbb567d (final commit SHA; rebuilt binary from this commit)
 - Environment: local disposable PostgreSQL 17 on 127.0.0.1:55732 + local API on 127.0.0.1:18232; synthetic fixtures only; no production access
 
 ## Staff login (admissions and finance; token redacted)
@@ -36,8 +36,8 @@ Command: `curl -sS -X POST $BASE/v1/staff/check-in/resolve -H "Authorization: Be
 - HTTP 409: code=registration_not_eligible message=Approved registration and all confirmed workshops required.
 
 ## 7. Check-in write remains idempotent; duplicate scan shows existing record
-- first POST check-in: HTTP 200 `{'actorId': '9b0b736a-f3c0-4aa5-9e7d-437919c0ac5b', 'checkedInAt': '2026-12-29T22:02:14.207736+07:00', 'alreadyCheckedIn': False}`
-- repeat POST check-in: HTTP 200 `{'actorId': '9b0b736a-f3c0-4aa5-9e7d-437919c0ac5b', 'checkedInAt': '2026-12-29T22:02:14.207736+07:00', 'alreadyCheckedIn': True}`
-- resolve again: checkIn={'actorId': '9b0b736a-f3c0-4aa5-9e7d-437919c0ac5b', 'checkedInAt': '2026-12-29T22:02:14.207736+07:00'}
+- first POST check-in: HTTP 200 `{'actorId': '9b0b736a-f3c0-4aa5-9e7d-437919c0ac5b', 'checkedInAt': '2026-12-29T22:43:59.394549+07:00', 'alreadyCheckedIn': False}`
+- repeat POST check-in: HTTP 200 `{'actorId': '9b0b736a-f3c0-4aa5-9e7d-437919c0ac5b', 'checkedInAt': '2026-12-29T22:43:59.394549+07:00', 'alreadyCheckedIn': True}`
+- resolve again: checkIn={'actorId': '9b0b736a-f3c0-4aa5-9e7d-437919c0ac5b', 'checkedInAt': '2026-12-29T22:43:59.394549+07:00'}
 - registration_check_ins rows for synthetic applicant: 1
 - RESULT: PASS
