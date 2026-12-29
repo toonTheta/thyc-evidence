@@ -1,9 +1,9 @@
 # THYC-232 — QR check-in (email + /status + staff camera + API)
 
 - **Date:** 2026-12-29 (Asia/Bangkok) · local verification only · **not merged / not deployed / production unchanged**
-- **Repos / branch heads (final, includes orange H badge follow-up):**
+- **Repos / branch heads (final, includes orange H badge follow-up; web rebased onto main after #158 merged):**
   - `registration-api` · branch `feat/thyc-232-qr-checkin-api` · head `4d05da4c4c4e6b5d8034842a744a2de42cd4f9dc` · base main `ac27e87305d39cabddf79a20d51aef2db919db64` · PR https://github.com/Thai-YC/registration-api/pull/84
-  - `registration-web` · branch `feat/thyc-232-qr-checkin-web` · head `97e0f94ffa91242101de147d2c7d45032402807a` · base main `11687ae030ad54331adbdf8eb13f378243c8ec3f` · PR https://github.com/Thai-YC/registration-web/pull/157
+  - `registration-web` · branch `feat/thyc-232-qr-checkin-web` · head `7f1beeb882b87a8a0d795a4e5c6fe1f5533affe7` · base main `56d5ac8293fd75235348cd5daf7dc6d3b4ea3f46` (merged #158 dark staff nav) · PR https://github.com/Thai-YC/registration-web/pull/157 · rebased cleanly; only CSS conflict resolved by keeping main #158 block + staff-brand-mark sizing
 - **Jira:** THYC-232 (owner decisions comment `13144`)
 
 ## Implemented
@@ -38,6 +38,10 @@ Owner sent `IMG_7239.jpg` (HERE I AM artwork, SHA-256 `daaa35e9e15802323bcc23373
 4. THYC-233 focus screenshot recaptured with real keyboard Tab focus; PNG hash differs from overview.
 5. Real inbox delivery and real phone camera documented as explicit deploy-checks for Theo/owner (not claimed tested).
 
+## Rebase after #158 merged (THYC-232 Web)
+- `registration-web` main advanced to `56d5ac82` (merge of #158 dark staff nav) while PR #157 was open. PR #157 was rebased onto that main: only `AppShell/shell.module.css` conflicted; resolution keeps main's THYC-233 dark navigation block and appends the staff `staff-brand-mark` sizing rules. All 232 staff check-in captures were regenerated at rebased head `7f1beeb8`, so they now show the merged dark staff nav plus orange H badge; `/status` QR panel is unchanged.
+- THYC-233 orange H badge follow-up is on a separate branch/PR because #158 merged at `e7c62b3e`; see THYC-233 comment `#13146`/`#13148` and PR #160.
+
 ## Verification (local only; GitHub Actions billing-blocked — not claimed green)
 
 | Check | Result | Evidence |
@@ -47,7 +51,7 @@ Owner sent `IMG_7239.jpg` (HERE I AM artwork, SHA-256 `daaa35e9e15802323bcc23373
 | API real curl on disposable PostgreSQL 17 + built API from head `4d05da4` | PASS: Approved status returns referenceCode + QR; Submitted omits both; resolve 200; finance 403; anonymous 401; unknown 404; ineligible 409; first check-in `alreadyCheckedIn=false`; repeat true same actor/time; duplicate resolve shows existing checkIn; attendance rows = 1 | `api/curl-transcript.md` |
 | QR decode (macOS Vision + jsQR) | PASS on PNG, SVG, status SVG; Vision also passes `/status` 1440/390 screenshots and email preview → `2320000001` | `api/qr-decode.txt` |
 | Email HTML/text/attachments | Unit tests PASS; HTML has 2 `/status` links + CID SVG/PNG references; plain text has `/status` URLs; local preview rendered | `api/approval-email.html`, `api/approval-email.txt`, `api/approval-email-preview.html`, `shots/thyc232-after-approval-email-preview-600.png` |
-| Web `pnpm test` | PASS — 119 files / 1064 tests + tooling 8 + 11 | `logs/web-232-test.log` |
+| Web `pnpm test` | PASS — 120 files / 1067 tests + tooling 8 + 11 | `logs/web-232-test.log` |
 | Web `pnpm typecheck` | PASS | `logs/web-232-typecheck.log` |
 | Web `pnpm lint` | PASS — 0 errors (2 warnings: existing default-export warning + Next `<img>` suggestion) | `logs/web-232-lint.log` |
 | Web `pnpm build` After / Before | PASS / PASS | `logs/web-after-build.log`, `logs/web-before-build.log` |
@@ -61,7 +65,7 @@ Owner sent `IMG_7239.jpg` (HERE I AM artwork, SHA-256 `daaa35e9e15802323bcc23373
 
 ## Real-app screenshots (synthetic API stub, Chromium Playwright 1.65.1, th-TH, reducedMotion=reduce)
 
-Before = production build of main `11687ae0` (:4491). After = production build of `97e0f94f` (:4492). Camera states use a synthetic canvas `captureStream()` feed drawing the generated QR PNG; **physical device camera / real inbox not tested**.
+Before = production build of main `11687ae0` (:4491). After = production build of rebased `7f1beeb8` (:4492) on main `56d5ac82` (includes merged #158 dark staff nav). Camera states use a synthetic canvas `captureStream()` feed drawing the generated QR PNG; **physical device camera / real inbox not tested**.
 
 | State | 1440×900 | 390×844 |
 |---|---|---|

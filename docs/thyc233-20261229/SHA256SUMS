@@ -5,12 +5,12 @@
 1e114bbfda5a1d2eb440fcafd9a868e39ae94b9f478e1399d34e2f2d38dfd6e0  ./logs/web-233-lint.log
 c4f23a971ddb2c907867d567fb50a3b80ccfce9dd30261ce725a83700747e27f  ./logs/web-233-test.log
 a9cfbbc2f1be175acc7e1558b71773fe077907754fa8a5a191860f0ed5960e8d  ./logs/web-233-typecheck.log
-b176d8bf36e9b4aa279542863ee7836d765086ce37e55fe904c045dcda9caafb  ./measurements.json
+97f6e10dfdddc09e9cc0cc3ddff056988e889cbaf2c2e992b3a82e2261b94771  ./measurements.json
 0a853bbcd11e7595a2782c31407ae8fc4154771df42933fc674aee36aa7a3652  ./shots/thyc233-after-focus-nav-1440x900.png
 3df4e6640a300222814d51135b6b056900e4e9e786b8c61155e281a4e9779e9b  ./shots/thyc233-after-more-sheet-390x844.png
 a6ddc4e1880256dcb54c23b75f04e64fcd5de76f3b46b76260e3665f779f8052  ./shots/thyc233-after-other-status-1440x900.png
 f5c5f67537db466bf9f1722abca0098da8688e96e5e20984a0560e3a364b0127  ./shots/thyc233-after-other-status-390x844.png
-fc394f2c1c239db25eb8781ea0d16945d20b3d5f8d0e9bea4b1263a592897638  ./shots/thyc233-after-staff-checkin-1440x900.png
+4bd2e7f99ec5f56b812e807d27fc2d117d1c180d66e9f2128245dbb3bd1c447e  ./shots/thyc233-after-staff-checkin-1440x900.png
 5274b66015b37f655697e1caf6f389c172d02d7ff7385dd621ac49edf4dd8501  ./shots/thyc233-after-staff-checkin-390x844.png
 bade3514af693a07d56d6125554b0cc79fb41ff71544a56fb0a41a7a9908d531  ./shots/thyc233-after-staff-overview-1440x900.png
 0200fceb2f1504b15e680a91983d68b3ccfaa669c604d60fdc03142adff1d62e  ./shots/thyc233-after-staff-overview-390x844.png
