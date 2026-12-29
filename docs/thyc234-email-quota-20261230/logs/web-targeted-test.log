@@ -1,0 +1,9 @@
+
+ RUN  v5.0.2 /Users/siradanaisutin/OpenBot/Agents/agent-62da568f-43f7-4e12-83b3-bc302ebbb4a7/worktrees/thycquota-web
+
+
+ Test Files  2 passed (2)
+      Tests  35 passed (35)
+   Start at  00:34:10
+   Duration  9.49s (tests 82%, environment 13%, transform 3%, import 2%)
+

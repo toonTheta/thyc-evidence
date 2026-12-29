@@ -1,0 +1,44 @@
+#0 building with "colima-yc-staging" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 293B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/debian:trixie-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
+#4 resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 47.62MB 0.2s done
+#5 DONE 0.2s
+
+#6 [3/6] COPY tcp-forwarder-linux-amd64 /forwarder
+#6 CACHED
+
+#7 [4/6] COPY certs/ca.pem /tmp/ca.pem
+#7 CACHED
+
+#8 [5/6] COPY start.sh /start.sh
+#8 CACHED
+
+#9 [2/6] COPY registration-api-linux-amd64 /registration-api
+#9 CACHED
+
+#10 [6/6] RUN chmod +x /registration-api /forwarder /start.sh
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:d9c43327734ce987be07ff101726cd036ecf1e61f3f809dc9ba93b6a0fe004c6 done
+#11 exporting config sha256:b18317d7fd647d8787ce4477fe495ea8d818ffa1a7c5ef05315721200513a5c0 done
+#11 exporting attestation manifest sha256:ea853129c40b9a0e979b453ac8f93b5b4b60a11086edca1db08d56a0af0a313c done
+#11 exporting manifest list sha256:e47e6e55f56a5a93b550736d15976df64ae67bfbd2a98a7599a563ccbe552c55 done
+#11 naming to docker.io/library/thyc234-api-local:latest done
+#11 DONE 0.0s

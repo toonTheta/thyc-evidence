@@ -1,0 +1,11 @@
+=== RUN   TestWorkerRetriesAfterProviderFailureWithoutDuplicateDatabase
+--- PASS: TestWorkerRetriesAfterProviderFailureWithoutDuplicateDatabase (0.02s)
+=== RUN   TestWorkerQuotaExhaustedDefersToNextUTCMidnightDatabase
+    store_integration_test.go:452: after quota rejection: id=bf064c23-ffca-46a4-a384-b73657791551 status=failed failure_kind=quota_exhausted attempts=1 next_attempt_at=2026-12-31T07:05:00+07:00 last_error="Resend returned status 429: daily_quota_exceeded"
+    store_integration_test.go:482: after next UTC window: id=bf064c23-ffca-46a4-a384-b73657791551 status=sent attempts=2 provider_message_id=re_msg_1 sent_at=2026-12-31T07:05:00+07:00 failure_kind=nil provider_calls=2 unique_accepted=1
+--- PASS: TestWorkerQuotaExhaustedDefersToNextUTCMidnightDatabase (0.02s)
+=== RUN   TestWorkerStillQuotaExhaustedAtRetryMovesToNextDayDatabase
+    store_integration_test.go:517: still quota at retry: status=failed failure_kind=quota_exhausted attempts=2 next_attempt_at=2027-01-01T07:05:00+07:00 calls=2
+--- PASS: TestWorkerStillQuotaExhaustedAtRetryMovesToNextDayDatabase (0.01s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/approvalemail	1.228s

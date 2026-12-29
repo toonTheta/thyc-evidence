@@ -1,0 +1,532 @@
+{
+  "manifest": {
+    "generated_at": "2026-12-29T17:23:07.886Z",
+    "before_sha": "e49e37d8",
+    "after_sha": "4eba910e1c5e63c4706d707fa884585e5f6a3dd3",
+    "api_stub": "http://127.0.0.1:18780",
+    "owner_copy": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+    "runs": 6
+  },
+  "results": [
+    {
+      "card": "THYC-234",
+      "phase": "before",
+      "scenario": "email-unavailable",
+      "tested_sha": "e49e37d8",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "file": "thyc234-before-login-email-unavailable-1440x900.png",
+      "expected_alert": "ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง",
+      "alert_matches_expected": true,
+      "owner_copy_visible": false,
+      "error": null,
+      "metrics": {
+        "url": "http://127.0.0.1:4481/",
+        "pathname": "/",
+        "alertText": "ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง",
+        "alertRect": {
+          "left": 850.8,
+          "top": 479.97,
+          "width": 511.2,
+          "height": 58.64
+        },
+        "alertContrast": 7.15,
+        "emailValue": "synthetic.applicant234@example.test",
+        "otpTitlePresent": false,
+        "buttons": [
+          {
+            "text": "รับ OTP ทางอีเมล",
+            "disabled": false
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyExcerpt": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27"
+      },
+      "retry": null,
+      "stub_mode": {
+        "status": 503,
+        "body": {
+          "code": "email_unavailable",
+          "message": "We could not send the email. Please try again later."
+        }
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 401
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 503
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/refresh"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "card": "THYC-234",
+      "phase": "before",
+      "scenario": "email-unavailable",
+      "tested_sha": "e49e37d8",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "file": "thyc234-before-login-email-unavailable-390x844.png",
+      "expected_alert": "ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง",
+      "alert_matches_expected": true,
+      "owner_copy_visible": false,
+      "error": null,
+      "metrics": {
+        "url": "http://127.0.0.1:4481/",
+        "pathname": "/",
+        "alertText": "ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง",
+        "alertRect": {
+          "left": 32,
+          "top": 537.83,
+          "width": 326,
+          "height": 58.64
+        },
+        "alertContrast": 7.15,
+        "emailValue": "synthetic.applicant234@example.test",
+        "otpTitlePresent": false,
+        "buttons": [
+          {
+            "text": "รับ OTP ทางอีเมล",
+            "disabled": false
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyExcerpt": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027"
+      },
+      "retry": null,
+      "stub_mode": {
+        "status": 503,
+        "body": {
+          "code": "email_unavailable",
+          "message": "We could not send the email. Please try again later."
+        }
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 401
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 503
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/refresh"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "card": "THYC-234",
+      "phase": "before",
+      "scenario": "rate-limited",
+      "tested_sha": "e49e37d8",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "file": "thyc234-before-login-rate-limited-1440x900.png",
+      "expected_alert": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+      "alert_matches_expected": true,
+      "owner_copy_visible": false,
+      "error": null,
+      "metrics": {
+        "url": "http://127.0.0.1:4481/",
+        "pathname": "/",
+        "alertText": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+        "alertRect": {
+          "left": 850.8,
+          "top": 479.97,
+          "width": 511.2,
+          "height": 58.64
+        },
+        "alertContrast": 7.15,
+        "emailValue": "synthetic.applicant234@example.test",
+        "otpTitlePresent": false,
+        "buttons": [
+          {
+            "text": "รับ OTP ทางอีเมล",
+            "disabled": false
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyExcerpt": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27"
+      },
+      "retry": null,
+      "stub_mode": {
+        "status": 429,
+        "body": {
+          "code": "rate_limited",
+          "message": "Too many requests. Please try again later."
+        }
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 401
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 429
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/refresh"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "card": "THYC-234",
+      "phase": "before",
+      "scenario": "rate-limited",
+      "tested_sha": "e49e37d8",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "file": "thyc234-before-login-rate-limited-390x844.png",
+      "expected_alert": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+      "alert_matches_expected": true,
+      "owner_copy_visible": false,
+      "error": null,
+      "metrics": {
+        "url": "http://127.0.0.1:4481/",
+        "pathname": "/",
+        "alertText": "มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง",
+        "alertRect": {
+          "left": 32,
+          "top": 537.83,
+          "width": 326,
+          "height": 58.64
+        },
+        "alertContrast": 7.15,
+        "emailValue": "synthetic.applicant234@example.test",
+        "otpTitlePresent": false,
+        "buttons": [
+          {
+            "text": "รับ OTP ทางอีเมล",
+            "disabled": false
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyExcerpt": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027"
+      },
+      "retry": null,
+      "stub_mode": {
+        "status": 429,
+        "body": {
+          "code": "rate_limited",
+          "message": "Too many requests. Please try again later."
+        }
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 401
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 429
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/refresh"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "card": "THYC-234",
+      "phase": "after",
+      "scenario": "quota",
+      "tested_sha": "4eba910e1c5e63c4706d707fa884585e5f6a3dd3",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "file": "thyc234-after-login-quota-1440x900.png",
+      "expected_alert": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+      "alert_matches_expected": true,
+      "owner_copy_visible": true,
+      "error": null,
+      "metrics": {
+        "url": "http://127.0.0.1:4482/",
+        "pathname": "/",
+        "alertText": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+        "alertRect": {
+          "left": 850.8,
+          "top": 479.97,
+          "width": 511.2,
+          "height": 58.64
+        },
+        "alertContrast": 7.15,
+        "emailValue": "synthetic.applicant234@example.test",
+        "otpTitlePresent": false,
+        "buttons": [
+          {
+            "text": "รับ OTP ทางอีเมล",
+            "disabled": false
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyExcerpt": "Youth Challenge 2027 คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย 1 ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จ 4 รอการยืนยัน Hear the call. Take the step. See you at YC27! พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้ รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27"
+      },
+      "retry": {
+        "url": "http://127.0.0.1:4482/",
+        "pathname": "/",
+        "alertText": "",
+        "alertRect": null,
+        "alertContrast": null,
+        "emailValue": null,
+        "otpTitlePresent": true,
+        "buttons": [
+          {
+            "text": "ยืนยันและเข้าสู่ระบบ",
+            "disabled": true
+          },
+          {
+            "text": "ใช้อีเมลอื่น",
+            "disabled": false
+          },
+          {
+            "text": "ส่งรหัสอีกครั้งใน 60 วินาที",
+            "disabled": true
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyExcerpt": "Youth Challenge 2027 คำถามที่พบบ่อย ยืนยันอีเมล · ขั้นตอนเดียว กรอกรหัส OTP เราส่งรหัส 6 หลักไปที่ synthetic.applicant234@example.test ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk รหัสยืนยัน รหัสจะหมดอายุใน 10:00 นาที ยืนยันและเข้าสู่ระบบ ใช้อีเมลอื่น ไม่ได้รับอีเมล? ส่งรหัสอีกครั้งใน 60 วินาที รหัสใช้ได้ครั้งเดียวและมีเวลาหมดอายุ กรุณาอย่าแชร์รหัสให้ผู้อื่น Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 YC27 ส่งรหัสยืนยันแล้ว",
+        "emailBeforeRetry": "synthetic.applicant234@example.test"
+      },
+      "stub_mode": {
+        "status": 429,
+        "body": {
+          "code": "email_quota_exhausted",
+          "message": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+          "retryAt": "2026-12-31T00:05:00Z"
+        },
+        "retryAt": true
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 401
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 429
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 202
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/refresh"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "card": "THYC-234",
+      "phase": "after",
+      "scenario": "quota",
+      "tested_sha": "4eba910e1c5e63c4706d707fa884585e5f6a3dd3",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "file": "thyc234-after-login-quota-390x844.png",
+      "expected_alert": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+      "alert_matches_expected": true,
+      "owner_copy_visible": true,
+      "error": null,
+      "metrics": {
+        "url": "http://127.0.0.1:4482/",
+        "pathname": "/",
+        "alertText": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+        "alertRect": {
+          "left": 32,
+          "top": 512.83,
+          "width": 326,
+          "height": 83.28
+        },
+        "alertContrast": 7.15,
+        "emailValue": "synthetic.applicant234@example.test",
+        "otpTitlePresent": false,
+        "buttons": [
+          {
+            "text": "รับ OTP ทางอีเมล",
+            "disabled": false
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyExcerpt": "คำถามที่พบบ่อย Youth Challenge 2027 · รับสมัครค่าย เสียงเรียกครั้งนี้ มีเธออยู่ด้วย เตรียมหัวใจให้พร้อม แล้วก้าวออกไปด้วยกัน เริ่มต้นการเดินทางของเธอที่ Youth Challenge 2027 วันที่ 1–4 พฤษภาคม 2027 ณ โรงแรมเอวาน่า บางนา กรุงเทพฯ ขอทรงใช้ข้า อิสยาห์ 6:8 เตรียมใจให้พร้อม แล้วเริ่มสมัครได้เลย พร้อมตอบรับเสียงเรียกหรือยัง? พร้อมตอบรับ เสียงเรียกหรือยัง? กรอก Email เพื่อเริ่มสมัครค่าย อีเมลของเธอ ใช้ได้ทั้ง Gmail, Outlook หรืออีเมลอื่นที่เปิดใช้งานได้ เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้ รับ OTP ทางอีเมล ใช้รหัสครั้งเดียว ไม่ต้องตั้งรหัสผ่าน Youth Challenge 2027 สมัครค่าย Youth Challenge 2027"
+      },
+      "retry": {
+        "url": "http://127.0.0.1:4482/",
+        "pathname": "/",
+        "alertText": "",
+        "alertRect": null,
+        "alertContrast": null,
+        "emailValue": null,
+        "otpTitlePresent": true,
+        "buttons": [
+          {
+            "text": "ยืนยันและเข้าสู่ระบบ",
+            "disabled": true
+          },
+          {
+            "text": "ใช้อีเมลอื่น",
+            "disabled": false
+          },
+          {
+            "text": "ส่งรหัสอีกครั้งใน 60 วินาที",
+            "disabled": true
+          }
+        ],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "bodyExcerpt": "คำถามที่พบบ่อย ยืนยันอีเมล · ขั้นตอนเดียว กรอกรหัส OTP เราส่งรหัส 6 หลักไปที่ synthetic.applicant234@example.test ถ้าไม่พบอีเมลใน Inbox ให้ลองตรวจสอบใน Junk รหัสยืนยัน รหัสจะหมดอายุใน 10:00 นาที ยืนยันและเข้าสู่ระบบ ใช้อีเมลอื่น ไม่ได้รับอีเมล? ส่งรหัสอีกครั้งใน 60 วินาที รหัสใช้ได้ครั้งเดียวและมีเวลาหมดอายุ กรุณาอย่าแชร์รหัสให้ผู้อื่น Youth Challenge 2027 สมัครค่าย Youth Challenge 2027 ส่งรหัสยืนยันแล้ว",
+        "emailBeforeRetry": "synthetic.applicant234@example.test"
+      },
+      "stub_mode": {
+        "status": 429,
+        "body": {
+          "code": "email_quota_exhausted",
+          "message": "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้",
+          "retryAt": "2026-12-31T00:05:00Z"
+        },
+        "retryAt": true
+      },
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 401
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 429
+        },
+        {
+          "method": "POST",
+          "path": "/v1/auth/otp/request",
+          "status": 202
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/refresh"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        },
+        {
+          "method": "POST",
+          "url": "http://127.0.0.1:18780/v1/auth/otp/request"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ],
+      "pageErrors": []
+    }
+  ]
+}

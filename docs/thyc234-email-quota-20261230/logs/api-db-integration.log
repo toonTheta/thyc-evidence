@@ -1,0 +1,3 @@
+ok  	github.com/Thai-YC/registration-api/internal/auth	1.467s
+ok  	github.com/Thai-YC/registration-api/internal/approvalemail	1.400s
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	21.737s

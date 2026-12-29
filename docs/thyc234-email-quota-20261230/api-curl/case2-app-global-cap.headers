@@ -1,0 +1,15 @@
+HTTP/1.1 429 Too Many Requests
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Authorization, Idempotency-Key
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Allow-Origin: http://localhost:3000
+Access-Control-Expose-Headers: X-Request-ID, X-Error-Code
+Access-Control-Max-Age: 600
+Cache-Control: no-store
+Content-Type: application/json; charset=utf-8
+Vary: Origin
+X-Error-Code: rate_limited
+X-Request-Id: 8dba4902-77a6-4c32-99ce-9cf8fc6b87a5
+Date: Tue, 29 Dec 2026 17:32:26 GMT
+Content-Length: 224
+

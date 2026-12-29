@@ -1,0 +1,7 @@
+before email-unavailable 1440x900 | alert="ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง" | match=true | email="synthetic.applicant234@example.test" | overflowX=false | console=2 page=0
+before email-unavailable 390x844 | alert="ไม่สามารถส่งอีเมลได้ กรุณาลองใหม่ภายหลัง" | match=true | email="synthetic.applicant234@example.test" | overflowX=false | console=2 page=0
+before rate-limited 1440x900 | alert="มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง" | match=true | email="synthetic.applicant234@example.test" | overflowX=false | console=2 page=0
+before rate-limited 390x844 | alert="มีการร้องขอมากเกินไป กรุณาลองใหม่ภายหลัง" | match=true | email="synthetic.applicant234@example.test" | overflowX=false | console=2 page=0
+after quota 1440x900 | alert="เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้" | match=true | email="synthetic.applicant234@example.test" | overflowX=false | console=2 page=0 | retry→OTP=true
+after quota 390x844 | alert="เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้" | match=true | email="synthetic.applicant234@example.test" | overflowX=false | console=2 page=0 | retry→OTP=true
+done 6 runs

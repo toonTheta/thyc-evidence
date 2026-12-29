@@ -1,0 +1,2 @@
+{"time":"2026-12-29T17:32:26.053343714Z","level":"INFO","msg":"email daily quota exhausted","event":"email_quota_exhausted"}
+{"time":"2026-12-29T17:32:26.082654362Z","level":"INFO","msg":"authentication rate limited","event":"global_cap_exhausted","scope":"global_day"}
