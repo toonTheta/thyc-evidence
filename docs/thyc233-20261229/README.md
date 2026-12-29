@@ -1,7 +1,7 @@
 # THYC-233 — Staff Workspace dark brown navigation
 
 - **Date:** 2026-12-29 (Asia/Bangkok) · local verification only · **not merged / not deployed / production unchanged**
-- **Repo / branch:** `registration-web` · branch `fix/thyc-233-staff-dark-nav` · head `75431775c77fff8dbb8c4f44b7d25f725fe34f15` · base main `11687ae030ad54331adbdf8eb13f378243c8ec3f` · PR https://github.com/Thai-YC/registration-web/pull/158
+- **Repo / branches:** `registration-web` · dark navigation was merged in PR #158 (head `e7c62b3e01e5bfcc7d38d74d66d82d7bd15bd81a`, main merge `56d5ac8293fd75235348cd5daf7dc6d3b4ea3f46`). Owner orange H badge follow-up is on branch `fix/thyc-233-staff-dark-nav` head `75431775c77fff8dbb8c4f44b7d25f725fe34f15` in the follow-up PR (see Jira THYC-233 comment); base main `56d5ac82`.
 - **Jira:** THYC-233 (owner screenshot `IMG_7245.png`, design flow 3A)
 - **Scope:** navigation only — `AppShell/shell.module.css`, `shell.styles.spec.ts`, staff nav badge `StaffBrandMark` + `public/yc27/h-mark.png`, `StaffWorkspace` brand usage; no API change, applicant/leader shells untouched, staff content layout unchanged.
 
