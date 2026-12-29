@@ -1,0 +1,387 @@
+diff --git a/docs/approval-confirmation-email.md b/docs/approval-confirmation-email.md
+index 12adeda..e875976 100644
+--- a/docs/approval-confirmation-email.md
++++ b/docs/approval-confirmation-email.md
+@@ -27,15 +27,23 @@ When a registration application transitions from `Submitted` to `Approved`, the
+ | `attempts` | Number of provider attempts started |
+ | `provider_message_id` | Resend message ID after a successful send |
+ | `last_error` | Bounded provider/transport error from the latest failed attempt |
++| `failure_kind` | Durable reason marker for deferred failures; `quota_exhausted` when Resend's daily quota blocked the send, otherwise `NULL` (migration `000039`) |
+ | `next_attempt_at` | When a `pending`/`failed` row becomes due again |
+ | `locked_at` | Claim timestamp for an in-flight `sending` row |
+ | `sent_at` | Successful delivery timestamp |
+ 
+ The worker polls every 15 seconds (`approvalemail.Worker`). A failed attempt records `status = 'failed'`, increments `attempts`, stores `last_error`, and schedules a retry after 30 seconds, 2 minutes, 10 minutes, 30 minutes, 2 hours, then every 6 hours. Retries continue without a new approval and reuse the same queue row and idempotency key, so a timeout after the provider accepted the email does not create a second email. A row left in `sending` because a worker stopped is reclaimed after 5 minutes with the same key. Workers claim rows with `FOR UPDATE SKIP LOCKED`, so concurrent API instances do not send the same row twice. Queue rows are removed by the existing `ON DELETE CASCADE` when the applicant account is deleted.
+ 
++### Daily email quota exhaustion (THYC-234)
++
++Resend's Free daily quota is a UTC calendar day and resets at midnight UTC (07:00 Asia/Bangkok). Resend rejects exhausted sends with HTTP 429 and `name: "daily_quota_exceeded"`; the API parses only bounded `name`/`message` fields and never stores or logs credentials, recipients or request bodies.
++
++When the approval worker receives that quota error it keeps the same queue row, sets `status = 'failed'`, `failure_kind = 'quota_exhausted'`, records the quota reason in `last_error`, and sets `next_attempt_at` to the next 00:05 UTC (07:05 Asia/Bangkok). Daily quota deferral never uses provider `Retry-After` (Resend documents it for short rate limits, not the daily quota) and assumes no undocumented reset header; it always waits for the 00:05 UTC window. The row survives worker restarts, and the retry uses the same queue row ID and `approval/<queue-row-id>` idempotency key. If quota is still exhausted at that retry, it moves to the next 00:05 UTC window rather than looping. Non-quota failures keep the exponential retry backoff above and clear `failure_kind`. On success the worker sets `status = 'sent'`, records `provider_message_id`, and clears `last_error` and `failure_kind`. Scan-failure and support notification workers are intentionally out of scope for THYC-234.
++
+ ## Configuration and rollout
+ 
+ - Migration: `000025_approval_confirmation_email` (creates only `approval_confirmation_emails`; down drops only that table; approvals/history/audit are untouched). Apply after 000024 (gender options) before running this API version.
++- Migration: `000039_approval_email_failure_kind` adds nullable `failure_kind` with a `quota_exhausted` check; additive, no backfill, down drops only that column/constraint. Apply before deploying the THYC-234 API worker.
+ - No new secret is required. Existing `RESEND_API_KEY` and `RESEND_FROM_EMAIL` are reused; sender identity should be the verified `YC Camp` sender/domain already used by THYC-21.
+ - `APPROVAL_EMAIL_WORKER_ENABLED` (default `true`): set `false` to pause queue delivery without changing approval behavior.
+ - `RESEND_API_URL` (default `https://api.resend.com/emails`): optional override for isolated local verification against a provider double. HTTPS is required except for loopback addresses; credentials, query strings and fragments are rejected.
+diff --git a/internal/approvalemail/store.go b/internal/approvalemail/store.go
+index ca70528..f9aaff0 100644
+--- a/internal/approvalemail/store.go
++++ b/internal/approvalemail/store.go
+@@ -10,6 +10,7 @@ import (
+ 	"time"
+ 	"unicode/utf8"
+ 
++	emailprovider "github.com/Thai-YC/registration-api/internal/email"
+ 	"github.com/jackc/pgx/v5"
+ 	"github.com/jackc/pgx/v5/pgxpool"
+ )
+@@ -20,6 +21,8 @@ const (
+ 	StatusFailed  = "failed"
+ 	StatusSent    = "sent"
+ 
++	FailureKindQuotaExhausted = "quota_exhausted"
++
+ 	defaultPollInterval = 15 * time.Second
+ 	defaultStaleAfter   = 5 * time.Minute
+ 	defaultBatchSize    = 25
+@@ -179,13 +182,19 @@ func (w *Worker) DeliverDue(ctx context.Context, limit int) (Result, error) {
+ 			sendErr = errors.New("email provider returned no message ID")
+ 		}
+ 		if sendErr != nil {
+-			if err := w.recordFailure(ctx, row, sendErr, w.now()); err != nil {
++			quotaExhausted := emailprovider.IsDailyQuota(sendErr)
++			if err := w.recordFailure(ctx, row, sendErr, w.now(), quotaExhausted); err != nil {
+ 				return result, err
+ 			}
+ 			result.Failed++
+ 			if w.Logger != nil {
+-				w.Logger.Warn("approval email send failed; retry scheduled",
+-					"event", "approval_email_failed", "id", row.ID, "attempt", row.Attempts, "error", safeError(sendErr))
++				if quotaExhausted {
++					w.Logger.Warn("approval email deferred until daily quota resets",
++						"event", "approval_email_quota_deferred", "id", row.ID, "attempt", row.Attempts, "error", safeError(sendErr))
++				} else {
++					w.Logger.Warn("approval email send failed; retry scheduled",
++						"event", "approval_email_failed", "id", row.ID, "attempt", row.Attempts, "error", safeError(sendErr))
++				}
+ 			}
+ 			continue
+ 		}
+@@ -241,7 +250,7 @@ func (w *Worker) claim(ctx context.Context, now time.Time) (dueRow, bool, error)
+ func (w *Worker) recordSent(ctx context.Context, row dueRow, messageID string, now time.Time) error {
+ 	tag, err := w.DB.Exec(ctx, `
+ 		UPDATE approval_confirmation_emails
+-		SET status = 'sent', provider_message_id = $2, sent_at = $3, locked_at = NULL, last_error = NULL, updated_at = $3
++		SET status = 'sent', provider_message_id = $2, sent_at = $3, locked_at = NULL, last_error = NULL, failure_kind = NULL, updated_at = $3
+ 		WHERE id = $1 AND status = 'sending'`, row.ID, messageID, now)
+ 	if err != nil {
+ 		return err
+@@ -252,11 +261,18 @@ func (w *Worker) recordSent(ctx context.Context, row dueRow, messageID string, n
+ 	return nil
+ }
+ 
+-func (w *Worker) recordFailure(ctx context.Context, row dueRow, sendErr error, now time.Time) error {
++func (w *Worker) recordFailure(ctx context.Context, row dueRow, sendErr error, now time.Time, quotaExhausted bool) error {
++	nextAttemptAt := now.Add(RetryDelay(row.Attempts))
++	var failureKind *string
++	if quotaExhausted {
++		nextAttemptAt = emailprovider.DailyQuotaRetryAt(now)
++		kind := FailureKindQuotaExhausted
++		failureKind = &kind
++	}
+ 	tag, err := w.DB.Exec(ctx, `
+ 		UPDATE approval_confirmation_emails
+-		SET status = 'failed', locked_at = NULL, last_error = $2, next_attempt_at = $3, updated_at = $4
+-		WHERE id = $1 AND status = 'sending'`, row.ID, safeError(sendErr), now.Add(RetryDelay(row.Attempts)), now)
++		SET status = 'failed', locked_at = NULL, last_error = $2, next_attempt_at = $3, updated_at = $4, failure_kind = $5
++		WHERE id = $1 AND status = 'sending'`, row.ID, safeError(sendErr), nextAttemptAt, now, failureKind)
+ 	if err != nil {
+ 		return err
+ 	}
+diff --git a/internal/auth/service.go b/internal/auth/service.go
+index f2b06af..c2177d9 100644
+--- a/internal/auth/service.go
++++ b/internal/auth/service.go
+@@ -7,6 +7,8 @@ import (
+ 	"net/mail"
+ 	"regexp"
+ 	"time"
++
++	emailprovider "github.com/Thai-YC/registration-api/internal/email"
+ )
+ 
+ var otpPattern = regexp.MustCompile(`^[0-9]{6}$`)
+@@ -106,6 +108,9 @@ func (s *Service) RequestOTP(ctx context.Context, rawEmail, turnstileToken, ip s
+ 	providerID, err := s.email.SendOTP(ctx, email, code, id, challenge.ExpiresAt)
+ 	if err != nil {
+ 		_ = s.store.MarkChallengeFailed(ctx, id)
++		if emailprovider.IsDailyQuota(err) {
++			return RequestResult{}, &QuotaExhaustedError{RetryAt: emailprovider.DailyQuotaRetryAt(now)}
++		}
+ 		return RequestResult{}, fmt.Errorf("%w: %v", ErrEmailDelivery, err)
+ 	}
+ 	if err := s.store.MarkChallengeSent(ctx, id, providerID, now); err != nil {
+diff --git a/internal/email/resend.go b/internal/email/resend.go
+index 23f091c..7db40b1 100644
+--- a/internal/email/resend.go
++++ b/internal/email/resend.go
+@@ -5,8 +5,10 @@ import (
+ 	"context"
+ 	"encoding/base64"
+ 	"encoding/json"
++	"errors"
+ 	"fmt"
+ 	"html/template"
++	"io"
+ 	"net/http"
+ 	"strings"
+ 	"time"
+@@ -121,7 +123,7 @@ func (s *ResendSender) send(ctx context.Context, idempotencyKey string, payload
+ 	}
+ 	defer response.Body.Close()
+ 	if response.StatusCode < 200 || response.StatusCode >= 300 {
+-		return "", fmt.Errorf("Resend returned status %d", response.StatusCode)
++		return "", newProviderError(response)
+ 	}
+ 	var result struct {
+ 		ID string `json:"id"`
+@@ -167,3 +169,82 @@ var otpBodyTemplate = template.Must(template.New("otp-body").Parse(`<p style="ma
+ <p style="margin:0 0 14px;">รหัสใช้ได้ครั้งเดียว และจะหมดอายุในวันที่ <strong style="font-weight:700;color:#222021;">{{.Expiry}}</strong></p>
+ <p style="margin:0 0 14px;">อย่าแชร์รหัสนี้กับผู้อื่น หากไม่ได้ขอรหัสนี้ ไม่ต้องดำเนินการใด ๆ</p>
+ <p style="margin:0;font-size:13px;line-height:1.75;color:#625d5b;">การเข้าสู่ระบบไม่ใช่การยืนยันว่าใบสมัครได้รับอนุมัติ</p>`))
++
++// ProviderError keeps only bounded, non-secret provider metadata so callers can
++// classify a rejection (for example Resend's daily_quota_exceeded 429) without
++// persisting or logging the recipient, request payload or credentials.
++type ProviderError struct {
++	StatusCode int
++	Name       string
++	Message    string
++}
++
++func (e *ProviderError) Error() string {
++	if e == nil {
++		return "email provider error"
++	}
++	if e.Name != "" {
++		return fmt.Sprintf("Resend returned status %d: %s", e.StatusCode, e.Name)
++	}
++	return fmt.Sprintf("Resend returned status %d", e.StatusCode)
++}
++
++func sanitizeProviderField(value string, maxRunes int) string {
++	value = strings.TrimSpace(strings.ToValidUTF8(value, "?"))
++	runes := []rune(value)
++	if len(runes) > maxRunes {
++		value = string(runes[:maxRunes])
++	}
++	return value
++}
++
++func newProviderError(response *http.Response) *ProviderError {
++	providerErr := &ProviderError{StatusCode: response.StatusCode}
++	if response.Body == nil {
++		return providerErr
++	}
++	body, err := io.ReadAll(io.LimitReader(response.Body, 4096))
++	if err != nil || len(body) == 0 {
++		return providerErr
++	}
++	var parsed struct {
++		Name    string `json:"name"`
++		Message string `json:"message"`
++	}
++	if json.Unmarshal(body, &parsed) != nil {
++		return providerErr
++	}
++	providerErr.Name = sanitizeProviderField(parsed.Name, 80)
++	providerErr.Message = sanitizeProviderField(parsed.Message, 500)
++	return providerErr
++}
++
++// IsDailyQuota reports whether Resend rejected the message because the Free
++// plan's UTC-day email quota is exhausted (HTTP 429 daily_quota_exceeded).
++// Per-second rate limits, monthly quota exhaustion and other provider errors
++// deliberately return false so they keep their existing retry/error behavior.
++func IsDailyQuota(err error) bool {
++	var providerErr *ProviderError
++	if !errors.As(err, &providerErr) || providerErr.StatusCode != http.StatusTooManyRequests {
++		return false
++	}
++	if strings.EqualFold(providerErr.Name, "daily_quota_exceeded") {
++		return true
++	}
++	lowerMessage := strings.ToLower(providerErr.Message)
++	return strings.Contains(lowerMessage, "daily") && strings.Contains(lowerMessage, "quota")
++}
++
++// DailyQuotaRetryAt returns when a quota-deferred email may be tried again.
++// Resend's Free daily quota is a UTC calendar day resetting at midnight UTC.
++// Provider Retry-After headers apply to short rate limits and Resend documents
++// no daily-quota reset header, so daily quota always waits for the next 00:05
++// UTC (07:05 Asia/Bangkok) to let the UTC-day reset take effect.
++func DailyQuotaRetryAt(now time.Time) time.Time {
++	now = now.UTC()
++	retryAt := time.Date(now.Year(), now.Month(), now.Day(), 0, 5, 0, 0, time.UTC)
++	if !retryAt.After(now) {
++		retryAt = retryAt.AddDate(0, 0, 1)
++	}
++	return retryAt
++}
+diff --git a/internal/email/resend_test.go b/internal/email/resend_test.go
+index 82a7102..27cccde 100644
+--- a/internal/email/resend_test.go
++++ b/internal/email/resend_test.go
+@@ -3,6 +3,7 @@ package email
+ import (
+ 	"context"
+ 	"encoding/json"
++	"errors"
+ 	"fmt"
+ 	"io"
+ 	"net/http"
+@@ -141,3 +142,105 @@ func TestOTPTemplateBrandingExpiryAndEscaping(t *testing.T) {
+ 		})
+ 	}
+ }
++
++func TestResendDailyQuotaErrorClassification(t *testing.T) {
++	sender := NewResendSender("re_test", "login@example.com")
++	sender.client = &http.Client{Transport: roundTripFunc(func(r *http.Request) (*http.Response, error) {
++		return &http.Response{
++			StatusCode: http.StatusTooManyRequests,
++			Header: http.Header{
++				"Retry-After":                []string{"5"},
++				"X-Resend-Daily-Quota-Reset": []string{"2026-12-30T00:06:00Z"},
++			},
++			Body: io.NopCloser(strings.NewReader(`{"statusCode":429,"name":"daily_quota_exceeded","message":"You have reached your daily email quota"}`)),
++		}, nil
++	})}
++	_, err := sender.SendOTP(context.Background(), "user@example.com", "123456", "challenge-id", time.Now().Add(time.Minute))
++	if err == nil {
++		t.Fatal("expected quota error")
++	}
++	var providerErr *ProviderError
++	if !errors.As(err, &providerErr) {
++		t.Fatalf("error type = %T, want *ProviderError", err)
++	}
++	if providerErr.StatusCode != 429 || providerErr.Name != "daily_quota_exceeded" || providerErr.Message == "" {
++		t.Fatalf("provider error = %+v", providerErr)
++	}
++	if !IsDailyQuota(err) {
++		t.Fatal("daily_quota_exceeded must classify as daily quota")
++	}
++	if got := err.Error(); got != "Resend returned status 429: daily_quota_exceeded" || strings.Contains(got, "re_test") {
++		t.Fatalf("error text = %q", got)
++	}
++}
++
++func TestResendNonQuotaErrorsRemainNonQuota(t *testing.T) {
++	for _, body := range []string{
++		`{"statusCode":429,"name":"rate_limit_exceeded","message":"Too many requests. You can only make 2 requests per second."}`,
++		`{"statusCode":429,"name":"monthly_quota_exceeded","message":"You have reached your monthly email quota."}`,
++		`{"statusCode":500,"name":"application_error","message":"internal"}`,
++		`not-json`,
++	} {
++		status := http.StatusTooManyRequests
++		if strings.Contains(body, "500") {
++			status = http.StatusInternalServerError
++		}
++		err := &ProviderError{StatusCode: status, Name: "", Message: ""}
++		if body != `not-json` {
++			var parsed struct {
++				Name    string `json:"name"`
++				Message string `json:"message"`
++			}
++			_ = json.Unmarshal([]byte(body), &parsed)
++			err.Name, err.Message = parsed.Name, parsed.Message
++		}
++		if IsDailyQuota(err) {
++			t.Fatalf("non-daily-quota error classified as quota: %s", body)
++		}
++	}
++}
++
++func TestDailyQuotaRetryAtAlwaysNext0005UTC(t *testing.T) {
++	bangkok := time.FixedZone("Asia/Bangkok", 7*60*60)
++	cases := []struct {
++		name string
++		now  time.Time
++		want time.Time
++	}{
++		{"morning ICT waits next UTC day", time.Date(2026, 12, 30, 3, 0, 0, 0, time.UTC), time.Date(2026, 12, 31, 0, 5, 0, 0, time.UTC)},
++		{"just after 07:05 ICT waits next UTC day", time.Date(2026, 12, 30, 0, 6, 0, 0, time.UTC), time.Date(2026, 12, 31, 0, 5, 0, 0, time.UTC)},
++		{"00:03 UTC retries same UTC day at 00:05", time.Date(2026, 12, 30, 0, 3, 0, 0, time.UTC), time.Date(2026, 12, 30, 0, 5, 0, 0, time.UTC)},
++		{"exact boundary advances one day", time.Date(2026, 12, 30, 0, 5, 0, 0, time.UTC), time.Date(2026, 12, 31, 0, 5, 0, 0, time.UTC)},
++		{"year end", time.Date(2026, 12, 31, 18, 0, 0, 0, time.UTC), time.Date(2027, 1, 1, 0, 5, 0, 0, time.UTC)},
++		{"+07 input converted to UTC", time.Date(2026, 12, 30, 10, 0, 0, 0, bangkok), time.Date(2026, 12, 31, 0, 5, 0, 0, time.UTC)},
++	}
++	for _, tc := range cases {
++		t.Run(tc.name, func(t *testing.T) {
++			if got := DailyQuotaRetryAt(tc.now); !got.Equal(tc.want) {
++				t.Fatalf("DailyQuotaRetryAt(%s) = %s, want %s", tc.now, got, tc.want)
++			}
++		})
++	}
++}
++
++func TestDailyQuotaRetryIgnoresProviderRateLimitHeaders(t *testing.T) {
++	now := time.Date(2026, 12, 30, 3, 0, 0, 0, time.UTC)
++	sender := NewResendSender("re_test", "login@example.com")
++	sender.client = &http.Client{Transport: roundTripFunc(func(r *http.Request) (*http.Response, error) {
++		return &http.Response{
++			StatusCode: http.StatusTooManyRequests,
++			Header: http.Header{
++				"Retry-After":                []string{"180"},
++				"X-Resend-Daily-Quota-Reset": []string{now.Add(3 * time.Minute).Format(time.RFC3339)},
++			},
++			Body: io.NopCloser(strings.NewReader(`{"statusCode":429,"name":"daily_quota_exceeded","message":"You have reached your daily email quota"}`)),
++		}, nil
++	})}
++	_, err := sender.SendOTP(context.Background(), "user@example.com", "123456", "challenge-id", now.Add(time.Minute))
++	if !IsDailyQuota(err) {
++		t.Fatalf("error = %v, want daily quota", err)
++	}
++	if got, want := DailyQuotaRetryAt(now), time.Date(2026, 12, 31, 0, 5, 0, 0, time.UTC); !got.Equal(want) {
++		t.Fatalf("DailyQuotaRetryAt = %s, want %s (headers must not shorten deferral)", got, want)
++	}
++}
+diff --git a/internal/httpserver/server.go b/internal/httpserver/server.go
+index f91b7d2..e6b741f 100644
+--- a/internal/httpserver/server.go
++++ b/internal/httpserver/server.go
+@@ -16,6 +16,7 @@ import (
+ 	"time"
+ 
+ 	"github.com/Thai-YC/registration-api/internal/auth"
++	emailprovider "github.com/Thai-YC/registration-api/internal/email"
+ 	"github.com/Thai-YC/registration-api/internal/endorsement"
+ 	"github.com/Thai-YC/registration-api/internal/groups"
+ 	"github.com/Thai-YC/registration-api/internal/httplog"
+@@ -348,13 +349,23 @@ func (s *server) logout(w http.ResponseWriter, r *http.Request) {
+ 
+ func (s *server) writeAuthError(w http.ResponseWriter, err error) {
+ 	var limited *auth.RateLimitError
++	var quota *auth.QuotaExhaustedError
+ 	switch {
+ 	case errors.Is(err, auth.ErrUnauthenticated):
+ 		writeError(w, http.StatusUnauthorized, "unauthenticated", "กรุณาเข้าสู่ระบบอีกครั้ง", time.Time{})
++	case errors.As(err, &quota):
++		s.logger.Info("email daily quota exhausted", "event", "email_quota_exhausted")
++		writeError(w, http.StatusTooManyRequests, "email_quota_exhausted", "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้", quota.RetryAt)
++	case errors.Is(err, auth.ErrEmailQuotaExhausted):
++		s.logger.Info("email daily quota exhausted", "event", "email_quota_exhausted")
++		writeError(w, http.StatusTooManyRequests, "email_quota_exhausted", "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้", emailprovider.DailyQuotaRetryAt(time.Now().UTC()))
+ 	case errors.As(err, &limited):
+ 		event := "auth_rate_limited"
+ 		if limited.Scope == "global_day" {
+ 			event = "global_cap_exhausted"
++			s.logger.Info("authentication rate limited", "event", event, "scope", limited.Scope)
++			writeError(w, http.StatusTooManyRequests, "email_quota_exhausted", "เนื่องจากมีผู้ใช้งานจำนวนมาก กรุณาลองใหม่พรุ่งนี้", limited.RetryAt)
++			break
+ 		}
+ 		s.logger.Info("authentication rate limited", "event", event, "scope", limited.Scope)
+ 		writeError(w, http.StatusTooManyRequests, "rate_limited", "Too many requests. Please try again later.", limited.RetryAt)

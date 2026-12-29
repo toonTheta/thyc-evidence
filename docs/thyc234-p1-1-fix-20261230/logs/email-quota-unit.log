@@ -1,0 +1,20 @@
+=== RUN   TestResendDailyQuotaErrorClassification
+--- PASS: TestResendDailyQuotaErrorClassification (0.00s)
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC/morning_ICT_waits_next_UTC_day
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC/just_after_07:05_ICT_waits_next_UTC_day
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC/00:03_UTC_retries_same_UTC_day_at_00:05
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC/exact_boundary_advances_one_day
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC/year_end
+=== RUN   TestDailyQuotaRetryAtAlwaysNext0005UTC/+07_input_converted_to_UTC
+--- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC (0.00s)
+    --- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC/morning_ICT_waits_next_UTC_day (0.00s)
+    --- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC/just_after_07:05_ICT_waits_next_UTC_day (0.00s)
+    --- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC/00:03_UTC_retries_same_UTC_day_at_00:05 (0.00s)
+    --- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC/exact_boundary_advances_one_day (0.00s)
+    --- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC/year_end (0.00s)
+    --- PASS: TestDailyQuotaRetryAtAlwaysNext0005UTC/+07_input_converted_to_UTC (0.00s)
+=== RUN   TestDailyQuotaRetryIgnoresProviderRateLimitHeaders
+--- PASS: TestDailyQuotaRetryIgnoresProviderRateLimitHeaders (0.00s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/email	0.185s

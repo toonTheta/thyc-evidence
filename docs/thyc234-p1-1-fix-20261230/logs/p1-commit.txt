@@ -1,0 +1,19 @@
+commit ab7c14e37a8116e9747c5c0daa7cbb962f9dad6f
+Author:     OpenBot <openbot@thaiyc.local>
+AuthorDate: Wed Dec 30 00:49:12 2026 +0700
+Commit:     toonTheta <46107561+toonTheta@users.noreply.github.com>
+CommitDate: Wed Dec 30 00:49:13 2026 +0700
+
+    fix(thyc-234): always defer daily quota to 00:05 UTC
+    
+    Stop honoring Resend Retry-After and the undocumented daily-quota reset header for daily quota errors. Resend documents Retry-After for short rate limits, and relative seconds were being treated as an epoch when present. Always schedule the next 00:05 UTC (07:05 ICT) window and cover header-ignoring behavior in tests.
+    
+    Co-authored-by: OpenBot <335604065+openbotgit[bot]@users.noreply.github.com>
+
+ docs/approval-confirmation-email.md |  2 +-
+ internal/approvalemail/store.go     |  2 +-
+ internal/auth/service.go            |  2 +-
+ internal/email/resend.go            | 47 +++++--------------------------------
+ internal/email/resend_test.go       | 39 +++++++++++++++++++++++-------
+ internal/httpserver/server.go       |  2 +-
+ 6 files changed, 40 insertions(+), 54 deletions(-)
