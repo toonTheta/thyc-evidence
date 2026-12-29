@@ -1,0 +1,57 @@
+?   	github.com/Thai-YC/registration-api/cmd/api	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/endorsement-pdf	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/expiry	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/file-scan	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/mcp-admin	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/reference-codes	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/staff	[no test files]
+?   	github.com/Thai-YC/registration-api/cmd/workshop	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/admissionsreview	0.374s
+ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	0.371s
+ok  	github.com/Thai-YC/registration-api/internal/applicantrole	0.364s
+ok  	github.com/Thai-YC/registration-api/internal/applicantview	0.390s
+ok  	github.com/Thai-YC/registration-api/internal/application	0.418s
+?   	github.com/Thai-YC/registration-api/internal/approval	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/approvalemail	0.418s
+ok  	github.com/Thai-YC/registration-api/internal/audit	0.753s
+ok  	github.com/Thai-YC/registration-api/internal/auth	0.755s
+ok  	github.com/Thai-YC/registration-api/internal/botcheck	0.721s
+ok  	github.com/Thai-YC/registration-api/internal/checkinqr	0.461s
+ok  	github.com/Thai-YC/registration-api/internal/config	0.443s
+ok  	github.com/Thai-YC/registration-api/internal/dashboard	0.458s
+?   	github.com/Thai-YC/registration-api/internal/database	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/email	0.639s
+ok  	github.com/Thai-YC/registration-api/internal/endorsement	0.520s
+ok  	github.com/Thai-YC/registration-api/internal/endorsementpdf	0.654s
+?   	github.com/Thai-YC/registration-api/internal/endorsementpdf/processor	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/expiry	0.426s
+ok  	github.com/Thai-YC/registration-api/internal/files	0.505s
+?   	github.com/Thai-YC/registration-api/internal/files/readiness	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/groups	0.434s
+?   	github.com/Thai-YC/registration-api/internal/groups/readiness	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/httplog	2.599s
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	0.697s
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	0.610s
+ok  	github.com/Thai-YC/registration-api/internal/operations	0.448s
+?   	github.com/Thai-YC/registration-api/internal/operatorauth	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/paymentreview	0.480s
+?   	github.com/Thai-YC/registration-api/internal/policylock	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/referencecode	0.448s
+ok  	github.com/Thai-YC/registration-api/internal/registration	0.456s
+?   	github.com/Thai-YC/registration-api/internal/registrationcapacity	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/reservation	0.401s
+ok  	github.com/Thai-YC/registration-api/internal/scanfailureemail	0.405s
+ok  	github.com/Thai-YC/registration-api/internal/scanqueue	0.393s
+ok  	github.com/Thai-YC/registration-api/internal/staff	1.855s
+ok  	github.com/Thai-YC/registration-api/internal/staffcli	0.336s
+ok  	github.com/Thai-YC/registration-api/internal/staffprofile	0.369s
+ok  	github.com/Thai-YC/registration-api/internal/submission	0.497s
+ok  	github.com/Thai-YC/registration-api/internal/support	0.456s
+?   	github.com/Thai-YC/registration-api/internal/testsupport	[no test files]
+ok  	github.com/Thai-YC/registration-api/internal/workshop	0.391s
+ok  	github.com/Thai-YC/registration-api/internal/workshopcli	0.350s
+?   	github.com/Thai-YC/registration-api/tools/mcp-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc11-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc1257-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc51-evidence	[no test files]
+?   	github.com/Thai-YC/registration-api/tools/thyc5355-evidence	[no test files]

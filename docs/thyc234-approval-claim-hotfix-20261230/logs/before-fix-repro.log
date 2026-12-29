@@ -1,0 +1,5 @@
+--- FAIL: TestWorkerRetriesAfterProviderFailureWithoutDuplicateDatabase (0.05s)
+    store_integration_test.go:153: first delivery result={Sent:0 Failed:0} err=ERROR: column c.user_id does not exist (SQLSTATE 42703)
+FAIL
+FAIL	github.com/Thai-YC/registration-api/internal/approvalemail	0.528s
+FAIL

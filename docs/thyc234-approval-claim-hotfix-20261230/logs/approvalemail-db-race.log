@@ -1,0 +1,18 @@
+=== RUN   TestClaimReturnsDueRowWithUserReferenceCodeDatabase
+--- PASS: TestClaimReturnsDueRowWithUserReferenceCodeDatabase (0.02s)
+=== RUN   TestWorkerRetriesAfterProviderFailureWithoutDuplicateDatabase
+--- PASS: TestWorkerRetriesAfterProviderFailureWithoutDuplicateDatabase (0.02s)
+=== RUN   TestWorkerAmbiguousProviderTimeoutReusesSameIdempotencyKeyDatabase
+--- PASS: TestWorkerAmbiguousProviderTimeoutReusesSameIdempotencyKeyDatabase (0.01s)
+=== RUN   TestWorkerReclaimsStaleSendingRowWithSameKeyDatabase
+--- PASS: TestWorkerReclaimsStaleSendingRowWithSameKeyDatabase (0.01s)
+=== RUN   TestWorkerConcurrentWorkersSendOnceDatabase
+--- PASS: TestWorkerConcurrentWorkersSendOnceDatabase (0.12s)
+=== RUN   TestWorkerRetriesPersistentFailureToOwnRecipientOnlyDatabase
+--- PASS: TestWorkerRetriesPersistentFailureToOwnRecipientOnlyDatabase (0.03s)
+=== RUN   TestRetryDelayIsMonotonicWithCeiling
+--- PASS: TestRetryDelayIsMonotonicWithCeiling (0.00s)
+=== RUN   TestSafeErrorBoundsPersistedFailure
+--- PASS: TestSafeErrorBoundsPersistedFailure (0.00s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/approvalemail	1.649s
