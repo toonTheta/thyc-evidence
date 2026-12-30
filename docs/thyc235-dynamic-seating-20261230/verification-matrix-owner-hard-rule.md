@@ -1,0 +1,13 @@
+# Verification Matrix — owner hard room-ceiling rule (2026-12-30)
+
+Rule: a workshop must NEVER grow beyond its provisionally assigned room capacity (for example the 8th workshop with seven 100-seat rooms in use is capped at Avana Church's 80 seats); an excess booking/apply must be rejected clearly, `available` must be the max additional bookings keeping ALL workshops room-feasible, and later applicants must see that workshop full and unselectable.
+
+| Requirement | Test / Evidence | Result |
+|---|---|---|
+| Deterministic 8th workshop gets Avana Church (80) for 7×88 + 8th 80 = 696 total (≤700 context); `AvailableRoomAdd` for 8th = 0; 81st occupancy infeasible | API unit `TestEighthWorkshopHardCappedAtAssigned80Room` (`internal/workshop/rooms_test.go`), inside `logs/api-go-test-all.log` | PASS |
+| `available` computed as max additional that keeps all workshops room-feasible; 8×51 each has 49, 9×51 / 8×85 infeasible, 8th at 80 has 0 | API unit `TestAvailableRoomAddStaysWithinPhysicalLimits` + `TestEighthWorkshopHardCappedAtAssigned80Room` | PASS |
+| DB catalog: 7×88 + 8th 80 -> staff eighth room `avana_church` capacity 80, effective capacity 80, available 0; public catalog has no room, capacity 80, available 0 | API DB `TestDynamicEighthWorkshopCannotGrowPast80SeatsDatabase` (`internal/reservation/dynamic_seating_integration_test.go`), `logs/api-db-eighth.log` | PASS |
+| Attempt 81st booking on 8th workshop -> rejected as `ErrFull`; seats remain 80; room assignment remains Avana Church; handler maps `ErrFull` to HTTP 409 `workshop_full` | Same DB test + `internal/httpserver/reservation.go` mapping + `internal/httpserver/reservation_test.go` 409 case (included in `go test ./...`) | PASS |
+| Public/staff catalog separation + hard cap for single 80-room workshop (81st Confirmed replacement rejected) | Existing `TestDynamicSeatBookingCannotExceedPhysicalRoomCapacityDatabase` + `TestWorkshopCatalogHandlersSeparatePublicAndStaffRoomData` | PASS |
+| UI disables full dynamic workshop: dynamicSeating workshop with assigned 80 room, capacity 80, available 0 renders badge `เต็ม`, `data-state="full"`, `is-unavailable`, radio disabled; no room name shown; available workshop remains selectable | Web Vitest `shows a dynamic workshop capped by its 80-seat room as full and unselectable` (`WorkshopSelection/index.spec.tsx`), `logs/web-targeted-test.log` (95 tests) and `logs/web-test.log` (120 files/1071 tests) | PASS |
+| Legacy fixed quota unchanged; dynamic 700-total feasible and 8×85 / 9×51 / 10×100 infeasible | API unit/DB tests in `logs/api-db-workshop-reservation.log` (19 top-level tests, 0 fail) | PASS |

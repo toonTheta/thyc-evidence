@@ -1,0 +1,4 @@
+=== RUN   TestDynamicEighthWorkshopCannotGrowPast80SeatsDatabase
+--- PASS: TestDynamicEighthWorkshopCannotGrowPast80SeatsDatabase (0.57s)
+PASS
+ok  	github.com/Thai-YC/registration-api/internal/reservation	1.753s

@@ -1,7 +1,17 @@
- README.md                       |  6 +++
- internal/httpserver/server.go   |  2 +-
- internal/httpserver/workshop.go | 16 ++++++++
- internal/reservation/seats.go   | 19 +++++++--
- internal/reservation/store.go   | 17 ++++++---
- internal/workshop/catalog.go    | 85 ++++++++++++++++++++++++++++++-----------
- 6 files changed, 112 insertions(+), 33 deletions(-)
+ README.md                                          |   8 +-
+ docs/dynamic-workshops.md                          |  86 +++++
+ internal/applicantdelete/execute.go                |   6 +
+ internal/httpserver/server.go                      |   2 +-
+ internal/httpserver/workshop.go                    |  16 +
+ internal/httpserver/workshop_test.go               |  72 ++++
+ .../dynamic_seating_integration_test.go            | 223 +++++++++++
+ internal/reservation/seats.go                      |   7 +
+ internal/reservation/store.go                      |  17 +-
+ internal/workshop/catalog.go                       |  90 +++--
+ internal/workshop/rooms.go                         | 238 ++++++++++++
+ internal/workshop/rooms_integration_test.go        | 418 +++++++++++++++++++++
+ internal/workshop/rooms_store.go                   | 201 ++++++++++
+ internal/workshop/rooms_test.go                    | 221 +++++++++++
+ migrations/000040_dynamic_workshop_rooms.down.sql  |  14 +
+ migrations/000040_dynamic_workshop_rooms.up.sql    |  81 ++++
+ 16 files changed, 1669 insertions(+), 31 deletions(-)

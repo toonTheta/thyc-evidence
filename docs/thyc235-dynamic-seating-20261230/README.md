@@ -3,8 +3,8 @@
 [THYC-235](https://siradanai.atlassian.net/browse/THYC-235) · tested 2026-12-30 · local verification only · **not merged / not deployed**
 
 ## Branches / final heads
-- **API:** `Thai-YC/registration-api` branch `feat/dynamic-workshop-seating-api` · head `f7587a7cad0a1e1f0734e03ec8e4cdd9da338a3f` · base main `f967d4a`
-- **Web:** `Thai-YC/registration-web` branch `feat/dynamic-workshop-seating-web` · head `cae5a14f5e3457fa3ccc65afc0d20c942a464c7d` · base main `aa8708ca`
+- **API:** `Thai-YC/registration-api` branch `feat/dynamic-workshop-seating-api` · head `a69764ec118dde525a9559ffba5367eb5a274f9b` (prior `f7587a7`) · base main `f967d4a` · PR #87
+- **Web:** `Thai-YC/registration-web` branch `feat/dynamic-workshop-seating-web` · head `3732f2483409f430843e72659883484b9119d7a5` (prior `cae5a14f`) · base main `aa8708ca` · PR #162
 - **Evidence:** this pack (`README.md`, `captions.md`, `measurements.json`, `production-catalog-readonly-20261230.md`, `shots/`, `logs/`, `stub-api.mjs`, `capture.mjs`)
 
 ## Production catalog — read-only facts (2026-12-30 ~07:40 ICT)
@@ -32,12 +32,16 @@ Source: registration MCP `list_workshops` + `get_workshop_catalog`, revision `9e
 |---|---|---|
 | API `go test ./...` | PASS — 35 packages with tests, 0 fail | `logs/api-go-test-all.log` |
 | API `go vet ./...` / `go build ./...` / gofmt | PASS | `logs/api-go-vet.log`, `logs/api-go-build.log`, `logs/api-gofmt.txt` |
-| Fresh PostgreSQL 17.6, all migrations through 000040, `-race`: `workshop` + `reservation` | PASS — 17 top-level tests incl. inventory, public vs staff catalog, idempotent import, overlap/non-overlap, rollback, 8×85 fail, 9×51 fail, 7×100=700 feasible, 8×51 feasible, 10×100 fail, 700 seats DB feasible, 80-room 81st booking rejected, legacy fixed quota retained | `logs/api-db-workshop-reservation.log` |
+| Fresh PostgreSQL 17.6, all migrations through 000040, `-race`: `workshop` + `reservation` | PASS — 19 top-level tests incl. inventory, public vs staff catalog, idempotent import, overlap/non-overlap, rollback, 8×85 fail, 9×51 fail, 7×100=700 feasible, 8×51 feasible, 10×100 fail, 700 seats DB feasible, 80-room 81st booking rejected, **7×88 + 8th 80 -> Avana Church 80 / capacity 80 available 0 / 81st ErrFull**, legacy fixed quota retained | `logs/api-db-workshop-reservation.log`, `logs/api-db-eighth.log` |
 | Fresh PostgreSQL 17.6 `-race`: `httpserver`, `mcpserver`, `applicantdelete`, `expiry`, `admissionsreview`, `paymentreview` | PASS — all 6 packages | `logs/api-db-other.log` |
 | Migration 000040 up → down → up on disposable DB | PASS — rooms 10/880; down drops new tables; legacy constraints retained 3/3 | `logs/migration-roundtrip.log` |
-| Web targeted Vitest (WorkshopSelection, Editor, StaffPages) | PASS — 94 tests | `logs/web-targeted-test.log` |
-| Web `pnpm test` | PASS — 120 files / 1070 tests + tooling 8 + 11 | `logs/web-test.log` |
+| Web targeted Vitest (WorkshopSelection, Editor, StaffPages) | PASS — 95 tests | `logs/web-targeted-test.log` |
+| Web `pnpm test` | PASS — 120 files / 1071 tests + tooling 8 + 11 | `logs/web-test.log` |
 | Web `pnpm typecheck` / `pnpm lint` / `pnpm build` (Before main & After) | PASS | `logs/web-typecheck.log`, `logs/web-lint.log`, `logs/web-build.log`, `logs/web-before-build.log` |
+
+## Verification Matrix — owner hard room-ceiling rule
+
+See `verification-matrix-owner-hard-rule.md` for the full requirement-to-test map. Summary: API unit and DB tests prove the 8th workshop is capped at its assigned Avana Church 80-seat room (7×88 + 80 = 696 total), its public/staff effective capacity is 80 with `available=0`, an 81st booking returns `ErrFull` / HTTP 409 `workshop_full` and leaves 80 seats and the room assignment unchanged, and the Web applicant UI marks an `available=0` dynamic workshop `เต็ม`, `data-state="full"`, unselectable, with no room name shown. `AvailableRoomAdd` keeps all-workshops feasibility (8×51 -> 49 each; 8th at 80 -> 0).
 
 ## Before/After screenshots
 - Before = production build of Web main `aa8708ca` on `:4481`; After = production build of Web head `cae5a14f` on `:4482`; both call synthetic API stub `:8080` (`stub-api.mjs`) returning dynamicSeating=true 10-room fixture with synthetic occupancy 643 pending (not production data); Chromium Playwright 1.65.1, `th-TH`, reduced motion, viewports 1440×900 and 390×844.

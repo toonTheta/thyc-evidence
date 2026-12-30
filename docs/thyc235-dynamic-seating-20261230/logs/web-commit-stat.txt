@@ -1,14 +1,3 @@
-cae5a14f feat(thyc-235): show provisional staff rooms and dynamic seating copy
- docs/workshop-staff-policy.md                      | 28 ++++++++++----
- .../components/Editor/index.spec.tsx               | 14 +++++++
- .../delegatedWorkshops/components/Editor/index.tsx |  4 +-
- src/modules/delegatedWorkshops/locales.ts          |  2 +
- src/modules/delegatedWorkshops/types.ts            |  2 +-
- .../components/WorkshopSelection/index.spec.tsx    |  8 ++++
- .../components/WorkshopSelection/index.tsx         |  1 +
- .../components/WorkshopSelection/locales.ts        |  1 +
- src/modules/registration/workshopTypes.ts          |  2 +-
- .../staff/components/StaffPages/StaffWorkshops.tsx | 44 +++++++++++++++++-----
- .../staff/components/StaffPages/index.spec.tsx     | 35 +++++++++++++++++
- .../components/StaffPages/workshops.module.css     | 13 +++++++
- 12 files changed, 133 insertions(+), 21 deletions(-)
+3732f248 test(thyc-235): dynamic 80-seat workshop renders full and unselectable
+ .../components/WorkshopSelection/index.spec.tsx        | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
