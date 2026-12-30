@@ -1,11 +1,11 @@
 === RUN   TestValidate
 --- PASS: TestValidate (0.00s)
 === RUN   TestDatabaseCatalog
---- PASS: TestDatabaseCatalog (0.05s)
+--- PASS: TestDatabaseCatalog (0.04s)
 === RUN   TestCapacityBoundary
 --- PASS: TestCapacityBoundary (0.00s)
 === RUN   TestHundredSeatStorage
---- PASS: TestHundredSeatStorage (0.02s)
+--- PASS: TestHundredSeatStorage (0.01s)
 === RUN   TestDynamicRoomInventoryDatabase
 --- PASS: TestDynamicRoomInventoryDatabase (0.00s)
 === RUN   TestDynamicCatalogStaffPublicAndLegacyDatabase
@@ -13,7 +13,7 @@
 === RUN   TestDynamicImportIdempotentOverlapAndRollbackDatabase
 --- PASS: TestDynamicImportIdempotentOverlapAndRollbackDatabase (0.03s)
 === RUN   TestDynamicInfeasibleOccupancyAnd700TotalDatabase
---- PASS: TestDynamicInfeasibleOccupancyAnd700TotalDatabase (1.66s)
+--- PASS: TestDynamicInfeasibleOccupancyAnd700TotalDatabase (1.49s)
 === RUN   TestDynamicLegacyRegressionDatabase
 --- PASS: TestDynamicLegacyRegressionDatabase (0.03s)
 === RUN   TestRoomAllocationInventoryLimitsAnd700Total
@@ -27,11 +27,17 @@
 === RUN   TestEighthWorkshopHardCappedAtAssigned80Room
 --- PASS: TestEighthWorkshopHardCappedAtAssigned80Room (0.07s)
 PASS
-ok  	github.com/Thai-YC/registration-api/internal/workshop	3.391s
+ok  	github.com/Thai-YC/registration-api/internal/workshop	3.513s
 === RUN   TestDynamicSeatBookingCannotExceedPhysicalRoomCapacityDatabase
 --- PASS: TestDynamicSeatBookingCannotExceedPhysicalRoomCapacityDatabase (0.05s)
 === RUN   TestDynamicEighthWorkshopCannotGrowPast80SeatsDatabase
---- PASS: TestDynamicEighthWorkshopCannotGrowPast80SeatsDatabase (0.47s)
+--- PASS: TestDynamicEighthWorkshopCannotGrowPast80SeatsDatabase (0.40s)
+=== RUN   TestDynamicConfiguredCapacityBelowRoomCapacityDatabase
+--- PASS: TestDynamicConfiguredCapacityBelowRoomCapacityDatabase (0.02s)
+=== RUN   TestDynamicCancelStaffCorrectionAndAuditRollbackDatabase
+--- PASS: TestDynamicCancelStaffCorrectionAndAuditRollbackDatabase (0.05s)
+=== RUN   TestDynamicRoomConcurrentBookingsDatabase
+--- PASS: TestDynamicRoomConcurrentBookingsDatabase (0.69s)
 === RUN   TestReservationTransactions
     store_integration_test.go:290: PASS concurrent last seat, full swap rollback, stale version, deadline pause/restart, atomic approval/audit rollback, expiry race, idempotent release, confirmed lock, history and capacity
 --- PASS: TestReservationTransactions (0.10s)
@@ -39,15 +45,15 @@ ok  	github.com/Thai-YC/registration-api/internal/workshop	3.391s
     store_integration_test.go:368: PASS rejects same workshop subject across rounds (normalized title), keeps seats and version
 --- PASS: TestReplaceRejectsSameWorkshopAcrossRounds (0.03s)
 === RUN   TestDelegatedWorkshopDatabase
-    delegated_integration_test.go:355: PAIR last-slot: immediate state/history/audit/counters checked, ordered results=[workshop is full <nil>]
+    delegated_integration_test.go:355: PAIR last-slot: immediate state/history/audit/counters checked, ordered results=[<nil> workshop is full]
     delegated_integration_test.go:355: PAIR same-target: immediate state/history/audit/counters checked, ordered results=[<nil> application version conflict]
     delegated_integration_test.go:355: PAIR applicant-YL: immediate state/history/audit/counters checked, ordered results=[<nil> application version conflict]
     delegated_integration_test.go:355: PAIR approval: immediate state/history/audit/counters checked, ordered results=[application version conflict <nil>]
     delegated_integration_test.go:355: PAIR revoke: immediate state/history/audit/counters checked, ordered results=[<nil> active group leader must be replaced or the group dissolved before losing YL role]
-    delegated_integration_test.go:355: PAIR move: immediate state/history/audit/counters checked, ordered results=[reservation target not found <nil>]
+    delegated_integration_test.go:355: PAIR move: immediate state/history/audit/counters checked, ordered results=[<nil> <nil>]
     delegated_integration_test.go:355: PAIR expiry: immediate state/history/audit/counters checked, ordered results=[application version conflict <nil>]
     delegated_integration_test.go:355: PAIR catalog: immediate state/history/audit/counters checked, ordered results=[workshop is full <nil>]
     delegated_integration_test.go:568: THYC12/57 real DB: actual YL/Staff actor, mixed assignment, deadlines/reviews, Approved Confirmed correction/canonical status/name-tags/check-in, full/stale/audit rollback, last-slot/Staff/applicant/approval/revoke/group/expiry barriers pass; ready documents and status prerequisites controlled; retention55 pending
---- PASS: TestDelegatedWorkshopDatabase (2.61s)
+--- PASS: TestDelegatedWorkshopDatabase (0.71s)
 PASS
-ok  	github.com/Thai-YC/registration-api/internal/reservation	4.479s
+ok  	github.com/Thai-YC/registration-api/internal/reservation	3.515s

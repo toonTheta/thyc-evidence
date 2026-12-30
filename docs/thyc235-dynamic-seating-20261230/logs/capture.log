@@ -1,5 +1,7 @@
-before 1440x900 | heading="Workshop และยอดจอง" | rows=10 | roomHints=0 | inventory=false/0 | overflowX=false | console=0 page=0
-before 390x844 | heading="Workshop และยอดจอง" | rows=10 | roomHints=0 | inventory=false/0 | overflowX=false | console=0 page=0
-after 1440x900 | heading="Workshop และยอดจอง" | rows=10 | roomHints=10 | inventory=true/10 | overflowX=false | console=0 page=0
-after 390x844 | heading="Workshop และยอดจอง" | rows=10 | roomHints=10 | inventory=true/10 | overflowX=false | console=0 page=0
-done 4 runs
+staff 1440x900 | rows=10 | roomHints=10 | inventory=true/10 | overflowX=false | console=0 page=0
+staff 390x844 | rows=10 | roomHints=10 | inventory=true/10 | overflowX=false | console=0 page=0
+applicant 1440x900 | radios=10 disabled=1 full=1 fullDisabled=true leak=[] | overflowX=false | console=0 page=0
+applicant 390x844 | radios=10 disabled=1 full=1 fullDisabled=true leak=[] | overflowX=false | console=0 page=0
+yl 1440x900 | radios=10 disabled=1 guidance=true full=true leak=[] | overflowX=false | console=0 page=0
+yl 390x844 | radios=10 disabled=1 guidance=true full=true leak=[] | overflowX=false | console=0 page=0
+done 6 runs + 2 before runs

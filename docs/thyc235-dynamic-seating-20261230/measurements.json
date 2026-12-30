@@ -1,10 +1,10 @@
 {
   "manifest": {
-    "generated_at": "2026-12-30T05:21:11.782Z",
-    "before_sha": "aa8708ca",
-    "after_sha": "aa8708ca",
+    "generated_at": "2026-12-30T05:58:49.019Z",
+    "before_sha": "aa8708ca898f7ff3b8de670126305b03eea0442f",
+    "after_sha": "3732f2483409f430843e72659883484b9119d7a5",
     "synthetic_api": "http://127.0.0.1:8080",
-    "note": "Staff /staff/workshops with synthetic dynamicSeating=true catalog fixture; no production data/calls"
+    "note": "Staff /staff/workshops, applicant /?step=2 workshop step, and YL delegated workshop editor with synthetic dynamicSeating=true fixtures (no production data/calls); before results/screenshots from main aa8708ca retained."
   },
   "results": [
     {
@@ -129,7 +129,8 @@
     },
     {
       "phase": "after",
-      "tested_sha": "aa8708ca",
+      "role": "staff",
+      "tested_sha": "3732f2483409f430843e72659883484b9119d7a5",
       "viewport": {
         "w": 1440,
         "h": 900
@@ -234,7 +235,8 @@
     },
     {
       "phase": "after",
-      "tested_sha": "aa8708ca",
+      "role": "staff",
+      "tested_sha": "3732f2483409f430843e72659883484b9119d7a5",
       "viewport": {
         "w": 390,
         "h": 844
@@ -332,6 +334,502 @@
         {
           "method": "GET",
           "url": "http://localhost:8080/v1/staff/workshops"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "phase": "after",
+      "role": "applicant",
+      "tested_sha": "3732f2483409f430843e72659883484b9119d7a5",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "topFile": "thyc-dynamic-after-applicant-workshop-1440x900.png",
+      "fullFile": "thyc-dynamic-after-applicant-full-1440x900.png",
+      "error": null,
+      "top": {
+        "url": "http://127.0.0.1:4482/?step=2",
+        "pathname": "/",
+        "heading": "เลือก Workshop",
+        "radioCount": 10,
+        "disabledRadioCount": 1,
+        "fullCardCount": 1,
+        "fullCardText": "Simple Life พร้อมรับใช้ทุกสถานการณ์Synthetic public catalog fixture (not production data)เต็ม",
+        "fullRadioDisabled": true,
+        "dynamicNote": "ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก",
+        "fullBadgePresent": true,
+        "roomNamesVisible": [],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "pageHeight": 1186,
+        "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม L leader.synthetic@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว 2 เลือก Workshop กำลังทำขั้นตอนนี้ 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ส่งใบสมัครให้ครบภายใน 1 ก.พ. 2570 07:00 (เวลาไทย) รอบที่ 1 การรับใช้กับคนต่างวัย Synthetic public catalog fixture (not production data) Digital Platform เพื่อการประกาศ Synthetic public catalog fixture (not production data) การประกาศกับวัยรุ่น Synthetic public catalog fixture (not production data) ความยั่งยืนในการรับใช้ Synthetic public catalog fixture (not production data) ส่องสว่างผู้เผชิญปัญหาสุขภาพจิตเด็กวัยรุ่น Synthetic public catalog fixture (not production data) การประกาศกับผู้มีความหลากหลายทางเพศ Synthetic public catalog fixture (not production data) การรับใช้ด้วยชีวิตสมดุล Synthetic public catalog fixture (not production data) Simple Life พร้อมรับใช้ทุกสถานการณ์ Synthetic public catalog fixture (not production data) เต็ม ฆราวาสรับใช้ Synthetic public catalog fixture (not production data) การทำพันธกิจกับเด็ก Synthetic public catalog fixture (not production data) กลับไปข้อมูลทั่วไป บันทึก Workshop และถัดไป เลือกหนึ่ง Workshop ต่อรอบ จำนวนที่ว่างอาจเปลี่ยนระหว่างทำรายการ ระบบจะกันที่นั่งไว้ให้เมื่อบันทึกสำเร็จ ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจะเปลี่ยนเป็น Confirmed ทันที Youth Challenge 2027"
+      },
+      "fullCard": {
+        "url": "http://127.0.0.1:4482/?step=2",
+        "pathname": "/",
+        "heading": "เลือก Workshop",
+        "radioCount": 10,
+        "disabledRadioCount": 1,
+        "fullCardCount": 1,
+        "fullCardText": "Simple Life พร้อมรับใช้ทุกสถานการณ์Synthetic public catalog fixture (not production data)เต็ม",
+        "fullRadioDisabled": true,
+        "dynamicNote": "ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก",
+        "fullBadgePresent": true,
+        "roomNamesVisible": [],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "pageHeight": 1186,
+        "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม L leader.synthetic@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ ✓ ข้อมูลทั่วไป บันทึกครบแล้ว 2 เลือก Workshop กำลังทำขั้นตอนนี้ 3 ใบเสร็จสมัครค่าย ยังไม่เริ่ม ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ส่งใบสมัครให้ครบภายใน 1 ก.พ. 2570 07:00 (เวลาไทย) รอบที่ 1 การรับใช้กับคนต่างวัย Synthetic public catalog fixture (not production data) Digital Platform เพื่อการประกาศ Synthetic public catalog fixture (not production data) การประกาศกับวัยรุ่น Synthetic public catalog fixture (not production data) ความยั่งยืนในการรับใช้ Synthetic public catalog fixture (not production data) ส่องสว่างผู้เผชิญปัญหาสุขภาพจิตเด็กวัยรุ่น Synthetic public catalog fixture (not production data) การประกาศกับผู้มีความหลากหลายทางเพศ Synthetic public catalog fixture (not production data) การรับใช้ด้วยชีวิตสมดุล Synthetic public catalog fixture (not production data) Simple Life พร้อมรับใช้ทุกสถานการณ์ Synthetic public catalog fixture (not production data) เต็ม ฆราวาสรับใช้ Synthetic public catalog fixture (not production data) การทำพันธกิจกับเด็ก Synthetic public catalog fixture (not production data) กลับไปข้อมูลทั่วไป บันทึก Workshop และถัดไป เลือกหนึ่ง Workshop ต่อรอบ จำนวนที่ว่างอาจเปลี่ยนระหว่างทำรายการ ระบบจะกันที่นั่งไว้ให้เมื่อบันทึกสำเร็จ ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจะเปลี่ยนเป็น Confirmed ทันที Youth Challenge 2027"
+      },
+      "stub_requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/workshops",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/reservations",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/reference/provinces",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/reference/work-dept",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/documents",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/workshops",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/reservations",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/documents",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://localhost:8080/v1/auth/refresh"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/profile"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/workshops"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/reservations"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/reference/provinces"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/reference/work-dept"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/documents"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/workshops"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/reservations"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/documents"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "phase": "after",
+      "role": "applicant",
+      "tested_sha": "3732f2483409f430843e72659883484b9119d7a5",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "topFile": "thyc-dynamic-after-applicant-workshop-390x844.png",
+      "fullFile": "thyc-dynamic-after-applicant-full-390x844.png",
+      "error": null,
+      "top": {
+        "url": "http://127.0.0.1:4482/?step=2",
+        "pathname": "/",
+        "heading": "เลือก Workshop",
+        "radioCount": 10,
+        "disabledRadioCount": 1,
+        "fullCardCount": 1,
+        "fullCardText": "Simple Life พร้อมรับใช้ทุกสถานการณ์Synthetic public catalog fixture (not production data)เต็ม",
+        "fullRadioDisabled": true,
+        "dynamicNote": "ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก",
+        "fullBadgePresent": true,
+        "roomNamesVisible": [],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "pageHeight": 1188,
+        "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ส่งใบสมัครให้ครบภายใน 1 ก.พ. 2570 07:00 (เวลาไทย) รอบที่ 1 การรับใช้กับคนต่างวัย Synthetic public catalog fixture (not production data) Digital Platform เพื่อการประกาศ Synthetic public catalog fixture (not production data) การประกาศกับวัยรุ่น Synthetic public catalog fixture (not production data) ความยั่งยืนในการรับใช้ Synthetic public catalog fixture (not production data) ส่องสว่างผู้เผชิญปัญหาสุขภาพจิตเด็กวัยรุ่น Synthetic public catalog fixture (not production data) การประกาศกับผู้มีความหลากหลายทางเพศ Synthetic public catalog fixture (not production data) การรับใช้ด้วยชีวิตสมดุล Synthetic public catalog fixture (not production data) Simple Life พร้อมรับใช้ทุกสถานการณ์ Synthetic public catalog fixture (not production data) เต็ม ฆราวาสรับใช้ Synthetic public catalog fixture (not production data) การทำพันธกิจกับเด็ก Synthetic public catalog fixture (not production data) บันทึก Workshop และถัดไป เลือกหนึ่ง Workshop ต่อรอบ จำนวนที่ว่างอาจเปลี่ยนระหว่างทำรายการ ระบบจะกันที่นั่งไว้ให้เมื่อบันทึกสำเร็จ ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจะเปลี่ยนเป็น Confirmed ทันที Youth Challenge 2027"
+      },
+      "fullCard": {
+        "url": "http://127.0.0.1:4482/?step=2",
+        "pathname": "/",
+        "heading": "เลือก Workshop",
+        "radioCount": 10,
+        "disabledRadioCount": 1,
+        "fullCardCount": 1,
+        "fullCardText": "Simple Life พร้อมรับใช้ทุกสถานการณ์Synthetic public catalog fixture (not production data)เต็ม",
+        "fullRadioDisabled": true,
+        "dynamicNote": "ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก",
+        "fullBadgePresent": true,
+        "roomNamesVisible": [],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "pageHeight": 1188,
+        "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม ✓ ข้อมูลทั่วไป 2 เลือก Workshop 3 ใบเสร็จสมัครค่าย ขั้นตอนที่ 2 จาก 3: เลือก Workshop · กำลังทำขั้นตอนนี้ เลือก Workshop ส่งใบสมัครให้ครบภายใน 1 ก.พ. 2570 07:00 (เวลาไทย) รอบที่ 1 การรับใช้กับคนต่างวัย Synthetic public catalog fixture (not production data) Digital Platform เพื่อการประกาศ Synthetic public catalog fixture (not production data) การประกาศกับวัยรุ่น Synthetic public catalog fixture (not production data) ความยั่งยืนในการรับใช้ Synthetic public catalog fixture (not production data) ส่องสว่างผู้เผชิญปัญหาสุขภาพจิตเด็กวัยรุ่น Synthetic public catalog fixture (not production data) การประกาศกับผู้มีความหลากหลายทางเพศ Synthetic public catalog fixture (not production data) การรับใช้ด้วยชีวิตสมดุล Synthetic public catalog fixture (not production data) Simple Life พร้อมรับใช้ทุกสถานการณ์ Synthetic public catalog fixture (not production data) เต็ม ฆราวาสรับใช้ Synthetic public catalog fixture (not production data) การทำพันธกิจกับเด็ก Synthetic public catalog fixture (not production data) บันทึก Workshop และถัดไป เลือกหนึ่ง Workshop ต่อรอบ จำนวนที่ว่างอาจเปลี่ยนระหว่างทำรายการ ระบบจะกันที่นั่งไว้ให้เมื่อบันทึกสำเร็จ ระบบจัดสรรห้องให้แต่ละ Workshop ตามจำนวนผู้จอง ที่นั่งว่างจึงเป็นจำนวนที่จองเพิ่มได้จริง ณ ขณะโหลด และจะตรวจสอบใหม่เมื่อบันทึก Pending เป็นการกันที่นั่งก่อนฝ่ายการเงินตรวจผ่าน ไม่ใช่สมัครสำเร็จ เมื่อฝ่ายการเงินผ่านแล้วที่นั่งจะเปลี่ยนเป็น Confirmed ทันที Youth Challenge 2027"
+      },
+      "stub_requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/profile",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/workshops",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/reservations",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/reference/provinces",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/reference/work-dept",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/documents",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/workshops",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/reservations",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/documents",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/registration/status",
+          "status": 200
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://localhost:8080/v1/auth/refresh"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/profile"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/workshops"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/reservations"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/reference/provinces"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/reference/work-dept"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/documents"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/workshops"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/reservations"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/documents"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/registration/status"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "phase": "after",
+      "role": "yl",
+      "tested_sha": "3732f2483409f430843e72659883484b9119d7a5",
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "topFile": "thyc-dynamic-after-yl-editor-1440x900.png",
+      "error": null,
+      "top": {
+        "url": "http://127.0.0.1:4482/yl/groups/g-synthetic-235/members/u-member-synthetic/workshops",
+        "pathname": "/yl/groups/g-synthetic-235/members/u-member-synthetic/workshops",
+        "heading": "สมาชิก ทดสอบ",
+        "radioCount": 10,
+        "disabledRadioCount": 1,
+        "dynamicGuidance": true,
+        "fullOptionPresent": true,
+        "roomNamesVisible": [],
+        "overflowX": false,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "pageHeight": 1305,
+        "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ผู้สมัคร YC Camp 2027 เมนูหลัก ใบสมัครของฉัน สถานะใบสมัคร ข้อความถึงทีมงาน คู่มือการสมัคร จัดการกลุ่ม L leader.synthetic@example.test ผู้สมัคร YC Camp 2027 ออกจากระบบ เลือก Workshop ให้สมาชิก สมาชิก ทดสอบ คริสตจักร: คริสตจักรทดสอบ โหลดข้อมูลล่าสุด กลับไปดูรายละเอียด รายการที่บันทึกไว้ ยังไม่มี Workshop ที่บันทึกไว้ เส้นตายจากระบบ: 1/2/2570 07:00:00 (กรุงเทพฯ) · การแก้ไขนี้ไม่ต่อเวลา เลือก Workshop รอบนี้จัดสรรห้องอัตโนมัติตามยอดจอง ที่นั่งว่างคำนวณจากห้องที่รองรับได้จริงและตรวจสอบใหม่เมื่อบันทึก ฉบับร่างและใบสมัครที่รอแก้ไขเลือกบางรอบได้ รอบที่ 1 การรับใช้กับคนต่างวัย Synthetic public catalog fixture (not production data) · ว่าง 20 จาก 100 · รอตรวจ 80 · ยืนยันแล้ว 0 Digital Platform เพื่อการประกาศ Synthetic public catalog fixture (not production data) · ว่าง 22 จาก 100 · รอตรวจ 78 · ยืนยันแล้ว 0 การประกาศกับวัยรุ่น Synthetic public catalog fixture (not production data) · ว่าง 25 จาก 100 · รอตรวจ 75 · ยืนยันแล้ว 0 ความยั่งยืนในการรับใช้ Synthetic public catalog fixture (not production data) · ว่าง 28 จาก 100 · รอตรวจ 72 · ยืนยันแล้ว 0 ส่องสว่างผู้เผชิญปัญหาสุขภาพจิตเด็กวัยรุ่น Synthetic public catalog fixture (not production data) · ว่าง 30 จาก 100 · รอตรวจ 70 · ยืนยันแล้ว 0 การประกาศกับผู้มีความหลากหลายทางเพศ Synthetic public catalog fixture (not production data) · ว่าง 32 จาก 100 · รอตรวจ 68 · ยืนยันแล้ว 0 การรับใช้ด้วยชีวิตสมดุล Synthetic public catalog fixture (not production data) · ว่าง 35 จาก 100 · รอตรวจ 65 · ยืนยันแล้ว 0 Simple Life พร้อมรับใช้ทุกสถานการณ์ Synthetic public catalog fixture (not production data) · ว่าง 0 จาก 80 · รอตรวจ 0 · ยืนยันแล้ว 80 · เต็ม ฆราวาสรับใช้ Synthetic public catalog fixture (not production data) · ว่าง 10 จาก 50 · รอตรวจ 40 · ยืนยันแล้ว 0 การทำพันธกิจกับเด็ก Synthetic publ"
+      },
+      "stub_requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/yl/groups/g-synthetic-235",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/yl/groups/g-synthetic-235/members/u-member-synthetic/reservations",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/workshops",
+          "status": 200
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://localhost:8080/v1/auth/refresh"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/yl/groups/g-synthetic-235"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/yl/groups/g-synthetic-235/members/u-member-synthetic/reservations"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/workshops"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "phase": "after",
+      "role": "yl",
+      "tested_sha": "3732f2483409f430843e72659883484b9119d7a5",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "topFile": "thyc-dynamic-after-yl-editor-390x844.png",
+      "error": null,
+      "top": {
+        "url": "http://127.0.0.1:4482/yl/groups/g-synthetic-235/members/u-member-synthetic/workshops",
+        "pathname": "/yl/groups/g-synthetic-235/members/u-member-synthetic/workshops",
+        "heading": "สมาชิก ทดสอบ",
+        "radioCount": 10,
+        "disabledRadioCount": 1,
+        "dynamicGuidance": true,
+        "fullOptionPresent": true,
+        "roomNamesVisible": [],
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "pageHeight": 2441,
+        "bodyExcerpt": "ข้ามไปยังเนื้อหา Youth Challenge 2027 ผู้สมัคร YC Camp 2027 ใบสมัคร สถานะ ข้อความ คู่มือ จัดการกลุ่ม เลือก Workshop ให้สมาชิก สมาชิก ทดสอบ คริสตจักร: คริสตจักรทดสอบ โหลดข้อมูลล่าสุด กลับไปดูรายละเอียด รายการที่บันทึกไว้ ยังไม่มี Workshop ที่บันทึกไว้ เส้นตายจากระบบ: 1/2/2570 07:00:00 (กรุงเทพฯ) · การแก้ไขนี้ไม่ต่อเวลา เลือก Workshop รอบนี้จัดสรรห้องอัตโนมัติตามยอดจอง ที่นั่งว่างคำนวณจากห้องที่รองรับได้จริงและตรวจสอบใหม่เมื่อบันทึก ฉบับร่างและใบสมัครที่รอแก้ไขเลือกบางรอบได้ รอบที่ 1 การรับใช้กับคนต่างวัย Synthetic public catalog fixture (not production data) · ว่าง 20 จาก 100 · รอตรวจ 80 · ยืนยันแล้ว 0 Digital Platform เพื่อการประกาศ Synthetic public catalog fixture (not production data) · ว่าง 22 จาก 100 · รอตรวจ 78 · ยืนยันแล้ว 0 การประกาศกับวัยรุ่น Synthetic public catalog fixture (not production data) · ว่าง 25 จาก 100 · รอตรวจ 75 · ยืนยันแล้ว 0 ความยั่งยืนในการรับใช้ Synthetic public catalog fixture (not production data) · ว่าง 28 จาก 100 · รอตรวจ 72 · ยืนยันแล้ว 0 ส่องสว่างผู้เผชิญปัญหาสุขภาพจิตเด็กวัยรุ่น Synthetic public catalog fixture (not production data) · ว่าง 30 จาก 100 · รอตรวจ 70 · ยืนยันแล้ว 0 การประกาศกับผู้มีความหลากหลายทางเพศ Synthetic public catalog fixture (not production data) · ว่าง 32 จาก 100 · รอตรวจ 68 · ยืนยันแล้ว 0 การรับใช้ด้วยชีวิตสมดุล Synthetic public catalog fixture (not production data) · ว่าง 35 จาก 100 · รอตรวจ 65 · ยืนยันแล้ว 0 Simple Life พร้อมรับใช้ทุกสถานการณ์ Synthetic public catalog fixture (not production data) · ว่าง 0 จาก 80 · รอตรวจ 0 · ยืนยันแล้ว 80 · เต็ม ฆราวาสรับใช้ Synthetic public catalog fixture (not production data) · ว่าง 10 จาก 50 · รอตรวจ 40 · ยืนยันแล้ว 0 การทำพันธกิจกับเด็ก Synthetic public catalog fixture (not production data) · ว่าง 15 จาก 50 · รอตรวจ 35 · ยืนยันแล้ว 0 ตรวจสอบรายการเปลี่ยนแปลง"
+      },
+      "stub_requests": [
+        {
+          "method": "POST",
+          "path": "/v1/auth/refresh",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/yl/groups/g-synthetic-235",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/yl/groups/g-synthetic-235/members/u-member-synthetic/reservations",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/v1/workshops",
+          "status": 200
+        }
+      ],
+      "browser_requests": [
+        {
+          "method": "POST",
+          "url": "http://localhost:8080/v1/auth/refresh"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/yl/groups/g-synthetic-235"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/yl/groups/g-synthetic-235/members/u-member-synthetic/reservations"
+        },
+        {
+          "method": "GET",
+          "url": "http://localhost:8080/v1/workshops"
         }
       ],
       "consoleErrors": [],

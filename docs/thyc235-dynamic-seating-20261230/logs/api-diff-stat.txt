@@ -1,17 +1,20 @@
  README.md                                          |   8 +-
- docs/dynamic-workshops.md                          |  86 +++++
+ docs/dynamic-workshops.md                          |  92 +++
+ .../dynamic_seating_integration_test.go            | 189 ++++++
  internal/applicantdelete/execute.go                |   6 +
+ internal/applicantdelete/store_integration_test.go |  58 ++
+ internal/expiry/store_integration_test.go          | 130 +++++
  internal/httpserver/server.go                      |   2 +-
  internal/httpserver/workshop.go                    |  16 +
- internal/httpserver/workshop_test.go               |  72 ++++
- .../dynamic_seating_integration_test.go            | 223 +++++++++++
+ internal/httpserver/workshop_test.go               |  72 +++
+ .../dynamic_seating_integration_test.go            | 646 +++++++++++++++++++++
  internal/reservation/seats.go                      |   7 +
  internal/reservation/store.go                      |  17 +-
- internal/workshop/catalog.go                       |  90 +++--
- internal/workshop/rooms.go                         | 238 ++++++++++++
- internal/workshop/rooms_integration_test.go        | 418 +++++++++++++++++++++
- internal/workshop/rooms_store.go                   | 201 ++++++++++
- internal/workshop/rooms_test.go                    | 221 +++++++++++
+ internal/workshop/catalog.go                       |  90 ++-
+ internal/workshop/rooms.go                         | 238 ++++++++
+ internal/workshop/rooms_integration_test.go        | 439 ++++++++++++++
+ internal/workshop/rooms_store.go                   | 209 +++++++
+ internal/workshop/rooms_test.go                    | 221 +++++++
  migrations/000040_dynamic_workshop_rooms.down.sql  |  14 +
- migrations/000040_dynamic_workshop_rooms.up.sql    |  81 ++++
- 16 files changed, 1669 insertions(+), 31 deletions(-)
+ migrations/000040_dynamic_workshop_rooms.up.sql    |  81 +++
+ 19 files changed, 2504 insertions(+), 31 deletions(-)

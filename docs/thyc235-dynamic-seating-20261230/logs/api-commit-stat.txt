@@ -1,5 +1,9 @@
-a69764e test(thyc-235): enforce 8th workshop 80-seat room ceiling and full rejection
- docs/dynamic-workshops.md                          |   7 ++
- .../dynamic_seating_integration_test.go            | 131 +++++++++++++++++++++
- internal/workshop/rooms_test.go                    |  25 ++++
- 3 files changed, 163 insertions(+)
+ba4a1a1 fix(thyc-235): respect configured capacity and legacy catalog; cover dynamic mutation/race paths
+ docs/dynamic-workshops.md                          |  12 +-
+ .../dynamic_seating_integration_test.go            | 189 +++++++++
+ internal/applicantdelete/store_integration_test.go |  58 +++
+ internal/expiry/store_integration_test.go          | 130 ++++++
+ .../dynamic_seating_integration_test.go            | 443 ++++++++++++++++++++-
+ internal/workshop/rooms_integration_test.go        |  31 +-
+ internal/workshop/rooms_store.go                   |  16 +-
+ 7 files changed, 857 insertions(+), 22 deletions(-)
