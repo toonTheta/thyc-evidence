@@ -1,0 +1,7 @@
+ README.md                       |  6 +++
+ internal/httpserver/server.go   |  2 +-
+ internal/httpserver/workshop.go | 16 ++++++++
+ internal/reservation/seats.go   | 19 +++++++--
+ internal/reservation/store.go   | 17 ++++++---
+ internal/workshop/catalog.go    | 85 ++++++++++++++++++++++++++++++-----------
+ 6 files changed, 112 insertions(+), 33 deletions(-)

@@ -1,0 +1,6 @@
+ok  	github.com/Thai-YC/registration-api/internal/httpserver	21.943s
+ok  	github.com/Thai-YC/registration-api/internal/mcpserver	34.644s
+ok  	github.com/Thai-YC/registration-api/internal/applicantdelete	3.013s
+ok  	github.com/Thai-YC/registration-api/internal/expiry	1.700s
+ok  	github.com/Thai-YC/registration-api/internal/admissionsreview	2.120s
+ok  	github.com/Thai-YC/registration-api/internal/paymentreview	3.367s

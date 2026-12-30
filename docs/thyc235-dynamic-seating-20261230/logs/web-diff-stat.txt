@@ -1,0 +1,14 @@
+ docs/workshop-staff-policy.md                      | 28 ++++++++++----
+ next-env.d.ts                                      |  4 +-
+ .../components/Editor/index.spec.tsx               | 14 +++++++
+ .../delegatedWorkshops/components/Editor/index.tsx |  4 +-
+ src/modules/delegatedWorkshops/locales.ts          |  2 +
+ src/modules/delegatedWorkshops/types.ts            |  2 +-
+ .../components/WorkshopSelection/index.spec.tsx    |  8 ++++
+ .../components/WorkshopSelection/index.tsx         |  1 +
+ .../components/WorkshopSelection/locales.ts        |  1 +
+ src/modules/registration/workshopTypes.ts          |  2 +-
+ .../staff/components/StaffPages/StaffWorkshops.tsx | 44 +++++++++++++++++-----
+ .../staff/components/StaffPages/index.spec.tsx     | 35 +++++++++++++++++
+ .../components/StaffPages/workshops.module.css     | 13 +++++++
+ 13 files changed, 135 insertions(+), 23 deletions(-)

@@ -1,0 +1,18 @@
+f7587a7 feat(thyc-235): add opt-in dynamic workshop room allocation
+ README.md                                          |   8 +-
+ docs/dynamic-workshops.md                          |  79 ++++
+ internal/applicantdelete/execute.go                |   6 +
+ internal/httpserver/server.go                      |   2 +-
+ internal/httpserver/workshop.go                    |  16 +
+ internal/httpserver/workshop_test.go               |  72 ++++
+ .../dynamic_seating_integration_test.go            |  92 +++++
+ internal/reservation/seats.go                      |   7 +
+ internal/reservation/store.go                      |  17 +-
+ internal/workshop/catalog.go                       |  90 +++--
+ internal/workshop/rooms.go                         | 238 ++++++++++++
+ internal/workshop/rooms_integration_test.go        | 418 +++++++++++++++++++++
+ internal/workshop/rooms_store.go                   | 201 ++++++++++
+ internal/workshop/rooms_test.go                    | 196 ++++++++++
+ migrations/000040_dynamic_workshop_rooms.down.sql  |  14 +
+ migrations/000040_dynamic_workshop_rooms.up.sql    |  81 ++++
+ 16 files changed, 1506 insertions(+), 31 deletions(-)

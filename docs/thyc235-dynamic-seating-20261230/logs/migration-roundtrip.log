@@ -1,0 +1,4 @@
+up through 000040: rooms=10/880
+down: rooms_table_null=t
+up again: rooms=10/880
+legacy constraints retained=3

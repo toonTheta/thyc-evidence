@@ -1,0 +1,5 @@
+before 1440x900 | heading="Workshop และยอดจอง" | rows=10 | roomHints=0 | inventory=false/0 | overflowX=false | console=0 page=0
+before 390x844 | heading="Workshop และยอดจอง" | rows=10 | roomHints=0 | inventory=false/0 | overflowX=false | console=0 page=0
+after 1440x900 | heading="Workshop และยอดจอง" | rows=10 | roomHints=10 | inventory=true/10 | overflowX=false | console=0 page=0
+after 390x844 | heading="Workshop และยอดจอง" | rows=10 | roomHints=10 | inventory=true/10 | overflowX=false | console=0 page=0
+done 4 runs
